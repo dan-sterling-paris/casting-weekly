@@ -117,3 +117,6 @@ Tinderella, 2027 Adult Pantomime UK Tour  →  2026-11-25-25.json
 Dogstar, 2026 Hampstead Theatre London  →  2026-11-30-1.json
 Jumpers, 2026 Hampstead Theatre London  →  2026-11-30-1.json
 Mother Russia, 2026 Hampstead Theatre London  →  2026-11-30-1.json
+Nero, 2026 Southwark Playhouse Elephant London  →  2026-11-30-2.json
+Fly, You Fools!, 2026 Southwark Playhouse Borough London  →  2026-11-30-2.json
+The King's Ransom, 2026 Donmar Warehouse London  →  2026-11-30-2.json

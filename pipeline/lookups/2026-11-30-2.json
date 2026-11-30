@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Nero",
+    "Venue": "Southwark Playhouse Elephant, London",
+    "Casting Director": "Harry Blumenau",
+    "Director": "Lindsay Posner",
+    "Writer": "Book: Steven Sater; Music: Duncan Sheik; Lyrics: Steven Sater",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/", "https://theatreweekly.com/full-cast-announced-for-nero-as-stephen-carlile-and-sally-dexter-join-andrew-barth-feldman/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/"],
+      "Director": ["https://theatreweekly.com/full-cast-announced-for-nero-as-stephen-carlile-and-sally-dexter-join-andrew-barth-feldman/", "https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/", "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-andrew-barth-feldman-led-nero"],
+      "Writer": ["https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/", "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-andrew-barth-feldman-led-nero"]
+    }
+  },
+  {
+    "Production Name": "Fly, You Fools!",
+    "Venue": "Southwark Playhouse Borough, London",
+    "Casting Director": "Unknown",
+    "Director": "Kristin McCarthy Parker",
+    "Writer": "Recent Cutbacks",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/the-lord-of-the-rings-parody-fly-you-fools-confirms-london-and-birmingham-cast_1736218/", "https://www.londontheatre.co.uk/show/48562-fly-you-fools"],
+      "Casting Director": [],
+      "Director": ["https://www.londontheatre.co.uk/show/48562-fly-you-fools", "https://www.broadwayworld.com/article/FLY-YOU-FOOLS-to-Make-London-Debut-at-Southwark-Playhouse-20260922"],
+      "Writer": ["https://www.londontheatre.co.uk/show/48562-fly-you-fools", "https://www.whatsonstage.com/news/the-lord-of-the-rings-parody-fly-you-fools-confirms-london-and-birmingham-cast_1736218/"]
+    }
+  },
+  {
+    "Production Name": "The King's Ransom",
+    "Venue": "Donmar Warehouse, London",
+    "Casting Director": "Lotte Hines",
+    "Director": "Matthew Dunster",
+    "Writer": "Stuart Slade",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/charlie-cox-blake-harrison-and-more-to-star-in-the-kings-ransom_1734240/", "https://www.broadwayworld.com/article/Charlie-Cox-Will-Lead-THE-KINGS-RANSOM-at-Donmar-Warehouse-20261002"],
+      "Casting Director": ["https://www.whatsonstage.com/news/charlie-cox-blake-harrison-and-more-to-star-in-the-kings-ransom_1734240/"],
+      "Director": ["https://www.whatsonstage.com/news/charlie-cox-blake-harrison-and-more-to-star-in-the-kings-ransom_1734240/", "https://www.broadwayworld.com/article/Charlie-Cox-Will-Lead-THE-KINGS-RANSOM-at-Donmar-Warehouse-20261002", "https://theatreweekly.com/full-casting-announced-for-world-premiere-of-the-kings-ransom-at-donmar-warehouse/"],
+      "Writer": ["https://www.broadwayworld.com/article/Charlie-Cox-Will-Lead-THE-KINGS-RANSOM-at-Donmar-Warehouse-20261002", "https://www.whatsonstage.com/news/charlie-cox-blake-harrison-and-more-to-star-in-the-kings-ransom_1734240/"]
+    }
+  }
+]
