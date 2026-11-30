@@ -1,22 +1,22 @@
 {
 "": [
-"94df6b261d4192f585b743682d6f5f319dd58079",
+"1ccf9220f2824d282042251c59dc5ebb279f6652",
 "2026-11-30"
 ],
 "about/": [
-"069fde8d22312c7ea6f982954f9f6def8ad246e7",
+"4c6da689a73dd5ee39aa658db1e398fad1fa83b1",
 "2026-11-30"
 ],
 "casting-directors/": [
-"ad6dbfa692894f79d0bf7567c9eda11094d154ab",
+"1d8fdec9cce4480192eb93a8ba6b7e992b79ce43",
 "2026-11-30"
 ],
 "corrections/": [
-"1ef7ee958e002cd704c377f4f62e4a8606d3054a",
+"a0a78a46089f5ba2c587c344bc474b24c3aabb99",
 "2026-11-30"
 ],
 "people/": [
-"4b6abe71f751f267e61765b094c6d7729f405537",
+"d3ed5446371223ca9fdafabf7190b827f3f48545",
 "2026-11-30"
 ],
 "people/abe-burrows/": [
@@ -351,6 +351,10 @@
 "140d696a1da5d0471df0f82fd75c3c5fe416a69b",
 "2026-11-30"
 ],
+"people/duncan-sheik/": [
+"aeef768e8d26becb354e6c7f9f1a13f4b5c05191",
+"2026-11-30"
+],
 "people/eddie-perfect/": [
 "9ab6b2ba5519acf8aafef7dd2c7f5a8a4acc6d88",
 "2026-11-30"
@@ -448,7 +452,7 @@
 "2026-11-30"
 ],
 "people/harry-blumenau/": [
-"06a7eec44c5c1df87021ccc502a2c18352a375e8",
+"1f1b4064d42a1a9f8742273fb9dc36ab2c2837ea",
 "2026-11-30"
 ],
 "people/harry-mcdonald/": [
@@ -755,6 +759,10 @@
 "fa65a737ee609146064f15e9e9e77696138149bc",
 "2026-11-30"
 ],
+"people/kristin-mccarthy-parker/": [
+"1541ddb85e03da51ecff759f0dc1c69bf3c2c3f3",
+"2026-11-30"
+],
 "people/laura-lindow/": [
 "43749ecfa1e70debf75c3a8642e78290d66466ff",
 "2026-11-30"
@@ -787,6 +795,10 @@
 "630cce85487025c8ac36f4567f1b20ecd8c0264c",
 "2026-11-30"
 ],
+"people/lindsay-posner/": [
+"4ccf5f354bd938bcc793f30e63bf101169a6506f",
+"2026-11-30"
+],
 "people/lionel-bart/": [
 "97fcaf112ceb425560a64504ef68400add705f08",
 "2026-11-30"
@@ -797,6 +809,10 @@
 ],
 "people/liz-fraser/": [
 "9f6b42189dc521aeee183e35b74170e875dfefc7",
+"2026-11-30"
+],
+"people/lotte-hines/": [
+"0eae974e136b00e061ad9fc85af16b2d386b1f47",
 "2026-11-30"
 ],
 "people/lotte-wakeham/": [
@@ -885,6 +901,10 @@
 ],
 "people/matthew-dewsbury/": [
 "f965f675742fbfe5056ec8978ff40239b71d6c59",
+"2026-11-30"
+],
+"people/matthew-dunster/": [
+"b302bbcd7a728d2bd8fa3913ad6a930487c5ec3c",
 "2026-11-30"
 ],
 "people/matthew-warchus/": [
@@ -1035,6 +1055,10 @@
 "f8a8e429f9ada76efd0c1a26bc989862433cdb96",
 "2026-11-30"
 ],
+"people/recent-cutbacks/": [
+"09878a5ad42559464040ce3d29f99c1381cecdef",
+"2026-11-30"
+],
 "people/reid-carolin/": [
 "a683031b2d5f01f4982faa417b08ab78ed6e55a4",
 "2026-11-30"
@@ -1159,6 +1183,10 @@
 "3b1c36c468e812984aa5d5fa4f6812262c1500a3",
 "2026-11-30"
 ],
+"people/steven-sater/": [
+"58be6915b6f89edfa5267925de9c3388c0c63b71",
+"2026-11-30"
+],
 "people/stuart-burt/": [
 "371ebba246e00c03bf88baa5f1d2a1ebcb7f1cca",
 "2026-11-30"
@@ -1280,7 +1308,7 @@
 "2026-11-30"
 ],
 "productions/": [
-"9513b756d1ffa01b76093ca745b9e8cf3424d9b9",
+"1772412b3093b5af1a10dcae33bf4f8ac3a0f20a",
 "2026-11-30"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1332,7 +1360,7 @@
 "2026-11-30"
 ],
 "productions/beetlejuice-the-musical-prince-edward-theatre/": [
-"3bde976e2a454103159d67d24c3eba6f2d4d579f",
+"b4106b36e929e2391ce5ff64445e938105f582fe",
 "2026-11-30"
 ],
 "productions/before-i-go-to-sleep-uk-and-ireland-tour/": [
@@ -1348,7 +1376,7 @@
 "2026-11-30"
 ],
 "productions/burlesque-the-musical-uk-tour/": [
-"77550f71e7ac2a1b36ed228b10148b50921fdd08",
+"8692392f4892ad3f1cbeff7db54af67809fbb3d2",
 "2026-11-30"
 ],
 "productions/cabaret-kit-kat-club/": [
@@ -1388,7 +1416,7 @@
 "2026-11-30"
 ],
 "productions/dirty-dancing-uk-tour/": [
-"71a7c165d09492199f0bb5d74ffb9f63035a229d",
+"f49d9a9731bfd53736d88077a99a99b5d0d5a471",
 "2026-11-30"
 ],
 "productions/dog-man-the-musical-uk-tour/": [
@@ -1401,6 +1429,10 @@
 ],
 "productions/everybody-s-talking-about-jamie-uk-tour/": [
 "14648f8ef14819cffd46c1e6495187920ab5a86d",
+"2026-11-30"
+],
+"productions/fly-you-fools-southwark-playhouse-borough/": [
+"0e1ae0206c52a68a5ab65927b55c26c67ca41289",
 "2026-11-30"
 ],
 "productions/grease-the-musical-uk-tour/": [
@@ -1525,6 +1557,10 @@
 ],
 "productions/my-neighbour-totoro-gillian-lynne-theatre/": [
 "ed043a1abcfc00d1061ef5db387d0056e40aba97",
+"2026-11-30"
+],
+"productions/nero-southwark-playhouse-elephant/": [
+"d85519179f0df0842388579c04f820e5381ba0a4",
 "2026-11-30"
 ],
 "productions/oh-mary-trafalgar-theatre/": [
@@ -1659,6 +1695,10 @@
 "4d04c3fd023dce969614ab6cb346d89a1192b022",
 "2026-11-30"
 ],
+"productions/the-king-s-ransom-donmar-warehouse/": [
+"bbea499a9598794aa65623133f15290772d012f4",
+"2026-11-30"
+],
 "productions/the-lion-king-lyceum-theatre/": [
 "ee58d44fbc7e8d300dc441fc8b5e22b73384701d",
 "2026-11-30"
@@ -1688,7 +1728,7 @@
 "2026-11-30"
 ],
 "productions/the-silence-of-the-lambs-uk-and-ireland-tour/": [
-"a95ad95497a662d94c6848ce494e7794ab0b90e9",
+"48846e27d3612add80cb0a5d6af081ecc2fe82a1",
 "2026-11-30"
 ],
 "productions/the-snow-queen-northern-stage/": [
@@ -1736,7 +1776,7 @@
 "2026-11-30"
 ],
 "venues/": [
-"0c6595ccb41beab9f957a1574df9f10c377f1a55",
+"ae88b364320b7d48d0bee0156e213e6e804475f7",
 "2026-11-30"
 ],
 "venues/adelphi-theatre-london/": [
@@ -1781,6 +1821,10 @@
 ],
 "venues/dominion-theatre-london/": [
 "1180b14d7f871c4fb203008b58c70dcccd56fd74",
+"2026-11-30"
+],
+"venues/donmar-warehouse-london/": [
+"d3667c93e32bdfc21f66c2dce87ee425629e681d",
 "2026-11-30"
 ],
 "venues/duchess-theatre-london/": [
@@ -1953,6 +1997,14 @@
 ],
 "venues/sondheim-theatre-london/": [
 "bb83bafa568395a50dab62902bd34f1e9f9b9d23",
+"2026-11-30"
+],
+"venues/southwark-playhouse-borough-london/": [
+"12920865e2752206abf443a5747a4812dd825133",
+"2026-11-30"
+],
+"venues/southwark-playhouse-elephant-london/": [
+"a78d3a9cf6916d274bd2729734dff7fffbca8bd0",
 "2026-11-30"
 ],
 "venues/st-martin-s-theatre-london/": [

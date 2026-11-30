@@ -4988,5 +4988,95 @@
   "evidence": "CREATIVES / LAUREN YEE",
   "rule": "K",
   "lookup_file": "2026-11-30-1.json"
+ },
+ {
+  "person": "Harry Blumenau",
+  "role": "Casting director",
+  "production": "Nero (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/",
+  "evidence": "…co-orchestrator Phil Bateman, musical director and co-orchestrator Ben McQuigg, designer Georgia Lowe, lighting designer Robbie Butler, sound designer Tony Gayle, casting director Harry Blumenau, associate director George Jibson, associate choreographer Georges Hanns, Linbury associate designer Georgios Fytas, costume supervisor Maybelle Laye, props supervisor Props by Ev…",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Lindsay Posner",
+  "role": "Director",
+  "production": "Nero (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://theatreweekly.com/full-cast-announced-for-nero-as-stephen-carlile-and-sally-dexter-join-andrew-barth-feldman/",
+  "evidence": "Directed by Lindsay Posner, Nero reimagines one of history’s most infamous rulers for contemporary audiences, exploring themes of power, celebrity, ambition and identity.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Steven Sater",
+  "role": "Writer",
+  "production": "Nero (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/",
+  "evidence": "Nero has a book and lyrics by Steven Sater and music by Duncan Sheik (the duo behind the multi-award-winning Spring Awakening), with direction by Lindsay Posner.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Duncan Sheik",
+  "role": "Composer",
+  "production": "Nero (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/",
+  "evidence": "Nero has a book and lyrics by Steven Sater and music by Duncan Sheik (the duo behind the multi-award-winning Spring Awakening), with direction by Lindsay Posner.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Steven Sater",
+  "role": "Lyricist",
+  "production": "Nero (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/",
+  "evidence": "Nero has a book and lyrics by Steven Sater and music by Duncan Sheik (the duo behind the multi-award-winning Spring Awakening), with direction by Lindsay Posner.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Kristin McCarthy Parker",
+  "role": "Director",
+  "production": "Fly, You Fools! (Southwark Playhouse Borough)",
+  "venue": "Southwark Playhouse Borough, London",
+  "url": "https://www.londontheatre.co.uk/show/48562-fly-you-fools",
+  "evidence": "Director: Kristin McCarthy Parker",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Recent Cutbacks",
+  "role": "Writer",
+  "production": "Fly, You Fools! (Southwark Playhouse Borough)",
+  "venue": "Southwark Playhouse Borough, London",
+  "url": "https://www.londontheatre.co.uk/show/48562-fly-you-fools",
+  "evidence": "Fly, You Fools! was written by Recent Cutbacks.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Lotte Hines",
+  "role": "Casting director",
+  "production": "The King's Ransom (Donmar Warehouse)",
+  "venue": "Donmar Warehouse, London",
+  "url": "https://www.whatsonstage.com/news/charlie-cox-blake-harrison-and-more-to-star-in-the-kings-ransom_1734240/",
+  "evidence": "Joining Dunster on the creative team will be set designer Anna Fleischle, costume designer Jean Chan, lighting designer Sally Ferguson, sound designer Holly Khan, illusion designer Chris Cox, fight and intimacy directors Ruth Cooper-Brown and Rachel Bown-Williams of Rc-Annie, and casting director Lotte Hines.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Matthew Dunster",
+  "role": "Director",
+  "production": "The King's Ransom (Donmar Warehouse)",
+  "venue": "Donmar Warehouse, London",
+  "url": "https://www.whatsonstage.com/news/charlie-cox-blake-harrison-and-more-to-star-in-the-kings-ransom_1734240/",
+  "evidence": "Matthew Dunster will direct Charlie Cox (as Vince), Tom Fletcher (Charlie), Matthew Flynn (Mr Bluefield), Blake Harrison (Rusty), Leo Patrick (Jessie Lee), Jenny Rainsford (Rhonda / Jenny), Christopher Short (Elvis), Cherrelle Skeete (Mike), and Ronnie Yorke (Red), with the role of Martha played by Ruby Barker, Eira Kay and Trixie Willis.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-2.json"
  }
 ]

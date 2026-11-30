@@ -1499,5 +1499,47 @@
   "final": "https://theatreweekly.com/full-casting-announced-for-uk-premiere-of-mother-russia-at-hampstead-theatre/",
   "title": "Full casting announced for UK premiere of Mother Russia at Hampstead Theatre - Theatre Weekly",
   "file": "889c0102c3aa89cf.txt"
+ },
+ "https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T21:47:49Z",
+  "final": "https://www.whatsonstage.com/news/cast-joining-andrew-barth-feldman-in-nero-musical-confirmed_1732051/",
+  "title": "Cast joining Andrew Barth Feldman in Nero musical confirmed",
+  "file": "f1aa20adbad4b28c.txt"
+ },
+ "https://theatreweekly.com/full-cast-announced-for-nero-as-stephen-carlile-and-sally-dexter-join-andrew-barth-feldman/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T21:47:53Z",
+  "final": "https://theatreweekly.com/full-cast-announced-for-nero-as-stephen-carlile-and-sally-dexter-join-andrew-barth-feldman/",
+  "title": "Full Cast Announced for Nero as Stephen Carlile and Sally Dexter Join Andrew Barth Feldman - Theatre Weekly",
+  "file": "f74d82f3f44e0b74.txt"
+ },
+ "https://www.whatsonstage.com/news/the-lord-of-the-rings-parody-fly-you-fools-confirms-london-and-birmingham-cast_1736218/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T21:47:53Z",
+  "final": "https://www.whatsonstage.com/news/the-lord-of-the-rings-parody-fly-you-fools-confirms-london-and-birmingham-cast_1736218/",
+  "title": "The Lord of the Rings parody Fly, You Fools! confirms London and Birmingham cast",
+  "file": "8ac888d8318bd552.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48562-fly-you-fools": {
+  "status": 200,
+  "fetched_at": "2026-11-30T21:47:55Z",
+  "final": "https://www.londontheatre.co.uk/show/48562-fly-you-fools",
+  "title": "Fly, You Fools! Tickets | Southwark Playhouse Borough | London Theatre",
+  "file": "91e3a054aa659183.txt"
+ },
+ "https://www.whatsonstage.com/news/charlie-cox-blake-harrison-and-more-to-star-in-the-kings-ransom_1734240/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T21:47:56Z",
+  "final": "https://www.whatsonstage.com/news/charlie-cox-blake-harrison-and-more-to-star-in-the-kings-ransom_1734240/",
+  "title": "Charlie Cox, Blake Harrison and more to star in The King’s Ransom",
+  "file": "e515e9160e213c21.txt"
+ },
+ "https://www.broadwayworld.com/article/Charlie-Cox-Will-Lead-THE-KINGS-RANSOM-at-Donmar-Warehouse-20261002": {
+  "status": 200,
+  "fetched_at": "2026-11-30T21:47:58Z",
+  "final": "https://www.broadwayworld.com/westend/article/Charlie-Cox-Will-Lead-THE-KINGS-RANSOM-at-Donmar-Warehouse-20261002",
+  "title": "Charlie Cox Will Lead THE KING'S RANSOM at Donmar Warehouse",
+  "file": "f1b3e87ce7e9d96f.txt"
  }
 }

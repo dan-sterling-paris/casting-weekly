@@ -4,9 +4,6 @@
 # London, running Christmas 2026 (added 30 Nov 2026)
 # London, opening January to June 2027
 # Regional and touring
-Nero, 2026 Southwark Playhouse Elephant London
-Fly, You Fools!, 2026 Southwark Playhouse Borough London
-The King's Ransom, 2026 Donmar Warehouse London
 Monument, 2026 Royal Court London
 The Afronauts, 2026 Royal Court London
 Electra / Persona, 2026 National Theatre London
