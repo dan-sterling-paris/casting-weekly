@@ -1,3 +1,76 @@
 # Queue of shows to look up, one per line. Typed by Dan.
 # Add the venue or year after a comma if the name alone could mean more than one production.
 # Lines disappear once looked up (they move to lookups/done.txt). Empty means nothing is waiting.
+# London, running Christmas 2026 (added 30 Nov 2026)
+Dogstar, 2026 Hampstead Theatre London
+Jumpers, 2026 Hampstead Theatre London
+Mother Russia, 2026 Hampstead Theatre London
+Nero, 2026 Southwark Playhouse Elephant London
+Fly, You Fools!, 2026 Southwark Playhouse Borough London
+The King's Ransom, 2026 Donmar Warehouse London
+Monument, 2026 Royal Court London
+The Afronauts, 2026 Royal Court London
+Electra / Persona, 2026 National Theatre London
+Global Majority, 2026 Bush Theatre London
+Fourteen Again, 2026 Menier Chocolate Factory London
+The Animals Come to the Table, 2026 Sam Wanamaker Playhouse London
+Julius Caesar, 2026 Sam Wanamaker Playhouse London
+Pinocchio, 2026 Shakespeare's Globe London
+Hamlet Hail to the Thief, 2026 Barbican Theatre London
+Death Note The Musical, 2026 Barbican Theatre London
+Eurotrash, 2026 Young Vic London
+Speculations, 2026 Marylebone Theatre London
+Lear, 2026 The Yard Theatre London
+A Christmas Carol, 2026 Old Vic London
+A Christmas Carol Goes Wrong, 2026 Wyndham's Theatre London
+Miss Bennet: Christmas at Pemberley, 2026 Park Theatre London
+Burlesque The Musical, 2026 The Arts at Marble Arch London
+Million Dollar Quartet, 2026 The Arts at Marble Arch London
+High School Musical, 2026 Troubadour Wembley Park Theatre London
+The Hunger Games: On Stage, Troubadour Canary Wharf Theatre London
+Police Cops: The Musical, London
+A Homo Alone 2: Yikes We Did It Again!, 2026 The Other Palace London
+Room on the Broom, 2026 Lyric Theatre London
+The Smartest Giant in Town, 2026 St Martin's Theatre London
+Peppa Pig's Big Family Show!, 2026 Theatre Royal Haymarket London
+Father Christmas Needs a Wee!, 2026 The Arts at Marble Arch London
+Sherlock Holmes and the Twelve Days of Christmas, 2026 Alexandra Palace London
+Potted Panto, 2026 Apollo Theatre London
+Cinderella, 2026 London Palladium
+Cinderella, 2026 Lyric Hammersmith London
+Raymond Briggs' Father Christmas, 2026 Lyric Hammersmith London
+Jack and the Beanstalk, 2026 Hackney Empire London
+Robin Hood and the Merry Mandem, 2026 Theatre Royal Stratford East London
+Peter Pan, 2026 New Wimbledon Theatre London
+Dick Whittington and His Cat, 2026 King's Head Theatre London
+# London, opening January to June 2027
+The Guilty, 2027 Harold Pinter Theatre London
+August: Osage County, 2027 Noël Coward Theatre London
+Dirty Dancing, 2027 Prince Edward Theatre London
+John Proctor Is the Villain, 2027 Wyndham's Theatre London
+Nerdy Prudes Must Die, 2027 Apollo Theatre London
+In Pieces, 2027 The Other Palace London
+Billy Elliot, 2027 Adelphi Theatre London
+Little Dancer, 2027 Theatre Royal Haymarket London
+The Popinjay Cavalier, 2027 Phoenix Theatre London
+The Notebook, 2027 Judi Dench Theatre London
+Mythos: Ragnarök, 2027 Peacock Theatre London
+Tristan & Yseult, 2027 Alexandra Palace London
+Legally Blonde, 2027 London Coliseum
+American Psycho, 2027 The Arts at Marble Arch London
+The History Boys, 2027 Theatre Royal Haymarket London
+Ballad Lines, 2027 The Other Palace London
+The Greatest Showman, 2027 Theatre Royal Drury Lane London
+Amadeus, 2027 Noël Coward Theatre London
+The Traitors - Acts of Betrayal, 2027 Gillian Lynne Theatre London
+Miss Saigon, 2027 Prince Edward Theatre London
+History, 2027 Wyndham's Theatre London
+Company, 2027 The Yard Theatre London
+Charlie and the Chocolate Factory, 2027 London Coliseum
+# Regional and touring
+Charlie and the Chocolate Factory, 2026 Curve Leicester
+The Reluctant Dragon, 2026 Marlowe Theatre Canterbury
+Coriolanus, 2027 RSC
+Savage, 2027 UK Tour
+The King's Speech, 2027 UK Tour
+Million Dollar Quartet, 2027 UK Tour
