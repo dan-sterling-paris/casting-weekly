@@ -1,22 +1,22 @@
 {
 "": [
-"a3ffbebce7bc143fcafd1939df0bc115bac3a399",
+"90bbdddbfdc82a059b71f17241d5c04205a784af",
 "2026-11-30"
 ],
 "about/": [
-"b188cb289c9f4cb7700251097384bc028066e56c",
+"b94d43b14a53fd5a8dbacdd686393d79212455e4",
 "2026-11-30"
 ],
 "casting-directors/": [
-"28d0b545465c2cbfba61f09366bc10eafb6acf9f",
+"8c0f5d241c404a80d98bd24c29f6058711bd5ab8",
 "2026-11-30"
 ],
 "corrections/": [
-"3e5d131c569e6f60b9922f53f1a3c7a2f7e44ca9",
+"8f40e85ec1474f5fcae4dc49d0aee54edaefce56",
 "2026-11-30"
 ],
 "people/": [
-"104af6b22297457a2c39dc844b69a2a46738300e",
+"bea6e2a6ef8f11920b74c6cd205efe284cdb5ac9",
 "2026-11-30"
 ],
 "people/abe-burrows/": [
@@ -107,6 +107,10 @@
 "470f1496aabc69d15afc813f43e289de8833a4e9",
 "2026-11-30"
 ],
+"people/anthony-lau/": [
+"9f25afddc846dc4c23464bce8c71c4a9c54ebb34",
+"2026-11-30"
+],
 "people/arthur-freed/": [
 "38795d6ef64fd6937f56a5cb7402738bf40d854d",
 "2026-11-30"
@@ -120,7 +124,7 @@
 "2026-11-30"
 ],
 "people/becky-paris/": [
-"b031376a225a1f9b21aaf835e441e7e81573b839",
+"9e656933afdad31f3e744b6b6c26d57aec94fc8a",
 "2026-11-30"
 ],
 "people/ben-norris/": [
@@ -241,6 +245,10 @@
 ],
 "people/cheri-steinkellner/": [
 "8bcc2fde564ed394bb4e4c96ee648856a4b38dbc",
+"2026-11-30"
+],
+"people/chris-fung/": [
+"7c618e6fd15eb1b6ac39548d88a5bb0dd3c24b28",
 "2026-11-30"
 ],
 "people/chris-larner/": [
@@ -707,6 +715,10 @@
 "dc9ea9fb16d5b99a0cc5b07abcc1c1bfdabe8d48",
 "2026-11-30"
 ],
+"people/jonathan-o-boyle/": [
+"408479526a6b218ebcfaee8f5b6f5b843b5fd482",
+"2026-11-30"
+],
 "people/jonathan-sayer/": [
 "416c1cedbc72484973f69ea382ab0b340914581f",
 "2026-11-30"
@@ -1127,6 +1139,10 @@
 "4cbd0603853a8ffdafaa852613ad3fb74c14d8eb",
 "2026-11-30"
 ],
+"people/rupert-hands/": [
+"635bf43dd2f7cdd9e1225eb19bb5a54979c32eb8",
+"2026-11-30"
+],
 "people/ruth-chan/": [
 "3c3454adfad5da5127a3fa4380200b7242f4526e",
 "2026-11-30"
@@ -1216,7 +1232,7 @@
 "2026-11-30"
 ],
 "people/stuart-burt/": [
-"371ebba246e00c03bf88baa5f1d2a1ebcb7f1cca",
+"d856a8fbe69aff7255ef0484e01068618dbba89d",
 "2026-11-30"
 ],
 "people/terence-rattigan/": [
@@ -1251,6 +1267,10 @@
 "010ffa50994408386b911ee516ce487f69c2e3b9",
 "2026-11-30"
 ],
+"people/timberlake-wertenbaker/": [
+"1b3be15a090300cd56f060b1026c0643e7cb5dc4",
+"2026-11-30"
+],
 "people/timothy-mason/": [
 "90d0c32dc51f314d6cfeea4e6909949e29425371",
 "2026-11-30"
@@ -1268,7 +1288,7 @@
 "2026-11-30"
 ],
 "people/tom-macrae/": [
-"d47ae5680e0798ff3b0af160e4770057803fdcd8",
+"b3063007be655813a5b66283f5986e2f31581b50",
 "2026-11-30"
 ],
 "people/tom-rasmussen/": [
@@ -1297,6 +1317,10 @@
 ],
 "people/verity-naughton/": [
 "7b3b2f126e30fff6efe541765b9dd33c7c6d74bf",
+"2026-11-30"
+],
+"people/victoria-wood/": [
+"5aa6a8e7de0e03787fdaf24131d4d11b4ca36bea",
 "2026-11-30"
 ],
 "people/warren-casey/": [
@@ -1336,7 +1360,7 @@
 "2026-11-30"
 ],
 "productions/": [
-"11b5c1943880f46cd4e1061a1fe177aefa58c29e",
+"a84752f6bff46bed3e8942e57df89e2be55efce2",
 "2026-11-30"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1408,7 +1432,7 @@
 "2026-11-30"
 ],
 "productions/cabaret-kit-kat-club/": [
-"37fda74b6ecb8f996f2819c44b22511cdc249b35",
+"83e8c74646930008ec5f213e15c2f0156ff1e5f5",
 "2026-11-30"
 ],
 "productions/calendar-girls-the-musical-octagon-theatre/": [
@@ -1467,6 +1491,14 @@
 "0e1ae0206c52a68a5ab65927b55c26c67ca41289",
 "2026-11-30"
 ],
+"productions/fourteen-again-menier-chocolate-factory/": [
+"7ef88c7e5d685f4ef474eb3e406d9b39ed574cac",
+"2026-11-30"
+],
+"productions/global-majority-bush-theatre/": [
+"18b4437317285a2a1ade90719967553a2c9f2366",
+"2026-11-30"
+],
 "productions/grease-the-musical-uk-tour/": [
 "979f90c903f20ebdc42d2666cde21e017daa86bb",
 "2026-11-30"
@@ -1508,7 +1540,7 @@
 "2026-11-30"
 ],
 "productions/into-the-woods-noel-coward-theatre/": [
-"017c78bbf073c0c2657efc889b06f709c80fc045",
+"e61ff14df35945835ed1b7c35b8aa9dc41a50b94",
 "2026-11-30"
 ],
 "productions/jeeves-and-wooster-in-perfect-nonsense-uk-tour/": [
@@ -1532,7 +1564,7 @@
 "2026-11-30"
 ],
 "productions/just-for-one-day-the-live-aid-musical-uk-and-ireland-tour/": [
-"32eb9f0bd713fdce1ccc400dd0e8c35ad2f9791e",
+"ec91102a1fd966592a2545f06557dcca55fbcf3b",
 "2026-11-30"
 ],
 "productions/legally-blonde/": [
@@ -1584,11 +1616,11 @@
 "2026-11-30"
 ],
 "productions/mrs-doubtfire/": [
-"f0e04d9eb82036eb0e0f14d33a46235f66ec3705",
+"ca99fec4761527e2aa833e18a7b5f1bc2951c7f4",
 "2026-11-30"
 ],
 "productions/my-fair-lady-festival-theatre/": [
-"0895c76686031d7127f2ea701836581757cd8046",
+"5a945b0c9b7e5931b4e669635af5b7eefedb5646",
 "2026-11-30"
 ],
 "productions/my-neighbour-totoro-gillian-lynne-theatre/": [
@@ -1600,7 +1632,7 @@
 "2026-11-30"
 ],
 "productions/oh-mary-trafalgar-theatre/": [
-"e56a8ed5b1dca6f836bee943996b5d826a77c7a7",
+"09926954f52c3ebf15555600e7dfc1be066ba3bd",
 "2026-11-30"
 ],
 "productions/oliver-gielgud-theatre/": [
@@ -1608,7 +1640,7 @@
 "2026-11-30"
 ],
 "productions/one-day-the-musical-garrick-theatre/": [
-"51058fb204224d3729a02e434f8a05c98c5bf4c7",
+"4edc94aa41a751fde910e6e77f36655f3e0e6008",
 "2026-11-30"
 ],
 "productions/only-fools-and-horses-the-musical-uk-and-ireland-tour/": [
@@ -1660,7 +1692,7 @@
 "2026-11-30"
 ],
 "productions/romeo-and-juliet/": [
-"aaa5b41e6e6ae999845dfb3500db2bc14ebb0a1b",
+"9fd1efd2cbc472546981bdda36319568c14974f4",
 "2026-11-30"
 ],
 "productions/sinatra-the-musical-aldwych-theatre/": [
@@ -1705,6 +1737,10 @@
 ],
 "productions/the-afronauts/": [
 "d7fbe50c186dfcae88ba3e897688b803a4254938",
+"2026-11-30"
+],
+"productions/the-animals-come-to-the-table-sam-wanamaker-playhouse/": [
+"5181388815ca8f5193ec5e6d809acdd61a70879d",
 "2026-11-30"
 ],
 "productions/the-book-of-mormon-prince-of-wales-theatre/": [
@@ -1816,7 +1852,7 @@
 "2026-11-30"
 ],
 "venues/": [
-"6354d892bf0c7b5fa7baa470ea8a5b2f7688d44c",
+"6354b3adae5efa6c54a8616db1001089aaa276ed",
 "2026-11-30"
 ],
 "venues/adelphi-theatre-london/": [
@@ -1845,6 +1881,10 @@
 ],
 "venues/bristol-old-vic-bristol/": [
 "95136aa551b81ba22990a69323a0356c58618a31",
+"2026-11-30"
+],
+"venues/bush-theatre-london/": [
+"984d2b5e0521a70cbe50b1c40b6281b8cc80852a",
 "2026-11-30"
 ],
 "venues/cambridge-theatre-london/": [
@@ -1947,6 +1987,10 @@
 "f5a4d66e833fb2da78439014fc796b3c6d8bd545",
 "2026-11-30"
 ],
+"venues/menier-chocolate-factory-london/": [
+"98ad1b3416fe55d08d79d8fd348a16af42160365",
+"2026-11-30"
+],
 "venues/new-vic-theatre-newcastle-under-lyme/": [
 "4c7a0a6cef252fcade795728ab06853e5e9e0947",
 "2026-11-30"
@@ -2021,6 +2065,10 @@
 ],
 "venues/royal-shakespeare-theatre-stratford-upon-avon/": [
 "68ded710b85885bd3a7081329d7c8c53dc44e36e",
+"2026-11-30"
+],
+"venues/sam-wanamaker-playhouse-london/": [
+"1338fe16cca930f87cfa3391428f7b21ccb8be78",
 "2026-11-30"
 ],
 "venues/savoy-theatre-london/": [
