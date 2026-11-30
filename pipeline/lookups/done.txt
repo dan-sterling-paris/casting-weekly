@@ -114,3 +114,6 @@ Ghost House, 2027 UK Tour  →  2026-11-25-24.json
 A Shoddy Detective and The Art of Deception, 2027 UK Tour  →  2026-11-25-24.json
 Rapunzel, 2027 KD Theatre Productions Easter Panto Tour  →  2026-11-25-24.json
 Tinderella, 2027 Adult Pantomime UK Tour  →  2026-11-25-25.json
+Dogstar, 2026 Hampstead Theatre London  →  2026-11-30-1.json
+Jumpers, 2026 Hampstead Theatre London  →  2026-11-30-1.json
+Mother Russia, 2026 Hampstead Theatre London  →  2026-11-30-1.json

@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Dogstar",
+    "Venue": "Hampstead Theatre Downstairs, London",
+    "Casting Director": "Unknown",
+    "Director": "Lucy Morrison",
+    "Writer": "Daisy Hall",
+    "Sources": {
+      "Venue": ["https://www.hampsteadtheatre.com/whats-on/2026/dogstar/", "https://theatreweekly.com/full-casting-announced-for-dogstar-at-hampstead-theatre/"],
+      "Casting Director": [],
+      "Director": ["https://www.hampsteadtheatre.com/whats-on/2026/dogstar/", "https://theatreweekly.com/full-casting-announced-for-dogstar-at-hampstead-theatre/"],
+      "Writer": ["https://www.hampsteadtheatre.com/whats-on/2026/dogstar/", "https://theatreweekly.com/full-casting-announced-for-dogstar-at-hampstead-theatre/"]
+    }
+  },
+  {
+    "Production Name": "Jumpers",
+    "Venue": "Hampstead Theatre, London",
+    "Casting Director": "Anna Cooper",
+    "Director": "Blanche McIntyre",
+    "Writer": "Tom Stoppard",
+    "Sources": {
+      "Venue": ["https://www.hampsteadtheatre.com/whats-on/2026/jumpers/", "https://www.whatsonstage.com/news/revival-cast-for-tom-stoppards-jumpers-announced_1735394/"],
+      "Casting Director": ["https://www.hampsteadtheatre.com/whats-on/2026/jumpers/", "https://www.whatsonstage.com/news/revival-cast-for-tom-stoppards-jumpers-announced_1735394/"],
+      "Director": ["https://www.hampsteadtheatre.com/whats-on/2026/jumpers/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-hampstead-theatres-jumpers", "https://www.whatsonstage.com/news/revival-cast-for-tom-stoppards-jumpers-announced_1735394/"],
+      "Writer": ["https://www.hampsteadtheatre.com/whats-on/2026/jumpers/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-hampstead-theatres-jumpers"]
+    }
+  },
+  {
+    "Production Name": "Mother Russia",
+    "Venue": "Hampstead Theatre Downstairs, London",
+    "Casting Director": "Unknown",
+    "Director": "Oscar Toeman",
+    "Writer": "Lauren Yee",
+    "Sources": {
+      "Venue": ["https://www.hampsteadtheatre.com/whats-on/2026/mother-russia/", "https://theatreweekly.com/full-casting-announced-for-uk-premiere-of-mother-russia-at-hampstead-theatre/"],
+      "Casting Director": [],
+      "Director": ["https://www.hampsteadtheatre.com/whats-on/2026/mother-russia/", "https://theatreweekly.com/full-casting-announced-for-uk-premiere-of-mother-russia-at-hampstead-theatre/"],
+      "Writer": ["https://www.hampsteadtheatre.com/whats-on/2026/mother-russia/", "https://theatreweekly.com/full-casting-announced-for-uk-premiere-of-mother-russia-at-hampstead-theatre/"]
+    }
+  }
+]

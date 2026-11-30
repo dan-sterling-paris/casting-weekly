@@ -2,9 +2,8 @@
 # Add the venue or year after a comma if the name alone could mean more than one production.
 # Lines disappear once looked up (they move to lookups/done.txt). Empty means nothing is waiting.
 # London, running Christmas 2026 (added 30 Nov 2026)
-Dogstar, 2026 Hampstead Theatre London
-Jumpers, 2026 Hampstead Theatre London
-Mother Russia, 2026 Hampstead Theatre London
+# London, opening January to June 2027
+# Regional and touring
 Nero, 2026 Southwark Playhouse Elephant London
 Fly, You Fools!, 2026 Southwark Playhouse Borough London
 The King's Ransom, 2026 Donmar Warehouse London
@@ -43,7 +42,6 @@ Jack and the Beanstalk, 2026 Hackney Empire London
 Robin Hood and the Merry Mandem, 2026 Theatre Royal Stratford East London
 Peter Pan, 2026 New Wimbledon Theatre London
 Dick Whittington and His Cat, 2026 King's Head Theatre London
-# London, opening January to June 2027
 The Guilty, 2027 Harold Pinter Theatre London
 August: Osage County, 2027 Noël Coward Theatre London
 Dirty Dancing, 2027 Prince Edward Theatre London
@@ -67,7 +65,6 @@ Miss Saigon, 2027 Prince Edward Theatre London
 History, 2027 Wyndham's Theatre London
 Company, 2027 The Yard Theatre London
 Charlie and the Chocolate Factory, 2027 London Coliseum
-# Regional and touring
 Charlie and the Chocolate Factory, 2026 Curve Leicester
 The Reluctant Dragon, 2026 Marlowe Theatre Canterbury
 Coriolanus, 2027 RSC
