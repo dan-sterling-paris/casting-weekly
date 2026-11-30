@@ -4,12 +4,15 @@
 
 Reads pipeline/out/lookup_credits.json (check_lookups.py), pipeline/out/names.json (match_names.py: other spellings
 of the same person), the queue in pipeline/productions.txt and the "remove:" lines in pipeline/name_rules.txt
-(granted takedowns). Writes, from site/template.html, site/artifact.html (published as the Claude artifact) and
-site/index.html (the standalone page served at castingweekly.com/site/).
+(granted takedowns). Writes:
+  site/artifact.html        the interactive app, published as the Claude artifact (from site/template.html)
+  site/network/index.html   the same app as a standalone page at castingweekly.com/site/network/
+  everything else under site/, plus robots.txt and ads.txt: the indexable website (build_site.py)
 """
 import json
 import re
 from collections import defaultdict
+import build_site
 from common import OUT, ROOT, key, now
 
 SMALL = {"a", "an", "and", "at", "by", "for", "in", "of", "on", "or", "the", "to", "with"}
@@ -83,28 +86,41 @@ done = {key(x.split("→")[0]) for x in (ROOT / "lookups" / "done.txt").read_tex
 queue = [x.strip() for x in (ROOT / "productions.txt").read_text().splitlines()
          if x.strip() and not x.strip().startswith("#") and key(x) not in done]
 
+settings_file = ROOT / "settings.json"
+settings = json.loads(settings_file.read_text()) if settings_file.exists() else {}
+updated = now()[:10]
+built = build_site.build(edges, queue, updated, settings)
+base = build_site.Site(settings, updated).base
+
 tpl = (SITE / "template.html").read_text()
 
 
 def build(host):
-    data = {"edges": edges, "queue": queue, "updated": now()[:10], "host": host}
+    data = {"edges": edges, "queue": queue, "updated": updated, "host": host, "base": base,
+            "pslug": built["people"], "rslug": built["prods"]}
     return tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False, sort_keys=True).replace("</", "<\\/"))
 
 
 # the Claude artifact: page content only (the artifact adds its own document wrapper)
 (SITE / "artifact.html").write_text(build("artifact"))
-# castingweekly.com/site/: a complete standalone document, kept out of search results like proto.html
+# castingweekly.com/site/network/: the same app as a complete document. Every person and production in it has its own
+# indexable page, so this one stays out of search results ("noindex, follow") to avoid competing with them.
+net_url = settings.get("site_url", "https://castingweekly.com/site/").rstrip("/") + "/network/"
 head, body = build("web").replace('<meta name="claude:viewport-fit-sides" content="cover">\n', "").split("</style>", 1)
-(SITE / "index.html").write_text(
+head = head.replace("<title>Casting Weekly</title>", "<title>The network: who works with whom | Casting Weekly</title>", 1)
+(SITE / "network").mkdir(exist_ok=True)
+(SITE / "network" / "index.html").write_text(
     '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
-    '<meta name="robots" content="noindex, nofollow">\n<meta name="theme-color" content="#07090c">\n'
-    '<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>\n'
+    '<meta name="description" content="An interactive map of UK theatre casting directors and the directors, writers and composers they work with.">\n'
+    '<meta name="robots" content="noindex, follow">\n<link rel="canonical" href="%s">\n<meta name="theme-color" content="#07090c">\n'
+    '<link rel="icon" href="%sassets/favicon.svg" type="image/svg+xml">\n'
+    '<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>\n' % (net_url, base)
     + head + "</style>\n</head>\n<body>" + body + "\n</body>\n</html>\n")
 
 cd = defaultdict(int)
 for e in edges:
     if e["role"] == "Casting director":
         cd[e["person"]] += 1
-print("credits %d · shows %d · people %d · queued %d · removed by request %d · casting directors: %s" % (
-    len(edges), len(shows), len(people), len(queue), removed, dict(sorted(cd.items(), key=lambda x: -x[1]))))
+print("credits %d · shows %d · people %d · queued %d · removed by request %d · pages %d · casting directors: %s" % (
+    len(edges), len(shows), len(people), len(queue), removed, built["pages"], dict(sorted(cd.items(), key=lambda x: -x[1]))))

@@ -1,1 +1,7 @@
-{ "shows_per_run": 3 }
+{
+  "shows_per_run": 3,
+  "site_url": "https://castingweekly.com/site/",
+  "search_indexing": false,
+  "adsense_client": "",
+  "adsense_slot": ""
+}

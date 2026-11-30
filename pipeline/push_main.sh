@@ -4,8 +4,9 @@
 #   bash pipeline/push_main.sh ["extra commit message line" ...]
 #
 # main and this branch have separate histories, so this does not merge. It copies every file tracked on this branch
-# onto main. Files that only main has (the holding page index.html, proto.html, CNAME) are left exactly as they are,
-# and the script stops if any of them would change. Never force-pushes.
+# onto main and removes from main the files this branch no longer has. Files that only main has (the holding page
+# index.html, proto.html, CNAME) are left exactly as they are, and the script stops if any of them would change.
+# Never force-pushes.
 set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
@@ -22,6 +23,15 @@ attempt() {
   rm -rf "$WT"
   git worktree add -q --detach "$WT" origin/main || return 1
   git -C "$WT" checkout "$SRC" -- . || { echo "could not copy the branch onto main" >&2; exit 1; }
+  # files the branch has dropped (a page for a removed person or production, ads.txt) must go from main too,
+  # or castingweekly.com keeps serving them; the files only main has are left alone
+  local dropped
+  dropped=$(comm -23 <(git ls-tree -r --name-only origin/main | sort) <(git ls-tree -r --name-only "$SRC" | sort) \
+    | grep -vxF -e index.html -e proto.html -e CNAME || true)
+  if [ -n "$dropped" ]; then
+    printf '%s\n' "$dropped" | while IFS= read -r f; do git -C "$WT" rm -q -- "$f" || exit 1; done \
+      || { echo "could not remove dropped files from main" >&2; exit 1; }
+  fi
   if ! git -C "$WT" diff --cached --quiet origin/main -- "${KEEP[@]}"; then
     echo "stopped: copying the branch would change ${KEEP[*]} on main" >&2
     exit 1

@@ -17,7 +17,8 @@ scheduled "Casting Weekly lookup" message arrives:
    `check_lookups.py` keeps only credits their cited page confirms (the rest go to `pipeline/out/unconfirmed.json`);
    `match_names.py` uses Splink to merge spellings of one person (`pipeline/out/names.json`; Dan's
    `pipeline/name_rules.txt` with `same:` / `different:` lines overrides it); `extract.py` builds `site/artifact.html`
-   (the artifact) and `site/index.html` (the standalone page for castingweekly.com/site/).
+   (the artifact), the interactive network at `site/network/`, and (through `build_site.py`) the website: one page per
+   production, person and venue under `site/`, `site/sitemap.xml`, and `robots.txt` / `ads.txt` at the repository root.
 6. Commit and push to `claude/adoring-babbage-p2ckfa`. If the push is rejected, `git pull --no-edit` and push again. Never force-push.
    Then run `bash pipeline/push_main.sh` to copy the build onto `main`, which updates castingweekly.com/site/ (GitHub Pages).
    It never changes the holding page (`index.html`), `proto.html` or `CNAME` on `main`, and never force-pushes.
@@ -26,6 +27,22 @@ scheduled "Casting Weekly lookup" message arrives:
    crawling, scraping or AI.
 8. On a scheduled run, send one PushNotification (under 200 characters): shows looked up, credits kept/rejected,
    casting director(s) found or "casting not stated", any credit resting on a single page, and any new name merge or review; say so if the push to `main` failed.
+
+## Website, search and advertising (castingweekly.com/site/)
+
+`pipeline/build_site.py` writes plain HTML pages with their own URLs (`/site/productions/<slug>/`, `/site/people/<slug>/`,
+`/site/venues/<slug>/`, list pages, about, terms, privacy, corrections), each with a unique title and description, a
+canonical URL, Open Graph tags and schema.org data. Page URLs come from names and must stay stable: don't change `slug()`.
+Settings in `pipeline/settings.json`:
+- `search_indexing`: `false` keeps every page `noindex` (the state before launch). Set `true` to launch: pages become
+  indexable and `robots.txt` points to the sitemap. Then submit `https://castingweekly.com/site/sitemap.xml` in Google
+  Search Console.
+- `adsense_client`: the AdSense publisher ID (`ca-pub-…`). When set, content pages load AdSense (Auto ads), `ads.txt` is
+  written at the root and the privacy policy gains its advertising and cookies section. Ads are never loaded on the
+  terms, privacy, corrections or network pages.
+- `adsense_slot`: optional display ad unit ID; adds one labelled ad slot per content page.
+UK/EEA visitors must get a consent message before ad cookies: that is Google's own "Privacy & messaging" GDPR message,
+switched on in the AdSense account, not code here. The site's own text must not mention crawling, scraping or AI.
 
 ## Corrections and takedowns
 
