@@ -530,9 +530,9 @@ for(const e of RAW.edges){
 }
 const PEOPLE = [...people.values()].sort((a, b) => a.name.localeCompare(b.name));
 const PRODS = [...prods.values()].sort((a, b) => a.show.localeCompare(b.show) || a.venue.localeCompare(b.venue));
-PEOPLE.forEach(p => p.hash = uniq("person-" + slug(p.name)));
+PEOPLE.forEach(p => p.hash = uniq("person-" + ((RAW.pslug || {})[p.name] || slug(p.name))));
 PRODS.forEach(r => {
-  r.hash = uniq("show-" + slug(r.label));
+  r.hash = uniq("show-" + ((RAW.rslug || {})[r.label] || slug(r.label)));
   r.team = {}; for(const role of ROLES) r.team[role] = [...new Set(r.credits.filter(c => c.role === role).map(c => c.person))].map(n => people.get(n));
 });
 const CDS = PEOPLE.filter(p => p.kind === "cd").sort((a, b) => b.prods.size - a.prods.size || a.name.localeCompare(b.name));
@@ -1009,7 +1009,17 @@ const notFound = () => [head("Page not found", "That link doesn't match a person
 /* ---------- routing ---------- */
 const page = document.getElementById("page"), netEl = document.getElementById("net");
 function route(){
-  const key = decodeURIComponent(location.hash.slice(1)) || "home";
+  const key = decodeURIComponent(location.hash.slice(1)) || (RAW.host === "web" ? "network" : "home");
+  if(RAW.host === "web" && key !== "network"){
+    // on castingweekly.com every view except the network has its own page: send the visitor there
+    const PAGES = {home:"", overview:"", productions:"productions/", people:"people/", "casting-directors":"casting-directors/",
+                   about:"about/", terms:"terms/", privacy:"privacy/", takedown:"corrections/"};
+    let to = key in PAGES ? PAGES[key] : key.startsWith("person-") ? "people/" + key.slice(7) + "/" : key.startsWith("show-") ? "productions/" + key.slice(5) + "/" : null;
+    if(to !== null){
+      if(key === "takedown" && pendingTakedown) to += "?about=" + encodeURIComponent(pendingTakedown);
+      location.assign(RAW.base + to); return;
+    }
+  }
   document.body.dataset.view = key === "home" ? "home" : key === "network" ? "net" : "app";
   let render = VIEWS[key], nav = key;
   if(!render && byHash.has(key)){
