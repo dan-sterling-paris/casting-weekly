@@ -4918,5 +4918,75 @@
   "evidence": "Doubtfire has been created by a transatlantic team of award-winning artists, with Original Music and Lyrics by Wayne Kirkpatrick and Karey Kirkpatrick, and a Book by Karey Kirkpatrick and John O'Farrell.",
   "rule": "K",
   "lookup_file": "2026-11-25-9.json"
+ },
+ {
+  "person": "Lucy Morrison",
+  "role": "Director",
+  "production": "Dogstar (Hampstead Theatre Downstairs)",
+  "venue": "Hampstead Theatre Downstairs, London",
+  "url": "https://www.hampsteadtheatre.com/whats-on/2026/dogstar/",
+  "evidence": "Directed By / LUCY MORRISON",
+  "rule": "K",
+  "lookup_file": "2026-11-30-1.json"
+ },
+ {
+  "person": "Daisy Hall",
+  "role": "Writer",
+  "production": "Dogstar (Hampstead Theatre Downstairs)",
+  "venue": "Hampstead Theatre Downstairs, London",
+  "url": "https://www.hampsteadtheatre.com/whats-on/2026/dogstar/",
+  "evidence": "CREATIVES / DAISY HALL",
+  "rule": "K",
+  "lookup_file": "2026-11-30-1.json"
+ },
+ {
+  "person": "Anna Cooper",
+  "role": "Casting director",
+  "production": "Jumpers (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.hampsteadtheatre.com/whats-on/2026/jumpers/",
+  "evidence": "ANNA COOPER CDG / CASTING DIRECTOR",
+  "rule": "K",
+  "lookup_file": "2026-11-30-1.json"
+ },
+ {
+  "person": "Blanche McIntyre",
+  "role": "Director",
+  "production": "Jumpers (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.hampsteadtheatre.com/whats-on/2026/jumpers/",
+  "evidence": "Directed By / BLANCHE McINTYRE",
+  "rule": "K",
+  "lookup_file": "2026-11-30-1.json"
+ },
+ {
+  "person": "Tom Stoppard",
+  "role": "Writer",
+  "production": "Jumpers (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.hampsteadtheatre.com/whats-on/2026/jumpers/",
+  "evidence": "Creative Team / TOM STOPPARD",
+  "rule": "K",
+  "lookup_file": "2026-11-30-1.json"
+ },
+ {
+  "person": "Oscar Toeman",
+  "role": "Director",
+  "production": "Mother Russia",
+  "venue": "Venue not stated",
+  "url": "https://www.hampsteadtheatre.com/whats-on/2026/mother-russia/",
+  "evidence": "Directed By / OSCAR TOEMAN",
+  "rule": "K",
+  "lookup_file": "2026-11-30-1.json"
+ },
+ {
+  "person": "Lauren Yee",
+  "role": "Writer",
+  "production": "Mother Russia",
+  "venue": "Venue not stated",
+  "url": "https://www.hampsteadtheatre.com/whats-on/2026/mother-russia/",
+  "evidence": "CREATIVES / LAUREN YEE",
+  "rule": "K",
+  "lookup_file": "2026-11-30-1.json"
  }
 ]

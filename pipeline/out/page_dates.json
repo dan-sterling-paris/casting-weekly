@@ -1,22 +1,22 @@
 {
 "": [
-"e005694c7824af28d875b0a9d1f39fd65cf25cce",
+"94df6b261d4192f585b743682d6f5f319dd58079",
 "2026-11-30"
 ],
 "about/": [
-"55f965178feea00ae47aff7e69a808ff72c7cb5b",
+"069fde8d22312c7ea6f982954f9f6def8ad246e7",
 "2026-11-30"
 ],
 "casting-directors/": [
-"8ed2ef011100227e35ff1e478f5a2e5d6ecb560d",
+"ad6dbfa692894f79d0bf7567c9eda11094d154ab",
 "2026-11-30"
 ],
 "corrections/": [
-"2a670d41e657b56c3eee56d5beed96e500129d23",
+"1ef7ee958e002cd704c377f4f62e4a8606d3054a",
 "2026-11-30"
 ],
 "people/": [
-"786d7631556a2c60de59e09db1fa722afcec7743",
+"4b6abe71f751f267e61765b094c6d7729f405537",
 "2026-11-30"
 ],
 "people/abe-burrows/": [
@@ -95,6 +95,10 @@
 "8be73e6ccc8547167b355049ec00c4a323ee9ef5",
 "2026-11-30"
 ],
+"people/anna-cooper/": [
+"a10d197fdfb8e5a52efc21cddd9dc5c57f310b71",
+"2026-11-30"
+],
 "people/annelie-powell/": [
 "0703787d0e47826bebd342fdb602f3afd07d51d4",
 "2026-11-30"
@@ -145,6 +149,10 @@
 ],
 "people/bjorn-ulvaeus/": [
 "70d109f72d42fbd452f5769c09a289a905127db0",
+"2026-11-30"
+],
+"people/blanche-mcintyre/": [
+"408a41bff6b0cfe68809ec6ab73f17565201a694",
 "2026-11-30"
 ],
 "people/bob-crewe/": [
@@ -269,6 +277,10 @@
 ],
 "people/cydney-beech/": [
 "8fa7a3200d9ff05ddb3ab1c816e751e7c77f8774",
+"2026-11-30"
+],
+"people/daisy-hall/": [
+"f92e99324d9f098e1b21e127be544148e5097135",
 "2026-11-30"
 ],
 "people/dan-gillespie-sells/": [
@@ -747,6 +759,10 @@
 "43749ecfa1e70debf75c3a8642e78290d66466ff",
 "2026-11-30"
 ],
+"people/lauren-yee/": [
+"7c9efc9b69583346d8cdfb1b69d3933d9041fbec",
+"2026-11-30"
+],
 "people/laurence-connor/": [
 "7eedec1d7bfbf603946f1a9919128e0576dd7c9b",
 "2026-11-30"
@@ -797,6 +813,10 @@
 ],
 "people/lucy-jenkins/": [
 "5c6a1446c05ffe7c5623a00f287e081e806e628b",
+"2026-11-30"
+],
+"people/lucy-morrison/": [
+"aff7ba62b30df212a0b45f2d4f4df953c26d35ca",
 "2026-11-30"
 ],
 "people/lucy-moss/": [
@@ -941,6 +961,10 @@
 ],
 "people/olivia-laydon/": [
 "6d337ddd5eed5351bb9eebcd7106a0a9ffe0a211",
+"2026-11-30"
+],
+"people/oscar-toeman/": [
+"e2888048e7b19f94aae22cee2af0be5f949d7740",
 "2026-11-30"
 ],
 "people/patrick-barlow/": [
@@ -1195,6 +1219,10 @@
 "e2d6c79843a7065a310bc9e53328247b7b4593cc",
 "2026-11-30"
 ],
+"people/tom-stoppard/": [
+"0c0f8739a244cdfd843a7b0b35b66f7fabd85b99",
+"2026-11-30"
+],
 "people/tom-wright/": [
 "2f8b3c10514087c17f9cc5196d7befed5d1519ca",
 "2026-11-30"
@@ -1252,7 +1280,7 @@
 "2026-11-30"
 ],
 "productions/": [
-"2bca9797dc1f80075e69767767de22f9d890f995",
+"9513b756d1ffa01b76093ca745b9e8cf3424d9b9",
 "2026-11-30"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1367,6 +1395,10 @@
 "ff7fd40a6240208a46fb17eb8f8acb38f9e47e0c",
 "2026-11-30"
 ],
+"productions/dogstar-hampstead-theatre-downstairs/": [
+"5e3d6b6e7a173e64b7d49b08aac752697fbe20a0",
+"2026-11-30"
+],
 "productions/everybody-s-talking-about-jamie-uk-tour/": [
 "14648f8ef14819cffd46c1e6495187920ab5a86d",
 "2026-11-30"
@@ -1431,6 +1463,10 @@
 "1eedfb38d4dafae3d6d55ab840813f727e16c86d",
 "2026-11-30"
 ],
+"productions/jumpers-hampstead-theatre/": [
+"e73fc063a989bfc320a48c65375aacd8d4cc5aa9",
+"2026-11-30"
+],
 "productions/just-for-one-day-the-live-aid-musical-uk-and-ireland-tour/": [
 "32eb9f0bd713fdce1ccc400dd0e8c35ad2f9791e",
 "2026-11-30"
@@ -1469,6 +1505,10 @@
 ],
 "productions/middlemarch-swan-theatre/": [
 "be191f332747fee0a7f2b4c2c20ad7c8beb606c2",
+"2026-11-30"
+],
+"productions/mother-russia/": [
+"1c5e3c8986c43b66eb3855df431bcdb514b3b1ca",
 "2026-11-30"
 ],
 "productions/moulin-rouge-the-musical-piccadilly-theatre/": [
@@ -1696,7 +1736,7 @@
 "2026-11-30"
 ],
 "venues/": [
-"2e968b9c9ad7134135c85daea73cfe11ec4b6c11",
+"0c6595ccb41beab9f957a1574df9f10c377f1a55",
 "2026-11-30"
 ],
 "venues/adelphi-theatre-london/": [
@@ -1773,6 +1813,14 @@
 ],
 "venues/golden-theatre-new-york/": [
 "f0fd88822e9df30fed841cc9526670e46c29ae87",
+"2026-11-30"
+],
+"venues/hampstead-theatre-downstairs-london/": [
+"72c05e81d3ade5aef2ce8c6899247351aacbb2aa",
+"2026-11-30"
+],
+"venues/hampstead-theatre-london/": [
+"c0e9c17da8813bdae2aae84926c7a031e24939be",
 "2026-11-30"
 ],
 "venues/harold-pinter-theatre-london/": [

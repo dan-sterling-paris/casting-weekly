@@ -1464,5 +1464,40 @@
   "final": "https://www.albanytheatre.co.uk/shows/tinderella/",
   "title": "Tinderella » The Albany Theatre",
   "file": "82705ddcc422588b.txt"
+ },
+ "https://www.hampsteadtheatre.com/whats-on/2026/dogstar/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T20:48:17Z",
+  "final": "https://www.hampsteadtheatre.com/production/dogstar/",
+  "title": "Dogstar - Hampstead Theatre",
+  "file": "fb0c360e5a177dad.txt"
+ },
+ "https://theatreweekly.com/full-casting-announced-for-dogstar-at-hampstead-theatre/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T20:48:21Z",
+  "final": "https://theatreweekly.com/full-casting-announced-for-dogstar-at-hampstead-theatre/",
+  "title": "Full Casting Announced for Dogstar at Hampstead Theatre - Theatre Weekly",
+  "file": "ca7e2594bc6abe76.txt"
+ },
+ "https://www.hampsteadtheatre.com/whats-on/2026/jumpers/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T20:48:27Z",
+  "final": "https://www.hampsteadtheatre.com/production/jumpers/",
+  "title": "Jumpers - Hampstead Theatre",
+  "file": "3439d3304c373bc7.txt"
+ },
+ "https://www.hampsteadtheatre.com/whats-on/2026/mother-russia/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T20:48:30Z",
+  "final": "https://www.hampsteadtheatre.com/production/mother-russia/",
+  "title": "Mother Russia - Hampstead Theatre",
+  "file": "0270cd76adca5ebf.txt"
+ },
+ "https://theatreweekly.com/full-casting-announced-for-uk-premiere-of-mother-russia-at-hampstead-theatre/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T20:48:31Z",
+  "final": "https://theatreweekly.com/full-casting-announced-for-uk-premiere-of-mother-russia-at-hampstead-theatre/",
+  "title": "Full casting announced for UK premiere of Mother Russia at Hampstead Theatre - Theatre Weekly",
+  "file": "889c0102c3aa89cf.txt"
  }
 }
