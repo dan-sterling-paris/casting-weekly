@@ -1541,5 +1541,33 @@
   "final": "https://www.broadwayworld.com/westend/article/Charlie-Cox-Will-Lead-THE-KINGS-RANSOM-at-Donmar-Warehouse-20261002",
   "title": "Charlie Cox Will Lead THE KING'S RANSOM at Donmar Warehouse",
   "file": "f1b3e87ce7e9d96f.txt"
+ },
+ "https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T22:48:14Z",
+  "final": "https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/",
+  "title": "Royal Court and Sherman Theatre Announce Full Cast for Monument - Theatre Weekly",
+  "file": "f09a9cf4fe1d6af8.txt"
+ },
+ "https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T22:48:17Z",
+  "final": "https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/",
+  "title": "The Afronauts world premiere at the Royal Court reveals cast",
+  "file": "d6c419e12574bf6e.txt"
+ },
+ "https://www.broadwayworld.com/article/Full-Cast-Set-For-THE-AFRONAUTS-at-Royal-Court-20260930": {
+  "status": 200,
+  "fetched_at": "2026-11-30T22:48:19Z",
+  "final": "https://www.broadwayworld.com/westend/article/Full-Cast-Set-For-THE-AFRONAUTS-at-Royal-Court-20260930",
+  "title": "Full Cast Set For THE AFRONAUTS at Royal Court",
+  "file": "ad281d5dd8495c9e.txt"
+ },
+ "https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/": {
+  "status": 200,
+  "fetched_at": "2026-11-30T22:48:19Z",
+  "final": "https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/",
+  "title": "Cate Blanchett and Nina Hoss to alternate roles in Electra / Persona – with full National Theatre casting revealed",
+  "file": "e5c91cda05d5798b.txt"
  }
 }

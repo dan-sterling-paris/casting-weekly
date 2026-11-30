@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Monument",
+    "Venue": "Royal Court Theatre (Jerwood Theatre Upstairs), London",
+    "Casting Director": "Saffeya Shebli",
+    "Director": "Francesca Goodridge",
+    "Writer": "Rhys Warrington",
+    "Sources": {
+      "Venue": ["https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/"],
+      "Casting Director": ["https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/"],
+      "Director": ["https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/"],
+      "Writer": ["https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/"]
+    }
+  },
+  {
+    "Production Name": "The Afronauts",
+    "Venue": "Royal Court Theatre (Jerwood Theatre Downstairs), London",
+    "Casting Director": "Heather Basten",
+    "Director": "Ryan Calais Cameron; Monique Touko",
+    "Writer": "Ryan Calais Cameron",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/", "https://www.broadwayworld.com/article/Full-Cast-Set-For-THE-AFRONAUTS-at-Royal-Court-20260930"],
+      "Casting Director": ["https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/", "https://www.broadwayworld.com/article/Full-Cast-Set-For-THE-AFRONAUTS-at-Royal-Court-20260930"],
+      "Director": ["https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/", "https://www.broadwayworld.com/article/Full-Cast-Set-For-THE-AFRONAUTS-at-Royal-Court-20260930"],
+      "Writer": ["https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/", "https://www.broadwayworld.com/article/Full-Cast-Set-For-THE-AFRONAUTS-at-Royal-Court-20260930"]
+    }
+  },
+  {
+    "Production Name": "Electra/Persona",
+    "Venue": "Lyttelton Theatre, National Theatre, London",
+    "Casting Director": "Alastair Coomer",
+    "Director": "Benedict Andrews",
+    "Writer": "Benedict Andrews",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/", "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-electra-persona"],
+      "Casting Director": ["https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/", "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-electra-persona"],
+      "Director": ["https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/"],
+      "Writer": ["https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/"]
+    }
+  }
+]

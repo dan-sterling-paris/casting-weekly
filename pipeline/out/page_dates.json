@@ -1,22 +1,22 @@
 {
 "": [
-"1ccf9220f2824d282042251c59dc5ebb279f6652",
+"a3ffbebce7bc143fcafd1939df0bc115bac3a399",
 "2026-11-30"
 ],
 "about/": [
-"4c6da689a73dd5ee39aa658db1e398fad1fa83b1",
+"b188cb289c9f4cb7700251097384bc028066e56c",
 "2026-11-30"
 ],
 "casting-directors/": [
-"1d8fdec9cce4480192eb93a8ba6b7e992b79ce43",
+"28d0b545465c2cbfba61f09366bc10eafb6acf9f",
 "2026-11-30"
 ],
 "corrections/": [
-"a0a78a46089f5ba2c587c344bc474b24c3aabb99",
+"3e5d131c569e6f60b9922f53f1a3c7a2f7e44ca9",
 "2026-11-30"
 ],
 "people/": [
-"d3ed5446371223ca9fdafabf7190b827f3f48545",
+"104af6b22297457a2c39dc844b69a2a46738300e",
 "2026-11-30"
 ],
 "people/abe-burrows/": [
@@ -56,7 +56,7 @@
 "2026-11-30"
 ],
 "people/alastair-coomer/": [
-"cd1ecf0bfd1f426f18034a2deec00459974f2aaa",
+"0d4b7b7654639ee0047aa374ce32abba2597c6f2",
 "2026-11-30"
 ],
 "people/alex-timbers/": [
@@ -125,6 +125,10 @@
 ],
 "people/ben-norris/": [
 "2e65f33a22870354570a4f7f914c118fc766dafe",
+"2026-11-30"
+],
+"people/benedict-andrews/": [
+"9503f51fb18d1208f3c963330bd34b8d663067b6",
 "2026-11-30"
 ],
 "people/benji-bower/": [
@@ -395,6 +399,10 @@
 "5202d85d064a7ae9edfe02007ed199f7721f681a",
 "2026-11-30"
 ],
+"people/francesca-goodridge/": [
+"22329a82c07f75b8cb345cd50b9371382e20cd8d",
+"2026-11-30"
+],
 "people/frank-loesser/": [
 "4f053a8823163ad9864ff14058567cf278c91801",
 "2026-11-30"
@@ -461,6 +469,10 @@
 ],
 "people/hatty-carman/": [
 "4db861ad05dcda8c9e17f92cdba87d8f244dc3c8",
+"2026-11-30"
+],
+"people/heather-basten/": [
+"17f21ea0d13c74a9c858b0020001470024ed490d",
 "2026-11-30"
 ],
 "people/heather-hach/": [
@@ -927,6 +939,10 @@
 "46ea352e2772392c15fbbb790ad0ff39775480ac",
 "2026-11-30"
 ],
+"people/monique-touko/": [
+"1b0e13e123854077bdc7c01c0f7ca59bec2b1c6a",
+"2026-11-30"
+],
 "people/nacio-herb-brown/": [
 "13691b56714ae1d90851f425a3dd874c75d80ec4",
 "2026-11-30"
@@ -1063,6 +1079,10 @@
 "a683031b2d5f01f4982faa417b08ab78ed6e55a4",
 "2026-11-30"
 ],
+"people/rhys-warrington/": [
+"4b279971ca0cc6870e3a2d0f483c4876f86ba5ae",
+"2026-11-30"
+],
 "people/ria-ashcroft/": [
 "1b4b5db802b5ff6a8e2b0abb3b5738e18cc4666d",
 "2026-11-30"
@@ -1109,6 +1129,14 @@
 ],
 "people/ruth-chan/": [
 "3c3454adfad5da5127a3fa4380200b7242f4526e",
+"2026-11-30"
+],
+"people/ryan-calais-cameron/": [
+"0dc62ecfee8485b8138650b67fecfa3813980125",
+"2026-11-30"
+],
+"people/saffeya-shebli/": [
+"3f4d779533cc7c9fea4d9b766bad64f904970c95",
 "2026-11-30"
 ],
 "people/sally-cookson/": [
@@ -1308,7 +1336,7 @@
 "2026-11-30"
 ],
 "productions/": [
-"1772412b3093b5af1a10dcae33bf4f8ac3a0f20a",
+"11b5c1943880f46cd4e1061a1fe177aefa58c29e",
 "2026-11-30"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1427,6 +1455,10 @@
 "5e3d6b6e7a173e64b7d49b08aac752697fbe20a0",
 "2026-11-30"
 ],
+"productions/electra-persona-lyttelton-theatre/": [
+"c62dc12f8c4707a543b91913819567554e3a65c6",
+"2026-11-30"
+],
 "productions/everybody-s-talking-about-jamie-uk-tour/": [
 "14648f8ef14819cffd46c1e6495187920ab5a86d",
 "2026-11-30"
@@ -1537,6 +1569,10 @@
 ],
 "productions/middlemarch-swan-theatre/": [
 "be191f332747fee0a7f2b4c2c20ad7c8beb606c2",
+"2026-11-30"
+],
+"productions/monument/": [
+"42de022b860ecc8ec7a79677b206c438a2cd0065",
 "2026-11-30"
 ],
 "productions/mother-russia/": [
@@ -1667,6 +1703,10 @@
 "1a44bc73d3f75e90c217bf7d94f4b316570b087a",
 "2026-11-30"
 ],
+"productions/the-afronauts/": [
+"d7fbe50c186dfcae88ba3e897688b803a4254938",
+"2026-11-30"
+],
 "productions/the-book-of-mormon-prince-of-wales-theatre/": [
 "89d7915f84ba77ba45eaa3baca3ecfd05968f6ba",
 "2026-11-30"
@@ -1724,7 +1764,7 @@
 "2026-11-30"
 ],
 "productions/the-rise-and-fall-of-little-voice-uk-tour/": [
-"eefde7aae8abbf429917d3f870aa0d6421610160",
+"d4116fe475e39c05ca6217df6a9733dfe010300c",
 "2026-11-30"
 ],
 "productions/the-silence-of-the-lambs-uk-and-ireland-tour/": [
@@ -1776,7 +1816,7 @@
 "2026-11-30"
 ],
 "venues/": [
-"ae88b364320b7d48d0bee0156e213e6e804475f7",
+"6354d892bf0c7b5fa7baa470ea8a5b2f7688d44c",
 "2026-11-30"
 ],
 "venues/adelphi-theatre-london/": [
@@ -1904,7 +1944,7 @@
 "2026-11-30"
 ],
 "venues/lyttelton-theatre-national-theatre-london/": [
-"0146559ed8674c911886f8a25a696327e6cac70a",
+"f5a4d66e833fb2da78439014fc796b3c6d8bd545",
 "2026-11-30"
 ],
 "venues/new-vic-theatre-newcastle-under-lyme/": [
