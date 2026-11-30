@@ -14,6 +14,8 @@ Settings (pipeline/settings.json):
   search_indexing   false keeps every page out of search results (noindex) until launch; true lets them in
   adsense_client    AdSense publisher ID, "ca-pub-…". Empty: no ad code anywhere and no ads.txt
   adsense_slot      optional ID of a responsive display ad unit. Empty: Auto ads decide placement on their own
+  corrections_endpoint  URL the corrections form posts to (a Supabase Edge Function that stores the request).
+                    Empty: the form only writes an email for the visitor to send
 """
 import hashlib
 import html
@@ -193,6 +195,7 @@ class Site:
         self.index = bool(settings.get("search_indexing", False))
         self.client = (settings.get("adsense_client") or "").strip()
         self.slot = (settings.get("adsense_slot") or "").strip()
+        self.endpoint = (settings.get("corrections_endpoint") or "").strip()
         self.updated = updated
         self.pages = {}                                  # path -> (html, indexable)
         self.css_v = self.js_v = ""
@@ -687,10 +690,12 @@ addEventListener("hashchange",function(){{location.reload();}});</script>"""
         ("How long we keep it", P("We keep a credit while it is useful as a reference. We remove or correct it when its source changes, when it turns out to be wrong, or when we accept a request to remove it.")),
         ("Your rights", P("If you're named on the site you can ask us to tell you what we hold, correct it, remove it, restrict how we use it, or object to our using it. Use the <a href=\"%s\">corrections and takedowns page</a> or email us. We will reply within one month." % S.href("corrections/"))
          + P("If you're unhappy with how we handle your information you can complain to the Information Commissioner's Office at <a href=\"https://ico.org.uk\" rel=\"noopener\">ico.org.uk</a>.")),
-        ("Requests you send us", P("If you send a correction or takedown request we keep what you give us (your name, email address and the request) so we can deal with it and keep a record. We keep requests for up to two years after we close them.")),
+        ("Requests you send us", P("If you send a correction or takedown request we keep what you give us (your name, email address and the request) so we can deal with it and keep a record. We keep requests for up to two years after we close them.")
+         + (P("Requests sent through the form are stored for us by Supabase, Inc., our database provider, on servers in London. Supabase processes them only on our instructions.") if S.endpoint else "")),
         ("Visiting the site", visiting),
     ] + ads_secs + [
-        ("Sharing", P("We do not sell personal information or share it with anyone except the hosting, font, code-library%s providers named above, or where the law requires it." % (" and advertising" if S.client else ""))),
+        ("Sharing", P("We do not sell personal information or share it with anyone except the hosting, %sfont, code-library%s providers named above, or where the law requires it." % (
+            "database, " if S.endpoint else "", " and advertising" if S.client else ""))),
         ("Changes", P("We will update this policy if what we do changes. The date at the top shows when it last changed.")),
     ]
     S.page("privacy/", "Privacy policy", "What personal information Casting Weekly holds, why, how %sand the choices you have." % ("advertising cookies are used, " if S.client else ""),
@@ -713,8 +718,9 @@ addEventListener("hashchange",function(){{location.reload();}});</script>"""
 <div class="field"><label for="td-subject">Which person or production?</label><input id="td-subject" name="subject" list="td-list" required><p class="hint">Start typing a name or a show.</p></div>
 <div class="field"><label for="td-details">Details</label><textarea id="td-details" name="details" rows="5"></textarea><p class="hint">What's wrong, and what it should say. A link to a source helps.</p></div>
 <label class="check"><input type="checkbox" id="td-ok" name="ok" required> The information I've given is accurate.</label>
+<div class="hp" aria-hidden="true"><label for="td-website">Leave this empty</label><input id="td-website" name="website" tabindex="-1" autocomplete="off"></div>
 <p class="form-err" role="alert" hidden></p>
-<button type="submit" class="btn primary">Write the email</button>
+<button type="submit" class="btn primary">{"Send request" if S.endpoint else "Write the email"}</button>
 <datalist id="td-list">{opts}</datalist>
 </form>
 <div class="td-result" id="td-result" aria-live="polite"></div>
@@ -738,9 +744,10 @@ def write(S, PEOPLE, PRODS):
     assets = SITE / "assets"
     assets.mkdir(parents=True, exist_ok=True)
     (assets / "site.css").write_text(CSS)
-    (assets / "site.js").write_text(JS % {"base": S.base, "contact": CONTACT})
+    js = JS % {"base": S.base, "contact": CONTACT, "endpoint": S.endpoint}
+    (assets / "site.js").write_text(js)
     S.css_v = hashlib.sha1(CSS.encode()).hexdigest()[:8]
-    S.js_v = hashlib.sha1((JS % {"base": S.base, "contact": CONTACT}).encode()).hexdigest()[:8]
+    S.js_v = hashlib.sha1(js.encode()).hexdigest()[:8]
     search = [{"n": p.name, "k": "Casting director" if p.cd else " · ".join(p.role_list()), "u": S.href(p.path), "x": " ".join(sorted(p.aka)), "w": 0 if p.cd else 1}
               for p in PEOPLE] + [{"n": r.show, "k": r.place, "u": S.href(r.path), "x": r.venue, "w": 2} for r in PRODS]
     (assets / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")))
@@ -946,6 +953,8 @@ section[id]{scroll-margin-top:80px}
 .form-err{margin:0;color:var(--warn)}
 .td-result:empty{display:none}
 .td-result{margin-top:16px}
+.note.ok{background:rgba(134,239,172,.12);border-color:rgba(134,239,172,.4);color:#d9fbe5}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 
 /* adverts: room is reserved so the page does not jump when one loads; an unfilled slot takes no space */
 .ad{margin:0;text-align:center}
@@ -966,7 +975,7 @@ section[id]{scroll-margin-top:80px}
 JS = r"""/* Casting Weekly: menu, site search, and the corrections form */
 (function(){
 "use strict";
-var BASE = "%(base)s", CONTACT = "%(contact)s";
+var BASE = "%(base)s", CONTACT = "%(contact)s", ENDPOINT = "%(endpoint)s";
 var menu = document.getElementById("menu"), nav = document.getElementById("nav");
 if(menu) menu.addEventListener("click", function(){ var o = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", String(o)); });
 
@@ -1010,10 +1019,28 @@ if(form){
       : !get("subject") ? "which person or production" : !d.get("ok") ? "your confirmation that the information is accurate" : "";
     if(missing){ err.textContent = "Please add " + missing + "."; err.hidden = false; return; }
     err.hidden = true;
+    var out = document.getElementById("td-result"), btn = form.querySelector("button[type=submit]");
+    var rec = {name:get("name"), email:get("email"), who:get("who"), action:get("action"), subject:get("subject"), details:get("details"),
+               page:location.pathname, website:get("website")};
+    if(ENDPOINT){
+      btn.disabled = true; btn.textContent = "Sending…";
+      fetch(ENDPOINT, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(rec)})
+        .then(function(r){ return r.json().then(function(j){ if(!r.ok || !j.ok) throw new Error(j.error || r.status); }); })
+        .then(function(){
+          form.reset(); out.innerHTML = "";
+          var ok = document.createElement("div"); ok.className = "note ok";
+          ok.innerHTML = "<b>Request received.</b> We'll reply to <span></span> within one month.";
+          ok.querySelector("span").textContent = rec.email; out.appendChild(ok); out.scrollIntoView({block:"nearest"});
+        }, function(){ emailFallback(rec, "We couldn't send it from this page just now."); })
+        .then(function(){ btn.disabled = false; btn.textContent = "Send request"; });
+    } else emailFallback(rec, "");
+  });
+  function emailFallback(rec, why){
+    var get = function(k){ return rec[k] || ""; };
     var body = "Request: " + get("action") + "\nAbout: " + get("subject") + "\nFrom: " + get("name") + " (" + get("who") + ")\nReply to: " + get("email") + "\n\n" + get("details");
     var out = document.getElementById("td-result"); out.innerHTML = "";
     var note = document.createElement("div"); note.className = "note";
-    note.innerHTML = "<p style=\"margin:0 0 10px\"><b>One more step.</b> Send this to " + CONTACT + " from your email and we'll reply within one month.</p>";
+    note.innerHTML = "<p style=\"margin:0 0 10px\"><b>One more step.</b> " + (why ? why + " " : "") + "Send this to " + CONTACT + " from your email and we'll reply within one month.</p>";
     var ta = document.createElement("textarea"); ta.className = "td-copy"; ta.rows = 7; ta.readOnly = true; ta.value = body; ta.setAttribute("aria-label", "Your request");
     var row = document.createElement("p"); row.style.cssText = "display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0";
     var mail = document.createElement("a"); mail.className = "btn primary"; mail.textContent = "Open in email app";
@@ -1022,7 +1049,7 @@ if(form){
     copy.onclick = function(){ (navigator.clipboard ? navigator.clipboard.writeText(body) : Promise.reject()).then(function(){ copy.textContent = "Copied"; }, function(){ ta.select(); copy.textContent = "Selected: press copy"; }); };
     row.appendChild(mail); row.appendChild(copy); note.appendChild(ta); note.appendChild(row); out.appendChild(note);
     out.scrollIntoView({block:"nearest"});
-  });
+  }
 }
 })();
 """
