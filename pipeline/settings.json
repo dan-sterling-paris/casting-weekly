@@ -3,5 +3,6 @@
   "site_url": "https://castingweekly.com/site/",
   "search_indexing": false,
   "adsense_client": "ca-pub-6074350678979807",
-  "adsense_slot": ""
+  "adsense_slot": "",
+  "corrections_endpoint": "https://oaltkxblacpjjecpauya.supabase.co/functions/v1/castingweekly-corrections"
 }

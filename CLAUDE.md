@@ -46,8 +46,13 @@ switched on in the AdSense account, not code here. The site's own text must not 
 
 ## Corrections and takedowns
 
-The site's takedown page stores requests from signed-in visitors in the artifact's database (collection `takedowns`,
-one document per sender with a `requests` subcollection); others email privacy@castingweekly.com. When Dan grants one,
+Requests sent from castingweekly.com/site/corrections/ go to the `castingweekly-corrections` Supabase Edge Function,
+which stores them in `public.castingweekly_corrections` in the Supabase project "dan-sterling-paris's Project"
+(`oaltkxblacpjjecpauya`; columns include `status`: new, in progress, granted, declined, closed). The table has RLS on and
+no browser access; read it with SQL or the Supabase dashboard. The site holds no Supabase key. If the function fails,
+the form falls back to an email to privacy@castingweekly.com. The artifact's own takedown page stores requests from
+signed-in visitors in the artifact's database (collection `takedowns`, one document per sender with a `requests`
+subcollection). When Dan grants one,
 add `remove: <name>` or `remove: <name> | <show>` to `pipeline/name_rules.txt`, run `python3 pipeline/extract.py`,
 commit, push, run `bash pipeline/push_main.sh` (so the castingweekly.com copy updates too) and republish. The person or credit stays off the site on every later run.
 
