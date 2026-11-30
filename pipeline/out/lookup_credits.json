@@ -5078,5 +5078,105 @@
   "evidence": "Matthew Dunster will direct Charlie Cox (as Vince), Tom Fletcher (Charlie), Matthew Flynn (Mr Bluefield), Blake Harrison (Rusty), Leo Patrick (Jessie Lee), Jenny Rainsford (Rhonda / Jenny), Christopher Short (Elvis), Cherrelle Skeete (Mike), and Ronnie Yorke (Red), with the role of Martha played by Ruby Barker, Eira Kay and Trixie Willis.",
   "rule": "K",
   "lookup_file": "2026-11-30-2.json"
+ },
+ {
+  "person": "Saffeya Shebli",
+  "role": "Casting director",
+  "production": "Monument",
+  "venue": "Venue not stated",
+  "url": "https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/",
+  "evidence": "Chang, casting director Saffeya Shebli and costume supervisor Amy Trigg.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Francesca Goodridge",
+  "role": "Director",
+  "production": "Monument",
+  "venue": "Venue not stated",
+  "url": "https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/",
+  "evidence": "Directed by Sherman Theatre Artistic Director Francesca Goodridge, Monument will run in the Jerwood Theatre Upstairs from 3 December 2026 to 23 January 2027, before transferring to Sherman Theatre in Cardiff from 29 January to 13 February 2027.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Rhys Warrington",
+  "role": "Writer",
+  "production": "Monument",
+  "venue": "Venue not stated",
+  "url": "https://theatreweekly.com/royal-court-and-sherman-theatre-announce-full-cast-for-monument/",
+  "evidence": "The Royal Court Theatre and Sherman Theatre have announced the full cast and creative team for Monument, a new play by Rhys Warrington that will premiere at the Royal Court as the final production in the theatre’s landmark 70th anniversary year.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Heather Basten",
+  "role": "Casting director",
+  "production": "The Afronauts",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/",
+  "evidence": "… Ryan Day, composer and sound designer Khalil Madovi, video designer Dick Straker, movement director Kloé Dean, wigs, hair and makeup designer Cynthia De La Rosa, casting director Heather Basten, dramaturg Gillian Greer, cultural dramaturg Mwansa Phiri and assistant director Danielle Kassaraté.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Ryan Calais Cameron",
+  "role": "Director",
+  "production": "The Afronauts",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/",
+  "evidence": "Monique Touko and Ryan Calais Cameron co-direct",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Monique Touko",
+  "role": "Director",
+  "production": "The Afronauts",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/",
+  "evidence": "Monique Touko and Ryan Calais Cameron co-direct",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Ryan Calais Cameron",
+  "role": "Writer",
+  "production": "The Afronauts",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/the-afronauts-world-premiere-at-the-royal-court-reveals-cast_1734003/",
+  "evidence": "Royal Court Theatre has announced the cast for the world premiere of The Afronauts, co-directed by playwright Ryan Calais Cameron and director Monique Touko.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Alastair Coomer",
+  "role": "Casting director",
+  "production": "Electra/Persona (Lyttelton Theatre)",
+  "venue": "Lyttelton Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/",
+  "evidence": "…r Jon Clark, sound designer Brendan Aanes, video designer Ash J Woodward, fight and intimacy directors Rachel Bown-Williams and Ruth Cooper-Brown of Rc-Annie Ltd, casting director Alastair Coomer, voice coach Cathleen McCarron, associate director Danica Selem, music associate Deanna H Choi, associate lighting designer Skylar Turnbull Hurd and staff director Oliver Hurst.",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Benedict Andrews",
+  "role": "Director",
+  "production": "Electra/Persona (Lyttelton Theatre)",
+  "venue": "Lyttelton Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/",
+  "evidence": "Benedict Andrews (writer and director), Cate Blanchett and Nina Hoss (both Electra/Elisabeth and Clytemnestra/Alma), photo by Monika Rittershaus",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Benedict Andrews",
+  "role": "Writer",
+  "production": "Electra/Persona (Lyttelton Theatre)",
+  "venue": "Lyttelton Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/cate-blanchett-and-nina-hoss-to-alternate-roles-in-electra-persona-with-full-national-theatre-casting-revealed_1729274/",
+  "evidence": "Benedict Andrews (writer and director), Cate Blanchett and Nina Hoss (both Electra/Elisabeth and Clytemnestra/Alma), photo by Monika Rittershaus",
+  "rule": "K",
+  "lookup_file": "2026-11-30-3.json"
  }
 ]

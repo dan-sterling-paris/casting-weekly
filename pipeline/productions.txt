@@ -4,9 +4,6 @@
 # London, running Christmas 2026 (added 30 Nov 2026)
 # London, opening January to June 2027
 # Regional and touring
-Monument, 2026 Royal Court London
-The Afronauts, 2026 Royal Court London
-Electra / Persona, 2026 National Theatre London
 Global Majority, 2026 Bush Theatre London
 Fourteen Again, 2026 Menier Chocolate Factory London
 The Animals Come to the Table, 2026 Sam Wanamaker Playhouse London
