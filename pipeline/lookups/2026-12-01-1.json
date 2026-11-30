@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Global Majority",
+    "Venue": "Bush Theatre, London",
+    "Casting Director": "Stuart Burt",
+    "Director": "Rupert Hands",
+    "Writer": "Chris Fung",
+    "Sources": {
+      "Venue": ["https://www.bushtheatre.co.uk/event/global-majority/", "https://www.londontheatre.co.uk/show/47219-global-majority"],
+      "Casting Director": ["https://www.bushtheatre.co.uk/event/global-majority/"],
+      "Director": ["https://www.bushtheatre.co.uk/event/global-majority/", "https://www.londontheatre.co.uk/show/47219-global-majority"],
+      "Writer": ["https://www.bushtheatre.co.uk/event/global-majority/", "https://www.londontheatre.co.uk/show/47219-global-majority"]
+    }
+  },
+  {
+    "Production Name": "Fourteen Again",
+    "Venue": "Menier Chocolate Factory, London",
+    "Casting Director": "Unknown",
+    "Director": "Jonathan O'Boyle",
+    "Writer": "Book: Tom MacRae; Music and lyrics: Victoria Wood",
+    "Sources": {
+      "Venue": ["https://www.londontheatre.co.uk/show/48140-fourteen-again", "https://www.whatsonstage.com/news/victoria-wood-and-tom-macraes-fourteen-again-musical-sets-full-london-company_1734823/"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/victoria-wood-and-tom-macraes-fourteen-again-musical-sets-full-london-company_1734823/", "https://www.londontheatre.co.uk/show/48140-fourteen-again"],
+      "Writer": ["https://theatreweekly.com/first-look-rehearsal-images-released-for-victoria-wood-musical-fourteen-again-ahead-of-menier-chocolate-factory-run/", "https://theatreweekly.com/neil-morrissey-joins-cast-of-fourteen-again-at-menier-chocolate-factory/"]
+    }
+  },
+  {
+    "Production Name": "The Animals Come to the Table",
+    "Venue": "Sam Wanamaker Playhouse, London",
+    "Casting Director": "Becky Paris",
+    "Director": "Anthony Lau",
+    "Writer": "Timberlake Wertenbaker",
+    "Sources": {
+      "Venue": ["https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/", "https://theatreweekly.com/full-cast-announced-for-world-premiere-of-the-animals-come-to-the-table-at-shakespeares-globe/"],
+      "Casting Director": ["https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/"],
+      "Director": ["https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/", "https://theatreweekly.com/full-cast-announced-for-world-premiere-of-the-animals-come-to-the-table-at-shakespeares-globe/"],
+      "Writer": ["https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/", "https://theatreweekly.com/full-cast-announced-for-world-premiere-of-the-animals-come-to-the-table-at-shakespeares-globe/"]
+    }
+  }
+]

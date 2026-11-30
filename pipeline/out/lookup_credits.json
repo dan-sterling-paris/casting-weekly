@@ -5178,5 +5178,95 @@
   "evidence": "Benedict Andrews (writer and director), Cate Blanchett and Nina Hoss (both Electra/Elisabeth and Clytemnestra/Alma), photo by Monika Rittershaus",
   "rule": "K",
   "lookup_file": "2026-11-30-3.json"
+ },
+ {
+  "person": "Stuart Burt",
+  "role": "Casting director",
+  "production": "Global Majority (Bush Theatre)",
+  "venue": "Bush Theatre, London",
+  "url": "https://www.bushtheatre.co.uk/event/global-majority/",
+  "evidence": "Stuart Burt CDG CSA / Casting Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Rupert Hands",
+  "role": "Director",
+  "production": "Global Majority (Bush Theatre)",
+  "venue": "Bush Theatre, London",
+  "url": "https://www.bushtheatre.co.uk/event/global-majority/",
+  "evidence": "Rupert Hands / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Chris Fung",
+  "role": "Writer",
+  "production": "Global Majority (Bush Theatre)",
+  "venue": "Bush Theatre, London",
+  "url": "https://www.bushtheatre.co.uk/event/global-majority/",
+  "evidence": "Chris Fung / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Jonathan O'Boyle",
+  "role": "Director",
+  "production": "Fourteen Again (Menier Chocolate Factory)",
+  "venue": "Menier Chocolate Factory, London",
+  "url": "https://www.whatsonstage.com/news/victoria-wood-and-tom-macraes-fourteen-again-musical-sets-full-london-company_1734823/",
+  "evidence": "Directed by Jonathan O’Boyle, the production begins previews on 21 November, ahead of an opening night on 2 December.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Tom MacRae",
+  "role": "Writer",
+  "production": "Fourteen Again (Menier Chocolate Factory)",
+  "venue": "Menier Chocolate Factory, London",
+  "url": "https://theatreweekly.com/first-look-rehearsal-images-released-for-victoria-wood-musical-fourteen-again-ahead-of-menier-chocolate-factory-run/",
+  "evidence": "Written by Tom MacRae and featuring music and lyrics by Victoria Wood, Fourteen Again follows Peggy and Lou, two childhood best friends who reunite years later at a local slimming club.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Victoria Wood",
+  "role": "Composer",
+  "production": "Fourteen Again (Menier Chocolate Factory)",
+  "venue": "Menier Chocolate Factory, London",
+  "url": "https://theatreweekly.com/first-look-rehearsal-images-released-for-victoria-wood-musical-fourteen-again-ahead-of-menier-chocolate-factory-run/",
+  "evidence": "Written by Tom MacRae and featuring music and lyrics by Victoria Wood, Fourteen Again follows Peggy and Lou, two childhood best friends who reunite years later at a local slimming club.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Becky Paris",
+  "role": "Casting director",
+  "production": "The Animals Come to the Table (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
+  "evidence": "Casting Director / Becky Paris CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Anthony Lau",
+  "role": "Director",
+  "production": "The Animals Come to the Table (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
+  "evidence": "Director / Anthony Lau",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Timberlake Wertenbaker",
+  "role": "Writer",
+  "production": "The Animals Come to the Table (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
+  "evidence": "Writer / Timberlake Wertenbaker",
+  "rule": "K",
+  "lookup_file": "2026-12-01-1.json"
  }
 ]
