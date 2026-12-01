@@ -1,22 +1,22 @@
 {
 "": [
-"38ece21ac10cb51bd02eee4c2801af6a1e3ec5c2",
+"1e46224febd94041af5f9f83d7134239503c8572",
 "2026-12-01"
 ],
 "about/": [
-"48eaa25db7c1523b07c4b9412d2d3711839f9cd2",
+"c27df31ef63e26c1fb35bd9ca4ef041be104564c",
 "2026-12-01"
 ],
 "casting-directors/": [
-"78362f945a9e240773939bfe5386450d9c8ef642",
+"301993a51c0aa7ab172b3a3c83c0034d01990262",
 "2026-12-01"
 ],
 "corrections/": [
-"d65d57063317741af72b67374d55ab6e8eea8374",
+"e4f5c10d8dec3d51a58182a7f58edc864659dfdf",
 "2026-12-01"
 ],
 "people/": [
-"ac6a6d1eee6249d33a539944241951d960e1e9ab",
+"e90c5614b5e95862dbee303f6987546eff8e9733",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -395,6 +395,10 @@
 "3e94194f5bf9ba238341386bd092242f82c2cbbf",
 "2026-12-01"
 ],
+"people/david-seidler/": [
+"ac95262762ed52ccce2de492ccc746d491822e1f",
+"2026-12-01"
+],
 "people/david-simpatico/": [
 "011d205e7740dbc9e0d18615bd68041e00493719",
 "2026-12-01"
@@ -453,6 +457,10 @@
 ],
 "people/eleanor-bergstein/": [
 "19fe18d6cd68d4f4ec3498e87fa5648cfbe9a7e4",
+"2026-12-01"
+],
+"people/elizabeth-freestone/": [
+"33dd95a3cd1dae2f16b9eb4869bc14f86795391a",
 "2026-12-01"
 ],
 "people/elle-while/": [
@@ -883,6 +891,10 @@
 "9ea1b195c7c0dcbba495bb35cad1b7672c0b33b3",
 "2026-12-01"
 ],
+"people/jonathan-harvey/": [
+"28c8fed285a8e937d2283fd6d5f5cab864de3f7c",
+"2026-12-01"
+],
 "people/jonathan-larson/": [
 "d6c1e9043501b7b3d1d8ae5d3ba90b3d60750c03",
 "2026-12-01"
@@ -1040,7 +1052,7 @@
 "2026-12-01"
 ],
 "people/loveday-ingram/": [
-"6b1e0c32d3958ccb98876afb3408f42998c5de88",
+"f7f750cbeecbabf1f576b039f980fba1baee2088",
 "2026-12-01"
 ],
 "people/lucy-bailey/": [
@@ -1076,7 +1088,7 @@
 "2026-12-01"
 ],
 "people/marc-frankum/": [
-"33b89c0c1d168e6f753e74c704dbdcde0fcd6ccc",
+"d1961f4add16e3768abeb2c990d11212eab2c3a1",
 "2026-12-01"
 ],
 "people/marc-shaiman/": [
@@ -1144,7 +1156,7 @@
 "2026-12-01"
 ],
 "people/matthew-dewsbury/": [
-"c482cc1a76b91ec85cece3a2be09d2ba8412319c",
+"49248afcb49c04e81cdc85fbe82a97bc7d3e3294",
 "2026-12-01"
 ],
 "people/matthew-dunster/": [
@@ -1244,7 +1256,7 @@
 "2026-12-01"
 ],
 "people/nikolai-foster/": [
-"460a613365525f3348ffa7c0c6a173c655cc24b9",
+"addf0fe16aa004fa04029ba19ab5bc99d9ece822",
 "2026-12-01"
 ],
 "people/nina-raine/": [
@@ -1364,7 +1376,7 @@
 "2026-12-01"
 ],
 "people/richard-johnston/": [
-"b42c2f15e3862f36ab1d7aa328148174b067f427",
+"348f1628125dd95905bb70c9d914a3e8d23ad935",
 "2026-12-01"
 ],
 "people/richard-lewis/": [
@@ -1748,7 +1760,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"1194200c96e5d0ac7bd15458e8b8c779bd026d83",
+"70c90aeb3358e91c478d0bdde79a8916694ca273",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1892,7 +1904,7 @@
 "2026-12-01"
 ],
 "productions/cinderella-lyric-hammersmith/": [
-"92f8ba5d6793c6128c21a385ba807487c8133565",
+"8a6257ac18f8f46f3ab30b78fac55892cf62f437",
 "2026-12-01"
 ],
 "productions/cloud-9-lyttelton-theatre/": [
@@ -1901,6 +1913,10 @@
 ],
 "productions/company-the-yard-theatre/": [
 "4cb762acccb0f5860ee0aa4480ace265bd608319",
+"2026-12-01"
+],
+"productions/coriolanus-royal-shakespeare-theatre/": [
+"2e53a8222c2b856aac227f3a3fd7f90459c61a17",
 "2026-12-01"
 ],
 "productions/daisy-and-the-trouble-with-christmas-studio-theatre/": [
@@ -2239,6 +2255,10 @@
 "8d03a114774f22c767b7ef2d17a09a51c587a36b",
 "2026-12-01"
 ],
+"productions/savage-uk-tour/": [
+"afc77c3b8bef036c6e33aa7835cd5879e4f348a0",
+"2026-12-01"
+],
 "productions/sherlock-holmes-and-the-twelve-days-of-christmas-alexandra-palace-theatre/": [
 "ef013d1bb8b5554708506792c18ba56c73448997",
 "2026-12-01"
@@ -2343,6 +2363,10 @@
 "756845591db8ccf5ca3a93d49eb03f799e7f4b55",
 "2026-12-01"
 ],
+"productions/the-king-s-speech-uk-tour/": [
+"315211ab0c3ea1c65a868ac91a0591ccd025b199",
+"2026-12-01"
+],
 "productions/the-lion-king-lyceum-theatre/": [
 "2eb7d4faee0fb7d4aafe31a0d69c7c29ca80192d",
 "2026-12-01"
@@ -2352,7 +2376,7 @@
 "2026-12-01"
 ],
 "productions/the-mousetrap-st-martin-s-theatre/": [
-"d1072e833d8d1a4d60145a5975e8ba655c69ce19",
+"de52df0e2fbded3ea11bc2322df7ba61b496f5cb",
 "2026-12-01"
 ],
 "productions/the-mousetrap-uk-and-ireland-tour/": [
@@ -2404,7 +2428,7 @@
 "2026-12-01"
 ],
 "productions/the-three-musketeers-royal-shakespeare-theatre/": [
-"d9db71d3d860c2fb9ea0eb94e54090b8a6034903",
+"bb8fa472d1b81a2541031fe2608c76bf76471d03",
 "2026-12-01"
 ],
 "productions/the-traitors-acts-of-betrayal-gillian-lynne-theatre/": [
@@ -2416,7 +2440,7 @@
 "2026-12-01"
 ],
 "productions/titanique-criterion-theatre/": [
-"03514f9e85bf4d7291bd98bbd047347d8a505b37",
+"c3ad3eadb5968be038a972db16afd76017624892",
 "2026-12-01"
 ],
 "productions/to-sir-with-love-uk-tour/": [
@@ -2444,7 +2468,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"2d046aed02d487c9c210f78d0a2f04c19a10405f",
+"46c9ece39f4241fba1b98f0dbc82e78004bf1484",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2716,7 +2740,7 @@
 "2026-12-01"
 ],
 "venues/royal-shakespeare-theatre-stratford-upon-avon/": [
-"9cbec50d23b7ac59a81ffbc731fda1df27df17e4",
+"adacee8a1cef571f878b045e8fd449b29bc44dd1",
 "2026-12-01"
 ],
 "venues/sam-wanamaker-playhouse-london/": [
@@ -2816,7 +2840,7 @@
 "2026-12-01"
 ],
 "venues/uk-tour/": [
-"0ce28bd7b018093cf33fac023f75ced8a8ac758e",
+"f6591fcdc3100308d657d0250cce03a2afd924d4",
 "2026-12-01"
 ],
 "venues/vaudeville-theatre-london/": [

@@ -180,3 +180,6 @@ Company, 2027 The Yard Theatre London  →  2026-12-01-18.json
 Charlie and the Chocolate Factory, 2027 London Coliseum  →  2026-12-01-19.json
 Charlie and the Chocolate Factory, 2026 Curve Leicester  →  2026-12-01-19.json
 The Reluctant Dragon, 2026 Marlowe Theatre Canterbury  →  2026-12-01-19.json
+Coriolanus, 2027 RSC  →  2026-12-01-20.json
+Savage, 2027 UK Tour  →  2026-12-01-20.json
+The King's Speech, 2027 UK Tour  →  2026-12-01-20.json

@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Coriolanus",
+    "Venue": "Royal Shakespeare Theatre, Stratford-upon-Avon",
+    "Casting Director": "Matthew Dewsbury",
+    "Director": "Elizabeth Freestone",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/"],
+      "Director": ["https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/", "https://www.timeout.com/uk/news/rsc-stratford-upon-avon-spring-summer-2027-full-programme-100126"],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Savage",
+    "Venue": "UK tour",
+    "Casting Director": "Richard Johnston",
+    "Director": "Nikolai Foster",
+    "Writer": "Jonathan Harvey",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/", "https://theatreweekly.com/danny-beard-leads-full-cast-announcement-for-world-premiere-of-savage-inspired-by-the-life-of-paul-ogrady/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/"],
+      "Director": ["https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-and-creative-team-announced-for-savage", "https://theatreweekly.com/danny-beard-leads-full-cast-announcement-for-world-premiere-of-savage-inspired-by-the-life-of-paul-ogrady/"],
+      "Writer": ["https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-and-creative-team-announced-for-savage", "https://theatreweekly.com/danny-beard-leads-full-cast-announcement-for-world-premiere-of-savage-inspired-by-the-life-of-paul-ogrady/"]
+    }
+  },
+  {
+    "Production Name": "The King's Speech",
+    "Venue": "UK tour",
+    "Casting Director": "Marc Frankum",
+    "Director": "Loveday Ingram",
+    "Writer": "Adapted by David Seidler",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/", "https://theatreweekly.com/stefan-dennis-and-george-rainsford-to-lead-uk-tour-of-the-kings-speech/", "https://www.broadwayworld.com/article/Cast-Set-For-THE-KINGS-SPEECH-UK-Tour-20260917"],
+      "Casting Director": ["https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/", "https://theatreweekly.com/stefan-dennis-and-george-rainsford-to-lead-uk-tour-of-the-kings-speech/", "https://www.broadwayworld.com/article/Cast-Set-For-THE-KINGS-SPEECH-UK-Tour-20260917"],
+      "Director": ["https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/", "https://theatreweekly.com/stefan-dennis-and-george-rainsford-to-lead-uk-tour-of-the-kings-speech/", "https://www.broadwayworld.com/article/Cast-Set-For-THE-KINGS-SPEECH-UK-Tour-20260917"],
+      "Writer": ["https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/", "https://theatreweekly.com/stefan-dennis-and-george-rainsford-to-lead-uk-tour-of-the-kings-speech/", "https://www.broadwayworld.com/article/Cast-Set-For-THE-KINGS-SPEECH-UK-Tour-20260917"]
+    }
+  }
+]
