@@ -2080,5 +2080,26 @@
   "final": "https://www.whatsonstage.com/news/company-to-be-revived-for-london-run-and-tour_1737315/",
   "title": "Company to be revived for London run and tour",
   "file": "a904e85f6e1eca9a.txt"
+ },
+ "https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T19:47:30Z",
+  "final": "https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/",
+  "title": "Exclusive: Michael Ball to return to the West End in Charlie and the Chocolate Factory",
+  "file": "b89d747bdd95c234.txt"
+ },
+ "https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T19:47:31Z",
+  "final": "https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/",
+  "title": "Cast for Charlie and the Chocolate Factory musical revival confirmed",
+  "file": "a0fc07c74ade27d8.txt"
+ },
+ "https://theatreweekly.com/marlowe-theatre-announces-premieres-of-a-tale-of-two-cities-and-the-reluctant-dragon-for-2026/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T19:47:35Z",
+  "final": "https://theatreweekly.com/marlowe-theatre-announces-premieres-of-a-tale-of-two-cities-and-the-reluctant-dragon-for-2026/",
+  "title": "Marlowe Theatre Announces Premieres of A Tale of Two Cities and The Reluctant Dragon for 2026 - Theatre Weekly",
+  "file": "1a7f861d9c5d7b25.txt"
  }
 }

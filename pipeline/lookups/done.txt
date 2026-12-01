@@ -177,3 +177,6 @@ The Traitors - Acts of Betrayal, 2027 Gillian Lynne Theatre London  →  2026-12
 Miss Saigon, 2027 Prince Edward Theatre London  →  2026-12-01-18.json
 History, 2027 Wyndham's Theatre London  →  2026-12-01-18.json
 Company, 2027 The Yard Theatre London  →  2026-12-01-18.json
+Charlie and the Chocolate Factory, 2027 London Coliseum  →  2026-12-01-19.json
+Charlie and the Chocolate Factory, 2026 Curve Leicester  →  2026-12-01-19.json
+The Reluctant Dragon, 2026 Marlowe Theatre Canterbury  →  2026-12-01-19.json

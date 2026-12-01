@@ -1,22 +1,22 @@
 {
 "": [
-"52e6d3cc527c5790f84646b528152acfc46778bf",
+"38ece21ac10cb51bd02eee4c2801af6a1e3ec5c2",
 "2026-12-01"
 ],
 "about/": [
-"053f8f8df890772ba4b70da8f142ccfbbcf0732b",
+"48eaa25db7c1523b07c4b9412d2d3711839f9cd2",
 "2026-12-01"
 ],
 "casting-directors/": [
-"c0dbd10761d61eeab3e25a416f1820b86397d81d",
+"78362f945a9e240773939bfe5386450d9c8ef642",
 "2026-12-01"
 ],
 "corrections/": [
-"89c569262d7cfb5540c29096b0fceca66e174248",
+"d65d57063317741af72b67374d55ab6e8eea8374",
 "2026-12-01"
 ],
 "people/": [
-"c301cde55cf3ad4801b06f7b5f5de11945cb7b09",
+"ac6a6d1eee6249d33a539944241951d960e1e9ab",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -384,7 +384,7 @@
 "2026-12-01"
 ],
 "people/david-greig/": [
-"459938c18f3241b211f3a30abc3c04d79fc01765",
+"c27d073e90bd814c43d496241b35b50d83f890bc",
 "2026-12-01"
 ],
 "people/david-grindrod/": [
@@ -1063,6 +1063,10 @@
 "74b8866d9cb19c0b370770bd0141d6bb10a5cf3a",
 "2026-12-01"
 ],
+"people/lucy-wray/": [
+"1c69dcda43a63abe64ad42b7ff34351f472011ec",
+"2026-12-01"
+],
 "people/luke-sheppard/": [
 "8ac9576e133a01329c5ac27052f352c82fd7341e",
 "2026-12-01"
@@ -1076,7 +1080,7 @@
 "2026-12-01"
 ],
 "people/marc-shaiman/": [
-"75bd68134aa0ebbd5f1a5578e86b7236fb41e262",
+"7acb74ec042f8d7edfb7da25420f520f1aca2d3b",
 "2026-12-01"
 ],
 "people/margot-melcon/": [
@@ -1240,7 +1244,7 @@
 "2026-12-01"
 ],
 "people/nikolai-foster/": [
-"c489b64ce1df4f722cc704b554a642066b7f11ef",
+"460a613365525f3348ffa7c0c6a173c655cc24b9",
 "2026-12-01"
 ],
 "people/nina-raine/": [
@@ -1256,7 +1260,7 @@
 "2026-12-01"
 ],
 "people/olivia-laydon/": [
-"ec68df1f8aec10399821d85bdc6f64d670552e71",
+"05e7ea27fbac4bcf54b93b14c3e00cf0328aef61",
 "2026-12-01"
 ],
 "people/oscar-toeman/": [
@@ -1459,6 +1463,10 @@
 "8822ffe079b0bc5bac175cc0d109ecaede5afeca",
 "2026-12-01"
 ],
+"people/samson-hawkins/": [
+"696d2c8be067d3b2710cfb88aecb2104308b40a1",
+"2026-12-01"
+],
 "people/sarah-jane-price/": [
 "9f80b9ce7b8b62b0c9b46963c1580a9c49865c86",
 "2026-12-01"
@@ -1484,7 +1492,7 @@
 "2026-12-01"
 ],
 "people/scott-wittman/": [
-"2ae716ccd8091da3d242a9a916f7ff213e1f5991",
+"8e1d01fd5e00bfeccef81f1be1f315109d6cfb6a",
 "2026-12-01"
 ],
 "people/sean-foley/": [
@@ -1740,7 +1748,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"0a199b137e208cecc6de043ebb7f268755002661",
+"1194200c96e5d0ac7bd15458e8b8c779bd026d83",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1849,6 +1857,14 @@
 ],
 "productions/cats-uk-and-ireland-tour/": [
 "7d2cb81786c3018fa874513306e107b61aa564ff",
+"2026-12-01"
+],
+"productions/charlie-and-the-chocolate-factory-curve/": [
+"60569bdf32d59dbb0360b43c065aa32b2b9b093b",
+"2026-12-01"
+],
+"productions/charlie-and-the-chocolate-factory-london-coliseum/": [
+"c759b5a3e97f46e8ce8cf42449ff3fa38a2fdfd6",
 "2026-12-01"
 ],
 "productions/chicago/": [
@@ -2232,11 +2248,11 @@
 "2026-12-01"
 ],
 "productions/singin-in-the-rain-crucible/": [
-"718c18b57d23d1cac037e16297b5fdf73acf96d0",
+"92aa952515c739833949caefa5c652f8901ba155",
 "2026-12-01"
 ],
 "productions/singin-in-the-rain/": [
-"d1ca5d60500a6897c550062da2fc6e8b8d4b6794",
+"3e0f75e8d6ae0e3ba87bf52f5417ae59ffd30eae",
 "2026-12-01"
 ],
 "productions/sister-act-uk-and-ireland-tour/": [
@@ -2359,6 +2375,10 @@
 "05ebaa795a8e163d5f6fe64763a668a99e816426",
 "2026-12-01"
 ],
+"productions/the-reluctant-dragon-marlowe-theatre/": [
+"31b177c29c2f914e1df6a1451d9bb137836ecfd5",
+"2026-12-01"
+],
 "productions/the-rise-and-fall-of-little-voice-uk-tour/": [
 "d5ee91ae6455e88d19d69dc3a9005ec2024a6d50",
 "2026-12-01"
@@ -2424,7 +2444,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"9410ffba5f1b6a916b0936dfeee49c98ec7ac3e7",
+"2d046aed02d487c9c210f78d0a2f04c19a10405f",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2485,6 +2505,10 @@
 ],
 "venues/crucible-sheffield/": [
 "6d68d815f87adb035e72740b9123be4c6921271c",
+"2026-12-01"
+],
+"venues/curve-leicester/": [
+"ba51d5da399105bcd686dd558961dafd3d9973e9",
 "2026-12-01"
 ],
 "venues/dominion-theatre-london/": [
@@ -2576,7 +2600,7 @@
 "2026-12-01"
 ],
 "venues/london-coliseum-london/": [
-"a263707cd698129d99d3579a0cde897e5a4d5842",
+"65ff3fcc4120fea7733f8da353304456422eaaac",
 "2026-12-01"
 ],
 "venues/london-palladium-london/": [
@@ -2601,6 +2625,10 @@
 ],
 "venues/lyttelton-theatre-national-theatre-london/": [
 "e5a4ba4889ca6aa138c91156b965722db8897d41",
+"2026-12-01"
+],
+"venues/marlowe-theatre-canterbury/": [
+"e305dbc5f1ddb7abd1d068a2724405c123ac32a6",
 "2026-12-01"
 ],
 "venues/marylebone-theatre-london/": [
