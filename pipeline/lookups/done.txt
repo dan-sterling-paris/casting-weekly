@@ -159,3 +159,6 @@ The Guilty, 2027 Harold Pinter Theatre London  →  2026-12-01-11.json
 August: Osage County, 2027 Noël Coward Theatre London  →  2026-12-01-12.json
 Dirty Dancing, 2027 Prince Edward Theatre London  →  2026-12-01-12.json
 John Proctor Is the Villain, 2027 Wyndham's Theatre London  →  2026-12-01-12.json
+Nerdy Prudes Must Die, 2027 Apollo Theatre London  →  2026-12-01-13.json
+In Pieces, 2027 The Other Palace London  →  2026-12-01-13.json
+Billy Elliot, 2027 Adelphi Theatre London  →  2026-12-01-13.json
