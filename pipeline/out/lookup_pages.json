@@ -1989,5 +1989,26 @@
   "final": "https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/",
   "title": "WhatsOnStage.com",
   "file": "4b49b23cb8d8fa1c.txt"
+ },
+ "https://www.lovetheatre.com/?p=345272": {
+  "status": 200,
+  "fetched_at": "2026-12-01T14:48:26Z",
+  "final": "https://www.lovetheatre.com/shows/american-psycho-tickets/",
+  "title": "Buy Cheap American Psychol theatre tickets | Arts at The Marble Arch, London and West EndLove Theatre LogoLove Theatre LogoLove Theatre LogoTitle ArrowSearch IconRound Pink ArrowRound White ArrowTwitter IconFacebook IconInstagram IconWhatsApp IconPlus IconStar IconStar Icon",
+  "file": "57aa4671ffa65100.txt"
+ },
+ "https://www.whatsonstage.com/news/the-history-boys-to-return-to-the-west-end_1735655/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T14:48:28Z",
+  "final": "https://www.whatsonstage.com/news/the-history-boys-to-return-to-the-west-end_1735655/",
+  "title": "The History Boys to return to the West End",
+  "file": "fbc7bf635cfaa71e.txt"
+ },
+ "https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T14:48:30Z",
+  "final": "https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/",
+  "title": "Carrie Hope Fletcher to star in Ballad Lines musical in 2027",
+  "file": "b098affafd9ffb94.txt"
  }
 }

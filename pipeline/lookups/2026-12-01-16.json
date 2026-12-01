@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "American Psycho",
+    "Venue": "The Arts at Marble Arch, London",
+    "Casting Director": "Unknown",
+    "Director": "Rupert Goold",
+    "Writer": "Book: Roberto Aguirre-Sacasa; Music and lyrics: Duncan Sheik",
+    "Sources": {
+      "Venue": ["https://www.lovetheatre.com/?p=345272"],
+      "Casting Director": [],
+      "Director": ["https://www.lovetheatre.com/?p=345272"],
+      "Writer": ["https://www.lovetheatre.com/?p=345272"]
+    }
+  },
+  {
+    "Production Name": "The History Boys",
+    "Venue": "Theatre Royal Haymarket, London",
+    "Casting Director": "Unknown",
+    "Director": "Nicholas Hytner",
+    "Writer": "Alan Bennett",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/the-history-boys-to-return-to-the-west-end_1735655/", "https://theatreweekly.com/the-history-boys-to-return-to-the-west-end-for-the-first-time-in-20-years/", "https://www.londontheatre.co.uk/theatre-news/news/alan-bennetts-the-history-boys-to-return-to-the-west-end"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/the-history-boys-to-return-to-the-west-end_1735655/", "https://www.londontheatre.co.uk/theatre-news/news/alan-bennetts-the-history-boys-to-return-to-the-west-end"],
+      "Writer": ["https://www.whatsonstage.com/news/the-history-boys-to-return-to-the-west-end_1735655/", "https://theatreweekly.com/the-history-boys-to-return-to-the-west-end-for-the-first-time-in-20-years/", "https://www.londontheatre.co.uk/theatre-news/news/alan-bennetts-the-history-boys-to-return-to-the-west-end"]
+    }
+  },
+  {
+    "Production Name": "Ballad Lines",
+    "Venue": "The Other Palace, London",
+    "Casting Director": "Jane Deitch",
+    "Director": "Tania Azevedo",
+    "Writer": "Finn Anderson; Tania Azevedo",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/", "https://theatreweekly.com/carrie-hope-fletcher-to-star-in-ballad-lines-at-the-other-palace-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/carrie-hope-fletcher-to-star-in-ballad-lines-at-the-other-palace"],
+      "Casting Director": ["https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/", "https://theatreweekly.com/carrie-hope-fletcher-to-star-in-ballad-lines-at-the-other-palace-in-2027/"],
+      "Director": ["https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/", "https://theatreweekly.com/carrie-hope-fletcher-to-star-in-ballad-lines-at-the-other-palace-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/carrie-hope-fletcher-to-star-in-ballad-lines-at-the-other-palace"],
+      "Writer": ["https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/", "https://theatreweekly.com/carrie-hope-fletcher-to-star-in-ballad-lines-at-the-other-palace-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/carrie-hope-fletcher-to-star-in-ballad-lines-at-the-other-palace"]
+    }
+  }
+]
