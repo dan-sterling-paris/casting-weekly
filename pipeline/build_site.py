@@ -593,7 +593,7 @@ def build(edges, queue, updated, settings):
     desc = clip("Who casts what in UK theatre. The casting directors behind West End, touring and regional productions, and the directors, writers and composers they work with, every credit linked to its source.")
     body = f"""<section class="hero">
 <p class="eyebrow">West End · UK tours · Regional</p>
-<h1>Who casts what in UK theatre, <span class="soft">and who they cast it with.</span></h1>
+<h1>Who casts what.</h1>
 <p class="lede">Casting Weekly maps the casting directors behind UK productions and the directors, writers and composers they work alongside. Every credit is traced to the public page that states it.</p>
 <p class="ctas"><a class="btn primary" href="{S.href('casting-directors/')}">Browse casting directors</a><a class="btn" href="{S.href('productions/')}">Browse productions</a><a class="btn" href="{S.href('network/')}">Explore the network</a></p>
 </section>
