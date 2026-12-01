@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Julius Caesar",
+    "Venue": "Sam Wanamaker Playhouse, London",
+    "Casting Director": "Becky Paris",
+    "Director": "Joe Hill-Gibbins",
+    "Writer": "Adapted by Joe Hill-Gibbins",
+    "Sources": {
+      "Venue": ["https://www.shakespearesglobe.com/whats-on/julius-caesar/", "https://theatreweekly.com/shakespeares-globe-announces-cast-for-julius-caesar-in-the-sam-wanamaker-playhouse/"],
+      "Casting Director": ["https://www.shakespearesglobe.com/whats-on/julius-caesar/"],
+      "Director": ["https://www.shakespearesglobe.com/whats-on/julius-caesar/", "https://theatreweekly.com/shakespeares-globe-announces-cast-for-julius-caesar-in-the-sam-wanamaker-playhouse/", "https://www.londontheatre.co.uk/theatre-news/news/casting-revealed-for-julius-caesar-at-the-sam-wanamaker-playhouse"],
+      "Writer": ["https://www.shakespearesglobe.com/whats-on/julius-caesar/"]
+    }
+  },
+  {
+    "Production Name": "Pinocchio",
+    "Venue": "Globe Theatre, Shakespeare's Globe, London",
+    "Casting Director": "Becky Paris",
+    "Director": "Sean Holmes",
+    "Writer": "Book and lyrics: Charlie Josephine; Music and lyrics: Jim Fortune",
+    "Sources": {
+      "Venue": ["https://www.shakespearesglobe.com/whats-on/pinocchio/", "https://theatreweekly.com/cast-announced-for-the-return-of-shakespeares-globes-acclaimed-family-musical-pinocchio/"],
+      "Casting Director": ["https://www.shakespearesglobe.com/whats-on/pinocchio/"],
+      "Director": ["https://www.shakespearesglobe.com/whats-on/pinocchio/", "https://theatreweekly.com/cast-announced-for-the-return-of-shakespeares-globes-acclaimed-family-musical-pinocchio/", "https://www.whatsonstage.com/news/cast-for-pinocchio-musicals-return-revealed_1735529/"],
+      "Writer": ["https://www.shakespearesglobe.com/whats-on/pinocchio/", "https://theatreweekly.com/cast-announced-for-the-return-of-shakespeares-globes-acclaimed-family-musical-pinocchio/", "https://www.whatsonstage.com/news/cast-for-pinocchio-musicals-return-revealed_1735529/"]
+    }
+  },
+  {
+    "Production Name": "Hamlet Hail to the Thief",
+    "Venue": "Barbican Theatre, London",
+    "Casting Director": "Charlotte Sutton",
+    "Director": "Steven Hoggett; Christine Jones",
+    "Writer": "Adapted by Christine Jones; Adapted by Steven Hoggett",
+    "Sources": {
+      "Venue": ["https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief", "https://www.rsc.org.uk/hamlet-hail-to-the-thief/"],
+      "Casting Director": ["https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief", "https://www.rsc.org.uk/hamlet-hail-to-the-thief/"],
+      "Director": ["https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief", "https://www.rsc.org.uk/hamlet-hail-to-the-thief/", "https://theatreweekly.com/full-casting-announced-for-london-premiere-of-hamlet-hail-to-the-thief-at-the-barbican/"],
+      "Writer": ["https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief", "https://www.rsc.org.uk/hamlet-hail-to-the-thief/"]
+    }
+  }
+]

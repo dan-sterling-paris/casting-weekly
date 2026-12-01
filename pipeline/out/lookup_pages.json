@@ -1604,5 +1604,26 @@
   "final": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
   "title": "The Animals Come to the Table | Shakespeare’s Globe",
   "file": "680666d97a73ab2e.txt"
+ },
+ "https://www.shakespearesglobe.com/whats-on/julius-caesar/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T00:47:50Z",
+  "final": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
+  "title": "Julius Caesar | What's On | Shakespeare's Globe",
+  "file": "2b1069858f6a85c4.txt"
+ },
+ "https://www.shakespearesglobe.com/whats-on/pinocchio/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T00:47:52Z",
+  "final": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
+  "title": "Pinocchio | What's On | Shakespeare's Globe",
+  "file": "bc669b41901c3fd0.txt"
+ },
+ "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief": {
+  "status": 200,
+  "fetched_at": "2026-12-01T00:47:54Z",
+  "final": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
+  "title": "Hamlet Hail to the Thief | Barbican",
+  "file": "384bed8df350b8bd.txt"
  }
 }

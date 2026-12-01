@@ -126,3 +126,6 @@ Electra / Persona, 2026 National Theatre London  →  2026-11-30-3.json
 Global Majority, 2026 Bush Theatre London  →  2026-12-01-1.json
 Fourteen Again, 2026 Menier Chocolate Factory London  →  2026-12-01-1.json
 The Animals Come to the Table, 2026 Sam Wanamaker Playhouse London  →  2026-12-01-1.json
+Julius Caesar, 2026 Sam Wanamaker Playhouse London  →  2026-12-01-2.json
+Pinocchio, 2026 Shakespeare's Globe London  →  2026-12-01-2.json
+Hamlet Hail to the Thief, 2026 Barbican Theatre London  →  2026-12-01-2.json

@@ -1,22 +1,22 @@
 {
 "": [
-"1b0ebea84503fd2acaa7f717ef7397a95c434c56",
+"d512fddd23d91e0ee26cdaec0f57c5ddf24a0a20",
 "2026-12-01"
 ],
 "about/": [
-"08a715108db0647118eeb373059590918ee2f4e2",
+"86582e109ffdb44de163d189273d37b3d6abb2bc",
 "2026-12-01"
 ],
 "casting-directors/": [
-"ffdfe7bbbfabd50c76f06f02ef724053ce95aae9",
+"4e92e2dad3d83c20582fb935c3984828c70e1937",
 "2026-12-01"
 ],
 "corrections/": [
-"da4b9695399a47d4ee0db088ceb8ce9b8b653fa9",
+"5e31af9d885ebd67a51228e7fdd1f3e90225769a",
 "2026-12-01"
 ],
 "people/": [
-"acacec94df37c709baed364536f434a4a4f83c2c",
+"3b258a28ef0d0f030468c0878132824c958520f9",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -124,7 +124,7 @@
 "2026-12-01"
 ],
 "people/becky-paris/": [
-"b92cf1c11df6d8d653e3a51d363107326d87ab52",
+"6ebe1542c71b47f4655f874faf93aa50f9e677c1",
 "2026-12-01"
 ],
 "people/ben-norris/": [
@@ -235,8 +235,12 @@
 "6e3cd1f094b19fa05e4527f7e490a0302ac1aad9",
 "2026-12-01"
 ],
+"people/charlie-josephine/": [
+"2a24d190c3a007c525f070ca41164ced8c71407c",
+"2026-12-01"
+],
 "people/charlotte-sutton/": [
-"1be1815185e9bb66c14ba7f6505cbc2dbeef16e4",
+"4a6dd9bc20506fdd7ba2a1200b02ce0fe1dd92d3",
 "2026-12-01"
 ],
 "people/chelsea-walker/": [
@@ -253,6 +257,10 @@
 ],
 "people/chris-larner/": [
 "7ad2042bd5defb371610f1900c31a02d27fbcc6a",
+"2026-12-01"
+],
+"people/christine-jones/": [
+"89137701c0d77c24f24429c085e8ba63c477c2f5",
 "2026-12-01"
 ],
 "people/christopher-hampton/": [
@@ -635,6 +643,10 @@
 "3c3594d0a05b90a3cdb23c9ad3db49590126c8f0",
 "2026-12-01"
 ],
+"people/jim-fortune/": [
+"f5e3096db06e2a803320e60102a0a4273e695aec",
+"2026-12-01"
+],
 "people/jim-jacobs/": [
 "db5a910001645df29bab5a0f82b903150ae0b9c3",
 "2026-12-01"
@@ -653,6 +665,10 @@
 ],
 "people/joe-dipietro/": [
 "63a12750fc47392f0ebb11c7a15f2d7733618f75",
+"2026-12-01"
+],
+"people/joe-hill-gibbins/": [
+"90626b105e82352fd876aa804b8075639c7a935b",
 "2026-12-01"
 ],
 "people/joe-hisaishi/": [
@@ -1183,6 +1199,10 @@
 "fc3cb70758e28950ef7a93df5e74596216f96f16",
 "2026-12-01"
 ],
+"people/sean-holmes/": [
+"5bdf4cb6ec573b3c01612a42e1f63dbd5317bdc0",
+"2026-12-01"
+],
 "people/selina-cartmell/": [
 "401c9602dad7863d6390e5e6ba83cc292e884c6c",
 "2026-12-01"
@@ -1225,6 +1245,10 @@
 ],
 "people/steven-antin/": [
 "78c4d68948802c3f94b40eb80f321c2f110f0d0f",
+"2026-12-01"
+],
+"people/steven-hoggett/": [
+"531ef0813513589bf80d2766bc4c1f3dd5b10690",
 "2026-12-01"
 ],
 "people/steven-sater/": [
@@ -1360,7 +1384,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"caf0bfa345d1e5ad09dc66776797086913f1050e",
+"30ad754dba00e22a5407b00b77d5cb2d48dbfcc8",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1523,6 +1547,10 @@
 "474fb3a42c71fe4ac5f201000b432f8de597802f",
 "2026-12-01"
 ],
+"productions/hamlet-hail-to-the-thief-barbican-theatre/": [
+"168a466c9aa62be32d3e99bb875dc96d3a5a90ee",
+"2026-12-01"
+],
 "productions/harry-potter-and-the-cursed-child-palace-theatre/": [
 "7ea7319dd8cff31ae001f5399193f209738986bf",
 "2026-12-01"
@@ -1557,6 +1585,10 @@
 ],
 "productions/jesus-christ-superstar-uk-tour/": [
 "7482c36e4668172bc974b26342585905f1e4e635",
+"2026-12-01"
+],
+"productions/julius-caesar-sam-wanamaker-playhouse/": [
+"b267298a7387c1068f2ca4cf09dcc9e3f0503e9b",
 "2026-12-01"
 ],
 "productions/jumpers-hampstead-theatre/": [
@@ -1600,7 +1632,7 @@
 "2026-12-01"
 ],
 "productions/middlemarch-swan-theatre/": [
-"ce78a142de50ce8aaa81176383d803ce33659d37",
+"db0775a6991f3981a4255b6cf902d82d023b16de",
 "2026-12-01"
 ],
 "productions/monument/": [
@@ -1667,8 +1699,12 @@
 "a016353970c52b8d70a41e178ffe86fa4cfb1398",
 "2026-12-01"
 ],
+"productions/pinocchio-globe-theatre/": [
+"d36c3d9be4f6ac6031b0258af20603cd2d5f6523",
+"2026-12-01"
+],
 "productions/pinocchio-watermill-theatre/": [
-"615eca3cf531f1b98fc72746635b7a2b37899424",
+"16a363e6beaa56f7fc6287dbf0c4483784ffdf10",
 "2026-12-01"
 ],
 "productions/pretty-woman-the-musical-uk-tour/": [
@@ -1692,7 +1728,7 @@
 "2026-12-01"
 ],
 "productions/romeo-and-juliet/": [
-"4957004fb80dade3674c34b878046bf20d561e53",
+"cc4fe644038a9ac08cad156e9f59447afa55fa14",
 "2026-12-01"
 ],
 "productions/sinatra-the-musical-aldwych-theatre/": [
@@ -1740,7 +1776,7 @@
 "2026-12-01"
 ],
 "productions/the-animals-come-to-the-table-sam-wanamaker-playhouse/": [
-"2ad6269f01d96f259b8d90bdd000ac281e0804fe",
+"cb33945c732ee5a2754badafefc1ce3b4f7df7cd",
 "2026-12-01"
 ],
 "productions/the-book-of-mormon-prince-of-wales-theatre/": [
@@ -1852,7 +1888,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"541838d1331dcfa7718af2de760af145ca9a0cde",
+"5806dec40bd19b31f7634df9235f504bc605a0c3",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -1873,6 +1909,10 @@
 ],
 "venues/arts-theatre-london/": [
 "c63954cdeb4ac85ea7332a752130afed64236bca",
+"2026-12-01"
+],
+"venues/barbican-theatre-london/": [
+"a7bfb9489ec645cd703111e113e76c19e6a88097",
 "2026-12-01"
 ],
 "venues/bridge-theatre-london/": [
@@ -1933,6 +1973,10 @@
 ],
 "venues/gillian-lynne-theatre-london/": [
 "7c2ca2d722bd1af57baafe1744fd6f5ed8608bc7",
+"2026-12-01"
+],
+"venues/globe-theatre-shakespeare-s-globe-london/": [
+"1a9463d5462ebcddf404771db38aa068b4faa619",
 "2026-12-01"
 ],
 "venues/golden-theatre-new-york/": [
@@ -2068,7 +2112,7 @@
 "2026-12-01"
 ],
 "venues/sam-wanamaker-playhouse-london/": [
-"63dd49f788ed49aefdb3cb66bef7383c16f63ffb",
+"e8202f05ac1a601a388b755682fb6c91202b3682",
 "2026-12-01"
 ],
 "venues/savoy-theatre-london/": [
