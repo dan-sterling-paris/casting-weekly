@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "High School Musical",
+    "Venue": "Troubadour Wembley Park Theatre, London",
+    "Casting Director": "Pearson Casting",
+    "Director": "Joseph Houston; William Whelton",
+    "Writer": "Book: David Simpatico",
+    "Sources": {
+      "Venue": ["https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-high-school-musical-at-troubadour-wembley-park-theatre"],
+      "Casting Director": ["https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum", "https://www.whatsonstage.com/news/high-school-musical-revival-confirms-full-cast_1723682/"],
+      "Director": ["https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum", "https://www.whatsonstage.com/news/high-school-musical-revival-confirms-full-cast_1723682/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-high-school-musical-at-troubadour-wembley-park-theatre"],
+      "Writer": ["https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum", "https://www.whatsonstage.com/news/high-school-musical-revival-confirms-full-cast_1723682/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-high-school-musical-at-troubadour-wembley-park-theatre"]
+    }
+  },
+  {
+    "Production Name": "The Hunger Games: On Stage",
+    "Venue": "Troubadour Canary Wharf Theatre, London",
+    "Casting Director": "Amy Ball",
+    "Director": "Matthew Dunster",
+    "Writer": "Adapted by Conor McPherson",
+    "Sources": {
+      "Venue": ["https://playbill.com/production/the-hunger-games-on-stage-london-troubadour-canary-wharf-theatre-2025", "https://www.broadwayworld.com/westend/article/THE-HUNGER-GAMES-ON-STAGE-Will-Premiere-at-Specially-Built-Venue-in-London-20250227"],
+      "Casting Director": ["https://www.broadwayworld.com/westend/article/THE-HUNGER-GAMES-ON-STAGE-Will-Premiere-at-Specially-Built-Venue-in-London-20250227"],
+      "Director": ["https://playbill.com/production/the-hunger-games-on-stage-london-troubadour-canary-wharf-theatre-2025", "https://www.broadwayworld.com/westend/article/THE-HUNGER-GAMES-ON-STAGE-Will-Premiere-at-Specially-Built-Venue-in-London-20250227"],
+      "Writer": ["https://playbill.com/production/the-hunger-games-on-stage-london-troubadour-canary-wharf-theatre-2025", "https://www.broadwayworld.com/westend/article/THE-HUNGER-GAMES-ON-STAGE-Will-Premiere-at-Specially-Built-Venue-in-London-20250227"]
+    }
+  },
+  {
+    "Production Name": "Police Cops: The Musical",
+    "Venue": "Battersea Arts Centre, London",
+    "Casting Director": "Unknown",
+    "Director": "Sean Foley",
+    "Writer": "Zachary Hunt; Nathan Parkinson; Tom Roe; Music: Ben Adams",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/", "https://theatreweekly.com/police-cops-the-musical-returns-with-workshop-presentations-at-battersea-arts-centre/"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/", "https://theatreweekly.com/police-cops-the-musical-returns-with-workshop-presentations-at-battersea-arts-centre/"],
+      "Writer": ["https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/", "https://theatreweekly.com/police-cops-the-musical-returns-with-workshop-presentations-at-battersea-arts-centre/"]
+    }
+  }
+]

@@ -1688,5 +1688,40 @@
   "final": "https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/",
   "title": "Million Dollar Quartet confirms full London transfer cast",
   "file": "0e5291d9f88187a2.txt"
+ },
+ "https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum": {
+  "status": 200,
+  "fetched_at": "2026-12-01T04:48:02Z",
+  "final": "https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum",
+  "title": "DISNEY'S HIGH SCHOOL MUSICAL coming to Troubadour Wembley Park Theatre this Autumn",
+  "file": "511129c78a85a24d.txt"
+ },
+ "https://playbill.com/production/the-hunger-games-on-stage-london-troubadour-canary-wharf-theatre-2025": {
+  "status": 200,
+  "fetched_at": "2026-12-01T04:48:05Z",
+  "final": "https://playbill.com/production/the-hunger-games-on-stage-london-troubadour-canary-wharf-theatre-2025",
+  "title": "The Hunger Games On Stage (London, Troubadour Canary Wharf Theatre, 2025) | Playbill",
+  "file": "e0751f1ca86cafc1.txt"
+ },
+ "https://www.broadwayworld.com/westend/article/THE-HUNGER-GAMES-ON-STAGE-Will-Premiere-at-Specially-Built-Venue-in-London-20250227": {
+  "status": 200,
+  "fetched_at": "2026-12-01T04:48:07Z",
+  "final": "https://www.broadwayworld.com/article/THE-HUNGER-GAMES-ON-STAGE-Will-Premiere-at-Specially-Built-Venue-in-London-20250227",
+  "title": "THE HUNGER GAMES: ON STAGE Will Premiere at Specially-Built Venue in London | BroadwayWorld",
+  "file": "09909875a17d657d.txt"
+ },
+ "https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T04:48:10Z",
+  "final": "https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/",
+  "title": "Police Cops: The Musical to return for public workshops with new tunes",
+  "file": "5f0952f5edc63045.txt"
+ },
+ "https://theatreweekly.com/police-cops-the-musical-returns-with-workshop-presentations-at-battersea-arts-centre/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T04:48:14Z",
+  "final": "https://theatreweekly.com/police-cops-the-musical-returns-with-workshop-presentations-at-battersea-arts-centre/",
+  "title": "Police Cops: The Musical returns with workshop presentations at Battersea Arts Centre - Theatre Weekly",
+  "file": "9fca9790fa9ac3de.txt"
  }
 }

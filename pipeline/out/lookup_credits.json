@@ -5668,5 +5668,125 @@
   "evidence": "The musical, with a book by Colin Escott and Floyd Mutrux, premiered on Broadway in 2010 before making its West End debut at the Noël Coward Theatre in 2011.",
   "rule": "K",
   "lookup_file": "2026-12-01-5.json"
+ },
+ {
+  "person": "Pearson Casting",
+  "role": "Casting director",
+  "production": "High School Musical (Troubadour Wembley Park Theatre)",
+  "venue": "Troubadour Wembley Park Theatre, London",
+  "url": "https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum",
+  "evidence": "…ideo design by George Reeve, lighting design by Rory Beaton, costume design by Sophia Pardon, musical supervision by Katy Richardson, musical direction by Audra Cramer, casting by Pearson Casting and production management by Ammonite Studios.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Joseph Houston",
+  "role": "Director",
+  "production": "High School Musical (Troubadour Wembley Park Theatre)",
+  "venue": "Troubadour Wembley Park Theatre, London",
+  "url": "https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum",
+  "evidence": "Celebrating the 20th anniversary of the iconic film HIGH SCHOOL MUSICAL has a book by David Simpatico with music adapted, arranged and produced by Bryan Louiselle and is co-directed by Hope Mill founders Joseph Houston and William Whelton.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "William Whelton",
+  "role": "Director",
+  "production": "High School Musical (Troubadour Wembley Park Theatre)",
+  "venue": "Troubadour Wembley Park Theatre, London",
+  "url": "https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum",
+  "evidence": "Celebrating the 20th anniversary of the iconic film HIGH SCHOOL MUSICAL has a book by David Simpatico with music adapted, arranged and produced by Bryan Louiselle and is co-directed by Hope Mill founders Joseph Houston and William Whelton.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "David Simpatico",
+  "role": "Writer",
+  "production": "High School Musical (Troubadour Wembley Park Theatre)",
+  "venue": "Troubadour Wembley Park Theatre, London",
+  "url": "https://www.troubadourtheatres.com/news/disney-s-high-school-musical-coming-to-troubadour-wembley-park-theatre-this-autum",
+  "evidence": "Celebrating the 20th anniversary of the iconic film HIGH SCHOOL MUSICAL has a book by David Simpatico with music adapted, arranged and produced by Bryan Louiselle and is co-directed by Hope Mill founders Joseph Houston and William Whelton.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Amy Ball",
+  "role": "Casting director",
+  "production": "The Hunger Games: On Stage (Troubadour Canary Wharf Theatre)",
+  "venue": "Troubadour Canary Wharf Theatre, London",
+  "url": "https://www.broadwayworld.com/westend/article/THE-HUNGER-GAMES-ON-STAGE-Will-Premiere-at-Specially-Built-Venue-in-London-20250227",
+  "evidence": "…eo designer), Chris Fisher (illusions), Kev McCurdy (fight director), Suspended Illusions (performer flying), James Maloney (arranger, musical director & additional compositions), Amy Ball CDG (casting director), James Robert Moore (associate director), Robyn Grant (creative assistant director), Luke Smith, (associate set designer) and Lloyd Thomas (production manag…",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Matthew Dunster",
+  "role": "Director",
+  "production": "The Hunger Games: On Stage (Troubadour Canary Wharf Theatre)",
+  "venue": "Troubadour Canary Wharf Theatre, London",
+  "url": "https://playbill.com/production/the-hunger-games-on-stage-london-troubadour-canary-wharf-theatre-2025",
+  "evidence": "An award-winning creative team including Playwright Conor McPherson (Girl from the North Country, The Weir) and Director Matthew Dunster (2:22 A Ghost Story, Hangmen, The Pillowman) bring the original “The Hunger Games” story to life in the first-ever theatre adaptation of Suzanne Collins’ internationally acclaimed book and Lionsgate’s motion picture.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Conor McPherson",
+  "role": "Writer",
+  "production": "The Hunger Games: On Stage (Troubadour Canary Wharf Theatre)",
+  "venue": "Troubadour Canary Wharf Theatre, London",
+  "url": "https://playbill.com/production/the-hunger-games-on-stage-london-troubadour-canary-wharf-theatre-2025",
+  "evidence": "Playwright: / Conor McPherson",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Sean Foley",
+  "role": "Director",
+  "production": "Police Cops: The Musical (Battersea Arts Centre)",
+  "venue": "Battersea Arts Centre, London",
+  "url": "https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/",
+  "evidence": "This new script-in-hand presentation will feature eight new songs by Ben Adams, and will be directed by Sean Foley, with Rich Morris as musical supervisor, orchestrator and arranger.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Zachary Hunt",
+  "role": "Writer",
+  "production": "Police Cops: The Musical (Battersea Arts Centre)",
+  "venue": "Battersea Arts Centre, London",
+  "url": "https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/",
+  "evidence": "Creators Zachary Hunt, Nathan Parkinson and Tom Roe, also known as Police Cops, will be joined in the cast by Catarina de Luca, Emma Salvo and Sara Bartos.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Nathan Parkinson",
+  "role": "Writer",
+  "production": "Police Cops: The Musical (Battersea Arts Centre)",
+  "venue": "Battersea Arts Centre, London",
+  "url": "https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/",
+  "evidence": "Creators Zachary Hunt, Nathan Parkinson and Tom Roe, also known as Police Cops, will be joined in the cast by Catarina de Luca, Emma Salvo and Sara Bartos.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Tom Roe",
+  "role": "Writer",
+  "production": "Police Cops: The Musical (Battersea Arts Centre)",
+  "venue": "Battersea Arts Centre, London",
+  "url": "https://www.whatsonstage.com/news/police-cops-the-musical-to-return-for-public-workshops-with-new-tunes_1728088/",
+  "evidence": "Creators Zachary Hunt, Nathan Parkinson and Tom Roe, also known as Police Cops, will be joined in the cast by Catarina de Luca, Emma Salvo and Sara Bartos.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Ben Adams",
+  "role": "Composer",
+  "production": "Police Cops: The Musical (Battersea Arts Centre)",
+  "venue": "Battersea Arts Centre, London",
+  "url": "https://theatreweekly.com/police-cops-the-musical-returns-with-workshop-presentations-at-battersea-arts-centre/",
+  "evidence": "The workshop presentation will feature eight brand-new songs with an original score by Brit Award-winning songwriter Ben Adams, best known for Eugenius.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-6.json"
  }
 ]
