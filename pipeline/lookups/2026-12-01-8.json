@@ -1,0 +1,36 @@
+[
+  {
+    "Production Name": "Peppa Pig's Big Family Show!",
+    "Venue": "Theatre Royal Haymarket, London",
+    "Casting Director": "Unknown",
+    "Director": "Richard Lewis",
+    "Writer": "Adapted by Richard Lewis",
+    "Sources": {
+      "Venue": ["https://theatreweekly.com/peppa-pigs-big-family-show-to-return-to-west-end-for-festive-season/", "https://trh.co.uk/?p=8995"],
+      "Casting Director": [],
+      "Director": ["https://theatreweekly.com/peppa-pigs-big-family-show-to-return-to-west-end-for-festive-season/", "https://www.broadwayworld.com/article/PEPPA-PIGS-BIG-FAMILY-SHOW-Will-Return-to-Londons-West-End-This-Festive-Season-20260520"],
+      "Writer": ["https://theatreweekly.com/peppa-pigs-big-family-show-to-return-to-west-end-for-festive-season/", "https://www.broadwayworld.com/article/PEPPA-PIGS-BIG-FAMILY-SHOW-Will-Return-to-Londons-West-End-This-Festive-Season-20260520"]
+    }
+  },
+  {
+    "Production Name": "Father Christmas Needs a Wee!",
+    "Venue": "The Arts at Marble Arch, London",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Unknown",
+    "Sources": {"Venue": ["https://www.londontheatre.co.uk/show/48433-father-christmas-needs-a-wee", "https://officiallondontheatre.com/show/father-christmas-needs-a-wee-111445732/"], "Casting Director": [], "Director": [], "Writer": []}
+  },
+  {
+    "Production Name": "Sherlock Holmes and the Twelve Days of Christmas",
+    "Venue": "Alexandra Palace Theatre, London",
+    "Casting Director": "Helena Palmer",
+    "Director": "Phillip Breen",
+    "Writer": "Humphrey Ker; David Reed",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/sherlock-holmes-and-the-twelve-days-of-christmas-confirms-london-cast_1736176/", "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/", "https://www.londontheatre.co.uk/theatre-news/news/bo-poraj-and-marc-antolin-to-star-in-sherlock-holmes-and-the-twelve-days-of-christmas"],
+      "Casting Director": ["https://www.whatsonstage.com/news/sherlock-holmes-and-the-twelve-days-of-christmas-confirms-london-cast_1736176/", "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/"],
+      "Director": ["https://www.whatsonstage.com/news/sherlock-holmes-and-the-twelve-days-of-christmas-confirms-london-cast_1736176/", "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/"],
+      "Writer": ["https://www.whatsonstage.com/news/sherlock-holmes-and-the-twelve-days-of-christmas-confirms-london-cast_1736176/", "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/", "https://www.londontheatre.co.uk/theatre-news/news/bo-poraj-and-marc-antolin-to-star-in-sherlock-holmes-and-the-twelve-days-of-christmas"]
+    }
+  }
+]

@@ -144,3 +144,6 @@ Police Cops: The Musical, London  →  2026-12-01-6.json
 A Homo Alone 2: Yikes We Did It Again!, 2026 The Other Palace London  →  2026-12-01-7.json
 Room on the Broom, 2026 Lyric Theatre London  →  2026-12-01-7.json
 The Smartest Giant in Town, 2026 St Martin's Theatre London  →  2026-12-01-7.json
+Peppa Pig's Big Family Show!, 2026 Theatre Royal Haymarket London  →  2026-12-01-8.json
+Father Christmas Needs a Wee!, 2026 The Arts at Marble Arch London  →  2026-12-01-8.json
+Sherlock Holmes and the Twelve Days of Christmas, 2026 Alexandra Palace London  →  2026-12-01-8.json

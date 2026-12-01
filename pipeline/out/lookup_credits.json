@@ -5888,5 +5888,65 @@
   "evidence": "The production is adapted and directed by Little Angel Theatre Artistic Director Samantha Lane, with music and songs by Barb Jungr.",
   "rule": "K",
   "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Richard Lewis",
+  "role": "Director",
+  "production": "Peppa Pig's Big Family Show! (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://theatreweekly.com/peppa-pigs-big-family-show-to-return-to-west-end-for-festive-season/",
+  "evidence": "Director and co-adaptor Richard Lewis said: “It’s a very exciting new chapter for Peppa and her family!",
+  "rule": "K",
+  "lookup_file": "2026-12-01-8.json"
+ },
+ {
+  "person": "Richard Lewis",
+  "role": "Writer",
+  "production": "Peppa Pig's Big Family Show! (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://theatreweekly.com/peppa-pigs-big-family-show-to-return-to-west-end-for-festive-season/",
+  "evidence": "Director and co-adaptor Richard Lewis said: “It’s a very exciting new chapter for Peppa and her family!",
+  "rule": "K",
+  "lookup_file": "2026-12-01-8.json"
+ },
+ {
+  "person": "Helena Palmer",
+  "role": "Casting director",
+  "production": "Sherlock Holmes and the Twelve Days of Christmas (Alexandra Palace Theatre)",
+  "venue": "Alexandra Palace Theatre, London",
+  "url": "https://www.whatsonstage.com/news/sherlock-holmes-and-the-twelve-days-of-christmas-confirms-london-cast_1736176/",
+  "evidence": "… Swaffield for Autograph Sound, choreographer and movement director Georgina Lamb, fight director Renny Krupinski, illusions by Chris Fisher and Dr Will Houstoun, casting director Helena Palmer, musical director Leo Munby, and orchestra manager Matthew French.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-8.json"
+ },
+ {
+  "person": "Phillip Breen",
+  "role": "Director",
+  "production": "Sherlock Holmes and the Twelve Days of Christmas (Alexandra Palace Theatre)",
+  "venue": "Alexandra Palace Theatre, London",
+  "url": "https://www.whatsonstage.com/news/sherlock-holmes-and-the-twelve-days-of-christmas-confirms-london-cast_1736176/",
+  "evidence": "Humphrey Ker and David Reed‘s new comedy whodunnit is directed by Phillip Breen.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-8.json"
+ },
+ {
+  "person": "Humphrey Ker",
+  "role": "Writer",
+  "production": "Sherlock Holmes and the Twelve Days of Christmas (Alexandra Palace Theatre)",
+  "venue": "Alexandra Palace Theatre, London",
+  "url": "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/",
+  "evidence": "Writers Humphrey Ker and David Reed said: “We’ve basically done our absolute damnedest to pack in everything we love about Christmas into one show: Laughter, songs, fabulous costumes, goodwill to all and a series of gruesome and elaborate killings.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-8.json"
+ },
+ {
+  "person": "David Reed",
+  "role": "Writer",
+  "production": "Sherlock Holmes and the Twelve Days of Christmas (Alexandra Palace Theatre)",
+  "venue": "Alexandra Palace Theatre, London",
+  "url": "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/",
+  "evidence": "Writers Humphrey Ker and David Reed said: “We’ve basically done our absolute damnedest to pack in everything we love about Christmas into one show: Laughter, songs, fabulous costumes, goodwill to all and a series of gruesome and elaborate killings.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-8.json"
  }
 ]
