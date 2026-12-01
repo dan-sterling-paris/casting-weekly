@@ -2010,5 +2010,54 @@
   "final": "https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/",
   "title": "Carrie Hope Fletcher to star in Ballad Lines musical in 2027",
   "file": "b098affafd9ffb94.txt"
+ },
+ "https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T15:47:55Z",
+  "final": "https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/",
+  "title": "WhatsOnStage.com",
+  "file": "c33d8d5cf999f559.txt"
+ },
+ "https://theatreweekly.com/the-greatest-showman-will-open-in-the-west-end-at-theatre-royal-drury-lane-in-2027/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T15:47:59Z",
+  "final": "https://theatreweekly.com/the-greatest-showman-will-open-in-the-west-end-at-theatre-royal-drury-lane-in-2027/",
+  "title": "The Greatest Showman will open in the West End at Theatre Royal Drury Lane in 2027 - Theatre Weekly",
+  "file": "f2cd41882a0bbaba.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/the-greatest-showman-to-open-in-the-west-end-in-spring-2027": {
+  "status": 200,
+  "fetched_at": "2026-12-01T15:48:02Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/the-greatest-showman-to-open-in-the-west-end-in-spring-2027",
+  "title": "'The Greatest Showman' to open in the West End in spring 2027 | London Theatre",
+  "file": "8242305ea4f42706.txt"
+ },
+ "https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T15:48:03Z",
+  "final": "https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/",
+  "title": "Michael Sheen and Callum Scott Howells to star in Amadeus revival in Cardiff and London",
+  "file": "68e73ab58f8df985.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/michael-sheen-and-callum-scott-howells-to-lead-a-west-end-amadeus": {
+  "status": 200,
+  "fetched_at": "2026-12-01T15:48:04Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/michael-sheen-and-callum-scott-howells-to-lead-a-west-end-amadeus",
+  "title": "Michael Sheen and Callum Scott Howells to lead a West End 'Amadeus' | London Theatre",
+  "file": "896206c7f63a5430.txt"
+ },
+ "https://www.delfontmackintosh.co.uk/whats-on/amadeus": {
+  "status": 200,
+  "fetched_at": "2026-12-01T15:48:08Z",
+  "final": "https://www.delfontmackintosh.co.uk/whats-on/amadeus",
+  "title": "Amadeus | Delfont Mackintosh Theatres",
+  "file": "3ff9270a61d3ee5a.txt"
+ },
+ "https://www.whatsonstage.com/news/the-traitors-stage-version-announces-dates-venues-and-five-show-format_1725014/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T15:48:09Z",
+  "final": "https://www.whatsonstage.com/news/the-traitors-stage-version-announces-dates-venues-and-five-show-format_1725014/",
+  "title": "The Traitors stage version announces dates, venues and five-show format",
+  "file": "0085b432b26b79b0.txt"
  }
 }

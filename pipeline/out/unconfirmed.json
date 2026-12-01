@@ -254,6 +254,28 @@
   ]
  },
  {
+  "show": "The Greatest Showman",
+  "role": "Composer",
+  "name": "Benj Pasek",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/",
+   "https://theatreweekly.com/the-greatest-showman-will-open-in-the-west-end-at-theatre-royal-drury-lane-in-2027/",
+   "https://www.londontheatre.co.uk/theatre-news/news/the-greatest-showman-to-open-in-the-west-end-in-spring-2027"
+  ]
+ },
+ {
+  "show": "Amadeus",
+  "role": "Writer",
+  "name": "Peter Shaffer",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/",
+   "https://www.londontheatre.co.uk/theatre-news/news/michael-sheen-and-callum-scott-howells-to-lead-a-west-end-amadeus",
+   "https://www.delfontmackintosh.co.uk/whats-on/amadeus"
+  ]
+ },
+ {
   "show": "Lear",
   "role": "Director",
   "name": "Jay Miller",

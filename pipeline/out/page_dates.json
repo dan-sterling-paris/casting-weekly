@@ -1,22 +1,22 @@
 {
 "": [
-"5ddfa1e9f4e654ba3e9e3a3f1f4f9039381bb489",
+"b114a2adc408ae24e223d8e224e9060b4e41eab2",
 "2026-12-01"
 ],
 "about/": [
-"6f7a6906109d571252ba35c305437552465d804a",
+"4e6c3e92bacc5e642ba18a71206010a841485e0b",
 "2026-12-01"
 ],
 "casting-directors/": [
-"f8a6632342ec173af90b656916857855f3581e83",
+"7959667a9b5fcc09a281d5b947fda7b952a175cb",
 "2026-12-01"
 ],
 "corrections/": [
-"0bf2081a7c625090e813f6c4a85a852416875580",
+"77e0a2a47aff9781a105618aec0176f9beeee986",
 "2026-12-01"
 ],
 "people/": [
-"07d80305b9be3150575a75eba75b35a02ff64666",
+"f4ba86794043bcc25cf4bae00a78222c4ec3cbee",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -248,7 +248,7 @@
 "2026-12-01"
 ],
 "people/casey-nicholaw/": [
-"101bcce9baddeb5f871fc00acb52ecf78cc484ec",
+"91476b5e2bf57b09a81aa42aeebb114183b5c650",
 "2026-12-01"
 ],
 "people/catherine-johnson/": [
@@ -740,7 +740,7 @@
 "2026-12-01"
 ],
 "people/jeremy-herrin/": [
-"5ea863b3857e54517d66547c04597284d37c3536",
+"3b5e933c4fd9c7c6eed355f2be1524478a980e25",
 "2026-12-01"
 ],
 "people/jerry-mitchell/": [
@@ -843,6 +843,10 @@
 "915e2a0effa05328609d7d390183c7004f0c2658",
 "2026-12-01"
 ],
+"people/john-finnemore/": [
+"850ecb97a4cd5294fabe9b434b62b853581e1299",
+"2026-12-01"
+],
 "people/john-gielgud/": [
 "3ad340a8fd6cbeae4f7bad7d21e8bfc9544c1da5",
 "2026-12-01"
@@ -909,6 +913,10 @@
 ],
 "people/justin-martin/": [
 "60ccae58a523900bd4795e26326cd5cbf134c3b7",
+"2026-12-01"
+],
+"people/justin-paul/": [
+"eb43b81418a0c668d6314f2d05e9fbdc183aa544",
 "2026-12-01"
 ],
 "people/kara-dioguardi/": [
@@ -1180,7 +1188,7 @@
 "2026-12-01"
 ],
 "people/natalie-gallacher/": [
-"13bfa4c4e3c5a9ea6e62088fdedc54c9b8f82527",
+"1f6b7169fcc6a922f6ce24edb7d392e42795a7e8",
 "2026-12-01"
 ],
 "people/natalie-ibu/": [
@@ -1364,7 +1372,7 @@
 "2026-12-01"
 ],
 "people/robert-hastie/": [
-"49845d3ea59e2f956d031f341f24e1087738314d",
+"5fd1edf4378800030fbb5c8bcf0fe28fd648ad3d",
 "2026-12-01"
 ],
 "people/robert-hyman/": [
@@ -1421,6 +1429,10 @@
 ],
 "people/sally-cookson/": [
 "f639402affde84aabd31b96c95b6651cfdf41353",
+"2026-12-01"
+],
+"people/sam-jones/": [
+"c1c578645d61d6c9118d3cdb4f8139260e983856",
 "2026-12-01"
 ],
 "people/sam-pinkleton/": [
@@ -1561,6 +1573,10 @@
 ],
 "people/thomas-meehan/": [
 "3662873cf334e73e47b0b79698496ab48ce6389f",
+"2026-12-01"
+],
+"people/tim-federle/": [
+"b99eb144261e7728e1e8d1c49c8818714e431315",
 "2026-12-01"
 ],
 "people/tim-firth/": [
@@ -1708,7 +1724,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"8082f8928c303acf89ce719cf33f86100d088467",
+"d07075358f99b7420b3e211e0d7502a8869368a6",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1745,6 +1761,10 @@
 ],
 "productions/aladdin-nottingham-playhouse/": [
 "d30e24ae8f2f73c3642534666e92327775afc233",
+"2026-12-01"
+],
+"productions/amadeus-noel-coward-theatre/": [
+"eaac46df18daeeefba4679277432dd616092dd95",
 "2026-12-01"
 ],
 "productions/american-psycho-the-arts-at-marble-arch/": [
@@ -2255,6 +2275,10 @@
 "144ba25ebe61e7c445a63817fd16d91446f271bc",
 "2026-12-01"
 ],
+"productions/the-greatest-showman-theatre-royal-drury-lane/": [
+"d3e0b5a061c6858dd64e6baa96206a66b373ca41",
+"2026-12-01"
+],
 "productions/the-guilty-harold-pinter-theatre/": [
 "12961acafbf87310051ccd9ba8bdece83052e41f",
 "2026-12-01"
@@ -2335,6 +2359,10 @@
 "d9db71d3d860c2fb9ea0eb94e54090b8a6034903",
 "2026-12-01"
 ],
+"productions/the-traitors-acts-of-betrayal-gillian-lynne-theatre/": [
+"82b7c49c8da30798cda2cde21ed4b9e7555b0304",
+"2026-12-01"
+],
 "productions/the-ugly-duckling/": [
 "df95430fc88f65c8852c20ef65f3e7bf9aafe6d8",
 "2026-12-01"
@@ -2368,7 +2396,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"5049d06c692e2c1c19f1480187931a568b4f3819",
+"e4d2331064f4c2e8afa94e4251ab761287de3001",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2464,7 +2492,7 @@
 "2026-12-01"
 ],
 "venues/gillian-lynne-theatre-london/": [
-"7c2ca2d722bd1af57baafe1744fd6f5ed8608bc7",
+"32f6107d29f484d19f03bce8c606f6cff3e692c1",
 "2026-12-01"
 ],
 "venues/globe-theatre-shakespeare-s-globe-london/": [
@@ -2560,7 +2588,7 @@
 "2026-12-01"
 ],
 "venues/noel-coward-theatre-london/": [
-"b1a740efd9a157dc0a25e74163dfec8822eb0f94",
+"930ad278d9aaae9ad3af9fc08de4ea9ccdde2459",
 "2026-12-01"
 ],
 "venues/northern-stage-newcastle/": [
@@ -2704,7 +2732,7 @@
 "2026-12-01"
 ],
 "venues/theatre-royal-drury-lane-london/": [
-"6a5ed9ae62b2647d60c6268b35404f30b4037589",
+"21fb601fb4ba14feaeb6a595764c1d2f15281896",
 "2026-12-01"
 ],
 "venues/theatre-royal-haymarket-london/": [
