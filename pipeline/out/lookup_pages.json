@@ -1814,5 +1814,33 @@
   "final": "https://lyric.co.uk/shows/cinderella-2026/",
   "title": "Cinderella - Lyric",
   "file": "71cd8ca8b80c6818.txt"
+ },
+ "https://lyric.co.uk/shows/raymond-briggs-father-christmas-2026/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T08:48:29Z",
+  "final": "https://lyric.co.uk/shows/raymond-briggs-father-christmas-2026/",
+  "title": "Raymond Briggs’ Father Christmas - Lyric",
+  "file": "2d7cdd7ffe9f7295.txt"
+ },
+ "https://www.whatsonstage.com/news/hackney-empire-announces-casting-for-jack-and-the-beanstalk_1731767/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T08:48:32Z",
+  "final": "https://www.whatsonstage.com/news/hackney-empire-announces-casting-for-jack-and-the-beanstalk_1731767/",
+  "title": "Hackney Empire announces casting for Jack and the Beanstalk",
+  "file": "a05e66111a076f20.txt"
+ },
+ "https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T08:48:33Z",
+  "final": "https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/",
+  "title": "Stratford East announces cast and creative team for 2026 pantomime Robin Hood and the Merry Mandem",
+  "file": "feb0c2417f9d6b85.txt"
+ },
+ "https://theatreweekly.com/stratford-east-reveals-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T08:48:37Z",
+  "final": "https://theatreweekly.com/stratford-east-reveals-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem/",
+  "title": "Stratford East Reveals Cast and Creative Team for 2026 Pantomime Robin Hood and the Merry Mandem - Theatre Weekly",
+  "file": "8f32b9be067a07c1.txt"
  }
 }
