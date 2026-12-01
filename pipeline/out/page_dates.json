@@ -1,10 +1,10 @@
 {
 "": [
-"ae2a36860e91576b1c36835059b15f95faf6e894",
+"130670c2457bd441fb932e0e3e3625242253ad7e",
 "2026-12-01"
 ],
 "about/": [
-"c80cc4db77e54e0680e036366ea9ed0f446339f7",
+"fa4df4e825f6b178c59d687ed1b33e4a26013660",
 "2026-12-01"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-01"
 ],
 "corrections/": [
-"3c6c5a438a2723a2d5dfafc28c6d1f31eb660085",
+"24d0da9078bd5f17f68c7f928aeafa0bb45cc1f2",
 "2026-12-01"
 ],
 "people/": [
-"c79e32942c8bbc93d775a9418d2e447dacb3ab2c",
+"4f7577ebd202d702eca4cae41cbefbf5d1b1090c",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -95,6 +95,10 @@
 "1ae8addcf63844b0bf30fb4d1f16ff0bf7a957d8",
 "2026-12-01"
 ],
+"people/andy-shaw/": [
+"e49e728e60bbd1becbc287e8df9ead95b55811a7",
+"2026-12-01"
+],
 "people/anna-cooper/": [
 "f5d4697ae6dec65aa63f755b6e914b2fc3a114a9",
 "2026-12-01"
@@ -113,6 +117,10 @@
 ],
 "people/arthur-freed/": [
 "bbff60540112257a5e8d4afd8c31c982b97b33b2",
+"2026-12-01"
+],
+"people/barb-jungr/": [
+"15ac4b4a7b428a7b63b7c5bdc4d04aa827c639ef",
 "2026-12-01"
 ],
 "people/based-on-the-book-by-raymond-briggs/": [
@@ -699,6 +707,10 @@
 "b2c5e0255583ac52384c2cc217c854beb2edee39",
 "2026-12-01"
 ],
+"people/jodie-prenger/": [
+"219d18c24c5e544af0a8dbf61189ae8823dd3914",
+"2026-12-01"
+],
 "people/joe-dipietro/": [
 "63a12750fc47392f0ebb11c7a15f2d7733618f75",
 "2026-12-01"
@@ -757,6 +769,10 @@
 ],
 "people/john-tiffany/": [
 "5b74d9739512b3544fc9f594ebefdfebf71f6011",
+"2026-12-01"
+],
+"people/jon-fiber/": [
+"f5950d21c65eeaef6d7a472bd5537cc819a636bf",
 "2026-12-01"
 ],
 "people/jonathan-church/": [
@@ -841,6 +857,10 @@
 ],
 "people/kristin-mccarthy-parker/": [
 "eb3f3e7ec92411b35a6104f9d9436a08f6fb2da0",
+"2026-12-01"
+],
+"people/laura-checkley/": [
+"89f838d6c83862e7fa2edf37a5bf30cdc899adb0",
 "2026-12-01"
 ],
 "people/laura-lindow/": [
@@ -1051,6 +1071,10 @@
 "992cfddec8f298e9fd0edd34b1014d96a7b8f015",
 "2026-12-01"
 ],
+"people/neil-hurst/": [
+"737f35747538b1db54be883d4c06114872de4fa0",
+"2026-12-01"
+],
 "people/nell-benjamin/": [
 "832f8902a64549bdf60881ec24083b14108a23f9",
 "2026-12-01"
@@ -1077,6 +1101,10 @@
 ],
 "people/noel-coward/": [
 "404090fc5cb3202dc30312523a742a5d27783b5f",
+"2026-12-01"
+],
+"people/olivia-jacobs/": [
+"ccdba749ce7b1762330d95af99081af4023d62af",
 "2026-12-01"
 ],
 "people/olivia-laydon/": [
@@ -1235,6 +1263,10 @@
 "6e2d8d67ba1bc53a22e6c0cd13458372f103b19a",
 "2026-12-01"
 ],
+"people/samantha-lane/": [
+"8822ffe079b0bc5bac175cc0d109ecaede5afeca",
+"2026-12-01"
+],
 "people/sarah-jane-price/": [
 "9f80b9ce7b8b62b0c9b46963c1580a9c49865c86",
 "2026-12-01"
@@ -1379,6 +1411,10 @@
 "590724bf53a05f5ea789755077753425922572fc",
 "2026-12-01"
 ],
+"people/toby-mitchell/": [
+"49935ac934c1f09152a63a60884c3683e49c092a",
+"2026-12-01"
+],
 "people/tom-fletcher/": [
 "74757519d83abeb2fdacba19f4332b95e37adb12",
 "2026-12-01"
@@ -1476,7 +1512,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"56c431e07d983b7eb6ab3504b7cece431d9e111a",
+"0c242038b0e7cdf1b75e30c487b9a5a39f6c56ec",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1489,6 +1525,10 @@
 ],
 "productions/a-christmas-carol-the-old-vic/": [
 "b7f46e85859bf41ef4b95e1af15abcd5595841cb",
+"2026-12-01"
+],
+"productions/a-homo-alone-2-yikes-we-did-it-again-the-other-palace-studio/": [
+"f7cef0666ddf538e40d38ee77c37dc0ac1c137a3",
 "2026-12-01"
 ],
 "productions/a-little-night-music-royal-exchange-theatre/": [
@@ -1859,6 +1899,10 @@
 "cc4fe644038a9ac08cad156e9f59447afa55fa14",
 "2026-12-01"
 ],
+"productions/room-on-the-broom-live-on-stage-lyric-theatre/": [
+"8d03a114774f22c767b7ef2d17a09a51c587a36b",
+"2026-12-01"
+],
 "productions/sinatra-the-musical-aldwych-theatre/": [
 "fa10f216e7bcfad50780839aa5866f7e032f00db",
 "2026-12-01"
@@ -1979,6 +2023,10 @@
 "6b97324c80f843c1607d4d33c57c98f171f7c9c1",
 "2026-12-01"
 ],
+"productions/the-smartest-giant-in-town-st-martin-s-theatre/": [
+"25aa31c575e9fc209aea9a6ec9a67dc90b8493bc",
+"2026-12-01"
+],
 "productions/the-snow-queen-northern-stage/": [
 "6f4136a06a0621640f7532facb95463f837fbf03",
 "2026-12-01"
@@ -2024,7 +2072,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"463a78aae67482db6f52299315e5daab90515410",
+"f8db2becee48d4594bd5174bf970d15ad14add11",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2164,7 +2212,7 @@
 "2026-12-01"
 ],
 "venues/lyric-theatre-london/": [
-"d18f61a076328608eeebb89ce4f979053b4b499b",
+"86061537dece077214dcc4d0a53e06be9aa7a63d",
 "2026-12-01"
 ],
 "venues/lyttelton-theatre-national-theatre-london/": [
@@ -2288,7 +2336,7 @@
 "2026-12-01"
 ],
 "venues/st-martin-s-theatre-london/": [
-"c9b3a26ee352145613f16758f00dc2424e3fcaaa",
+"f9ebaf884bb521abc358324c57f409abe6f580aa",
 "2026-12-01"
 ],
 "venues/stephen-joseph-theatre-scarborough/": [
@@ -2309,6 +2357,10 @@
 ],
 "venues/the-old-vic-london/": [
 "0976841354a1814062c08bd6f28620833196434a",
+"2026-12-01"
+],
+"venues/the-other-palace-studio-london/": [
+"13a68ade72c326bb88d73fe9767fbe91fa110c95",
 "2026-12-01"
 ],
 "venues/the-yard-theatre-london/": [

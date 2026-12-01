@@ -141,3 +141,6 @@ Million Dollar Quartet, 2026 The Arts at Marble Arch London  →  2026-12-01-5.j
 High School Musical, 2026 Troubadour Wembley Park Theatre London  →  2026-12-01-6.json
 The Hunger Games: On Stage, Troubadour Canary Wharf Theatre London  →  2026-12-01-6.json
 Police Cops: The Musical, London  →  2026-12-01-6.json
+A Homo Alone 2: Yikes We Did It Again!, 2026 The Other Palace London  →  2026-12-01-7.json
+Room on the Broom, 2026 Lyric Theatre London  →  2026-12-01-7.json
+The Smartest Giant in Town, 2026 St Martin's Theatre London  →  2026-12-01-7.json
