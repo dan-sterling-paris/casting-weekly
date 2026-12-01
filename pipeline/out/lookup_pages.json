@@ -1954,5 +1954,40 @@
   "final": "https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/",
   "title": "The Notebook musical to open in the West End in 2027",
   "file": "86fe9e09a4c3bad2.txt"
+ },
+ "https://theatreweekly.com/cult-hit-mythos-ragnarok-to-make-west-end-debut-at-peacock-theatre/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T13:48:53Z",
+  "final": "https://theatreweekly.com/cult-hit-mythos-ragnarok-to-make-west-end-debut-at-peacock-theatre/",
+  "title": "Cult hit Mythos: Ragnarök to make West End debut at Peacock Theatre - Theatre Weekly",
+  "file": "79ed0dfabc6d7b23.txt"
+ },
+ "https://www.whatsonstage.com/news/full-cast-confirmed-for-tristan-and-yseult-tour_1728273/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T13:48:55Z",
+  "final": "https://www.whatsonstage.com/news/full-cast-confirmed-for-tristan-and-yseult-tour_1728273/",
+  "title": "Full cast confirmed for Tristan and Yseult tour",
+  "file": "922c75a4910afa0b.txt"
+ },
+ "https://nottinghamplayhouse.co.uk/?p=430740": {
+  "status": 200,
+  "fetched_at": "2026-12-01T13:49:01Z",
+  "final": "https://nottinghamplayhouse.co.uk/?p=430740",
+  "title": "NEWS: Full casting announced for Tristan & Yseult - Nottingham Playhouse",
+  "file": "87de6a15ebe25166.txt"
+ },
+ "https://www.westendbestfriend.co.uk/news/full-casting-announced-for-the-return-of-kneehigh-and-emma-rices-tristan-and-yseult": {
+  "status": 200,
+  "fetched_at": "2026-12-01T13:49:03Z",
+  "final": "https://www.westendbestfriend.co.uk/news/full-casting-announced-for-the-return-of-kneehigh-and-emma-rices-tristan-and-yseult",
+  "title": "Full casting announced for return of Kneehigh and Emma Rice’s TRISTAN & YSEULT | West End Best Friend",
+  "file": "8ac967f14d3deb2c.txt"
+ },
+ "https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T13:49:03Z",
+  "final": "https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/",
+  "title": "WhatsOnStage.com",
+  "file": "4b49b23cb8d8fa1c.txt"
  }
 }
