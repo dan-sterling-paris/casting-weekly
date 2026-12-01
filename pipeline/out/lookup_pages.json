@@ -1751,5 +1751,33 @@
   "final": "https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/",
   "title": "The Smartest Giant in Town to return to West End for festive season run - Theatre Weekly",
   "file": "1095d34a15d42762.txt"
+ },
+ "https://theatreweekly.com/peppa-pigs-big-family-show-to-return-to-west-end-for-festive-season/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T06:47:56Z",
+  "final": "https://theatreweekly.com/peppa-pigs-big-family-show-to-return-to-west-end-for-festive-season/",
+  "title": "Peppa Pig’s Big Family Show to return to West End for festive season - Theatre Weekly",
+  "file": "e5ead8c53f5d8867.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48433-father-christmas-needs-a-wee": {
+  "status": 200,
+  "fetched_at": "2026-12-01T06:47:59Z",
+  "final": "https://www.londontheatre.co.uk/show/48433-father-christmas-needs-a-wee",
+  "title": "Father Christmas Needs a Wee! Tickets | The Arts at Marble Arch Powered by TodayTix | London Theatre",
+  "file": "16000fc5f09c8f30.txt"
+ },
+ "https://www.whatsonstage.com/news/sherlock-holmes-and-the-twelve-days-of-christmas-confirms-london-cast_1736176/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T06:48:02Z",
+  "final": "https://www.whatsonstage.com/news/sherlock-holmes-and-the-twelve-days-of-christmas-confirms-london-cast_1736176/",
+  "title": "WhatsOnStage.com",
+  "file": "d1862df2d22974b5.txt"
+ },
+ "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T06:48:04Z",
+  "final": "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/",
+  "title": "Sherlock Holmes and the Twelve Days of Christmas Announces Full Cast for Alexandra Palace Theatre Festive Season - Theatre Weekly",
+  "file": "726ee11506ab9cc4.txt"
  }
 }
