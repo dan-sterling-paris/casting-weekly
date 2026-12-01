@@ -1,0 +1,15 @@
+[
+  {
+    "Production Name": "Million Dollar Quartet",
+    "Venue": "UK tour",
+    "Casting Director": "Harry Blumenau",
+    "Director": "Jonathan O'Boyle",
+    "Writer": "Book: Colin Escott; Book: Floyd Mutrux",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/million-dollar-quartet-to-embark-on-major-tour_1731127/", "https://theatreweekly.com/million-dollar-quartet-to-embark-on-major-uk-tour-in-2027/", "https://www.westendbestfriend.co.uk/news/million-dollar-quartet-major-uk-tour-2027"],
+      "Casting Director": ["https://www.westendbestfriend.co.uk/news/million-dollar-quartet-major-uk-tour-2027", "https://theatreweekly.com/million-dollar-quartet-to-embark-on-major-uk-tour-in-2027/"],
+      "Director": ["https://www.whatsonstage.com/news/million-dollar-quartet-to-embark-on-major-tour_1731127/", "https://theatreweekly.com/million-dollar-quartet-to-embark-on-major-uk-tour-in-2027/", "https://www.westendbestfriend.co.uk/news/million-dollar-quartet-major-uk-tour-2027"],
+      "Writer": ["https://www.whatsonstage.com/news/million-dollar-quartet-to-embark-on-major-tour_1731127/", "https://theatreweekly.com/million-dollar-quartet-to-embark-on-major-uk-tour-in-2027/", "https://www.westendbestfriend.co.uk/news/million-dollar-quartet-major-uk-tour-2027"]
+    }
+  }
+]

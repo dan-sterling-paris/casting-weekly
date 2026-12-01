@@ -183,3 +183,4 @@ The Reluctant Dragon, 2026 Marlowe Theatre Canterbury  →  2026-12-01-19.json
 Coriolanus, 2027 RSC  →  2026-12-01-20.json
 Savage, 2027 UK Tour  →  2026-12-01-20.json
 The King's Speech, 2027 UK Tour  →  2026-12-01-20.json
+Million Dollar Quartet, 2027 UK Tour  →  2026-12-01-21.json

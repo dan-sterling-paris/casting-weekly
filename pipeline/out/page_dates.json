@@ -1,18 +1,18 @@
 {
 "": [
-"1e46224febd94041af5f9f83d7134239503c8572",
+"f5723cd6903e6deefa85787b358cc9d0ed077a65",
 "2026-12-01"
 ],
 "about/": [
-"c27df31ef63e26c1fb35bd9ca4ef041be104564c",
+"bd32c6d767078c5c649df2f857123b1eb79fdfe2",
 "2026-12-01"
 ],
 "casting-directors/": [
-"301993a51c0aa7ab172b3a3c83c0034d01990262",
+"30e6fa5127604b1f06fc90f82ca6cce48957a903",
 "2026-12-01"
 ],
 "corrections/": [
-"e4f5c10d8dec3d51a58182a7f58edc864659dfdf",
+"2c907b106eb495fecf8a3dec29d5d300f5ca881c",
 "2026-12-01"
 ],
 "people/": [
@@ -328,7 +328,7 @@
 "2026-12-01"
 ],
 "people/colin-escott/": [
-"535f4d1ffd10944421d33ecf7060c718556090ee",
+"6897f44bf50d13e15ece46451533a1fda139f35c",
 "2026-12-01"
 ],
 "people/colin-teevan/": [
@@ -508,7 +508,7 @@
 "2026-12-01"
 ],
 "people/floyd-mutrux/": [
-"2a48a3bb1555220c1f5d2ec222f82cfe25020abb",
+"9db33bbd006e2dd927bfca20d7f8dac920269ab8",
 "2026-12-01"
 ],
 "people/francesca-goodridge/": [
@@ -580,7 +580,7 @@
 "2026-12-01"
 ],
 "people/harry-blumenau/": [
-"9789989c91e578da5b0ff620d2fe495bd7f920b4",
+"af30089441521b62550d6c395bb77efc89328944",
 "2026-12-01"
 ],
 "people/harry-mcdonald/": [
@@ -900,7 +900,7 @@
 "2026-12-01"
 ],
 "people/jonathan-o-boyle/": [
-"3d93627872b427f4c3ceadb8655ab22d8d393d5a",
+"c28ef01bb7ac766a071a0cc20839ce472f3fa3ab",
 "2026-12-01"
 ],
 "people/jonathan-sayer/": [
@@ -1760,7 +1760,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"70c90aeb3358e91c478d0bdde79a8916694ca273",
+"7adbff710c5cabee1b25d52c594d050da7f2010d",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1836,7 +1836,7 @@
 "2026-12-01"
 ],
 "productions/beetlejuice-the-musical-prince-edward-theatre/": [
-"823317cdc67009bfac509af681b3f454e16b7159",
+"f28a8bc67d9300144064389fcbce34e600d78aa1",
 "2026-12-01"
 ],
 "productions/before-i-go-to-sleep-uk-and-ireland-tour/": [
@@ -1856,7 +1856,7 @@
 "2026-12-01"
 ],
 "productions/burlesque-the-musical-uk-tour/": [
-"5ea83e7006c9d493c8ba6ecabf78d4d6720c4f8b",
+"ba25117b6623a7dac6139dcafac07a9d61ffab0f",
 "2026-12-01"
 ],
 "productions/cabaret-kit-kat-club/": [
@@ -1932,11 +1932,11 @@
 "2026-12-01"
 ],
 "productions/dirty-dancing-prince-edward-theatre/": [
-"532934edf731ce9e5681158999f9b6285740f93a",
+"12f2c724fcc7dce286fad5337fcec167f760cb31",
 "2026-12-01"
 ],
 "productions/dirty-dancing-uk-tour/": [
-"c4cc941e6ba592d7ccdd09d635049a4184ea67bd",
+"68eed3ae4c0b1e5674ecaad44d8d7d1e85c62bb3",
 "2026-12-01"
 ],
 "productions/dog-man-the-musical-uk-tour/": [
@@ -2024,7 +2024,7 @@
 "2026-12-01"
 ],
 "productions/in-pieces-the-other-palace/": [
-"4521d612ea377859a861d2dbc53d8ea22119089e",
+"6d35027c0bae2d5ca155cff10670870b6222bff7",
 "2026-12-01"
 ],
 "productions/into-the-woods-noel-coward-theatre/": [
@@ -2072,7 +2072,7 @@
 "2026-12-01"
 ],
 "productions/legally-blonde-the-musical-london-coliseum/": [
-"20479585ea8fe5441d01c69b2c23c9397e87093b",
+"b2c0965a230239c9a5797213d55570667967c0b0",
 "2026-12-01"
 ],
 "productions/legally-blonde/": [
@@ -2116,7 +2116,11 @@
 "2026-12-01"
 ],
 "productions/million-dollar-quartet-the-arts-at-marble-arch/": [
-"ca9fa1b38935ab815fdaa862b54a61a349dd328b",
+"cc13c0fa9f6c7990634c76303637696f81fde8c8",
+"2026-12-01"
+],
+"productions/million-dollar-quartet-uk-tour/": [
+"e752574e75e07270333ab216ab87a58dcde8e2d5",
 "2026-12-01"
 ],
 "productions/miss-bennet-christmas-at-pemberley-park-theatre/": [
@@ -2468,7 +2472,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"46c9ece39f4241fba1b98f0dbc82e78004bf1484",
+"cf611f1ff453f4affdfdb74ca783d6e5d36d17bd",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2840,7 +2844,7 @@
 "2026-12-01"
 ],
 "venues/uk-tour/": [
-"f6591fcdc3100308d657d0250cce03a2afd924d4",
+"ad4b933039b90ae1010c48c85c73f361de408488",
 "2026-12-01"
 ],
 "venues/vaudeville-theatre-london/": [
