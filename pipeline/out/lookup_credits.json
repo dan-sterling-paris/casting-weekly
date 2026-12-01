@@ -5920,6 +5920,86 @@
   "lookup_file": "2026-12-01-16.json"
  },
  {
+  "person": "Natalie Gallacher",
+  "role": "Casting director",
+  "production": "The Greatest Showman (Theatre Royal Drury Lane)",
+  "venue": "Theatre Royal Drury Lane, London",
+  "url": "https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/",
+  "evidence": "Natalie Gallacher for Pippa Ailion and Natalie Gallacher Casting is the casting director, while Keston and Keston are the children’s casting directors and general managers.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-17.json"
+ },
+ {
+  "person": "Casey Nicholaw",
+  "role": "Director",
+  "production": "The Greatest Showman (Theatre Royal Drury Lane)",
+  "venue": "Theatre Royal Drury Lane, London",
+  "url": "https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/",
+  "evidence": "The stage adaptation of the 2017 film will feature songs by Benj Pasek and Justin Paul, a book by Tim Federle, and direction and choreography by Casey Nicholaw.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-17.json"
+ },
+ {
+  "person": "Tim Federle",
+  "role": "Writer",
+  "production": "The Greatest Showman (Theatre Royal Drury Lane)",
+  "venue": "Theatre Royal Drury Lane, London",
+  "url": "https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/",
+  "evidence": "The stage adaptation of the 2017 film will feature songs by Benj Pasek and Justin Paul, a book by Tim Federle, and direction and choreography by Casey Nicholaw.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-17.json"
+ },
+ {
+  "person": "Justin Paul",
+  "role": "Composer",
+  "production": "The Greatest Showman (Theatre Royal Drury Lane)",
+  "venue": "Theatre Royal Drury Lane, London",
+  "url": "https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/",
+  "evidence": "The creative team includes Alex Lacamoire (music supervision, incidental and dance music arrangements and orchestrations), Justin Paul (vocal and incidental music arrangements), David Korins (scenic design), Gregg Barnes and Sky Switser (costume design), Natasha Katz (lighting design), Peter Hylenski (sound desig…",
+  "rule": "K",
+  "lookup_file": "2026-12-01-17.json"
+ },
+ {
+  "person": "Sam Jones",
+  "role": "Casting director",
+  "production": "Amadeus (Noël Coward Theatre)",
+  "venue": "Noël Coward Theatre, London",
+  "url": "https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/",
+  "evidence": "The creative team includes set designer Bunny Christie, costume designer Lez Brotherston and casting director Sam Jones.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-17.json"
+ },
+ {
+  "person": "Jeremy Herrin",
+  "role": "Director",
+  "production": "Amadeus (Noël Coward Theatre)",
+  "venue": "Noël Coward Theatre, London",
+  "url": "https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/",
+  "evidence": "A new production of Peter Shaffer’s Amadeus will be staged in 2027, directed by Jeremy Herrin and starring Michael Sheen and Callum Scott Howells.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-17.json"
+ },
+ {
+  "person": "Robert Hastie",
+  "role": "Director",
+  "production": "The Traitors – Acts of Betrayal (Gillian Lynne Theatre)",
+  "venue": "Gillian Lynne Theatre, London",
+  "url": "https://www.whatsonstage.com/news/the-traitors-stage-version-announces-dates-venues-and-five-show-format_1725014/",
+  "evidence": "Written by John Finnemore and directed by Robert Hastie, the production will comprise a cycle of five new plays inspired by the format of The Traitors.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-17.json"
+ },
+ {
+  "person": "John Finnemore",
+  "role": "Writer",
+  "production": "The Traitors – Acts of Betrayal (Gillian Lynne Theatre)",
+  "venue": "Gillian Lynne Theatre, London",
+  "url": "https://www.whatsonstage.com/news/the-traitors-stage-version-announces-dates-venues-and-five-show-format_1725014/",
+  "evidence": "Written by John Finnemore and directed by Robert Hastie, the production will comprise a cycle of five new plays inspired by the format of The Traitors.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-17.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",

@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "The Greatest Showman",
+    "Venue": "Theatre Royal Drury Lane, London",
+    "Casting Director": "Natalie Gallacher",
+    "Director": "Casey Nicholaw",
+    "Writer": "Book: Tim Federle; Music and lyrics: Benj Pasek; Music and lyrics: Justin Paul",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/", "https://theatreweekly.com/the-greatest-showman-will-open-in-the-west-end-at-theatre-royal-drury-lane-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/the-greatest-showman-to-open-in-the-west-end-in-spring-2027"],
+      "Casting Director": ["https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/", "https://theatreweekly.com/the-greatest-showman-will-open-in-the-west-end-at-theatre-royal-drury-lane-in-2027/"],
+      "Director": ["https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/", "https://theatreweekly.com/the-greatest-showman-will-open-in-the-west-end-at-theatre-royal-drury-lane-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/the-greatest-showman-to-open-in-the-west-end-in-spring-2027"],
+      "Writer": ["https://www.whatsonstage.com/news/the-greatest-showman-announces-west-end-dates-and-details_1736059/", "https://theatreweekly.com/the-greatest-showman-will-open-in-the-west-end-at-theatre-royal-drury-lane-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/the-greatest-showman-to-open-in-the-west-end-in-spring-2027"]
+    }
+  },
+  {
+    "Production Name": "Amadeus",
+    "Venue": "Noël Coward Theatre, London",
+    "Casting Director": "Sam Jones",
+    "Director": "Jeremy Herrin",
+    "Writer": "Peter Shaffer",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/", "https://www.londontheatre.co.uk/theatre-news/news/michael-sheen-and-callum-scott-howells-to-lead-a-west-end-amadeus", "https://www.delfontmackintosh.co.uk/whats-on/amadeus"],
+      "Casting Director": ["https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/"],
+      "Director": ["https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/", "https://www.londontheatre.co.uk/theatre-news/news/michael-sheen-and-callum-scott-howells-to-lead-a-west-end-amadeus", "https://www.delfontmackintosh.co.uk/whats-on/amadeus"],
+      "Writer": ["https://www.whatsonstage.com/news/michael-sheen-and-callum-scott-howells-to-star-in-amadeus-revival-in-cardiff-and-london_1719281/", "https://www.londontheatre.co.uk/theatre-news/news/michael-sheen-and-callum-scott-howells-to-lead-a-west-end-amadeus", "https://www.delfontmackintosh.co.uk/whats-on/amadeus"]
+    }
+  },
+  {
+    "Production Name": "The Traitors – Acts of Betrayal",
+    "Venue": "Gillian Lynne Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Robert Hastie",
+    "Writer": "John Finnemore",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/the-traitors-stage-version-announces-dates-venues-and-five-show-format_1725014/", "https://officiallondontheatre.com/show/the-traitors-acts-of-betrayal-111477468/", "https://www.londontheatre.co.uk/theatre-news/news/nick-mohammed-to-host-the-traitors-acts-of-betrayal"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/the-traitors-stage-version-announces-dates-venues-and-five-show-format_1725014/", "https://officiallondontheatre.com/show/the-traitors-acts-of-betrayal-111477468/", "https://www.londontheatre.co.uk/theatre-news/news/nick-mohammed-to-host-the-traitors-acts-of-betrayal"],
+      "Writer": ["https://www.whatsonstage.com/news/the-traitors-stage-version-announces-dates-venues-and-five-show-format_1725014/", "https://officiallondontheatre.com/show/the-traitors-acts-of-betrayal-111477468/", "https://www.londontheatre.co.uk/theatre-news/news/nick-mohammed-to-host-the-traitors-acts-of-betrayal"]
+    }
+  }
+]

@@ -171,3 +171,6 @@ Legally Blonde, 2027 London Coliseum  →  2026-12-01-15.json
 American Psycho, 2027 The Arts at Marble Arch London  →  2026-12-01-16.json
 The History Boys, 2027 Theatre Royal Haymarket London  →  2026-12-01-16.json
 Ballad Lines, 2027 The Other Palace London  →  2026-12-01-16.json
+The Greatest Showman, 2027 Theatre Royal Drury Lane London  →  2026-12-01-17.json
+Amadeus, 2027 Noël Coward Theatre London  →  2026-12-01-17.json
+The Traitors - Acts of Betrayal, 2027 Gillian Lynne Theatre London  →  2026-12-01-17.json
