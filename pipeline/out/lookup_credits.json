@@ -5830,6 +5830,96 @@
   "lookup_file": "2026-12-01-15.json"
  },
  {
+  "person": "Rupert Goold",
+  "role": "Director",
+  "production": "American Psycho (The Arts at Marble Arch)",
+  "venue": "The Arts at Marble Arch, London",
+  "url": "https://www.lovetheatre.com/?p=345272",
+  "evidence": "Director Rupert Goold revisits his critically acclaimed production of the cult hit musical thriller AMERICAN PSYCHO, playing at The Arts at Marble Arch for a limited run..",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
+  "person": "Roberto Aguirre-Sacasa",
+  "role": "Writer",
+  "production": "American Psycho (The Arts at Marble Arch)",
+  "venue": "The Arts at Marble Arch, London",
+  "url": "https://www.lovetheatre.com/?p=345272",
+  "evidence": "Rupert Goold (Director), Roberto Aguirre-Sacasa (Book), Duncan Sheik (Music & Lyrics), Bret Easton Ellis (Novel)",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
+  "person": "Duncan Sheik",
+  "role": "Composer",
+  "production": "American Psycho (The Arts at Marble Arch)",
+  "venue": "The Arts at Marble Arch, London",
+  "url": "https://www.lovetheatre.com/?p=345272",
+  "evidence": "The irresistible synthpop score features music by Grammy Award winner Duncan Sheik, plus songs from Tears for Fears, Phil Collins, Huey Lewis & The News, and The Human League.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
+  "person": "Nicholas Hytner",
+  "role": "Director",
+  "production": "The History Boys (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.whatsonstage.com/news/the-history-boys-to-return-to-the-west-end_1735655/",
+  "evidence": "Nicholas Hytner will be directing Alan Bennett’s play at the Theatre Royal Haymarket from April, reuniting with designer Bob Crowley for the production.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
+  "person": "Alan Bennett",
+  "role": "Writer",
+  "production": "The History Boys (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.whatsonstage.com/news/the-history-boys-to-return-to-the-west-end_1735655/",
+  "evidence": "My collaboration with Alan Bennett has been central to my creative life, and it’s a delight to be back in the theatre with him again.”",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
+  "person": "Jane Deitch",
+  "role": "Casting director",
+  "production": "Ballad Lines (The Other Palace)",
+  "venue": "The Other Palace, London",
+  "url": "https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/",
+  "evidence": "Eliza Beth Stevens is associate director, Titch Gosling is production manager, RJG Productions is general manager and Jane Deitch is casting director.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
+  "person": "Tania Azevedo",
+  "role": "Director",
+  "production": "Ballad Lines (The Other Palace)",
+  "venue": "The Other Palace, London",
+  "url": "https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/",
+  "evidence": "The musical, co-created by Scottish songwriter Finn Anderson and director Tania Azevedo, features music and lyrics by Anderson and a book by Anderson and Azevedo.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
+  "person": "Finn Anderson",
+  "role": "Writer",
+  "production": "Ballad Lines (The Other Palace)",
+  "venue": "The Other Palace, London",
+  "url": "https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/",
+  "evidence": "The musical, co-created by Scottish songwriter Finn Anderson and director Tania Azevedo, features music and lyrics by Anderson and a book by Anderson and Azevedo.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
+  "person": "Tania Azevedo",
+  "role": "Writer",
+  "production": "Ballad Lines (The Other Palace)",
+  "venue": "The Other Palace, London",
+  "url": "https://www.whatsonstage.com/news/carrie-hope-fletcher-to-star-in-ballad-lines-musical-in-2027_1737241/",
+  "evidence": "The musical, co-created by Scottish songwriter Finn Anderson and director Tania Azevedo, features music and lyrics by Anderson and a book by Anderson and Azevedo.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-16.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",

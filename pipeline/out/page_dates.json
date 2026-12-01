@@ -1,22 +1,22 @@
 {
 "": [
-"1217542a0df02e75e9ef1552412e6304566d707c",
+"5ddfa1e9f4e654ba3e9e3a3f1f4f9039381bb489",
 "2026-12-01"
 ],
 "about/": [
-"360a3d166e27b614fabd85a0549c1ce01e215171",
+"6f7a6906109d571252ba35c305437552465d804a",
 "2026-12-01"
 ],
 "casting-directors/": [
-"d911830444f2d3e3e66c1263ca62661e9ec644ae",
+"f8a6632342ec173af90b656916857855f3581e83",
 "2026-12-01"
 ],
 "corrections/": [
-"1e08c7d364c465a8afd2e9470c2c5a71ac52787e",
+"0bf2081a7c625090e813f6c4a85a852416875580",
 "2026-12-01"
 ],
 "people/": [
-"78b772ab015ecdd3b3e6feaad78d0428097dda5c",
+"07d80305b9be3150575a75eba75b35a02ff64666",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -41,6 +41,10 @@
 ],
 "people/alain-boublil/": [
 "a5633f72f9cdfe67e002c7a811342b8d943a0695",
+"2026-12-01"
+],
+"people/alan-bennett/": [
+"3b40f902c070ce641a7d90c47cb1fb176aeeb23a",
 "2026-12-01"
 ],
 "people/alan-jay-lerner/": [
@@ -436,7 +440,7 @@
 "2026-12-01"
 ],
 "people/duncan-sheik/": [
-"a6b98fbe4071602cbe876c1304577e47e3f73c46",
+"de5463037af0bfc5baf7f22a6b66b4b768287062",
 "2026-12-01"
 ],
 "people/ed-gamester/": [
@@ -489,6 +493,10 @@
 ],
 "people/felix-hagan/": [
 "02a2dfa3c4a513a6e47fa1a72ff92364f4a726b0",
+"2026-12-01"
+],
+"people/finn-anderson/": [
+"06a415db4a86cbff7fd5c69041e57d3c7e592bc5",
 "2026-12-01"
 ],
 "people/floyd-mutrux/": [
@@ -677,6 +685,10 @@
 ],
 "people/jamie-sophia-fletcher/": [
 "540ddfc12f2d36077d5b7553d88f82c76756b47c",
+"2026-12-01"
+],
+"people/jane-deitch/": [
+"3ffe327002c445799c5c4035d3484e5184d8caca",
 "2026-12-01"
 ],
 "people/jason-moore/": [
@@ -1200,7 +1212,7 @@
 "2026-12-01"
 ],
 "people/nicholas-hytner/": [
-"81c95a7f979ea87f5e62e1e3052aee0dfd5cff50",
+"73b847a86d66726389c041801e2057ced32bd5bf",
 "2026-12-01"
 ],
 "people/nick-hockaday/": [
@@ -1371,6 +1383,10 @@
 "2d70b00768bcdbb044c8b4c5f59af8cb76945889",
 "2026-12-01"
 ],
+"people/roberto-aguirre-sacasa/": [
+"28ab28d2da8c8ca3fa27d055c7abbba93b1b0a48",
+"2026-12-01"
+],
 "people/robin-belfield/": [
 "f8e39b6efb2e2fa7940ae3516162d16cceea7226",
 "2026-12-01"
@@ -1381,6 +1397,10 @@
 ],
 "people/ruby-gilmour/": [
 "9c5c27839920aed002f40f8e2c7da4bcd3150ede",
+"2026-12-01"
+],
+"people/rupert-goold/": [
+"8b1caaa9cb635494244fd265b439877d5c960028",
 "2026-12-01"
 ],
 "people/rupert-hands/": [
@@ -1521,6 +1541,10 @@
 ],
 "people/susan-stroman/": [
 "18cce412bbf8be9498eab58d2e817dda29872bab",
+"2026-12-01"
+],
+"people/tania-azevedo/": [
+"f68a80fede74408dee608caf3a1714c738afa5a8",
 "2026-12-01"
 ],
 "people/terence-rattigan/": [
@@ -1684,7 +1708,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"2321c6e7e85bab8c10aa2dc8c8e324514d3dc91a",
+"8082f8928c303acf89ce719cf33f86100d088467",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1723,6 +1747,10 @@
 "d30e24ae8f2f73c3642534666e92327775afc233",
 "2026-12-01"
 ],
+"productions/american-psycho-the-arts-at-marble-arch/": [
+"e87aa1d1c7f14c4105477d12e8f814179ee37721",
+"2026-12-01"
+],
 "productions/annie-uk-tour/": [
 "e4d71dd7dc7ba124272591a9f5a2aea2c74ae7a3",
 "2026-12-01"
@@ -1741,6 +1769,10 @@
 ],
 "productions/back-to-the-future-the-musical-uk-tour/": [
 "1856bedbcbf502c7d3d7db565e8dd31f90801f42",
+"2026-12-01"
+],
+"productions/ballad-lines-the-other-palace/": [
+"d6b303a24c84b04d6748e9aa573dd97e5bd57b93",
 "2026-12-01"
 ],
 "productions/beauty-and-the-beast-liverpool-everyman/": [
@@ -2227,6 +2259,10 @@
 "12961acafbf87310051ccd9ba8bdece83052e41f",
 "2026-12-01"
 ],
+"productions/the-history-boys-theatre-royal-haymarket/": [
+"71f4825c0f2359050fa54e4a47f45f6ca67470b0",
+"2026-12-01"
+],
 "productions/the-hunger-games-on-stage-troubadour-canary-wharf-theatre/": [
 "e1ea3fe8b485ba6021914d5d94b49a33164ad36b",
 "2026-12-01"
@@ -2332,7 +2368,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"a38d8ba6d5db4a59eae4d5db4db8485b32e072a9",
+"5049d06c692e2c1c19f1480187931a568b4f3819",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2648,7 +2684,7 @@
 "2026-12-01"
 ],
 "venues/the-arts-at-marble-arch-london/": [
-"6d18c4488b379677a675da4ce8c60158a30e465f",
+"eb953f3b3c9c2ec97ed8f83e29f05918c7ffa121",
 "2026-12-01"
 ],
 "venues/the-old-vic-london/": [
@@ -2656,7 +2692,7 @@
 "2026-12-01"
 ],
 "venues/the-other-palace-london/": [
-"b51b439c6bef7cdcd869861679cd57795016efd1",
+"7a011cc41c5d0e562b7e026fecbf583fbd4608d4",
 "2026-12-01"
 ],
 "venues/the-other-palace-studio-london/": [
@@ -2672,7 +2708,7 @@
 "2026-12-01"
 ],
 "venues/theatre-royal-haymarket-london/": [
-"6bc2dbb0686e23344230c2f3842c8aee772fe42e",
+"19e69bb0eb7e17e7163eb44c5c3fd4e50c1ffc2f",
 "2026-12-01"
 ],
 "venues/trafalgar-theatre-london/": [
