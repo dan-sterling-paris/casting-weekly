@@ -129,3 +129,6 @@ The Animals Come to the Table, 2026 Sam Wanamaker Playhouse London  →  2026-12
 Julius Caesar, 2026 Sam Wanamaker Playhouse London  →  2026-12-01-2.json
 Pinocchio, 2026 Shakespeare's Globe London  →  2026-12-01-2.json
 Hamlet Hail to the Thief, 2026 Barbican Theatre London  →  2026-12-01-2.json
+Death Note The Musical, 2026 Barbican Theatre London  →  2026-12-01-3.json
+Eurotrash, 2026 Young Vic London  →  2026-12-01-3.json
+Speculations, 2026 Marylebone Theatre London  →  2026-12-01-3.json

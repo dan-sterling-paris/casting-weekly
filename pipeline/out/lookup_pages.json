@@ -1625,5 +1625,33 @@
   "final": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
   "title": "Hamlet Hail to the Thief | Barbican",
   "file": "384bed8df350b8bd.txt"
+ },
+ "https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T01:47:34Z",
+  "final": "https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/",
+  "title": "FINAL CASTING ANNOUNCED FOR DEATH NOTE: THE MUSICAL – Trafalgar Entertainment",
+  "file": "bf0d0499fc8a735a.txt"
+ },
+ "https://www.whatsonstage.com/news/death-note-musical-announces-full-cast-for-uk-premiere_1725076/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T01:47:37Z",
+  "final": "https://www.whatsonstage.com/news/death-note-musical-announces-full-cast-for-uk-premiere_1725076/",
+  "title": "Death Note musical announces full cast for UK premiere",
+  "file": "adf52beeff01081f.txt"
+ },
+ "https://www.whatsonstage.com/news/cast-joining-ben-whishaw-and-kathryn-hunter-to-star-in-eurotrash-stage-adaptation-confirmed_1733815/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T01:47:39Z",
+  "final": "https://www.whatsonstage.com/news/cast-joining-ben-whishaw-and-kathryn-hunter-to-star-in-eurotrash-stage-adaptation-confirmed_1733815/",
+  "title": "Cast joining Ben Whishaw and Kathryn Hunter to star in Eurotrash stage adaptation confirmed",
+  "file": "e1965d510e3a1d30.txt"
+ },
+ "https://theatreweekly.com/full-cast-announced-for-world-premiere-of-speculations-at-marylebone-theatre/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T01:47:42Z",
+  "final": "https://theatreweekly.com/full-cast-announced-for-world-premiere-of-speculations-at-marylebone-theatre/",
+  "title": "Full Cast Announced for World Premiere of Speculations at Marylebone Theatre - Theatre Weekly",
+  "file": "976904bfe1b43503.txt"
  }
 }

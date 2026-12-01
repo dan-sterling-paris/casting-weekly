@@ -5388,5 +5388,105 @@
   "evidence": "Coming to our stage following sold-out runs in Manchester and Stratford-upon-Avon, the production is co-created by Thom Yorke and celebrated directors Christine Jones and Steven Hoggett.",
   "rule": "K",
   "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Natalie Gallacher",
+  "role": "Casting director",
+  "production": "Death Note: The Musical (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.whatsonstage.com/news/death-note-musical-announces-full-cast-for-uk-premiere_1725076/",
+  "evidence": "Additional members of the creative team include Katy Richardson as musical director, Billy Jay Stein and Strange Cranium as music producers, Natalie Gallacher for Pippa Ailion and Natalie Gallacher Casting as casting director, Sachiko Nakahara as costume designer, Jen Schriever as lighting designer, Peter Hylenski as sound designer, Akh…",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Stephen Whitson",
+  "role": "Director",
+  "production": "Death Note: The Musical (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/",
+  "evidence": "Alongside Wildhorn, this new production brings together an acclaimed creative team behind some of the West End’s biggest hits, including director Stephen Whitson (Hamilton UK and Moulin Rouge!",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Ivan Menchell",
+  "role": "Writer",
+  "production": "Death Note: The Musical (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/",
+  "evidence": "Book by Emmy nominee Ivan Menchell",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Frank Wildhorn",
+  "role": "Composer",
+  "production": "Death Note: The Musical (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/",
+  "evidence": "Music by Tony, Grammy and Emmy Award nominee Frank Wildhorn",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Jack Murphy",
+  "role": "Lyricist",
+  "production": "Death Note: The Musical (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/",
+  "evidence": "Lyrics by Tony nominee Jack Murphy",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Morgan Reilly",
+  "role": "Lyricist",
+  "production": "Death Note: The Musical (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/",
+  "evidence": "Additional lyrics by Morgan Reilly",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Walter Meierjohann",
+  "role": "Director",
+  "production": "Eurotrash (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/cast-joining-ben-whishaw-and-kathryn-hunter-to-star-in-eurotrash-stage-adaptation-confirmed_1733815/",
+  "evidence": "Based on the novel by Christian Kracht, adapted by Colin Teevan and directed by Walter Meierjohann, the show will run in the Main House at the Young Vic Theatre from 13 November 2026 to 9 January 2027.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Colin Teevan",
+  "role": "Writer",
+  "production": "Eurotrash (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/cast-joining-ben-whishaw-and-kathryn-hunter-to-star-in-eurotrash-stage-adaptation-confirmed_1733815/",
+  "evidence": "Based on the novel by Christian Kracht, adapted by Colin Teevan and directed by Walter Meierjohann, the show will run in the Main House at the Young Vic Theatre from 13 November 2026 to 9 January 2027.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Trevor Nunn",
+  "role": "Director",
+  "production": "Speculations (Marylebone Theatre)",
+  "venue": "Marylebone Theatre, London",
+  "url": "https://theatreweekly.com/full-cast-announced-for-world-premiere-of-speculations-at-marylebone-theatre/",
+  "evidence": "Janie Dee is joined by Jolyon Coy, Natalie Dunne, Gloria Obianyo, Joseph Potter and Ferdy Roberts in Torben Betts’ political thriller directed by Sir Trevor Nunn",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Torben Betts",
+  "role": "Writer",
+  "production": "Speculations (Marylebone Theatre)",
+  "venue": "Marylebone Theatre, London",
+  "url": "https://theatreweekly.com/full-cast-announced-for-world-premiere-of-speculations-at-marylebone-theatre/",
+  "evidence": "The production marks the latest collaboration between playwright Torben Betts and director Trevor Nunn, bringing a story of political intrigue, Hollywood glamour and true crime mystery to the London stage.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-3.json"
  }
 ]
