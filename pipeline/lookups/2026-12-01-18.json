@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Miss Saigon",
+    "Venue": "Prince Edward Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Jean-Pierre van der Spuy",
+    "Writer": "Music: Claude-Michel Schönberg; Lyrics: Richard Maltby Jr.; Lyrics: Alain Boublil; Additional lyrics: Michael Mahler",
+    "Sources": {
+      "Venue": ["https://www.broadwayworld.com/article/MISS-SAIGON-to-Play-a-West-End-Season-at-the-Prince-Edward-Theatre-in-2027-20260202", "https://www.whatsonstage.com/news/miss-saigon-confirms-west-end-return-dates-and-ticket-information_1715097", "https://www.londontheatre.co.uk/theatre-news/news/miss-saigon-to-return-to-london-for-limited-season"],
+      "Casting Director": [],
+      "Director": ["https://www.broadwayworld.com/article/MISS-SAIGON-to-Play-a-West-End-Season-at-the-Prince-Edward-Theatre-in-2027-20260202", "https://www.whatsonstage.com/news/miss-saigon-confirms-west-end-return-dates-and-ticket-information_1715097", "https://www.londontheatre.co.uk/theatre-news/news/miss-saigon-to-return-to-london-for-limited-season"],
+      "Writer": ["https://www.broadwayworld.com/article/MISS-SAIGON-to-Play-a-West-End-Season-at-the-Prince-Edward-Theatre-in-2027-20260202", "https://www.whatsonstage.com/news/miss-saigon-confirms-west-end-return-dates-and-ticket-information_1715097"]
+    }
+  },
+  {
+    "Production Name": "History",
+    "Venue": "Wyndham's Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Matthew Dunster",
+    "Writer": "Rebecca Reid",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/rosalind-eleazar-and-john-malkovich-to-star-in-west-end-premiere-of-history_1737499/", "https://theatreweekly.com/john-malkovich-and-rosalind-eleazar-to-star-in-rebecca-reids-debut-play-history-at-wyndhams-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/john-malkovich-and-rosalind-eleazar-to-star-in-new-play-history-in-the-west-end"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/rosalind-eleazar-and-john-malkovich-to-star-in-west-end-premiere-of-history_1737499/", "https://theatreweekly.com/john-malkovich-and-rosalind-eleazar-to-star-in-rebecca-reids-debut-play-history-at-wyndhams-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/john-malkovich-and-rosalind-eleazar-to-star-in-new-play-history-in-the-west-end"],
+      "Writer": ["https://www.whatsonstage.com/news/rosalind-eleazar-and-john-malkovich-to-star-in-west-end-premiere-of-history_1737499/", "https://theatreweekly.com/john-malkovich-and-rosalind-eleazar-to-star-in-rebecca-reids-debut-play-history-at-wyndhams-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/john-malkovich-and-rosalind-eleazar-to-star-in-new-play-history-in-the-west-end"]
+    }
+  },
+  {
+    "Production Name": "Company",
+    "Venue": "The Yard Theatre, London",
+    "Casting Director": "Heather Basten",
+    "Director": "Jay Miller",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/company-to-be-revived-for-london-run-and-tour_1737315/", "https://theatreweekly.com/the-yard-theatre-announces-first-ever-musical-with-new-production-of-company-and-reveals-cast-for-theres-something-about-adam-black/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/company-to-be-revived-for-london-run-and-tour_1737315/", "https://www.whatsonstage.com/news/jay-miller-discusses-the-yards-first-musical-and-why-it-had-to-be-sondheim_1737324/"],
+      "Director": ["https://www.whatsonstage.com/news/company-to-be-revived-for-london-run-and-tour_1737315/", "https://theatreweekly.com/the-yard-theatre-announces-first-ever-musical-with-new-production-of-company-and-reveals-cast-for-theres-something-about-adam-black/"],
+      "Writer": []
+    }
+  }
+]

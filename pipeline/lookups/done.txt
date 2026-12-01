@@ -174,3 +174,6 @@ Ballad Lines, 2027 The Other Palace London  →  2026-12-01-16.json
 The Greatest Showman, 2027 Theatre Royal Drury Lane London  →  2026-12-01-17.json
 Amadeus, 2027 Noël Coward Theatre London  →  2026-12-01-17.json
 The Traitors - Acts of Betrayal, 2027 Gillian Lynne Theatre London  →  2026-12-01-17.json
+Miss Saigon, 2027 Prince Edward Theatre London  →  2026-12-01-18.json
+History, 2027 Wyndham's Theatre London  →  2026-12-01-18.json
+Company, 2027 The Yard Theatre London  →  2026-12-01-18.json
