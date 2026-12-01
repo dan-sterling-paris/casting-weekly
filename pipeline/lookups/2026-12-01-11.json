@@ -1,0 +1,36 @@
+[
+  {
+    "Production Name": "Peter Pan",
+    "Venue": "New Wimbledon Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Unknown",
+    "Sources": {"Venue": ["https://theatreweekly.com/jessie-wallace-aston-merrygold-and-tom-read-wilson-to-lead-peter-pan-at-new-wimbledon-theatre/", "https://www.atgtickets.com/shows/peter-pan-pantomime/new-wimbledon-theatre"], "Casting Director": [], "Director": [], "Writer": []}
+  },
+  {
+    "Production Name": "Dick Whittington and His Cat",
+    "Venue": "King's Head Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Andrew Pollard",
+    "Writer": "Andrew Pollard",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/kings-head-theatre-pantomime-announces-initial-casting-for-2026_1730915/", "https://theatreweekly.com/kings-head-theatre-announces-full-cast-for-dick-whittington-and-his-cat/"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/kings-head-theatre-pantomime-announces-initial-casting-for-2026_1730915/", "https://theatreweekly.com/kings-head-theatre-announces-full-cast-for-dick-whittington-and-his-cat/"],
+      "Writer": ["https://www.whatsonstage.com/news/kings-head-theatre-pantomime-announces-initial-casting-for-2026_1730915/", "https://theatreweekly.com/kings-head-theatre-announces-full-cast-for-dick-whittington-and-his-cat/"]
+    }
+  },
+  {
+    "Production Name": "The Guilty",
+    "Venue": "Harold Pinter Theatre, London",
+    "Casting Director": "Lotte Hines",
+    "Director": "Felix Barrett",
+    "Writer": "Chloë Moss",
+    "Sources": {
+      "Venue": ["https://officiallondontheatre.com/show/the-guilty-111478069/", "https://www.whatsonstage.com/news/the-guilty-with-russell-tovey-to-have-west-end-run_1734716/", "https://www.broadwayworld.com/article/THE-GUILTY-to-Transfer-to-West-End-with-Russell-Tovey-20261015"],
+      "Casting Director": ["https://officiallondontheatre.com/show/the-guilty-111478069/", "https://www.whatsonstage.com/news/the-guilty-with-russell-tovey-to-have-west-end-run_1734716/"],
+      "Director": ["https://officiallondontheatre.com/show/the-guilty-111478069/", "https://www.whatsonstage.com/news/the-guilty-with-russell-tovey-to-have-west-end-run_1734716/", "https://www.broadwayworld.com/article/THE-GUILTY-to-Transfer-to-West-End-with-Russell-Tovey-20261015"],
+      "Writer": ["https://officiallondontheatre.com/show/the-guilty-111478069/", "https://www.whatsonstage.com/news/the-guilty-with-russell-tovey-to-have-west-end-run_1734716/"]
+    }
+  }
+]
