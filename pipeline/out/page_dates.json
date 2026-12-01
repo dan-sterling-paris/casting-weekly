@@ -1,22 +1,22 @@
 {
 "": [
-"c136380cc9285b3e381dc41994c9b421d56a0e9c",
+"0c71a50a73f360c66eb48f6d78ad9c5994bed2ff",
 "2026-12-01"
 ],
 "about/": [
-"9c87564c1333152efd1801fedd8b1df1ecd36352",
+"5ee9898579bb05189eef7233ffba01a9fee120f5",
 "2026-12-01"
 ],
 "casting-directors/": [
-"d7ab1c15853c91ce33a3dd04ab191ba25c387166",
+"fa5fa6eb49ea9062661a5afb9f05c53de02b4a33",
 "2026-12-01"
 ],
 "corrections/": [
-"b108adff485380ff9b561729ab78028535f1d053",
+"b62a24ae86bd4a160867dfcc9855802d88bacf70",
 "2026-12-01"
 ],
 "people/": [
-"5ec6f267082bc0e4fb519f312be24483ad5597f7",
+"7efad65225118acb2c28804f6a7f0704d92c33bf",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -137,6 +137,10 @@
 ],
 "people/becky-paris/": [
 "6ebe1542c71b47f4655f874faf93aa50f9e677c1",
+"2026-12-01"
+],
+"people/bekah-brunstetter/": [
+"e4085ea5de835d72036dc9982575db6a06f9417d",
 "2026-12-01"
 ],
 "people/ben-adams/": [
@@ -603,6 +607,10 @@
 "8da662cf4feaafbe15c6850c09061a3b23bb363a",
 "2026-12-01"
 ],
+"people/ingrid-michaelson/": [
+"c145ffa0f963c7bea6a9a510d7a4137d28e70540",
+"2026-12-01"
+],
 "people/irene-mecchi/": [
 "821e30e4bc06b564bef449efa97a22337d83af7c",
 "2026-12-01"
@@ -724,7 +732,7 @@
 "2026-12-01"
 ],
 "people/jill-green/": [
-"1390cdd1fd3bd775beb0a69d5358a09020fcec2b",
+"5116870fd2a684c93d15d0f54fe6031d9dfb4351",
 "2026-12-01"
 ],
 "people/jim-arnold/": [
@@ -732,7 +740,7 @@
 "2026-12-01"
 ],
 "people/jim-carnahan/": [
-"7168255abcada0d0df2caf31c1c0f014fe21ba9b",
+"0c78b80365bda468ca91da474e9d86b63156bbec",
 "2026-12-01"
 ],
 "people/jim-cartwright/": [
@@ -1019,6 +1027,10 @@
 "8ac9576e133a01329c5ac27052f352c82fd7341e",
 "2026-12-01"
 ],
+"people/lynn-ahrens/": [
+"29c3a7b49a8c1a85d58786b78d9fc296e84ecb63",
+"2026-12-01"
+],
 "people/marc-frankum/": [
 "33b89c0c1d168e6f753e74c704dbdcde0fcd6ccc",
 "2026-12-01"
@@ -1109,6 +1121,10 @@
 ],
 "people/michael-fentiman/": [
 "88624b7b4d83ff9d5080dc6a96f82456c5838efe",
+"2026-12-01"
+],
+"people/michael-greif/": [
+"662a81f964aa53388c7f1178ebd8e411f01a063f",
 "2026-12-01"
 ],
 "people/michael-harrison/": [
@@ -1251,6 +1267,10 @@
 "570e2197468adba230757f0e3c94e3a3984512f7",
 "2026-12-01"
 ],
+"people/quentin-tarantino/": [
+"5bbfb4baccf79f66948788d1a283158d9754aa85",
+"2026-12-01"
+],
 "people/rachel-chavkin/": [
 "3d92888ea9bae8dca180871be4678841bcbf3138",
 "2026-12-01"
@@ -1391,6 +1411,10 @@
 "17c039ed177412e914fab650cdda992d5a8b436a",
 "2026-12-01"
 ],
+"people/schele-williams/": [
+"bfce712e092711f11d09049738fa2dc2ec33c9db",
+"2026-12-01"
+],
 "people/scott-brown/": [
 "8ecab0b9c53e57dcab3ce7e49c41ce2cd0446a72",
 "2026-12-01"
@@ -1443,6 +1467,10 @@
 "b7f44deec5e63abdcfae074fa4b996812588e4d1",
 "2026-12-01"
 ],
+"people/stephen-flaherty/": [
+"7549617d4b6f028a4922755d15354923865aa41b",
+"2026-12-01"
+],
 "people/stephen-schwartz/": [
 "77ee1f7dce1e25fa192b9fa10ebaf9d6ff18e40d",
 "2026-12-01"
@@ -1473,6 +1501,10 @@
 ],
 "people/stuart-burt/": [
 "41e6e11c89d801479884d353ac0aedb5cfa644b2",
+"2026-12-01"
+],
+"people/susan-stroman/": [
+"18cce412bbf8be9498eab58d2e817dda29872bab",
 "2026-12-01"
 ],
 "people/terence-rattigan/": [
@@ -1636,7 +1668,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"22bf6b58f08d420f3994506e2d5057c6485d882a",
+"7129d1b4e253c9a9c0d292e3c49c68f9ad252e48",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1656,7 +1688,7 @@
 "2026-12-01"
 ],
 "productions/a-little-night-music-royal-exchange-theatre/": [
-"315967dc6074b8a02361a1290029421dcc55a2af",
+"652e33abdf579a1a887ec0ff992be986b357cbc9",
 "2026-12-01"
 ],
 "productions/a-shoddy-detective-and-the-art-of-deception-uk-tour/": [
@@ -1852,7 +1884,7 @@
 "2026-12-01"
 ],
 "productions/hay-fever-wyndham-s-theatre/": [
-"fa90cfb78643fa74efb1a49d0072ddd1cad87a11",
+"86d7a3dbfca750fcd9111c785d627bdd7bfc9cdc",
 "2026-12-01"
 ],
 "productions/heathers-the-musical-uk-tour/": [
@@ -1884,7 +1916,7 @@
 "2026-12-01"
 ],
 "productions/jersey-boys-uk-tour/": [
-"a9b8acd934d807b86efcfa641427994697874663",
+"eda89af02f413318d8d9e8fe4b1e667a144c5533",
 "2026-12-01"
 ],
 "productions/jesus-christ-superstar-theatre-royal-drury-lane/": [
@@ -1921,6 +1953,10 @@
 ],
 "productions/les-miserables-sondheim-theatre/": [
 "2ea8fcc3f5b9683547b884b598e55035cd297468",
+"2026-12-01"
+],
+"productions/little-dancer-theatre-royal-haymarket/": [
+"e94c6d0b5cfe75a87b5495156068f957ac744e44",
 "2026-12-01"
 ],
 "productions/little-shop-of-horrors-leeds-playhouse/": [
@@ -2068,7 +2104,7 @@
 "2026-12-01"
 ],
 "productions/rent-duke-of-york-s-theatre/": [
-"cc7d5f5316e2c91ba1ad5d64b719717f6998cae2",
+"92ccf2d92a5f62e54e6c57b1bdcbb605abf0ffec",
 "2026-12-01"
 ],
 "productions/robin-hood-and-the-merry-mandem-stratford-east/": [
@@ -2088,11 +2124,11 @@
 "2026-12-01"
 ],
 "productions/sinatra-the-musical-aldwych-theatre/": [
-"fa10f216e7bcfad50780839aa5866f7e032f00db",
+"9bbc2277062e87e5b551ac6b9b39e32960a9ea25",
 "2026-12-01"
 ],
 "productions/singin-in-the-rain-crucible/": [
-"993049f3c980cbd6bc96a0bac18c8a4caf5d0f63",
+"718c18b57d23d1cac037e16297b5fdf73acf96d0",
 "2026-12-01"
 ],
 "productions/singin-in-the-rain/": [
@@ -2120,7 +2156,7 @@
 "2026-12-01"
 ],
 "productions/stranger-things-the-first-shadow-phoenix-theatre/": [
-"74bece54c2708ce1f7f29f33ebef1c14449b8c7b",
+"91eceda175f6ca755b154920bc3aa1b35afdb556",
 "2026-12-01"
 ],
 "productions/sunset-boulevard-octagon-theatre-bolton/": [
@@ -2156,7 +2192,7 @@
 "2026-12-01"
 ],
 "productions/the-devil-wears-prada-dominion-theatre/": [
-"0288b80a2beea97e8838c4b2fbdc61a4803c36dc",
+"a258e993a6e44db03dd8dd46047721af85158f36",
 "2026-12-01"
 ],
 "productions/the-ferry-traverse-theatre/": [
@@ -2195,12 +2231,20 @@
 "db41fbbdd8ea262e0cd761ede9a8d4d9b716ae5b",
 "2026-12-01"
 ],
+"productions/the-notebook-judi-dench-theatre/": [
+"fb56bf76d55a82c80de9b47b1befa703dae87994",
+"2026-12-01"
+],
 "productions/the-phantom-of-the-opera-his-majesty-s-theatre/": [
 "9ef7b3b4abc7e7029045053834e9953276dc87f4",
 "2026-12-01"
 ],
 "productions/the-play-that-goes-wrong-duchess-theatre/": [
 "569b9d5ee44eb9b7331faa177829fea10c47f70f",
+"2026-12-01"
+],
+"productions/the-popinjay-cavalier-phoenix-theatre/": [
+"05ebaa795a8e163d5f6fe64763a668a99e816426",
 "2026-12-01"
 ],
 "productions/the-rise-and-fall-of-little-voice-uk-tour/": [
@@ -2248,7 +2292,7 @@
 "2026-12-01"
 ],
 "productions/who-s-afraid-of-virginia-woolf-sohoplace/": [
-"04dcc09f54abc358d3b9946f77b0a4489e4b0c49",
+"1ff57d9b6258113429e1c898d8729e416846f9da",
 "2026-12-01"
 ],
 "productions/wicked-apollo-victoria-theatre/": [
@@ -2260,7 +2304,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"132a18fc0b6ac1d33ad23255c14177cccabcd94d",
+"eebe2ef6a76bdf09f93febbb1e7449f82720a3de",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2391,6 +2435,10 @@
 "05d09246fd431fb478d1bf321be557c1315e8983",
 "2026-12-01"
 ],
+"venues/judi-dench-theatre-london/": [
+"07cdfa1ed5d130b52e11d36bc2a62f3d5bccee37",
+"2026-12-01"
+],
 "venues/king-s-head-theatre-london/": [
 "51891b1a78b11df5af26eecd49eac8766cc114f8",
 "2026-12-01"
@@ -2488,7 +2536,7 @@
 "2026-12-01"
 ],
 "venues/phoenix-theatre-london/": [
-"6f770c08913b5147a8fc795ae7855d25d9065e6a",
+"17ad9ce662b16e486f17bbd05d32a2a69c7e57ab",
 "2026-12-01"
 ],
 "venues/piccadilly-theatre-london/": [
@@ -2592,7 +2640,7 @@
 "2026-12-01"
 ],
 "venues/theatre-royal-haymarket-london/": [
-"ef7917ca5c541f550399cc45c424130a36abcbf3",
+"6bc2dbb0686e23344230c2f3842c8aee772fe42e",
 "2026-12-01"
 ],
 "venues/trafalgar-theatre-london/": [
