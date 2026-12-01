@@ -6430,6 +6430,46 @@
   "lookup_file": "2026-12-01-20.json"
  },
  {
+  "person": "Harry Blumenau",
+  "role": "Casting director",
+  "production": "Million Dollar Quartet (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.westendbestfriend.co.uk/news/million-dollar-quartet-major-uk-tour-2027",
+  "evidence": "Million Dollar Quartet, with a book by Colin Escott and Floyd Mutrux, is directed by Jonathan O’Boyle, with choreography by Joanna Goodwin, set and costume design by Libby Watson, lighting by Alex Musgrave, sound by Nick Lodge, musical supervision by Lee Freeman, and casting by Harry Blumenau.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-21.json"
+ },
+ {
+  "person": "Jonathan O'Boyle",
+  "role": "Director",
+  "production": "Million Dollar Quartet (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/million-dollar-quartet-to-embark-on-major-tour_1731127/",
+  "evidence": "The production, directed by Jonathan O’Boyle, will open at Wales Millennium Centre in Cardiff from 26 to 30 January, before travelling to venues across England and Scotland.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-21.json"
+ },
+ {
+  "person": "Colin Escott",
+  "role": "Writer",
+  "production": "Million Dollar Quartet (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/million-dollar-quartet-to-embark-on-major-tour_1731127/",
+  "evidence": "Million Dollar Quartet has a book by Colin Escott and Floyd Mutrux and is based on the recording session that brought Elvis Presley, Johnny Cash, Jerry Lee Lewis and Carl Perkins together at Sun Records in Memphis on 4 December 1956.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-21.json"
+ },
+ {
+  "person": "Floyd Mutrux",
+  "role": "Writer",
+  "production": "Million Dollar Quartet (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/million-dollar-quartet-to-embark-on-major-tour_1731127/",
+  "evidence": "Million Dollar Quartet has a book by Colin Escott and Floyd Mutrux and is based on the recording session that brought Elvis Presley, Johnny Cash, Jerry Lee Lewis and Carl Perkins together at Sun Records in Memphis on 4 December 1956.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-21.json"
+ },
+ {
   "person": "Natalie Gallacher",
   "role": "Casting director",
   "production": "Death Note: The Musical (Barbican Theatre)",
