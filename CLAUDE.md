@@ -20,22 +20,24 @@ scheduled "Casting Weekly lookup" message arrives:
    (the artifact), the interactive network at `site/network/`, and (through `build_site.py`) the website: one page per
    production, person and venue under `site/`, `site/sitemap.xml`, and `robots.txt` / `ads.txt` at the repository root.
 6. Commit and push to `claude/adoring-babbage-p2ckfa`. If the push is rejected, `git pull --no-edit` and push again. Never force-push.
-   Then run `bash pipeline/push_main.sh` to copy the build onto `main`, which updates castingweekly.com/site/ (GitHub Pages).
-   It never changes the holding page (`index.html`), `proto.html` or `CNAME` on `main`, and never force-pushes.
+   Then run `bash pipeline/push_main.sh` to copy the build onto `main`, which updates castingweekly.com (GitHub Pages).
+   It copies `site/` to the root of `main`, so the site is served at castingweekly.com/ (old /site/… links are redirected
+   by `404.html`). It never changes `proto.html` or `CNAME` on `main`, and never force-pushes.
 7. Publish `site/artifact.html` with the Artifact tool to https://claude.ai/artifact/VeDkFx2Y9h3ykZVb2c8quL
    (same URL; read it first if this conversation hasn't published it). The site's own text must not mention
    crawling, scraping or AI.
 8. On a scheduled run, send one PushNotification (under 200 characters): shows looked up, credits kept/rejected,
    casting director(s) found or "casting not stated", any credit resting on a single page, and any new name merge or review; say so if the push to `main` failed.
 
-## Website, search and advertising (castingweekly.com/site/)
+## Website, search and advertising (castingweekly.com)
 
-`pipeline/build_site.py` writes plain HTML pages with their own URLs (`/site/productions/<slug>/`, `/site/people/<slug>/`,
-`/site/venues/<slug>/`, list pages, about, terms, privacy, corrections), each with a unique title and description, a
+`pipeline/build_site.py` writes plain HTML pages with their own URLs (`/productions/<slug>/`, `/people/<slug>/`,
+`/venues/<slug>/`, list pages, about, terms, privacy, corrections), each with a unique title and description, a
 canonical URL, Open Graph tags and schema.org data. Page URLs come from names and must stay stable: don't change `slug()`.
 Settings in `pipeline/settings.json`:
-- `search_indexing`: `false` keeps every page `noindex` (the state before launch). Set `true` to launch: pages become
-  indexable and `robots.txt` points to the sitemap. Then submit `https://castingweekly.com/site/sitemap.xml` in Google
+- `site_url`: `https://castingweekly.com/` (the site moved from /site/ to the root on 1 Dec 2026).
+- `search_indexing`: `true` since 1 Dec 2026 (launched). `false` keeps every page `noindex`. With `true`, pages become
+  indexable and `robots.txt` points to the sitemap. Then submit `https://castingweekly.com/sitemap.xml` in Google
   Search Console.
 - `adsense_client`: the AdSense publisher ID (`ca-pub-…`). When set, content pages load AdSense (Auto ads), `ads.txt` is
   written at the root and the privacy policy gains its advertising and cookies section. Ads are never loaded on the
@@ -46,7 +48,7 @@ switched on in the AdSense account, not code here. The site's own text must not 
 
 ## Corrections and takedowns
 
-Requests sent from castingweekly.com/site/corrections/ go to the `castingweekly-corrections` Supabase Edge Function,
+Requests sent from castingweekly.com/corrections/ go to the `castingweekly-corrections` Supabase Edge Function,
 which stores them in `public.castingweekly_corrections` in the Supabase project "dan-sterling-paris's Project"
 (`oaltkxblacpjjecpauya`; columns include `status`: new, in progress, granted, declined, closed). The table has RLS on and
 no browser access; read it with SQL or the Supabase dashboard. The site holds no Supabase key. If the function fails,

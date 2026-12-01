@@ -1,7 +1,7 @@
 {
   "shows_per_run": 3,
-  "site_url": "https://castingweekly.com/site/",
-  "search_indexing": false,
+  "site_url": "https://castingweekly.com/",
+  "search_indexing": true,
   "adsense_client": "ca-pub-6074350678979807",
   "adsense_slot": "",
   "corrections_endpoint": "https://oaltkxblacpjjecpauya.supabase.co/functions/v1/castingweekly-corrections"
