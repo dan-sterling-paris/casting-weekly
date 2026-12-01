@@ -5410,6 +5410,86 @@
   "lookup_file": "2026-12-01-11.json"
  },
  {
+  "person": "Jeremy Herrin",
+  "role": "Director",
+  "production": "August: Osage County (Noël Coward Theatre)",
+  "venue": "Noël Coward Theatre, London",
+  "url": "https://www.whatsonstage.com/news/lesley-manville-and-anna-maxwell-martin-to-star-in-west-end-august-osage-county_1727617/",
+  "evidence": "Letts’ play, which won the Pulitzer Prize and the Tony Award, will be directed by Jeremy Herrin.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-12.json"
+ },
+ {
+  "person": "Tracy Letts",
+  "role": "Writer",
+  "production": "August: Osage County (Noël Coward Theatre)",
+  "venue": "Noël Coward Theatre, London",
+  "url": "https://www.whatsonstage.com/news/lesley-manville-and-anna-maxwell-martin-to-star-in-west-end-august-osage-county_1727617/",
+  "evidence": "It’s an epic piece of American literature written by the truly great Tracy Letts.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-12.json"
+ },
+ {
+  "person": "Harry Blumenau",
+  "role": "Casting director",
+  "production": "Dirty Dancing (Prince Edward Theatre)",
+  "venue": "Prince Edward Theatre, London",
+  "url": "https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/",
+  "evidence": "The creative team features director and set designer Federico Bellone, choreographer Austin Wilks, music supervisor Richard John, lighting designer Valerio Tiberi, sound designer Chris Whybrow, associate director Juliet Gough, costume designer Jennifer Irwin, casting director Harry Blumenau, and production manager Pete Kramer.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-12.json"
+ },
+ {
+  "person": "Federico Bellone",
+  "role": "Director",
+  "production": "Dirty Dancing (Prince Edward Theatre)",
+  "venue": "Prince Edward Theatre, London",
+  "url": "https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/",
+  "evidence": "The creative team features director and set designer Federico Bellone, choreographer Austin Wilks, music supervisor Richard John, lighting designer Valerio Tiberi, sound designer Chris Whybrow, associate director Juliet Gough, costume designer Jennifer Irwin, casting director Harry Blumenau, and production manager Pete Kramer.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-12.json"
+ },
+ {
+  "person": "Eleanor Bergstein",
+  "role": "Writer",
+  "production": "Dirty Dancing (Prince Edward Theatre)",
+  "venue": "Prince Edward Theatre, London",
+  "url": "https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/",
+  "evidence": "Produced by Karl Sydow, in association with Lionsgate and Magic Hour Productions, the stage production is written by Eleanor Bergstein, screenwriter of the 1987 film.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-12.json"
+ },
+ {
+  "person": "Julia Horan",
+  "role": "Casting director",
+  "production": "John Proctor Is the Villain (Wyndham's Theatre)",
+  "venue": "Wyndham's Theatre, London",
+  "url": "https://www.whatsonstage.com/news/john-proctor-is-the-villain-announces-west-end-cast_1736151/",
+  "evidence": "The voice and dialect coach is Gigi Buffington, the casting director is Julia Horan,, with dramaturgy by Lauren Halvorsen.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-12.json"
+ },
+ {
+  "person": "Danya Taymor",
+  "role": "Director",
+  "production": "John Proctor Is the Villain (Wyndham's Theatre)",
+  "venue": "Wyndham's Theatre, London",
+  "url": "https://www.whatsonstage.com/news/john-proctor-is-the-villain-announces-west-end-cast_1736151/",
+  "evidence": "The production, directed by Danya Taymor, played a sold-out run in the Jerwood Theatre Downstairs as part of the Royal Court’s 70th anniversary season.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-12.json"
+ },
+ {
+  "person": "Kimberly Belflower",
+  "role": "Writer",
+  "production": "John Proctor Is the Villain (Wyndham's Theatre)",
+  "venue": "Wyndham's Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain",
+  "evidence": "John Proctor is the Villain was written by Kimberly Belflower.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-12.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",

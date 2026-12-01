@@ -1863,5 +1863,40 @@
   "final": "https://officiallondontheatre.com/show/the-guilty-111478069/",
   "title": "The Guilty Tickets | Harold Pinter Theatre | Drama TicketsfacebooktwittertiktokyoutubeinstagramSearch LargeMailTicketLocationChevron DownTickCalendarClockGenre MaskAge InfoNotice",
   "file": "c88532e4c8cf438d.txt"
+ },
+ "https://www.whatsonstage.com/news/lesley-manville-and-anna-maxwell-martin-to-star-in-west-end-august-osage-county_1727617/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T10:47:40Z",
+  "final": "https://www.whatsonstage.com/news/lesley-manville-and-anna-maxwell-martin-to-star-in-west-end-august-osage-county_1727617/",
+  "title": "Lesley Manville and Anna Maxwell Martin to star in West End August: Osage County",
+  "file": "d9a7f1c93ee95f75.txt"
+ },
+ "https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T10:47:43Z",
+  "final": "https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/",
+  "title": "Dirty Dancing reveals West End cast",
+  "file": "8ceb006793012f05.txt"
+ },
+ "https://www.whatsonstage.com/news/john-proctor-is-the-villain-announces-west-end-cast_1736151/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T10:47:45Z",
+  "final": "https://www.whatsonstage.com/news/john-proctor-is-the-villain-announces-west-end-cast_1736151/",
+  "title": "John Proctor is the Villain announces West End cast",
+  "file": "97149fed5d9a3ece.txt"
+ },
+ "https://theatreweekly.com/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain-at-wyndhams-theatre/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T10:47:49Z",
+  "final": "https://theatreweekly.com/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain-at-wyndhams-theatre/",
+  "title": "Full Cast Announced for West End Transfer of John Proctor Is the Villain at Wyndham’s Theatre - Theatre Weekly",
+  "file": "ff4031b4998ca16b.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain": {
+  "status": 200,
+  "fetched_at": "2026-12-01T10:47:51Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain",
+  "title": "Full cast announced for West End transfer of 'John Proctor is the Villain' | London Theatre",
+  "file": "8d4c442f3da0f27a.txt"
  }
 }

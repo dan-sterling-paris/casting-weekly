@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "August: Osage County",
+    "Venue": "Noël Coward Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Jeremy Herrin",
+    "Writer": "Tracy Letts",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/lesley-manville-and-anna-maxwell-martin-to-star-in-west-end-august-osage-county_1727617/", "https://www.londontheatre.co.uk/theatre-news/news/lesley-manville-and-anna-maxwell-martin-to-star-in-august-osage-county-in-the-west-end", "https://playbill.com/article/lesley-manville-and-anna-maxwell-martin-will-star-in-west-end-revival-of-august-osage-county"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/lesley-manville-and-anna-maxwell-martin-to-star-in-west-end-august-osage-county_1727617/", "https://www.londontheatre.co.uk/theatre-news/news/lesley-manville-and-anna-maxwell-martin-to-star-in-august-osage-county-in-the-west-end", "https://playbill.com/article/lesley-manville-and-anna-maxwell-martin-will-star-in-west-end-revival-of-august-osage-county"],
+      "Writer": ["https://www.whatsonstage.com/news/lesley-manville-and-anna-maxwell-martin-to-star-in-west-end-august-osage-county_1727617/", "https://www.londontheatre.co.uk/theatre-news/news/lesley-manville-and-anna-maxwell-martin-to-star-in-august-osage-county-in-the-west-end", "https://playbill.com/article/lesley-manville-and-anna-maxwell-martin-will-star-in-west-end-revival-of-august-osage-county"]
+    }
+  },
+  {
+    "Production Name": "Dirty Dancing",
+    "Venue": "Prince Edward Theatre, London",
+    "Casting Director": "Harry Blumenau",
+    "Director": "Federico Bellone",
+    "Writer": "Eleanor Bergstein",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/", "https://www.londonboxoffice.co.uk/news/post/dirty-dancing-announces-west-end-dates-and-cast", "https://theatreweekly.com/dirty-dancing-to-return-to-the-west-end-for-limited-2027-season-at-the-prince-edward-theatre/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/", "https://www.londonboxoffice.co.uk/news/post/dirty-dancing-announces-west-end-dates-and-cast", "https://theatreweekly.com/dirty-dancing-to-return-to-the-west-end-for-limited-2027-season-at-the-prince-edward-theatre/"],
+      "Director": ["https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/", "https://www.londonboxoffice.co.uk/news/post/dirty-dancing-announces-west-end-dates-and-cast", "https://theatreweekly.com/dirty-dancing-to-return-to-the-west-end-for-limited-2027-season-at-the-prince-edward-theatre/"],
+      "Writer": ["https://www.whatsonstage.com/news/dirty-dancing-reveals-west-end-cast_1734014/", "https://www.londonboxoffice.co.uk/news/post/dirty-dancing-announces-west-end-dates-and-cast", "https://theatreweekly.com/dirty-dancing-to-return-to-the-west-end-for-limited-2027-season-at-the-prince-edward-theatre/"]
+    }
+  },
+  {
+    "Production Name": "John Proctor Is the Villain",
+    "Venue": "Wyndham's Theatre, London",
+    "Casting Director": "Julia Horan",
+    "Director": "Danya Taymor",
+    "Writer": "Kimberly Belflower",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/john-proctor-is-the-villain-announces-west-end-cast_1736151/", "https://theatreweekly.com/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain-at-wyndhams-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain"],
+      "Casting Director": ["https://www.whatsonstage.com/news/john-proctor-is-the-villain-announces-west-end-cast_1736151/"],
+      "Director": ["https://www.whatsonstage.com/news/john-proctor-is-the-villain-announces-west-end-cast_1736151/", "https://theatreweekly.com/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain-at-wyndhams-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain"],
+      "Writer": ["https://www.whatsonstage.com/news/john-proctor-is-the-villain-announces-west-end-cast_1736151/", "https://theatreweekly.com/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain-at-wyndhams-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain"]
+    }
+  }
+]
