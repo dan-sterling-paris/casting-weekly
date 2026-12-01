@@ -5588,5 +5588,85 @@
   "evidence": "Written by Henry Lewis, Jonathan Sayer and Henry Shields, and directed by Matt DiCarlo, the festive comedy sees the Cornley Amateur Drama Society attempt to stage Charles Dickens’ classic A Christmas Carol, with predictably disastrous results.",
   "rule": "K",
   "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Sarah-Jane Price",
+  "role": "Casting director",
+  "production": "Miss Bennet: Christmas at Pemberley (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/",
+  "evidence": "Sarah-Jane Price is the casting director, with Ann Bailey and Ciara Pigeon on the stage management team.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-5.json"
+ },
+ {
+  "person": "Sarah Meadows",
+  "role": "Director",
+  "production": "Miss Bennet: Christmas at Pemberley (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/",
+  "evidence": "Written by Lauren Gunderson and Margot Melcon, the production is directed by Sarah Meadows and co-produced by Park Theatre and Adam Blanshay Productions.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-5.json"
+ },
+ {
+  "person": "Lauren Gunderson",
+  "role": "Writer",
+  "production": "Miss Bennet: Christmas at Pemberley (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/",
+  "evidence": "Written by Lauren Gunderson and Margot Melcon, the production is directed by Sarah Meadows and co-produced by Park Theatre and Adam Blanshay Productions.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-5.json"
+ },
+ {
+  "person": "Margot Melcon",
+  "role": "Writer",
+  "production": "Miss Bennet: Christmas at Pemberley (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/",
+  "evidence": "Written by Lauren Gunderson and Margot Melcon, the production is directed by Sarah Meadows and co-produced by Park Theatre and Adam Blanshay Productions.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-5.json"
+ },
+ {
+  "person": "Harry Blumenau",
+  "role": "Casting director",
+  "production": "Million Dollar Quartet (The Arts at Marble Arch)",
+  "venue": "The Arts at Marble Arch, London",
+  "url": "https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/",
+  "evidence": "The casting director is Harry Blumenau.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-5.json"
+ },
+ {
+  "person": "Jonathan O'Boyle",
+  "role": "Director",
+  "production": "Million Dollar Quartet (The Arts at Marble Arch)",
+  "venue": "The Arts at Marble Arch, London",
+  "url": "https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/",
+  "evidence": "Jonathan O’Boyle directs, with choreography by Joanna Goodwin, set and costume design by Libby Watson, lighting design by Alex Musgrave, sound design by Nick Lodge and musical supervision by Lee Freeman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-5.json"
+ },
+ {
+  "person": "Colin Escott",
+  "role": "Writer",
+  "production": "Million Dollar Quartet (The Arts at Marble Arch)",
+  "venue": "The Arts at Marble Arch, London",
+  "url": "https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/",
+  "evidence": "The musical, with a book by Colin Escott and Floyd Mutrux, premiered on Broadway in 2010 before making its West End debut at the Noël Coward Theatre in 2011.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-5.json"
+ },
+ {
+  "person": "Floyd Mutrux",
+  "role": "Writer",
+  "production": "Million Dollar Quartet (The Arts at Marble Arch)",
+  "venue": "The Arts at Marble Arch, London",
+  "url": "https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/",
+  "evidence": "The musical, with a book by Colin Escott and Floyd Mutrux, premiered on Broadway in 2010 before making its West End debut at the Noël Coward Theatre in 2011.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-5.json"
  }
 ]

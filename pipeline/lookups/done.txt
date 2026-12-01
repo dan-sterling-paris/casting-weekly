@@ -135,3 +135,6 @@ Speculations, 2026 Marylebone Theatre London  →  2026-12-01-3.json
 Lear, 2026 The Yard Theatre London  →  2026-12-01-4.json
 A Christmas Carol, 2026 Old Vic London  →  2026-12-01-4.json
 A Christmas Carol Goes Wrong, 2026 Wyndham's Theatre London  →  2026-12-01-4.json
+Miss Bennet: Christmas at Pemberley, 2026 Park Theatre London  →  2026-12-01-5.json
+Burlesque The Musical, 2026 The Arts at Marble Arch London  →  2026-12-01-5.json
+Million Dollar Quartet, 2026 The Arts at Marble Arch London  →  2026-12-01-5.json

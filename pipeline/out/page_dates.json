@@ -1,22 +1,22 @@
 {
 "": [
-"6937e9fef5ad1566dcdb2a264533ae83a76e5176",
+"ccacfa2bff913a2c589f633c2a1f50fd8f7a0e6e",
 "2026-12-01"
 ],
 "about/": [
-"4da1e3acea221b149ba274d5d71c3ced26d6803c",
+"f93d560f7f6a1c7a428adb311d0b216a94da44fa",
 "2026-12-01"
 ],
 "casting-directors/": [
-"c505a18b0d1b076a990923c166241b45307f0266",
+"0906eddb6addd647b38643964a18fd18c5b92676",
 "2026-12-01"
 ],
 "corrections/": [
-"90f8926f636751743b4413fea87e39fe9b79fcea",
+"b9e90e37dc035b28d81873b176894efd477e5726",
 "2026-12-01"
 ],
 "people/": [
-"05ae754f4e0325c5bc728277f5cc24a550b51001",
+"11b168e0bebaf45e0edca47ff128b6e8f2691fac",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -287,6 +287,10 @@
 "11571e5f2f58eada61c99bd93ef29d39bd6beb6a",
 "2026-12-01"
 ],
+"people/colin-escott/": [
+"535f4d1ffd10944421d33ecf7060c718556090ee",
+"2026-12-01"
+],
 "people/colin-teevan/": [
 "9414e15284d748d9e53c18ce3a88f674f6ea95b9",
 "2026-12-01"
@@ -419,6 +423,10 @@
 "02a2dfa3c4a513a6e47fa1a72ff92364f4a726b0",
 "2026-12-01"
 ],
+"people/floyd-mutrux/": [
+"2a48a3bb1555220c1f5d2ec222f82cfe25020abb",
+"2026-12-01"
+],
 "people/francesca-goodridge/": [
 "75bbce5ef2acdfb727ecbaee50f21a97db2993e6",
 "2026-12-01"
@@ -484,7 +492,7 @@
 "2026-12-01"
 ],
 "people/harry-blumenau/": [
-"4f9a13358658eb6819395cef37cb3f42d424d820",
+"d8cee788b02b5fdbfc634571c7407fb7d68aade5",
 "2026-12-01"
 ],
 "people/harry-mcdonald/": [
@@ -752,7 +760,7 @@
 "2026-12-01"
 ],
 "people/jonathan-o-boyle/": [
-"432a709463888626d0daf2950e3c791acff54ade",
+"3d93627872b427f4c3ceadb8655ab22d8d393d5a",
 "2026-12-01"
 ],
 "people/jonathan-sayer/": [
@@ -825,6 +833,10 @@
 ],
 "people/laura-lindow/": [
 "e44e63e0aa5a6d85ced71499c002a4ba3a7875aa",
+"2026-12-01"
+],
+"people/lauren-gunderson/": [
+"7741d46257781fd730ca8ebc83c9f772fd09fc0e",
 "2026-12-01"
 ],
 "people/lauren-yee/": [
@@ -909,6 +921,10 @@
 ],
 "people/marc-shaiman/": [
 "75bd68134aa0ebbd5f1a5578e86b7236fb41e262",
+"2026-12-01"
+],
+"people/margot-melcon/": [
+"1ff1e898e521b3cd4353e602cc5633376e071b9c",
 "2026-12-01"
 ],
 "people/marianne-elliott/": [
@@ -1203,6 +1219,14 @@
 "6e2d8d67ba1bc53a22e6c0cd13458372f103b19a",
 "2026-12-01"
 ],
+"people/sarah-jane-price/": [
+"9f80b9ce7b8b62b0c9b46963c1580a9c49865c86",
+"2026-12-01"
+],
+"people/sarah-meadows/": [
+"6394b0d816c8705db7b0774a884d043789a50ec8",
+"2026-12-01"
+],
 "people/sarah-middleton/": [
 "5d552729deaafed58f67b0da005dca23d48d8b3e",
 "2026-12-01"
@@ -1424,7 +1448,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"827204d070716b5bd267972c92f4b1dd7449e06e",
+"ac5ca21d74b448d25ec58c996dfd828e4712d1d9",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1480,7 +1504,7 @@
 "2026-12-01"
 ],
 "productions/beetlejuice-the-musical-prince-edward-theatre/": [
-"798a8e6e1ffa746f73562af52ddbd364efa60ff5",
+"4725da5b9e0044015f6e8c68cab7dd5aab2fe531",
 "2026-12-01"
 ],
 "productions/before-i-go-to-sleep-uk-and-ireland-tour/": [
@@ -1496,7 +1520,7 @@
 "2026-12-01"
 ],
 "productions/burlesque-the-musical-uk-tour/": [
-"384d44d39974d8aa969a79a564bcfc4987166eee",
+"d8b9739b2d4d2d38747d9f006c21ef8396998b6b",
 "2026-12-01"
 ],
 "productions/cabaret-kit-kat-club/": [
@@ -1544,7 +1568,7 @@
 "2026-12-01"
 ],
 "productions/dirty-dancing-uk-tour/": [
-"7583dcbf2a44b73d385b0a1794cc9c94748a1c9e",
+"294068ca7fa5410a66ef67585c3223246fe4473b",
 "2026-12-01"
 ],
 "productions/dog-man-the-musical-uk-tour/": [
@@ -1695,6 +1719,14 @@
 "db0775a6991f3981a4255b6cf902d82d023b16de",
 "2026-12-01"
 ],
+"productions/million-dollar-quartet-the-arts-at-marble-arch/": [
+"ba8f8932c990c6f5cc134cab72c3146311634c85",
+"2026-12-01"
+],
+"productions/miss-bennet-christmas-at-pemberley-park-theatre/": [
+"c02732561f94f6c74ff9e8eb950448cb220325cf",
+"2026-12-01"
+],
 "productions/monument/": [
 "6449a9fd5d6a58315dfc40ddedd5631c5726a84e",
 "2026-12-01"
@@ -1720,7 +1752,7 @@
 "2026-12-01"
 ],
 "productions/nero-southwark-playhouse-elephant/": [
-"debbd5e7ef5d9e2e0f4384806628606dfce2fc15",
+"55e4a84b030d670f99c4a143bc965cc524a84f33",
 "2026-12-01"
 ],
 "productions/oh-mary-trafalgar-theatre/": [
@@ -1904,7 +1936,7 @@
 "2026-12-01"
 ],
 "productions/the-silence-of-the-lambs-uk-and-ireland-tour/": [
-"0f67f0c3b8b3c98852c936a46f2f775c3813a4c0",
+"6b97324c80f843c1607d4d33c57c98f171f7c9c1",
 "2026-12-01"
 ],
 "productions/the-snow-queen-northern-stage/": [
@@ -1952,7 +1984,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"c469b68153b023f4426113f2821c0abb66e6e556",
+"54b492c08d0b52337390108ef0d7a2df339b535b",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2143,6 +2175,10 @@
 "678ad8161d174740487025a1d1bc44467db49330",
 "2026-12-01"
 ],
+"venues/park-theatre-london/": [
+"2d3618813a69d2d293b467788a7be9ac931fc5cf",
+"2026-12-01"
+],
 "venues/peacock-theatre-london/": [
 "2bda1ce29c80dbc3426f61ca4f7810a317494836",
 "2026-12-01"
@@ -2221,6 +2257,10 @@
 ],
 "venues/swan-theatre-stratford-upon-avon/": [
 "b5546e9677ad6d75075f6cf26d7acff0f72f9f00",
+"2026-12-01"
+],
+"venues/the-arts-at-marble-arch-london/": [
+"6d18c4488b379677a675da4ce8c60158a30e465f",
 "2026-12-01"
 ],
 "venues/the-old-vic-london/": [
