@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Death Note: The Musical",
+    "Venue": "Barbican Theatre, London",
+    "Casting Director": "Natalie Gallacher",
+    "Director": "Stephen Whitson",
+    "Writer": "Book: Ivan Menchell; Music: Frank Wildhorn; Lyrics: Jack Murphy; Additional lyrics: Morgan Reilly",
+    "Sources": {
+      "Venue": ["https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/", "https://www.whatsonstage.com/news/death-note-musical-announces-full-cast-for-uk-premiere_1725076/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/death-note-musical-announces-full-cast-for-uk-premiere_1725076/"],
+      "Director": ["https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/", "https://www.trafalgarentertainment.com/2026/05/15/casting-announced-for-death-note-the-musical/", "https://www.whatsonstage.com/news/death-note-musical-announces-full-cast-for-uk-premiere_1725076/"],
+      "Writer": ["https://www.trafalgarentertainment.com/2026/06/16/final-casting-announced-for-death-note-the-musical/", "https://www.whatsonstage.com/news/death-note-musical-announces-full-cast-for-uk-premiere_1725076/"]
+    }
+  },
+  {
+    "Production Name": "Eurotrash",
+    "Venue": "Young Vic, London",
+    "Casting Director": "Unknown",
+    "Director": "Walter Meierjohann",
+    "Writer": "Adapted by Colin Teevan from the novel by Christian Kracht",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/cast-joining-ben-whishaw-and-kathryn-hunter-to-star-in-eurotrash-stage-adaptation-confirmed_1733815/", "https://www.londontheatre.co.uk/show/46826-eurotrash"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/cast-joining-ben-whishaw-and-kathryn-hunter-to-star-in-eurotrash-stage-adaptation-confirmed_1733815/", "https://www.londontheatre.co.uk/show/46826-eurotrash"],
+      "Writer": ["https://www.whatsonstage.com/news/cast-joining-ben-whishaw-and-kathryn-hunter-to-star-in-eurotrash-stage-adaptation-confirmed_1733815/", "https://www.londontheatre.co.uk/show/46826-eurotrash"]
+    }
+  },
+  {
+    "Production Name": "Speculations",
+    "Venue": "Marylebone Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Trevor Nunn",
+    "Writer": "Torben Betts",
+    "Sources": {
+      "Venue": ["https://theatreweekly.com/full-cast-announced-for-world-premiere-of-speculations-at-marylebone-theatre/", "https://www.whatsonstage.com/news/new-play-about-deaths-of-jfk-marilyn-monroe-and-lee-harvey-oswald-to-premiere-in-london_1730283/"],
+      "Casting Director": [],
+      "Director": ["https://theatreweekly.com/full-cast-announced-for-world-premiere-of-speculations-at-marylebone-theatre/", "https://www.whatsonstage.com/news/new-play-about-deaths-of-jfk-marilyn-monroe-and-lee-harvey-oswald-to-premiere-in-london_1730283/"],
+      "Writer": ["https://theatreweekly.com/full-cast-announced-for-world-premiere-of-speculations-at-marylebone-theatre/", "https://www.whatsonstage.com/news/new-play-about-deaths-of-jfk-marilyn-monroe-and-lee-harvey-oswald-to-premiere-in-london_1730283/"]
+    }
+  }
+]

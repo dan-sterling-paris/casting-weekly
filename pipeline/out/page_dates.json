@@ -1,22 +1,22 @@
 {
 "": [
-"d512fddd23d91e0ee26cdaec0f57c5ddf24a0a20",
+"e998957be76f544096323d5ae4d6952138b9cad3",
 "2026-12-01"
 ],
 "about/": [
-"86582e109ffdb44de163d189273d37b3d6abb2bc",
+"2bd485e9461cd85e408d71ce41e385bbd4397a96",
 "2026-12-01"
 ],
 "casting-directors/": [
-"4e92e2dad3d83c20582fb935c3984828c70e1937",
+"3c8d0b4f2177107d72961a9dbb1693f91be5f5e4",
 "2026-12-01"
 ],
 "corrections/": [
-"5e31af9d885ebd67a51228e7fdd1f3e90225769a",
+"b98318ee4b7e9e7cbc14cb85a053d742a59c2a04",
 "2026-12-01"
 ],
 "people/": [
-"3b258a28ef0d0f030468c0878132824c958520f9",
+"8f36d214ef7bd6e7b3114e773dbdc76be4f7c7c9",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -40,7 +40,7 @@
 "2026-12-01"
 ],
 "people/alain-boublil/": [
-"8015bf6aafd10524c711ca0d575703dea1dcc7fd",
+"a5633f72f9cdfe67e002c7a811342b8d943a0695",
 "2026-12-01"
 ],
 "people/alan-jay-lerner/": [
@@ -280,11 +280,15 @@
 "2026-12-01"
 ],
 "people/claude-michel-schonberg/": [
-"6224bbc93e9e56fd2eca1cc7e131804da74b58d8",
+"caa8aa68a19ea41ef5c4bd4d366f88653cb42b41",
 "2026-12-01"
 ],
 "people/cole-escola/": [
 "11571e5f2f58eada61c99bd93ef29d39bd6beb6a",
+"2026-12-01"
+],
+"people/colin-teevan/": [
+"9414e15284d748d9e53c18ce3a88f674f6ea95b9",
 "2026-12-01"
 ],
 "people/conor-mcpherson/": [
@@ -423,6 +427,10 @@
 "1c216befa670ab9dacbed29cdf228591d10ea01c",
 "2026-12-01"
 ],
+"people/frank-wildhorn/": [
+"40933abcf8a961b80038648680f0cb305470fc62",
+"2026-12-01"
+],
 "people/fred-ebb/": [
 "23d5096392addfb91590dcaa4b0eb5b7664311ef",
 "2026-12-01"
@@ -508,7 +516,7 @@
 "2026-12-01"
 ],
 "people/herbert-kretzmer/": [
-"1ff26443838ef86ef566940d81ddaca4678a2b4e",
+"a5cf890a0035297824e03fb5fbae21b8ce02e59c",
 "2026-12-01"
 ],
 "people/howard-blake/": [
@@ -535,8 +543,16 @@
 "821e30e4bc06b564bef449efa97a22337d83af7c",
 "2026-12-01"
 ],
+"people/ivan-menchell/": [
+"09ce3d2448b0e2530a2bbfe1fd3863a78998ede3",
+"2026-12-01"
+],
 "people/j-m-barrie/": [
 "a07c607004fa81aacfe2d8595d7fb869e0947a65",
+"2026-12-01"
+],
+"people/jack-murphy/": [
+"4cd67c329a91453b203f3ac4e2d917cc69a44f0d",
 "2026-12-01"
 ],
 "people/jack-thorne/": [
@@ -560,7 +576,7 @@
 "2026-12-01"
 ],
 "people/james-powell/": [
-"4c46f2d789843e41e1e17d14ef722348385c9483",
+"f2c503eff117351ffc757b484d772a3d4cf2d6a9",
 "2026-12-01"
 ],
 "people/jamie-armitage/": [
@@ -580,7 +596,7 @@
 "2026-12-01"
 ],
 "people/jean-marc-natel/": [
-"2081c9d5d888d759469a8eabe70c78891c37852e",
+"8360c75fe926af9cec2c3b4462f409e0cca47adf",
 "2026-12-01"
 ],
 "people/jeff-marx/": [
@@ -692,7 +708,7 @@
 "2026-12-01"
 ],
 "people/john-caird/": [
-"0d57f20a5dcd67a469b54c2a50000f6b9be7e380",
+"9190509abd610357541c6bee6a40f71f609f2901",
 "2026-12-01"
 ],
 "people/john-farrar/": [
@@ -812,7 +828,7 @@
 "2026-12-01"
 ],
 "people/laurence-connor/": [
-"0360e6e3d437238298764054bd59840a575f73df",
+"56e196fd7c7c6659fcb03b0528c934968358ee16",
 "2026-12-01"
 ],
 "people/laurence-o-keefe/": [
@@ -971,6 +987,10 @@
 "49fc1ad3c864283ad58768adcefff6dc2fabec7a",
 "2026-12-01"
 ],
+"people/morgan-reilly/": [
+"c209e158681063eb2dc3ddaea90db6177e335d87",
+"2026-12-01"
+],
 "people/nacio-herb-brown/": [
 "31aedf3747c0c6eacaafa424933323c00201ef13",
 "2026-12-01"
@@ -980,7 +1000,7 @@
 "2026-12-01"
 ],
 "people/natalie-gallacher/": [
-"d86a095e5160718cb2a530e184351d89327ac16f",
+"afdc0d24840e47c189b49bb1881aaab3f9ec82c5",
 "2026-12-01"
 ],
 "people/natalie-ibu/": [
@@ -1243,6 +1263,10 @@
 "33b1b2defd58af82b1d7eb1284fa48e8bf60b4c8",
 "2026-12-01"
 ],
+"people/stephen-whitson/": [
+"9cb536e170fa083cb3fd12b30b16d790bb3aa553",
+"2026-12-01"
+],
 "people/steven-antin/": [
 "78c4d68948802c3f94b40eb80f321c2f110f0d0f",
 "2026-12-01"
@@ -1327,8 +1351,12 @@
 "92c44bb27b7bb1285bea1c4e347565542e328ff3",
 "2026-12-01"
 ],
+"people/torben-betts/": [
+"f7fcbe10938f3e0cdacfc97fb50aa270f610d9d9",
+"2026-12-01"
+],
 "people/trevor-nunn/": [
-"056071c7097528a375483877e376ff8364e8054b",
+"d995925e948e95656ba2ffedb7daa00eadd23d7c",
 "2026-12-01"
 ],
 "people/trey-parker/": [
@@ -1345,6 +1373,10 @@
 ],
 "people/victoria-wood/": [
 "1d788a967e5042b5d1c22c5eb321092f3086774f",
+"2026-12-01"
+],
+"people/walter-meierjohann/": [
+"e9a623cee7d2a530d1e1ea6e8c49a12225391817",
 "2026-12-01"
 ],
 "people/warren-casey/": [
@@ -1384,7 +1416,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"30ad754dba00e22a5407b00b77d5cb2d48dbfcc8",
+"22836ec93edfb2cd95e56b4a385ca8a8a698ac9b",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1444,7 +1476,7 @@
 "2026-12-01"
 ],
 "productions/billy-elliot-the-musical-uk-and-ireland-tour/": [
-"0dd637eff37023148bb77e7f448eae5720da012a",
+"49fcc3a3357017130491ef287c7050075047ee47",
 "2026-12-01"
 ],
 "productions/blood-brothers-uk-tour/": [
@@ -1491,6 +1523,10 @@
 "03af91a071cf79cb738b40ba9b87b3f9ce9d14f6",
 "2026-12-01"
 ],
+"productions/death-note-the-musical-barbican-theatre/": [
+"1fa1821676891a176c5a82079b50b8441927e3e1",
+"2026-12-01"
+],
 "productions/dirty-dancing-uk-tour/": [
 "7583dcbf2a44b73d385b0a1794cc9c94748a1c9e",
 "2026-12-01"
@@ -1505,6 +1541,10 @@
 ],
 "productions/electra-persona-lyttelton-theatre/": [
 "7b50683ebaa78ea0b7db7096222b3055184cf006",
+"2026-12-01"
+],
+"productions/eurotrash-young-vic/": [
+"654d7b05ca2b2eaa28c1c8e9ca2b9cf767aabf4c",
 "2026-12-01"
 ],
 "productions/everybody-s-talking-about-jamie-uk-tour/": [
@@ -1628,7 +1668,7 @@
 "2026-12-01"
 ],
 "productions/mean-girls-uk-tour/": [
-"e4982014df2173ed32ec5540075ad6cf0bccf409",
+"cde324d22fcfe9e8aeaa99b3ad39aa6d9f73ce6e",
 "2026-12-01"
 ],
 "productions/middlemarch-swan-theatre/": [
@@ -1644,7 +1684,7 @@
 "2026-12-01"
 ],
 "productions/moulin-rouge-the-musical-piccadilly-theatre/": [
-"83d8c55f2a9c893bf34e402748c736253a8766be",
+"2a3861dc007e7328d03a9d2d7266a6eaf357c446",
 "2026-12-01"
 ],
 "productions/mrs-doubtfire/": [
@@ -1688,7 +1728,7 @@
 "2026-12-01"
 ],
 "productions/paddington-the-musical-savoy-theatre/": [
-"c37109afbdf24cfee818803cca38e03998438032",
+"671eec78b93b04463d3fce4df17c18f1f1089ea5",
 "2026-12-01"
 ],
 "productions/paranormal-activity-uk-and-ireland-tour/": [
@@ -1755,6 +1795,10 @@
 "9478246ced3a76841338c8ca187310efe44053df",
 "2026-12-01"
 ],
+"productions/speculations-marylebone-theatre/": [
+"1cf080de5fc9272eb7b3623566e034149d39c0dc",
+"2026-12-01"
+],
 "productions/starlight-express/": [
 "c63ee55f2db882f7e543e1abc1348a2148358705",
 "2026-12-01"
@@ -1780,7 +1824,7 @@
 "2026-12-01"
 ],
 "productions/the-book-of-mormon-prince-of-wales-theatre/": [
-"8ead4d954e2ebefc07b673cc663204f5513a8364",
+"bebcd09e256d1ab1b0128ae0dfded4c297c6668a",
 "2026-12-01"
 ],
 "productions/the-cherry-orchard-harold-pinter-theatre/": [
@@ -1812,7 +1856,7 @@
 "2026-12-01"
 ],
 "productions/the-lion-king-lyceum-theatre/": [
-"f63428eb17037f202f04c57b9eaebb9f651946b9",
+"31c9cb3a57de132254d2770760642b767b36f6bb",
 "2026-12-01"
 ],
 "productions/the-lives-of-others-adelphi-theatre/": [
@@ -1888,7 +1932,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"5806dec40bd19b31f7634df9235f504bc605a0c3",
+"826b04938ec75de2e82199c27e7b9a6cdf426601",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -1912,7 +1956,7 @@
 "2026-12-01"
 ],
 "venues/barbican-theatre-london/": [
-"a7bfb9489ec645cd703111e113e76c19e6a88097",
+"b4a0a6b605be241e3e5aa4e320c03ffc9acf4c24",
 "2026-12-01"
 ],
 "venues/bridge-theatre-london/": [
@@ -2029,6 +2073,10 @@
 ],
 "venues/lyttelton-theatre-national-theatre-london/": [
 "e5a4ba4889ca6aa138c91156b965722db8897d41",
+"2026-12-01"
+],
+"venues/marylebone-theatre-london/": [
+"8513b0e443abc4f69ed84257b3b6ec7abe23f837",
 "2026-12-01"
 ],
 "venues/menier-chocolate-factory-london/": [
@@ -2193,6 +2241,10 @@
 ],
 "venues/wyndham-s-theatre-london/": [
 "73a39de2f98e6fd8e836a5622897c4207f781698",
+"2026-12-01"
+],
+"venues/young-vic-london/": [
+"8fc30c32468395c318a67ec97f93457e753948e5",
 "2026-12-01"
 ]
 }
