@@ -1723,5 +1723,33 @@
   "final": "https://theatreweekly.com/police-cops-the-musical-returns-with-workshop-presentations-at-battersea-arts-centre/",
   "title": "Police Cops: The Musical returns with workshop presentations at Battersea Arts Centre - Theatre Weekly",
   "file": "9fca9790fa9ac3de.txt"
+ },
+ "https://theatreweekly.com/a-homo-alone-2-yikes-we-did-it-again-returns-to-the-other-palace-studio-this-christmas/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T05:48:31Z",
+  "final": "https://theatreweekly.com/a-homo-alone-2-yikes-we-did-it-again-returns-to-the-other-palace-studio-this-christmas/",
+  "title": "A Homo Alone 2: Yikes, We Did It Again! returns to The Other Palace Studio this Christmas - Theatre Weekly",
+  "file": "92976bfb2adcf8d7.txt"
+ },
+ "https://nimaxtheatres.com/shows/room-on-the-broom/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T05:48:34Z",
+  "final": "https://nimaxtheatres.com/shows/room-on-the-broom/",
+  "title": "Room on the Broom Tickets | Family Shows London | West End | Nimax TheatresinstagramtiktoktwitterfacebookyoutubeSearchBooking DatesTicketRunning TimeAge InfoWarningAudio DescribedRelaxed PerformanceBSL InterpretedTick in CircleLocationBooking Dates",
+  "file": "3eb3667d0425adcb.txt"
+ },
+ "https://theatreweekly.com/tall-stories-announces-major-uk-tour-and-west-end-return-for-room-on-the-broom-live-on-stage/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T05:48:36Z",
+  "final": "https://theatreweekly.com/tall-stories-announces-major-uk-tour-and-west-end-return-for-room-on-the-broom-live-on-stage/",
+  "title": "Tall Stories announces major UK tour and West End return for Room on the Broom Live On Stage - Theatre Weekly",
+  "file": "7d939b5720ff7428.txt"
+ },
+ "https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T05:48:38Z",
+  "final": "https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/",
+  "title": "The Smartest Giant in Town to return to West End for festive season run - Theatre Weekly",
+  "file": "1095d34a15d42762.txt"
  }
 }

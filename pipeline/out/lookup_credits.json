@@ -5788,5 +5788,105 @@
   "evidence": "The workshop presentation will feature eight brand-new songs with an original score by Brit Award-winning songwriter Ben Adams, best known for Eugenius.",
   "rule": "K",
   "lookup_file": "2026-12-01-6.json"
+ },
+ {
+  "person": "Laura Checkley",
+  "role": "Director",
+  "production": "A Homo Alone 2: Yikes, We Did It Again! (The Other Palace Studio)",
+  "venue": "The Other Palace Studio, London",
+  "url": "https://theatreweekly.com/a-homo-alone-2-yikes-we-did-it-again-returns-to-the-other-palace-studio-this-christmas/",
+  "evidence": "The production is directed by Laura Checkley (Detectorists), with choreography by Philip Michael Thomas, musical direction and arrangements by Tom Noyes, design by Reuben Speed, lighting design by Matt Hockley and sound design by Tom Jervis.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Jodie Prenger",
+  "role": "Writer",
+  "production": "A Homo Alone 2: Yikes, We Did It Again! (The Other Palace Studio)",
+  "venue": "The Other Palace Studio, London",
+  "url": "https://theatreweekly.com/a-homo-alone-2-yikes-we-did-it-again-returns-to-the-other-palace-studio-this-christmas/",
+  "evidence": "Running from 13 November 2026 to 3 January 2027, the festive musical parody reunites writers Jodie Prenger and Neil Hurst, who previously enjoyed success at the venue with Lovers Actually, The Other Palace Studio’s best-selling show to date.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Neil Hurst",
+  "role": "Writer",
+  "production": "A Homo Alone 2: Yikes, We Did It Again! (The Other Palace Studio)",
+  "venue": "The Other Palace Studio, London",
+  "url": "https://theatreweekly.com/a-homo-alone-2-yikes-we-did-it-again-returns-to-the-other-palace-studio-this-christmas/",
+  "evidence": "Running from 13 November 2026 to 3 January 2027, the festive musical parody reunites writers Jodie Prenger and Neil Hurst, who previously enjoyed success at the venue with Lovers Actually, The Other Palace Studio’s best-selling show to date.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Olivia Jacobs",
+  "role": "Director",
+  "production": "Room on the Broom Live On Stage (Lyric Theatre)",
+  "venue": "Lyric Theatre, London",
+  "url": "https://theatreweekly.com/tall-stories-announces-major-uk-tour-and-west-end-return-for-room-on-the-broom-live-on-stage/",
+  "evidence": "The production is directed by Olivia Jacobs, with design by Morgan Large, puppet design by Yvonne Stone, lighting design by James Whiteside, choreography by Morag Cross and music by Jon Fiber and Andy Shaw.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Toby Mitchell",
+  "role": "Director",
+  "production": "Room on the Broom Live On Stage (Lyric Theatre)",
+  "venue": "Lyric Theatre, London",
+  "url": "https://theatreweekly.com/tall-stories-announces-major-uk-tour-and-west-end-return-for-room-on-the-broom-live-on-stage/",
+  "evidence": "Toby Mitchell, Artistic Director and Co-founder of Tall Stories, said: “It’s so exciting to invite families all across the UK to hop on board the broom, for another magical adventure!",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Jon Fiber",
+  "role": "Composer",
+  "production": "Room on the Broom Live On Stage (Lyric Theatre)",
+  "venue": "Lyric Theatre, London",
+  "url": "https://theatreweekly.com/tall-stories-announces-major-uk-tour-and-west-end-return-for-room-on-the-broom-live-on-stage/",
+  "evidence": "The production is directed by Olivia Jacobs, with design by Morgan Large, puppet design by Yvonne Stone, lighting design by James Whiteside, choreography by Morag Cross and music by Jon Fiber and Andy Shaw.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Andy Shaw",
+  "role": "Composer",
+  "production": "Room on the Broom Live On Stage (Lyric Theatre)",
+  "venue": "Lyric Theatre, London",
+  "url": "https://theatreweekly.com/tall-stories-announces-major-uk-tour-and-west-end-return-for-room-on-the-broom-live-on-stage/",
+  "evidence": "The production is directed by Olivia Jacobs, with design by Morgan Large, puppet design by Yvonne Stone, lighting design by James Whiteside, choreography by Morag Cross and music by Jon Fiber and Andy Shaw.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Samantha Lane",
+  "role": "Director",
+  "production": "The Smartest Giant in Town (St Martin's Theatre)",
+  "venue": "St Martin's Theatre, London",
+  "url": "https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/",
+  "evidence": "The production is adapted and directed by Little Angel Theatre Artistic Director Samantha Lane, with music and songs by Barb Jungr.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Samantha Lane",
+  "role": "Writer",
+  "production": "The Smartest Giant in Town (St Martin's Theatre)",
+  "venue": "St Martin's Theatre, London",
+  "url": "https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/",
+  "evidence": "The production is adapted and directed by Little Angel Theatre Artistic Director Samantha Lane, with music and songs by Barb Jungr.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
+ },
+ {
+  "person": "Barb Jungr",
+  "role": "Composer",
+  "production": "The Smartest Giant in Town (St Martin's Theatre)",
+  "venue": "St Martin's Theatre, London",
+  "url": "https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/",
+  "evidence": "The production is adapted and directed by Little Angel Theatre Artistic Director Samantha Lane, with music and songs by Barb Jungr.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-7.json"
  }
 ]

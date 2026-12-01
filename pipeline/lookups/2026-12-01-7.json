@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "A Homo Alone 2: Yikes, We Did It Again!",
+    "Venue": "The Other Palace Studio, London",
+    "Casting Director": "Unknown",
+    "Director": "Laura Checkley",
+    "Writer": "Jodie Prenger; Neil Hurst",
+    "Sources": {
+      "Venue": ["https://theatreweekly.com/a-homo-alone-2-yikes-we-did-it-again-returns-to-the-other-palace-studio-this-christmas/", "https://www.whatsonstage.com/news/a-homo-alone-2-yikes-we-did-it-again-at-the-other-palace-review_1737649/"],
+      "Casting Director": [],
+      "Director": ["https://theatreweekly.com/a-homo-alone-2-yikes-we-did-it-again-returns-to-the-other-palace-studio-this-christmas/", "https://theatreweekly.com/review-a-homo-alone-2-yikes-we-did-it-again-at-the-other-palace-studio/"],
+      "Writer": ["https://theatreweekly.com/a-homo-alone-2-yikes-we-did-it-again-returns-to-the-other-palace-studio-this-christmas/", "https://theatreweekly.com/review-a-homo-alone-2-yikes-we-did-it-again-at-the-other-palace-studio/", "https://www.whatsonstage.com/news/a-homo-alone-2-yikes-we-did-it-again-at-the-other-palace-review_1737649/"]
+    }
+  },
+  {
+    "Production Name": "Room on the Broom Live On Stage",
+    "Venue": "Lyric Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Olivia Jacobs; Toby Mitchell",
+    "Writer": "Music: Jon Fiber; Music: Andy Shaw",
+    "Sources": {
+      "Venue": ["https://nimaxtheatres.com/shows/room-on-the-broom/", "https://www.londontheatre.co.uk/show/47401-room-on-the-broom-live-on-stage"],
+      "Casting Director": [],
+      "Director": ["https://theatreweekly.com/tall-stories-announces-major-uk-tour-and-west-end-return-for-room-on-the-broom-live-on-stage/", "https://nimaxtheatres.com/shows/room-on-the-broom/"],
+      "Writer": ["https://theatreweekly.com/tall-stories-announces-major-uk-tour-and-west-end-return-for-room-on-the-broom-live-on-stage/"]
+    }
+  },
+  {
+    "Production Name": "The Smartest Giant in Town",
+    "Venue": "St Martin's Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Samantha Lane",
+    "Writer": "Adapted by Samantha Lane; Music: Barb Jungr",
+    "Sources": {
+      "Venue": ["https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/", "https://www.londontheatre.co.uk/theatre-news/news/the-smartest-giant-in-town-to-return-to-london-this-festive-season"],
+      "Casting Director": [],
+      "Director": ["https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/"],
+      "Writer": ["https://theatreweekly.com/the-smartest-giant-in-town-to-return-to-west-end-for-festive-season-run/"]
+    }
+  }
+]
