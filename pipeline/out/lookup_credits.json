@@ -5360,6 +5360,56 @@
   "lookup_file": "2026-12-01-10.json"
  },
  {
+  "person": "Andrew Pollard",
+  "role": "Director",
+  "production": "Dick Whittington and His Cat (King's Head Theatre)",
+  "venue": "King's Head Theatre, London",
+  "url": "https://www.whatsonstage.com/news/kings-head-theatre-pantomime-announces-initial-casting-for-2026_1730915/",
+  "evidence": "Andrew Pollard will write and direct the production for a third consecutive year, following Cinderella in 2024 and Jack and the Beanstalk in 2025.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-11.json"
+ },
+ {
+  "person": "Andrew Pollard",
+  "role": "Writer",
+  "production": "Dick Whittington and His Cat (King's Head Theatre)",
+  "venue": "King's Head Theatre, London",
+  "url": "https://www.whatsonstage.com/news/kings-head-theatre-pantomime-announces-initial-casting-for-2026_1730915/",
+  "evidence": "Andrew Pollard will write and direct the production for a third consecutive year, following Cinderella in 2024 and Jack and the Beanstalk in 2025.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-11.json"
+ },
+ {
+  "person": "Lotte Hines",
+  "role": "Casting director",
+  "production": "The Guilty (Harold Pinter Theatre)",
+  "venue": "Harold Pinter Theatre, London",
+  "url": "https://officiallondontheatre.com/show/the-guilty-111478069/",
+  "evidence": "Casting Director - / Lotte Hines CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-01-11.json"
+ },
+ {
+  "person": "Felix Barrett",
+  "role": "Director",
+  "production": "The Guilty (Harold Pinter Theatre)",
+  "venue": "Harold Pinter Theatre, London",
+  "url": "https://officiallondontheatre.com/show/the-guilty-111478069/",
+  "evidence": "Director - / Felix Barrett",
+  "rule": "K",
+  "lookup_file": "2026-12-01-11.json"
+ },
+ {
+  "person": "Chloë Moss",
+  "role": "Writer",
+  "production": "The Guilty (Harold Pinter Theatre)",
+  "venue": "Harold Pinter Theatre, London",
+  "url": "https://officiallondontheatre.com/show/the-guilty-111478069/",
+  "evidence": "Writer - / Chloë Moss",
+  "rule": "K",
+  "lookup_file": "2026-12-01-11.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",

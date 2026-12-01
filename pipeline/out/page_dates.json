@@ -1,22 +1,22 @@
 {
 "": [
-"448b4669d1378aa5a01936d5493822f1e565ec0b",
+"aa8683ff9a5ea27bab427ec08f293750f40300aa",
 "2026-12-01"
 ],
 "about/": [
-"c8b78fbc3d0f0ecd18df3f0bc3fef6144ea2a8c7",
+"a4dbfcd87ad0a9414356a542dc416d17ed1f1cfc",
 "2026-12-01"
 ],
 "casting-directors/": [
-"e4df82be8eb3aec5230728f887e57780bd02b9c0",
+"59e61f8fc7ac6b525284cf9d14551f581e0a8d0c",
 "2026-12-01"
 ],
 "corrections/": [
-"610f51b8caf29df941a490abd7950c0b1e684d5c",
+"7994b78dd2cdc41f50f87d34f367d2ee0e5c3bf4",
 "2026-12-01"
 ],
 "people/": [
-"bd3a2a16e89123432e802629b6a3cead5ad2b152",
+"44a3c447d1cccf3fe930fa9ec978f2f8d8111b76",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -89,6 +89,10 @@
 ],
 "people/andrew-lloyd-webber/": [
 "31f0779b83ac9ec39686f10a32cb84e1333d4a5e",
+"2026-12-01"
+],
+"people/andrew-pollard/": [
+"72a8f9901913fce3ec3cdd3a51cec004659d792c",
 "2026-12-01"
 ],
 "people/andy-fickman/": [
@@ -261,6 +265,10 @@
 ],
 "people/cheri-steinkellner/": [
 "aa7186366f62e6df7cecd75b939cfbb8e2c0a4d2",
+"2026-12-01"
+],
+"people/chloe-moss/": [
+"2c54f89ba7e6cb378878ca5289b4bfe813945c87",
 "2026-12-01"
 ],
 "people/chris-fung/": [
@@ -452,7 +460,7 @@
 "2026-12-01"
 ],
 "people/felix-barrett/": [
-"d3fa86f34ea274cb1562497238245249bfaf1cf9",
+"c2d5b8b26a2ff2f8f263977a1c1bbef06a53c781",
 "2026-12-01"
 ],
 "people/felix-hagan/": [
@@ -956,7 +964,7 @@
 "2026-12-01"
 ],
 "people/lotte-hines/": [
-"cd9472000048c36d44b1c9006312593d0c7aa3d5",
+"cea8bf491607c97ed9f7d07eda452be8df4a1e8d",
 "2026-12-01"
 ],
 "people/lotte-wakeham/": [
@@ -1592,7 +1600,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"2176e8fcc9decd3e4c890ac3891792cb8310b70d",
+"ff190fae295fd3c9c8bfefc0d96b876b8fd029fe",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1721,6 +1729,10 @@
 ],
 "productions/death-note-the-musical-barbican-theatre/": [
 "1fa1821676891a176c5a82079b50b8441927e3e1",
+"2026-12-01"
+],
+"productions/dick-whittington-and-his-cat-king-s-head-theatre/": [
+"53cdd698d15251d7a356c5503486c1dd9bd577ab",
 "2026-12-01"
 ],
 "productions/dirty-dancing-uk-tour/": [
@@ -2091,6 +2103,10 @@
 "144ba25ebe61e7c445a63817fd16d91446f271bc",
 "2026-12-01"
 ],
+"productions/the-guilty-harold-pinter-theatre/": [
+"12961acafbf87310051ccd9ba8bdece83052e41f",
+"2026-12-01"
+],
 "productions/the-hunger-games-on-stage-troubadour-canary-wharf-theatre/": [
 "e1ea3fe8b485ba6021914d5d94b49a33164ad36b",
 "2026-12-01"
@@ -2100,7 +2116,7 @@
 "2026-12-01"
 ],
 "productions/the-king-s-ransom-donmar-warehouse/": [
-"062ef07d7a46b7f6847fbaebeffe959ed3e2da17",
+"756845591db8ccf5ca3a93d49eb03f799e7f4b55",
 "2026-12-01"
 ],
 "productions/the-lion-king-lyceum-theatre/": [
@@ -2184,7 +2200,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"edd7bb981ea57bde4b4c64cc4af3b9c7d4a85cf2",
+"2a45ece199ee10feaf0312dce85948483a45c052",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2304,7 +2320,7 @@
 "2026-12-01"
 ],
 "venues/harold-pinter-theatre-london/": [
-"002a06508de6f7e996b2b0010530a3d2734e3653",
+"27ba3225a4079bf3fba5d9aeb8c1b2a2ed4ef0fc",
 "2026-12-01"
 ],
 "venues/hippodrome-casino-london/": [
@@ -2313,6 +2329,10 @@
 ],
 "venues/his-majesty-s-theatre-london/": [
 "05d09246fd431fb478d1bf321be557c1315e8983",
+"2026-12-01"
+],
+"venues/king-s-head-theatre-london/": [
+"51891b1a78b11df5af26eecd49eac8766cc114f8",
 "2026-12-01"
 ],
 "venues/kit-kat-club-london/": [
