@@ -3,4 +3,4 @@
 exclude:
   - pipeline
   - CLAUDE.md
-  - site
+  - site/          # with the slash: a bare "site" would also hide sitemap.xml (Jekyll matches by prefix)
