@@ -6090,6 +6090,146 @@
   "lookup_file": "2026-12-01-18.json"
  },
  {
+  "person": "Olivia Laydon",
+  "role": "Casting director",
+  "production": "Charlie and the Chocolate Factory (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/",
+  "evidence": "Casting is by Olivia Laydon for Jill Green Casting, while Jordan Isaac is associate director, Ollie Durrant is associate sound designer and Dale White is associate choreographer.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Nikolai Foster",
+  "role": "Director",
+  "production": "Charlie and the Chocolate Factory (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/",
+  "evidence": "The production will originate at Curve in Leicester before transferring to the West End, with Curve artistic director Nikolai Foster directing.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "David Greig",
+  "role": "Writer",
+  "production": "Charlie and the Chocolate Factory (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/",
+  "evidence": "It has a book by David Greig, music by Marc Shaiman and lyrics by Shaiman and Scott Wittman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Marc Shaiman",
+  "role": "Composer",
+  "production": "Charlie and the Chocolate Factory (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/",
+  "evidence": "It has a book by David Greig, music by Marc Shaiman and lyrics by Shaiman and Scott Wittman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Marc Shaiman",
+  "role": "Lyricist",
+  "production": "Charlie and the Chocolate Factory (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/",
+  "evidence": "It has a book by David Greig, music by Marc Shaiman and lyrics by Shaiman and Scott Wittman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Scott Wittman",
+  "role": "Lyricist",
+  "production": "Charlie and the Chocolate Factory (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/",
+  "evidence": "It has a book by David Greig, music by Marc Shaiman and lyrics by Shaiman and Scott Wittman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Olivia Laydon",
+  "role": "Casting director",
+  "production": "Charlie and the Chocolate Factory (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/",
+  "evidence": "Casting is by Olivia Laydon for Jill Green Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Nikolai Foster",
+  "role": "Director",
+  "production": "Charlie and the Chocolate Factory (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/",
+  "evidence": "It is directed by Curve artistic director Nikolai Foster.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "David Greig",
+  "role": "Writer",
+  "production": "Charlie and the Chocolate Factory (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/",
+  "evidence": "Based on Roald Dahl’s novel, the musical features a book by David Greig, music by Marc Shaiman and lyrics by Scott Wittman and Shaiman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Marc Shaiman",
+  "role": "Composer",
+  "production": "Charlie and the Chocolate Factory (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/",
+  "evidence": "Based on Roald Dahl’s novel, the musical features a book by David Greig, music by Marc Shaiman and lyrics by Scott Wittman and Shaiman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Marc Shaiman",
+  "role": "Lyricist",
+  "production": "Charlie and the Chocolate Factory (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/",
+  "evidence": "Based on Roald Dahl’s novel, the musical features a book by David Greig, music by Marc Shaiman and lyrics by Scott Wittman and Shaiman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Scott Wittman",
+  "role": "Lyricist",
+  "production": "Charlie and the Chocolate Factory (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/",
+  "evidence": "Based on Roald Dahl’s novel, the musical features a book by David Greig, music by Marc Shaiman and lyrics by Scott Wittman and Shaiman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Lucy Wray",
+  "role": "Director",
+  "production": "The Reluctant Dragon (Marlowe Theatre)",
+  "venue": "Marlowe Theatre, Canterbury",
+  "url": "https://theatreweekly.com/marlowe-theatre-announces-premieres-of-a-tale-of-two-cities-and-the-reluctant-dragon-for-2026/",
+  "evidence": "With book and lyrics by Samson Hawkins and direction by Lucy Wray, the production will run from 5 December 2026 to 3 January 2027 in the Marlowe’s studio space.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
+  "person": "Samson Hawkins",
+  "role": "Writer",
+  "production": "The Reluctant Dragon (Marlowe Theatre)",
+  "venue": "Marlowe Theatre, Canterbury",
+  "url": "https://theatreweekly.com/marlowe-theatre-announces-premieres-of-a-tale-of-two-cities-and-the-reluctant-dragon-for-2026/",
+  "evidence": "With book and lyrics by Samson Hawkins and direction by Lucy Wray, the production will run from 5 December 2026 to 3 January 2027 in the Marlowe’s studio space.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-19.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",

@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Charlie and the Chocolate Factory",
+    "Venue": "London Coliseum, London",
+    "Casting Director": "Olivia Laydon",
+    "Director": "Nikolai Foster",
+    "Writer": "Book: David Greig; Music: Marc Shaiman; Lyrics: Marc Shaiman; Lyrics: Scott Wittman",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/", "https://theatreweekly.com/michael-ball-to-star-as-willy-wonka-in-new-production-of-charlie-and-the-chocolate-factory-at-the-london-coliseum/", "https://www.londontheatre.co.uk/theatre-news/news/michael-ball-to-star-in-new-production-of-charlie-and-the-chocolate-factory-in-london"],
+      "Casting Director": ["https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/"],
+      "Director": ["https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/", "https://theatreweekly.com/michael-ball-to-star-as-willy-wonka-in-new-production-of-charlie-and-the-chocolate-factory-at-the-london-coliseum/", "https://www.londontheatre.co.uk/theatre-news/news/michael-ball-to-star-in-new-production-of-charlie-and-the-chocolate-factory-in-london"],
+      "Writer": ["https://www.whatsonstage.com/news/exclusive-michael-ball-to-return-to-the-west-end-in-charlie-and-the-chocolate-factory_1730688/", "https://www.londontheatre.co.uk/theatre-news/news/michael-ball-to-star-in-new-production-of-charlie-and-the-chocolate-factory-in-london"]
+    }
+  },
+  {
+    "Production Name": "Charlie and the Chocolate Factory",
+    "Venue": "Curve, Leicester",
+    "Casting Director": "Olivia Laydon",
+    "Director": "Nikolai Foster",
+    "Writer": "Book: David Greig; Music: Marc Shaiman; Lyrics: Marc Shaiman; Lyrics: Scott Wittman",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/", "https://www.westendbestfriend.co.uk/news/curve-full-cast-extended-run-charlie-and-the-chocolate-factory"],
+      "Casting Director": ["https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/", "https://www.westendbestfriend.co.uk/news/curve-full-cast-extended-run-charlie-and-the-chocolate-factory"],
+      "Director": ["https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/", "https://theatreweekly.com/curve-announces-full-cast-and-extended-run-for-charlie-and-the-chocolate-factory/", "https://www.westendbestfriend.co.uk/news/curve-full-cast-extended-run-charlie-and-the-chocolate-factory"],
+      "Writer": ["https://www.whatsonstage.com/news/cast-for-charlie-and-the-chocolate-factory-musical-revival-confirmed_1729977/", "https://theatreweekly.com/curve-announces-full-cast-and-extended-run-for-charlie-and-the-chocolate-factory/"]
+    }
+  },
+  {
+    "Production Name": "The Reluctant Dragon",
+    "Venue": "Marlowe Theatre, Canterbury",
+    "Casting Director": "Unknown",
+    "Director": "Lucy Wray",
+    "Writer": "Book and lyrics: Samson Hawkins",
+    "Sources": {
+      "Venue": ["https://theatreweekly.com/marlowe-theatre-announces-premieres-of-a-tale-of-two-cities-and-the-reluctant-dragon-for-2026/", "https://www.broadwayworld.com/article/Marlowe-Theatre-to-Stage-A-TALE-OF-TWO-CITIES-and-THE-RELUCTANT-DRAGON-in-2026-20260316"],
+      "Casting Director": [],
+      "Director": ["https://theatreweekly.com/marlowe-theatre-announces-premieres-of-a-tale-of-two-cities-and-the-reluctant-dragon-for-2026/", "https://www.broadwayworld.com/article/Marlowe-Theatre-to-Stage-A-TALE-OF-TWO-CITIES-and-THE-RELUCTANT-DRAGON-in-2026-20260316"],
+      "Writer": ["https://theatreweekly.com/marlowe-theatre-announces-premieres-of-a-tale-of-two-cities-and-the-reluctant-dragon-for-2026/", "https://www.broadwayworld.com/article/Marlowe-Theatre-to-Stage-A-TALE-OF-TWO-CITIES-and-THE-RELUCTANT-DRAGON-in-2026-20260316"]
+    }
+  }
+]
