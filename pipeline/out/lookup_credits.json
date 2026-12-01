@@ -5268,5 +5268,125 @@
   "evidence": "Writer / Timberlake Wertenbaker",
   "rule": "K",
   "lookup_file": "2026-12-01-1.json"
+ },
+ {
+  "person": "Becky Paris",
+  "role": "Casting director",
+  "production": "Julius Caesar (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
+  "evidence": "Casting Director / Becky Paris CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Joe Hill-Gibbins",
+  "role": "Director",
+  "production": "Julius Caesar (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
+  "evidence": "Director and Adaptor / Joe Hill-Gibbins",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Joe Hill-Gibbins",
+  "role": "Writer",
+  "production": "Julius Caesar (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
+  "evidence": "Director and Adaptor / Joe Hill-Gibbins",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Becky Paris",
+  "role": "Casting director",
+  "production": "Pinocchio (Globe Theatre)",
+  "venue": "Globe Theatre, Shakespeare's Globe, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
+  "evidence": "Casting Director / Becky Paris CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Sean Holmes",
+  "role": "Director",
+  "production": "Pinocchio (Globe Theatre)",
+  "venue": "Globe Theatre, Shakespeare's Globe, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
+  "evidence": "Director / Sean Holmes",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Charlie Josephine",
+  "role": "Writer",
+  "production": "Pinocchio (Globe Theatre)",
+  "venue": "Globe Theatre, Shakespeare's Globe, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
+  "evidence": "Book and Lyrics / Charlie Josephine",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Jim Fortune",
+  "role": "Composer",
+  "production": "Pinocchio (Globe Theatre)",
+  "venue": "Globe Theatre, Shakespeare's Globe, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
+  "evidence": "Music and Lyrics / Jim Fortune",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Charlotte Sutton",
+  "role": "Casting director",
+  "production": "Hamlet Hail to the Thief (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
+  "evidence": "Charlotte Sutton CDG, for the RSC / Casting Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Steven Hoggett",
+  "role": "Director",
+  "production": "Hamlet Hail to the Thief (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
+  "evidence": "Coming to our stage following sold-out runs in Manchester and Stratford-upon-Avon, the production is co-created by Thom Yorke and celebrated directors Christine Jones and Steven Hoggett.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Christine Jones",
+  "role": "Director",
+  "production": "Hamlet Hail to the Thief (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
+  "evidence": "Coming to our stage following sold-out runs in Manchester and Stratford-upon-Avon, the production is co-created by Thom Yorke and celebrated directors Christine Jones and Steven Hoggett.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Christine Jones",
+  "role": "Writer",
+  "production": "Hamlet Hail to the Thief (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
+  "evidence": "Coming to our stage following sold-out runs in Manchester and Stratford-upon-Avon, the production is co-created by Thom Yorke and celebrated directors Christine Jones and Steven Hoggett.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
+ },
+ {
+  "person": "Steven Hoggett",
+  "role": "Writer",
+  "production": "Hamlet Hail to the Thief (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
+  "evidence": "Coming to our stage following sold-out runs in Manchester and Stratford-upon-Avon, the production is co-created by Thom Yorke and celebrated directors Christine Jones and Steven Hoggett.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-2.json"
  }
 ]
