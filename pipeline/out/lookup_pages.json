@@ -2101,5 +2101,40 @@
   "final": "https://theatreweekly.com/marlowe-theatre-announces-premieres-of-a-tale-of-two-cities-and-the-reluctant-dragon-for-2026/",
   "title": "Marlowe Theatre Announces Premieres of A Tale of Two Cities and The Reluctant Dragon for 2026 - Theatre Weekly",
   "file": "1a7f861d9c5d7b25.txt"
+ },
+ "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T20:47:35Z",
+  "final": "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/",
+  "title": "RSC announces 2027 summer season including Damien Molony, Elizabeth Debicki and new Mrs Dalloway and Piranesi adaptations",
+  "file": "f46cebc9037f686d.txt"
+ },
+ "https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T20:47:37Z",
+  "final": "https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/",
+  "title": "New Lily Savage play announces complete casting ahead of tour",
+  "file": "46b363f7f5532273.txt"
+ },
+ "https://theatreweekly.com/danny-beard-leads-full-cast-announcement-for-world-premiere-of-savage-inspired-by-the-life-of-paul-ogrady/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T20:47:41Z",
+  "final": "https://theatreweekly.com/danny-beard-leads-full-cast-announcement-for-world-premiere-of-savage-inspired-by-the-life-of-paul-ogrady/",
+  "title": "Danny Beard Leads Full Cast Announcement for World Premiere of SAVAGE Inspired by the Life of Paul O’Grady - Theatre Weekly",
+  "file": "337eb0de8a8b32d3.txt"
+ },
+ "https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T20:47:42Z",
+  "final": "https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/",
+  "title": "Stefan Dennis, George Rainsford and more set for The King’s Speech stage play tour",
+  "file": "e5f938e573fe84e5.txt"
+ },
+ "https://theatreweekly.com/stefan-dennis-and-george-rainsford-to-lead-uk-tour-of-the-kings-speech/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T20:47:44Z",
+  "final": "https://theatreweekly.com/stefan-dennis-and-george-rainsford-to-lead-uk-tour-of-the-kings-speech/",
+  "title": "Stefan Dennis and George Rainsford to lead UK tour of The King’s Speech - Theatre Weekly",
+  "file": "5640f8bfa11647a0.txt"
  }
 }

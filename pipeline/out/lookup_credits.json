@@ -6350,6 +6350,86 @@
   "lookup_file": "2026-12-01-2.json"
  },
  {
+  "person": "Matthew Dewsbury",
+  "role": "Casting director",
+  "production": "Coriolanus (Royal Shakespeare Theatre)",
+  "venue": "Royal Shakespeare Theatre, Stratford-upon-Avon",
+  "url": "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/",
+  "evidence": "The creative team also includes set and co-costume designer Tom Piper, co-costume designer Natasha Ward, lighting designer Oliver Fenwick, composer and sound designer Adrienne Quartly, movement director Sarita Piotrowski, fight director Kev McCurdy and casting director Matthew Dewsbury.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-20.json"
+ },
+ {
+  "person": "Elizabeth Freestone",
+  "role": "Director",
+  "production": "Coriolanus (Royal Shakespeare Theatre)",
+  "venue": "Royal Shakespeare Theatre, Stratford-upon-Avon",
+  "url": "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/",
+  "evidence": "Opening the season in the Royal Shakespeare Theatre, RSC associate director Elizabeth Freestone returns to direct Damien Molony in the titule role of Coriolanus.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-20.json"
+ },
+ {
+  "person": "Richard Johnston",
+  "role": "Casting director",
+  "production": "Savage (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/",
+  "evidence": "Casting is by Richard Johnston for Pippa Ailion & Natalie Gallacher Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-20.json"
+ },
+ {
+  "person": "Nikolai Foster",
+  "role": "Director",
+  "production": "Savage (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/",
+  "evidence": "Curve’s artistic director Nikolai Foster directs.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-20.json"
+ },
+ {
+  "person": "Jonathan Harvey",
+  "role": "Writer",
+  "production": "Savage (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/new-lily-savage-play-announces-complete-casting-ahead-of-tour_1737730/",
+  "evidence": "The full cast and creative team have been announced for the world premiere of Savage, a new play by Jonathan Harvey inspired by the life of Paul O’Grady.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-20.json"
+ },
+ {
+  "person": "Marc Frankum",
+  "role": "Casting director",
+  "production": "The King's Speech (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/",
+  "evidence": "The production has set and costume design by Adam Wiltshire, lighting design by Hector Murray, music and sound design by Elizabeth Purnell and casting by Marc Frankum.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-20.json"
+ },
+ {
+  "person": "Loveday Ingram",
+  "role": "Director",
+  "production": "The King's Speech (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/",
+  "evidence": "Directed by Loveday Ingram, the tour will commence in 2027, following a run at the Barn Theatre in Cirencester from 9 October to 7 November 2026.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-20.json"
+ },
+ {
+  "person": "David Seidler",
+  "role": "Writer",
+  "production": "The King's Speech (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/stefan-dennis-george-rainsford-and-more-set-for-the-kings-speech-stage-play-tour_1731962/",
+  "evidence": "Adapted by David Seidler from his Academy Award-winning screenplay, The King’s Speech follows the future King George VI as he seeks the help of Australian speech therapist Lionel Logue to overcome his stammer in the lead-up to a pivotal wartime radio broadcast.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-20.json"
+ },
+ {
   "person": "Natalie Gallacher",
   "role": "Casting director",
   "production": "Death Note: The Musical (Barbican Theatre)",
