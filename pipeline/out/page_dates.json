@@ -1,22 +1,22 @@
 {
 "": [
-"ccacfa2bff913a2c589f633c2a1f50fd8f7a0e6e",
+"ae2a36860e91576b1c36835059b15f95faf6e894",
 "2026-12-01"
 ],
 "about/": [
-"f93d560f7f6a1c7a428adb311d0b216a94da44fa",
+"c80cc4db77e54e0680e036366ea9ed0f446339f7",
 "2026-12-01"
 ],
 "casting-directors/": [
-"0906eddb6addd647b38643964a18fd18c5b92676",
+"4ea10506ae68520ae8e873896906bd0e787e755c",
 "2026-12-01"
 ],
 "corrections/": [
-"b9e90e37dc035b28d81873b176894efd477e5726",
+"3c6c5a438a2723a2d5dfafc28c6d1f31eb660085",
 "2026-12-01"
 ],
 "people/": [
-"11b168e0bebaf45e0edca47ff128b6e8f2691fac",
+"c79e32942c8bbc93d775a9418d2e447dacb3ab2c",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -72,7 +72,7 @@
 "2026-12-01"
 ],
 "people/amy-ball/": [
-"19629b2f9c5958d901f54f4b95a8287eadcfec50",
+"8a4c20577ca3df4762c66eb8b87cfc144e3b52e8",
 "2026-12-01"
 ],
 "people/amy-beadel/": [
@@ -125,6 +125,10 @@
 ],
 "people/becky-paris/": [
 "6ebe1542c71b47f4655f874faf93aa50f9e677c1",
+"2026-12-01"
+],
+"people/ben-adams/": [
+"d1f09a7eb6f95ccbd423245c9b9c675ef8b3d857",
 "2026-12-01"
 ],
 "people/ben-norris/": [
@@ -296,7 +300,7 @@
 "2026-12-01"
 ],
 "people/conor-mcpherson/": [
-"6c4f00a277073939e359fa83e30d9c55588860da",
+"9c0421de4a5a5f7c716ca9d9498fe95fce6d5094",
 "2026-12-01"
 ],
 "people/constantine-rousouli/": [
@@ -337,6 +341,10 @@
 ],
 "people/david-grindrod/": [
 "69bc70b4d9521db63af6fbc8faeca55917deb4a6",
+"2026-12-01"
+],
+"people/david-simpatico/": [
+"011d205e7740dbc9e0d18615bd68041e00493719",
 "2026-12-01"
 ],
 "people/debbie-o-brien/": [
@@ -771,6 +779,10 @@
 "62a98695c07594bc92ee81340e8cb1daa31b8fda",
 "2026-12-01"
 ],
+"people/joseph-houston/": [
+"a9d341012b81708ac4b50c3f74e23ec312cadbc0",
+"2026-12-01"
+],
 "people/josh-cohen/": [
 "bb75c57f733191fa35716907f358ad23dbad98cb",
 "2026-12-01"
@@ -980,7 +992,7 @@
 "2026-12-01"
 ],
 "people/matthew-dunster/": [
-"00ca2a286a875d4a66a66294ceac689217809855",
+"412033ba01549ae72e53bce84ebc9ac4b2a0e8f8",
 "2026-12-01"
 ],
 "people/matthew-warchus/": [
@@ -1029,6 +1041,10 @@
 ],
 "people/natasha-hodgson/": [
 "b56927ec23646832ff8b202d0b831cf8372f8bb5",
+"2026-12-01"
+],
+"people/nathan-parkinson/": [
+"c2bff7c223f7b6f4e886bf585854bb67064937d9",
 "2026-12-01"
 ],
 "people/nathan-powell/": [
@@ -1096,7 +1112,7 @@
 "2026-12-01"
 ],
 "people/pearson-casting/": [
-"ab10c14049a84012611c8611fa7c69bb0ede08ff",
+"868064f2c1104af06e9476294a679c723edcf9c0",
 "2026-12-01"
 ],
 "people/phelim-mcdermott/": [
@@ -1244,7 +1260,7 @@
 "2026-12-01"
 ],
 "people/sean-foley/": [
-"fc3cb70758e28950ef7a93df5e74596216f96f16",
+"13a8ba6d127ed357c1b60737b59e47a5cafc3dc9",
 "2026-12-01"
 ],
 "people/sean-holmes/": [
@@ -1375,6 +1391,10 @@
 "36ba111a78b612da0b737876593a5c3adca7e48f",
 "2026-12-01"
 ],
+"people/tom-roe/": [
+"ad15a9b7a67533935779bdd221d3d034c7d3cd0c",
+"2026-12-01"
+],
 "people/tom-stoppard/": [
 "8a9f5dfa0a954fb01822c09693f99412818ad2a7",
 "2026-12-01"
@@ -1427,6 +1447,10 @@
 "1a129070749bd41cf5ae1a030d245e38f298537d",
 "2026-12-01"
 ],
+"people/william-whelton/": [
+"32a4bced4854e1f818fc2eadba607cd0b400c826",
+"2026-12-01"
+],
 "people/willy-russell/": [
 "01b4dc4aa7663df5fb75e887fbb1954fd8ed4b76",
 "2026-12-01"
@@ -1439,6 +1463,10 @@
 "1bc6a7ca8c908234b25b43ea35f4fb8d5bbfdd72",
 "2026-12-01"
 ],
+"people/zachary-hunt/": [
+"553b5f7b9fe008080dbbdc0441ee22e3c75d4242",
+"2026-12-01"
+],
 "people/zoe-roberts/": [
 "4db7ca4fa2e8114d18b7dacdd6b6fb2f34280e26",
 "2026-12-01"
@@ -1448,7 +1476,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"ac5ca21d74b448d25ec58c996dfd828e4712d1d9",
+"56c431e07d983b7eb6ab3504b7cece431d9e111a",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1492,7 +1520,7 @@
 "2026-12-01"
 ],
 "productions/avenue-q-shaftesbury-theatre/": [
-"c85c0558574c2077f94e96ffb6c92ea8545323cd",
+"909d2985edb7fe5271c0c0acb2287aeff413cd40",
 "2026-12-01"
 ],
 "productions/back-to-the-future-the-musical-uk-tour/": [
@@ -1572,7 +1600,7 @@
 "2026-12-01"
 ],
 "productions/dog-man-the-musical-uk-tour/": [
-"0c8dd42f3fe58a8ca3f89550a0b8b6773e0d1ae3",
+"dc1fad22bf54d5b6c7b322d8e095bebc50c1cadd",
 "2026-12-01"
 ],
 "productions/dogstar-hampstead-theatre-downstairs/": [
@@ -1641,6 +1669,10 @@
 ],
 "productions/heathers-the-musical-uk-tour/": [
 "49ca362eb9c28375e34ce99ca29cb4ee8d1e974c",
+"2026-12-01"
+],
+"productions/high-school-musical-troubadour-wembley-park-theatre/": [
+"1bf0fced02eb7342a7f722a6fdf541dc4f461959",
 "2026-12-01"
 ],
 "productions/how-the-grinch-stole-christmas-quarry-theatre/": [
@@ -1772,11 +1804,11 @@
 "2026-12-01"
 ],
 "productions/operation-mincemeat-fortune-theatre/": [
-"361b8e2269508bacc5bba4744c385d193b624296",
+"b53be91871472b7c9305258d4d40f5b0d20e85ae",
 "2026-12-01"
 ],
 "productions/operation-mincemeat-uk-tour/": [
-"86f3803c1d4d74c786745a875b59943417a7ea0c",
+"5ad51da32503496f44b65f0a9a01bedf625e1f36",
 "2026-12-01"
 ],
 "productions/paddington-the-musical-savoy-theatre/": [
@@ -1799,6 +1831,10 @@
 "16a363e6beaa56f7fc6287dbf0c4483784ffdf10",
 "2026-12-01"
 ],
+"productions/police-cops-the-musical-battersea-arts-centre/": [
+"72d233eec19aebb95dc0c146c613c10fb9fc9b68",
+"2026-12-01"
+],
 "productions/pretty-woman-the-musical-uk-tour/": [
 "aba70e25a7f132caaa93e3fec3148e0d80728edc",
 "2026-12-01"
@@ -1816,7 +1852,7 @@
 "2026-12-01"
 ],
 "productions/rent-duke-of-york-s-theatre/": [
-"a91bb00e0f53bf0548e48ff612184dcc27a6e7c7",
+"cc7d5f5316e2c91ba1ad5d64b719717f6998cae2",
 "2026-12-01"
 ],
 "productions/romeo-and-juliet/": [
@@ -1836,15 +1872,15 @@
 "2026-12-01"
 ],
 "productions/sister-act-uk-and-ireland-tour/": [
-"66f47e070116c4812763b3ba8d5f26dff8ea11f8",
+"49d14e0cd059cb2f7d0aa2e4bfd76106c051ae3e",
 "2026-12-01"
 ],
 "productions/six-outdoor-the-royal-homecoming-tour/": [
-"6f4039dd9ab9fc3419f5cae7fc79fc3562bf4861",
+"bd2529634c10d9fada48594d8166b43e2abe0961",
 "2026-12-01"
 ],
 "productions/six-vaudeville-theatre/": [
-"9478246ced3a76841338c8ca187310efe44053df",
+"c8e3bc9c92314a7fc7a3434795d3bac6d6689007",
 "2026-12-01"
 ],
 "productions/speculations-marylebone-theatre/": [
@@ -1880,7 +1916,7 @@
 "2026-12-01"
 ],
 "productions/the-cherry-orchard-harold-pinter-theatre/": [
-"fbca58b7b38c0ec54fe6880c14d8e25c0f422dd1",
+"7da82f7049741b0aa76af440493d1fd18230a202",
 "2026-12-01"
 ],
 "productions/the-choir-of-man-arts-at-marble-arch/": [
@@ -1897,6 +1933,10 @@
 ],
 "productions/the-ferry-traverse-theatre/": [
 "144ba25ebe61e7c445a63817fd16d91446f271bc",
+"2026-12-01"
+],
+"productions/the-hunger-games-on-stage-troubadour-canary-wharf-theatre/": [
+"e1ea3fe8b485ba6021914d5d94b49a33164ad36b",
 "2026-12-01"
 ],
 "productions/the-jungle-book-olivier-theatre/": [
@@ -1960,7 +2000,7 @@
 "2026-12-01"
 ],
 "productions/titanique-criterion-theatre/": [
-"febd4a6aa79ec9c8711444e1e27e3d0805a37e14",
+"2e6afb8891934cee24619f24639c09bb72e3dbbc",
 "2026-12-01"
 ],
 "productions/to-sir-with-love-uk-tour/": [
@@ -1984,7 +2024,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"54b492c08d0b52337390108ef0d7a2df339b535b",
+"463a78aae67482db6f52299315e5daab90515410",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2009,6 +2049,10 @@
 ],
 "venues/barbican-theatre-london/": [
 "b4a0a6b605be241e3e5aa4e320c03ffc9acf4c24",
+"2026-12-01"
+],
+"venues/battersea-arts-centre-london/": [
+"94091cb41b9e01135b45294f07e3da4b54cdff28",
 "2026-12-01"
 ],
 "venues/bridge-theatre-london/": [
@@ -2285,6 +2329,14 @@
 ],
 "venues/traverse-theatre-edinburgh/": [
 "221fb11b80fce764992972c85459365d80da7204",
+"2026-12-01"
+],
+"venues/troubadour-canary-wharf-theatre-london/": [
+"f58bb3b135f4da7c388522232db23b73c9d321c3",
+"2026-12-01"
+],
+"venues/troubadour-wembley-park-theatre-london/": [
+"c7e3e2de51d9b1e0c28afe6bb813516b7b2fb670",
 "2026-12-01"
 ],
 "venues/uk-and-ireland-tour/": [
