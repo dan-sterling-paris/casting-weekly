@@ -1,16 +1,17 @@
-"""Build the indexable website for castingweekly.com/site/ as plain HTML pages, one per production, person and venue.
+"""Build the indexable website for castingweekly.com as plain HTML pages, one per production, person and venue.
 
 Called by extract.py with the credits it has already filtered (takedowns removed, spellings merged). Writes:
   site/index.html                      home
   site/productions/, people/, casting-directors/, venues/   lists and one page per item
   site/about/, terms/, privacy/, corrections/                  standing pages
   site/assets/site.css, site.js, search.json                  shared files
-  site/sitemap.xml, robots.txt and ads.txt at the repository root (copied onto main by push_main.sh)
+  site/sitemap.xml, site/404.html (redirects old /site/… links), robots.txt and ads.txt at the repository root
+  (push_main.sh copies site/ to the root of main)
 The interactive network stays a single-page app at site/network/ (extract.py writes it); it is kept out of search
 results because every person and production it shows already has its own page here.
 
 Settings (pipeline/settings.json):
-  site_url          absolute URL of the site's home, ending in /   (default https://castingweekly.com/site/)
+  site_url          absolute URL of the site's home, ending in /   (https://castingweekly.com/; push_main.sh serves site/ there)
   search_indexing   false keeps every page out of search results (noindex) until launch; true lets them in
   adsense_client    AdSense publisher ID, "ca-pub-…". Empty: no ad code anywhere and no ads.txt
   adsense_slot      optional ID of a responsive display ad unit. Empty: Auto ads decide placement on their own
@@ -786,7 +787,19 @@ def write(S, PEOPLE, PRODS):
     sm += ["<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (esc(u), d) for u, d in urls]
     sm.append("</urlset>")
     (SITE / "sitemap.xml").write_text("\n".join(sm) + "\n")
-    robots = ["# castingweekly.com", "User-agent: *", "Allow: /", ""]
+    # GitHub Pages serves 404.html for any missing path: send the old castingweekly.com/site/… addresses to their new home
+    legacy = "" if S.base == "/site/" else (
+        '<script>(function(){var p=location.pathname,o="/site";'
+        'if(p===o||p.indexOf(o+"/")===0)location.replace(%s+p.slice(o.length+1)+location.search+location.hash);})();</script>\n'
+        % json.dumps(S.base))
+    (SITE / "404.html").write_text(
+        '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        '<title>Page not found · Casting Weekly</title>\n<meta name="robots" content="noindex">\n' + legacy +
+        '<link rel="stylesheet" href="%s?v=%s">\n</head>\n<body>\n<main class="wrap" style="padding:4rem 0">\n'
+        '<h1>Page not found</h1>\n<p><a href="%s">Go to the Casting Weekly home page</a></p>\n</main>\n</body>\n</html>\n'
+        % (esc(S.href("assets/site.css")), S.css_v, esc(S.base)))
+    robots =["# castingweekly.com", "User-agent: *", "Allow: /", ""]
     if S.index:
         robots.append("Sitemap: %s" % S.abs("sitemap.xml"))
     (REPO / "robots.txt").write_text("\n".join(robots).rstrip() + "\n")

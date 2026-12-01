@@ -1,7 +1,7 @@
 /* Casting Weekly: menu, site search, and the corrections form */
 (function(){
 "use strict";
-var BASE = "/site/", CONTACT = "privacy@castingweekly.com", ENDPOINT = "https://oaltkxblacpjjecpauya.supabase.co/functions/v1/castingweekly-corrections";
+var BASE = "/", CONTACT = "privacy@castingweekly.com", ENDPOINT = "https://oaltkxblacpjjecpauya.supabase.co/functions/v1/castingweekly-corrections";
 var menu = document.getElementById("menu"), nav = document.getElementById("nav");
 if(menu) menu.addEventListener("click", function(){ var o = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", String(o)); });
 

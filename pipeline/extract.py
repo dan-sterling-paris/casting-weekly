@@ -6,7 +6,7 @@ Reads pipeline/out/lookup_credits.json (check_lookups.py), pipeline/out/names.js
 of the same person), the queue in pipeline/productions.txt and the "remove:" lines in pipeline/name_rules.txt
 (granted takedowns). Writes:
   site/artifact.html        the interactive app, published as the Claude artifact (from site/template.html)
-  site/network/index.html   the same app as a standalone page at castingweekly.com/site/network/
+  site/network/index.html   the same app as a standalone page at castingweekly.com/network/
   everything else under site/, plus robots.txt and ads.txt: the indexable website (build_site.py)
 """
 import json
@@ -103,7 +103,7 @@ def build(host):
 
 # the Claude artifact: page content only (the artifact adds its own document wrapper)
 (SITE / "artifact.html").write_text(build("artifact"))
-# castingweekly.com/site/network/: the same app as a complete document. Every person and production in it has its own
+# castingweekly.com/network/: the same app as a complete document. Every person and production in it has its own
 # indexable page, so this one stays out of search results ("noindex, follow") to avoid competing with them.
 net_url = settings.get("site_url", "https://castingweekly.com/site/").rstrip("/") + "/network/"
 head, body = build("web").replace('<meta name="claude:viewport-fit-sides" content="cover">\n', "").split("</style>", 1)

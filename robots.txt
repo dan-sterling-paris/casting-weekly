@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://castingweekly.com/site/sitemap.xml
+Sitemap: https://castingweekly.com/sitemap.xml

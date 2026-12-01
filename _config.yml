@@ -1,6 +1,6 @@
-# castingweekly.com (GitHub Pages): serve the holding page, proto.html and site/index.html only.
+# castingweekly.com (GitHub Pages). push_main.sh copies the built site from site/ to the root of main, so the site is
+# served at castingweekly.com/. The site/ folder itself is not served: old /site/… links reach 404.html, which redirects.
 exclude:
   - pipeline
   - CLAUDE.md
-  - site/template.html
-  - site/artifact.html
+  - site
