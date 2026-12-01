@@ -1779,5 +1779,40 @@
   "final": "https://theatreweekly.com/sherlock-holmes-and-the-twelve-days-of-christmas-announces-full-cast-for-alexandra-palace-theatre-festive-season/",
   "title": "Sherlock Holmes and the Twelve Days of Christmas Announces Full Cast for Alexandra Palace Theatre Festive Season - Theatre Weekly",
   "file": "726ee11506ab9cc4.txt"
+ },
+ "https://theapollotheatre.co.uk/tickets/potted-panto/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T07:48:07Z",
+  "final": "https://theapollotheatre.co.uk/tickets/potted-panto/",
+  "title": "Potted Panto Tickets | Family Shows London | West End | Nimax Theatressharefacebooktwitteryoutubeinstagramfacebooktwitteryoutubeinstagramchevron-leftchevron-rightticketchildhourglass-1arrow-leftarrow-rightcalendar-alt",
+  "file": "e75b21a1cc1a5351.txt"
+ },
+ "https://nimaxtheatres.com/shows/potted-panto": {
+  "status": 200,
+  "fetched_at": "2026-12-01T07:48:10Z",
+  "final": "https://nimaxtheatres.com/shows/potted-panto/",
+  "title": "Potted Panto Tickets | Family Shows London | West End | Nimax TheatresinstagramtiktoktwitterfacebookyoutubeSearchBooking DatesTicketRunning TimeAge InfoTick in CircleLocation",
+  "file": "6dd988309ecfbf59.txt"
+ },
+ "https://www.whatsonstage.com/news/the-london-palladium-pantomime-cinderella-with-dawn-french-and-jennifer-saunders-adds-further-cast_1736295/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T07:48:12Z",
+  "final": "https://www.whatsonstage.com/news/the-london-palladium-pantomime-cinderella-with-dawn-french-and-jennifer-saunders-adds-further-cast_1736295/",
+  "title": "WhatsOnStage.com",
+  "file": "f2eac43b4220b223.txt"
+ },
+ "https://theatreweekly.com/french-and-saunders-reunite-for-cinderella-in-the-london-palladium-pantomime-2026/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T07:48:16Z",
+  "final": "https://theatreweekly.com/french-and-saunders-reunite-for-cinderella-in-the-london-palladium-pantomime-2026/",
+  "title": "French and Saunders Reunite for Cinderella in The London Palladium Pantomime 2026 - Theatre Weekly",
+  "file": "16943b63e028d9da.txt"
+ },
+ "https://lyric.co.uk/shows/cinderella-2026": {
+  "status": 200,
+  "fetched_at": "2026-12-01T07:48:19Z",
+  "final": "https://lyric.co.uk/shows/cinderella-2026/",
+  "title": "Cinderella - Lyric",
+  "file": "71cd8ca8b80c6818.txt"
  }
 }

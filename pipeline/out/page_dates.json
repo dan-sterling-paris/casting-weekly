@@ -1,22 +1,22 @@
 {
 "": [
-"02827106fa5b3b8d49b1681e06b1a49d4bd9466c",
+"5050167ce659df735cca146a06b50d81aba55203",
 "2026-12-01"
 ],
 "about/": [
-"ae9205813debd84ab62aba5504f9cb69a34c9625",
+"fb2082c5db5bd62c4bd783d5b8a3546452e0d10b",
 "2026-12-01"
 ],
 "casting-directors/": [
-"8f1fedb832b815d1f2459460821fd6de7c122044",
+"ba793e9a5de2ffb5a50b054513f9ea6157d92445",
 "2026-12-01"
 ],
 "corrections/": [
-"ee5290a8ce1b62d4db4a61d860b3f553c7739e42",
+"62be157ef332c9e88dc74030a5183b5ae3ecd48c",
 "2026-12-01"
 ],
 "people/": [
-"784005fe7e875ba4ea9a20577f6175064e6ce21e",
+"9a263a3acd994429396fb3e104d3400a1c4909e6",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -315,6 +315,10 @@
 "639678607e9dde7e8b698c08fd57ae5fce957dab",
 "2026-12-01"
 ],
+"people/corin-buckeridge/": [
+"e677ecd611f24a2e89e505b1ef4bc014a3fe89d8",
+"2026-12-01"
+],
 "people/cydney-beech/": [
 "6f6707eecc072be4f6949e6b4a46cbc1a86357a1",
 "2026-12-01"
@@ -329,6 +333,10 @@
 ],
 "people/daniel-buckroyd/": [
 "552b304287d79f40555e4d981765870bc525889b",
+"2026-12-01"
+],
+"people/daniel-clarkson/": [
+"4a5d5cc6815131eed6ae36045325e353abba33eb",
 "2026-12-01"
 ],
 "people/darren-clark/": [
@@ -473,6 +481,10 @@
 ],
 "people/gary-barlow/": [
 "dcc3278bf14df9ddc2bcb99d08bfa57e666b51c5",
+"2026-12-01"
+],
+"people/george-dyer/": [
+"f2ae0b8f0ff879e6646ae5b2b518beadc84b0824",
 "2026-12-01"
 ],
 "people/gina-gionfriddo/": [
@@ -647,6 +659,10 @@
 "542dc3e55584514428ae4c71508fa458a740a20b",
 "2026-12-01"
 ],
+"people/jefferson-turner/": [
+"8e58538f1e4a6d4e26cee5c7f835c233642d15e6",
+"2026-12-01"
+],
 "people/jemima-levick/": [
 "1a890991f1d535bbba0e26344ef6d01202101fce",
 "2026-12-01"
@@ -745,6 +761,10 @@
 ],
 "people/joe-ward-munrow/": [
 "26853ef4aa2a41f5fa36c21cd020e936de4cbda7",
+"2026-12-01"
+],
+"people/joel-horwood/": [
+"266b50875f1f64d65ca733fdb714a2736340c599",
 "2026-12-01"
 ],
 "people/john-caird/": [
@@ -1039,6 +1059,10 @@
 "88624b7b4d83ff9d5080dc6a96f82456c5838efe",
 "2026-12-01"
 ],
+"people/michael-harrison/": [
+"b1ef13b04da71389be3f1871719b6849c9724e1d",
+"2026-12-01"
+],
 "people/mitch-donaldson/": [
 "25fcb45bf09fc52c0e54cb38feb74157ea421323",
 "2026-12-01"
@@ -1207,8 +1231,12 @@
 "2c806d07601a52965dbabebb80291bb60bb8e8b1",
 "2026-12-01"
 ],
+"people/richard-hurst/": [
+"123f17a0b4afdfe53c96197da62f7df32092b135",
+"2026-12-01"
+],
 "people/richard-johnston/": [
-"a0e1edea48407d96f650df88b472f317813efdd6",
+"b42c2f15e3862f36ab1d7aa328148174b067f427",
 "2026-12-01"
 ],
 "people/richard-lewis/": [
@@ -1241,6 +1269,10 @@
 ],
 "people/robert-sterne/": [
 "2d70b00768bcdbb044c8b4c5f59af8cb76945889",
+"2026-12-01"
+],
+"people/robin-belfield/": [
+"f8e39b6efb2e2fa7940ae3516162d16cceea7226",
 "2026-12-01"
 ],
 "people/roger-allers/": [
@@ -1524,7 +1556,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"396c2eb4c65cf7fc6c091aed3940aec29c2315ba",
+"ec1ea78109142e0d6b5b61dcca821766ea95a4f8",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1633,6 +1665,14 @@
 ],
 "productions/cinderella-a-fairytale-bristol-old-vic/": [
 "2938f90631e6ef69e5e4254436242546718d7e40",
+"2026-12-01"
+],
+"productions/cinderella-london-palladium/": [
+"08967ae57eacb224f7430f150029a0b9bc826e03",
+"2026-12-01"
+],
+"productions/cinderella-lyric-hammersmith/": [
+"92f8ba5d6793c6128c21a385ba807487c8133565",
 "2026-12-01"
 ],
 "productions/cloud-9-lyttelton-theatre/": [
@@ -1891,6 +1931,10 @@
 "72d233eec19aebb95dc0c146c613c10fb9fc9b68",
 "2026-12-01"
 ],
+"productions/potted-panto-apollo-theatre/": [
+"f396a59b83028c2bbdcf899196f2c1c8fb232737",
+"2026-12-01"
+],
 "productions/pretty-woman-the-musical-uk-tour/": [
 "aba70e25a7f132caaa93e3fec3148e0d80728edc",
 "2026-12-01"
@@ -2068,7 +2112,7 @@
 "2026-12-01"
 ],
 "productions/titanique-criterion-theatre/": [
-"2e6afb8891934cee24619f24639c09bb72e3dbbc",
+"03514f9e85bf4d7291bd98bbd047347d8a505b37",
 "2026-12-01"
 ],
 "productions/to-sir-with-love-uk-tour/": [
@@ -2092,7 +2136,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"59b1130c51d2f8e947f39741d1baabe408dec10a",
+"5eb338b1925e7299d1902aedf3fc003a7296d7e5",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2105,6 +2149,10 @@
 ],
 "venues/alexandra-palace-theatre-london/": [
 "ace565562ea27016d492905a493410bd83511f87",
+"2026-12-01"
+],
+"venues/apollo-theatre-london/": [
+"15a37ed50d5a9dd173e76b4878869096132df26d",
 "2026-12-01"
 ],
 "venues/apollo-victoria-theatre-london/": [
@@ -2227,12 +2275,20 @@
 "89054be8865237ee1b06fbd24dd919e7f807c795",
 "2026-12-01"
 ],
+"venues/london-palladium-london/": [
+"09cb2845a0d733e06bc752d60ada933d199d1274",
+"2026-12-01"
+],
 "venues/lowry-salford/": [
 "61d0ddce426efc806bc1ee58cf2b6f0a93281cae",
 "2026-12-01"
 ],
 "venues/lyceum-theatre-london/": [
 "11134a58be76684678c916460d52d0ed53943cf8",
+"2026-12-01"
+],
+"venues/lyric-hammersmith-london/": [
+"b4dcf161ea6fb7fc80bb0e88976fc1213e5a64cc",
 "2026-12-01"
 ],
 "venues/lyric-theatre-london/": [
