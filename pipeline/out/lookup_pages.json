@@ -1653,5 +1653,26 @@
   "final": "https://theatreweekly.com/full-cast-announced-for-world-premiere-of-speculations-at-marylebone-theatre/",
   "title": "Full Cast Announced for World Premiere of Speculations at Marylebone Theatre - Theatre Weekly",
   "file": "976904bfe1b43503.txt"
+ },
+ "https://theyardtheatre.co.uk/lear": {
+  "status": 200,
+  "fetched_at": "2026-12-01T02:48:33Z",
+  "final": "https://www.theyardtheatre.co.uk/events/lear",
+  "title": "Lear | The Yard Theatre",
+  "file": "dcf9311b59b91fc8.txt"
+ },
+ "https://www.whatsonstage.com/news/taylor-russell-to-join-ian-mckellen-in-lear-at-the-yard-theatre-with-more-performances-added_1736157/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T02:48:35Z",
+  "final": "https://www.whatsonstage.com/news/taylor-russell-to-join-ian-mckellen-in-lear-at-the-yard-theatre-with-more-performances-added_1736157/",
+  "title": "Taylor Russell to join Ian McKellen in Lear at the Yard Theatre, with more performances added",
+  "file": "a9de0ab243bdf452.txt"
+ },
+ "https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T02:48:37Z",
+  "final": "https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/",
+  "title": "Scrooge casting confirmed for Old Vic's Christmas Carol",
+  "file": "ed88eba460e3d149.txt"
  }
 }

@@ -1,22 +1,22 @@
 {
 "": [
-"e998957be76f544096323d5ae4d6952138b9cad3",
+"6937e9fef5ad1566dcdb2a264533ae83a76e5176",
 "2026-12-01"
 ],
 "about/": [
-"2bd485e9461cd85e408d71ce41e385bbd4397a96",
+"4da1e3acea221b149ba274d5d71c3ced26d6803c",
 "2026-12-01"
 ],
 "casting-directors/": [
-"3c8d0b4f2177107d72961a9dbb1693f91be5f5e4",
+"c505a18b0d1b076a990923c166241b45307f0266",
 "2026-12-01"
 ],
 "corrections/": [
-"b98318ee4b7e9e7cbc14cb85a053d742a59c2a04",
+"90f8926f636751743b4413fea87e39fe9b79fcea",
 "2026-12-01"
 ],
 "people/": [
-"8f36d214ef7bd6e7b3114e773dbdc76be4f7c7c9",
+"05ae754f4e0325c5bc728277f5cc24a550b51001",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -332,7 +332,7 @@
 "2026-12-01"
 ],
 "people/david-grindrod/": [
-"499981b0535754b0fd5802a25385cdcc6a5d83a2",
+"69bc70b4d9521db63af6fbc8faeca55917deb4a6",
 "2026-12-01"
 ],
 "people/debbie-o-brien/": [
@@ -496,7 +496,7 @@
 "2026-12-01"
 ],
 "people/heather-basten/": [
-"d0295c03e071c0d8c15cdfc0e3c7625f2447beac",
+"b77df8cbd7898b2cf0666200d0cb2e283f98c6db",
 "2026-12-01"
 ],
 "people/heather-hach/": [
@@ -508,11 +508,11 @@
 "2026-12-01"
 ],
 "people/henry-lewis/": [
-"ab173f0781bbfbaf92ad79db1a54fe0c38e114b3",
+"f9d7d2f1727e1dadf11bf8750795cd8b4df8b389",
 "2026-12-01"
 ],
 "people/henry-shields/": [
-"7aced31edbfe86670e203ad67a7d9717c743ffbd",
+"ceea84c901e6c3bd71f4694ead593a5000357cd9",
 "2026-12-01"
 ],
 "people/herbert-kretzmer/": [
@@ -556,7 +556,7 @@
 "2026-12-01"
 ],
 "people/jack-thorne/": [
-"c13fe89b4190f9726f11f1adab970d604c4d0ecf",
+"e03c36ae35672eb9ae8d5c35f5dafe33359a5e1b",
 "2026-12-01"
 ],
 "people/jacob-sparrow/": [
@@ -593,6 +593,10 @@
 ],
 "people/jason-thinger/": [
 "0f784488813d3c9ebbe2e831c5071c1799ce7d97",
+"2026-12-01"
+],
+"people/jay-miller/": [
+"329899d96db6523f093d1b41d73d200b5f369c9f",
 "2026-12-01"
 ],
 "people/jean-marc-natel/": [
@@ -752,7 +756,7 @@
 "2026-12-01"
 ],
 "people/jonathan-sayer/": [
-"ded4dcd152024438ecda006dfa44d97dee8835a2",
+"7898bbb8aca2bd65f89c75aa8e5f81767d6ee011",
 "2026-12-01"
 ],
 "people/jordan-fein/": [
@@ -940,7 +944,7 @@
 "2026-12-01"
 ],
 "people/matt-dicarlo/": [
-"18f7973e63c701145cccd5c40d3512afccfc72f0",
+"8f4309221c49f2eb54b164cde2856b03d652357c",
 "2026-12-01"
 ],
 "people/matt-ryan/": [
@@ -964,7 +968,7 @@
 "2026-12-01"
 ],
 "people/matthew-warchus/": [
-"3e6685f59cf293a33c3e72f172b574cb5b05a0fc",
+"8d795426167edd14ead58ea76d852efdfc18c66c",
 "2026-12-01"
 ],
 "people/max-webster/": [
@@ -1243,6 +1247,10 @@
 "e25403defe14dd4a776132f35a09abbb5a919a14",
 "2026-12-01"
 ],
+"people/simon-stephens/": [
+"26966fda696b2a48f50a7b0019991541604d2867",
+"2026-12-01"
+],
 "people/sooki-mcshane/": [
 "44bbda9fca03f009b6f3668c0927059bb82c5f59",
 "2026-12-01"
@@ -1416,15 +1424,19 @@
 "2026-12-01"
 ],
 "productions/": [
-"22836ec93edfb2cd95e56b4a385ca8a8a698ac9b",
+"827204d070716b5bd267972c92f4b1dd7449e06e",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
-"d2d8e64c293a7088f0daf73d43feb3c6bf9faaef",
+"9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-royal-lyceum-theatre/": [
-"49eff394776a832d42d875f2d8b42f8b5242fc6b",
+"71656698fa40ad2228f579ac453f6da9175a6400",
+"2026-12-01"
+],
+"productions/a-christmas-carol-the-old-vic/": [
+"b7f46e85859bf41ef4b95e1af15abcd5595841cb",
 "2026-12-01"
 ],
 "productions/a-little-night-music-royal-exchange-theatre/": [
@@ -1460,7 +1472,7 @@
 "2026-12-01"
 ],
 "productions/back-to-the-future-the-musical-uk-tour/": [
-"97a33ca8f3d0fe109b5c88658c24441794504c91",
+"1856bedbcbf502c7d3d7db565e8dd31f90801f42",
 "2026-12-01"
 ],
 "productions/beauty-and-the-beast-liverpool-everyman/": [
@@ -1504,7 +1516,11 @@
 "2026-12-01"
 ],
 "productions/christmas-carol-goes-wrong-uk-tour/": [
-"bb1dd749cd08d215c1ab15079afbbd4a936d623b",
+"2688ef3cf75504e5a9881c03530ffcd12e6cac75",
+"2026-12-01"
+],
+"productions/christmas-carol-goes-wrong-wyndham-s-theatre/": [
+"b08bfb57e6f5b920a03f5875de463d16e1a217eb",
 "2026-12-01"
 ],
 "productions/cinderella-a-fairy-tale-octagon-theatre/": [
@@ -1564,7 +1580,7 @@
 "2026-12-01"
 ],
 "productions/grease-the-musical-uk-tour/": [
-"6f430be9527abc1195cbe2d936afadf5ed7ea9ab",
+"f82bfad82cbd3a89da9572d0368ec39fdede62bc",
 "2026-12-01"
 ],
 "productions/guys-and-dolls-royal-lyceum-theatre/": [
@@ -1639,6 +1655,10 @@
 "a9bb790288295294a1cc8e9387efbf8932bccc25",
 "2026-12-01"
 ],
+"productions/lear-the-yard-theatre/": [
+"a53db046cd8fcec4b5c8d3b658aee9c31b2d09ab",
+"2026-12-01"
+],
 "productions/legally-blonde/": [
 "814158c91ca271a2d8d2c6ba17a3edb75607e261",
 "2026-12-01"
@@ -1652,11 +1672,11 @@
 "2026-12-01"
 ],
 "productions/magic-mike-live-hippodrome-casino/": [
-"7867c84ef4ba4ffc8cf6ff412483814a7e609a67",
+"1a40f278beda661cc1f4f0bbf54ca981cf453752",
 "2026-12-01"
 ],
 "productions/mamma-mia-novello-theatre/": [
-"3ee1ec0f2763e240b45b65a3066f24f83f483578",
+"cb6cd6c6961e2f581181752c2255d134bd2ae66d",
 "2026-12-01"
 ],
 "productions/mamma-mia-uk-tour/": [
@@ -1752,7 +1772,7 @@
 "2026-12-01"
 ],
 "productions/pride-bridge-theatre/": [
-"410dedc2dcffc0f1af2eb7682162316fc27bc439",
+"cc14674638353af45b0ccc72b941420328763c98",
 "2026-12-01"
 ],
 "productions/punch-uk-and-ireland-tour/": [
@@ -1772,7 +1792,7 @@
 "2026-12-01"
 ],
 "productions/sinatra-the-musical-aldwych-theatre/": [
-"ff62941b5336ef82a52721198bfb1371fce762a8",
+"fa10f216e7bcfad50780839aa5866f7e032f00db",
 "2026-12-01"
 ],
 "productions/singin-in-the-rain-crucible/": [
@@ -1816,7 +1836,7 @@
 "2026-12-01"
 ],
 "productions/the-afronauts/": [
-"1b78ddb2142715d4fb6d3d46e93ab8f23ef7d7c7",
+"d00069fd5f0e96f1a55e746754cddc643e695e65",
 "2026-12-01"
 ],
 "productions/the-animals-come-to-the-table-sam-wanamaker-playhouse/": [
@@ -1932,7 +1952,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"826b04938ec75de2e82199c27e7b9a6cdf426601",
+"c469b68153b023f4426113f2821c0abb66e6e556",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2203,6 +2223,14 @@
 "b5546e9677ad6d75075f6cf26d7acff0f72f9f00",
 "2026-12-01"
 ],
+"venues/the-old-vic-london/": [
+"0976841354a1814062c08bd6f28620833196434a",
+"2026-12-01"
+],
+"venues/the-yard-theatre-london/": [
+"782dc8799f61156e9ea8b047bec7761d855f23cc",
+"2026-12-01"
+],
 "venues/theatre-royal-drury-lane-london/": [
 "6a5ed9ae62b2647d60c6268b35404f30b4037589",
 "2026-12-01"
@@ -2240,7 +2268,7 @@
 "2026-12-01"
 ],
 "venues/wyndham-s-theatre-london/": [
-"73a39de2f98e6fd8e836a5622897c4207f781698",
+"be47ee110b1fc2626566afd7b39e6adf8c94e32d",
 "2026-12-01"
 ],
 "venues/young-vic-london/": [

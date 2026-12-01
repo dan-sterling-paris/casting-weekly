@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Lear",
+    "Venue": "The Yard Theatre, London",
+    "Casting Director": "Heather Basten",
+    "Director": "Jay Miller",
+    "Writer": "Simon Stephens; Jay Miller",
+    "Sources": {
+      "Venue": ["https://theyardtheatre.co.uk/lear", "https://www.whatsonstage.com/news/taylor-russell-to-join-ian-mckellen-in-lear-at-the-yard-theatre-with-more-performances-added_1736157/"],
+      "Casting Director": ["https://theyardtheatre.co.uk/lear"],
+      "Director": ["https://theyardtheatre.co.uk/lear"],
+      "Writer": ["https://theyardtheatre.co.uk/lear", "https://www.whatsonstage.com/news/taylor-russell-to-join-ian-mckellen-in-lear-at-the-yard-theatre-with-more-performances-added_1736157/"]
+    }
+  },
+  {
+    "Production Name": "A Christmas Carol",
+    "Venue": "The Old Vic, London",
+    "Casting Director": "David Grindrod",
+    "Director": "Matthew Warchus",
+    "Writer": "Adapted by Jack Thorne",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/", "https://www.whatsonstage.com/news/the-old-vic-announces-casting-for-a-christmas-carols-tenth-anniversary-run_1732660/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/"],
+      "Director": ["https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/", "https://www.whatsonstage.com/news/the-old-vic-announces-casting-for-a-christmas-carols-tenth-anniversary-run_1732660/", "https://www.broadwayworld.com/article/Cast-Set-For-A-CHRISTMAS-CAROL-at-the-Old-Vic-20260924"],
+      "Writer": ["https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/", "https://www.whatsonstage.com/news/the-old-vic-announces-casting-for-a-christmas-carols-tenth-anniversary-run_1732660/", "https://www.broadwayworld.com/article/Cast-Set-For-A-CHRISTMAS-CAROL-at-the-Old-Vic-20260924"]
+    }
+  },
+  {
+    "Production Name": "Christmas Carol Goes Wrong",
+    "Venue": "Wyndham's Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Matt DiCarlo",
+    "Writer": "Henry Lewis; Jonathan Sayer; Henry Shields",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/christmas-carol-goes-wrong-announces-west-end-and-2027-tour-cast_1731134/", "https://theatreweekly.com/mischief-announces-west-end-and-uk-tour-cast-for-christmas-carol-goes-wrong/"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/christmas-carol-goes-wrong-announces-west-end-and-2027-tour-cast_1731134/", "https://theatreweekly.com/mischief-announces-west-end-and-uk-tour-cast-for-christmas-carol-goes-wrong/"],
+      "Writer": ["https://theatreweekly.com/mischief-announces-west-end-and-uk-tour-cast-for-christmas-carol-goes-wrong/"]
+    }
+  }
+]
