@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Mythos: Ragnarök",
+    "Venue": "Peacock Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Ed Gamester",
+    "Writer": "Ed Gamester",
+    "Sources": {
+      "Venue": ["https://theatreweekly.com/cult-hit-mythos-ragnarok-to-make-west-end-debut-at-peacock-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/wrestling-theatre-show-mythos-ragnaroek-to-come-to-the-west-end-in-2027"],
+      "Casting Director": [],
+      "Director": ["https://theatreweekly.com/cult-hit-mythos-ragnarok-to-make-west-end-debut-at-peacock-theatre/"],
+      "Writer": ["https://theatreweekly.com/cult-hit-mythos-ragnarok-to-make-west-end-debut-at-peacock-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/wrestling-theatre-show-mythos-ragnaroek-to-come-to-the-west-end-in-2027"]
+    }
+  },
+  {
+    "Production Name": "Tristan & Yseult",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Emma Rice",
+    "Writer": "Anna Maria Murphy; Carl Grose; Adapted by Emma Rice",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/full-cast-confirmed-for-tristan-and-yseult-tour_1728273/", "https://nottinghamplayhouse.co.uk/?p=430740"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/full-cast-confirmed-for-tristan-and-yseult-tour_1728273/", "https://www.westendbestfriend.co.uk/news/full-casting-announced-for-the-return-of-kneehigh-and-emma-rices-tristan-and-yseult", "https://nottinghamplayhouse.co.uk/?p=430740"],
+      "Writer": ["https://www.whatsonstage.com/news/full-cast-confirmed-for-tristan-and-yseult-tour_1728273/", "https://www.westendbestfriend.co.uk/news/full-casting-announced-for-the-return-of-kneehigh-and-emma-rices-tristan-and-yseult", "https://nottinghamplayhouse.co.uk/?p=430740"]
+    }
+  },
+  {
+    "Production Name": "Legally Blonde The Musical",
+    "Venue": "London Coliseum, London",
+    "Casting Director": "Harry Blumenau",
+    "Director": "Nikolai Foster",
+    "Writer": "Book: Heather Hach; Music and lyrics: Laurence O'Keefe; Music and lyrics: Nell Benjamin",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/", "https://officiallondontheatre.com/show/legally-blonde-the-musical-111477225/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/", "https://officiallondontheatre.com/show/legally-blonde-the-musical-111477225/"],
+      "Director": ["https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/", "https://officiallondontheatre.com/show/legally-blonde-the-musical-111477225/"],
+      "Writer": ["https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/", "https://officiallondontheatre.com/show/legally-blonde-the-musical-111477225/"]
+    }
+  }
+]

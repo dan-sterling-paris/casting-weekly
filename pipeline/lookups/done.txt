@@ -165,3 +165,6 @@ Billy Elliot, 2027 Adelphi Theatre London  →  2026-12-01-13.json
 Little Dancer, 2027 Theatre Royal Haymarket London  →  2026-12-01-14.json
 The Popinjay Cavalier, 2027 Phoenix Theatre London  →  2026-12-01-14.json
 The Notebook, 2027 Judi Dench Theatre London  →  2026-12-01-14.json
+Mythos: Ragnarök, 2027 Peacock Theatre London  →  2026-12-01-15.json
+Tristan & Yseult, 2027 Alexandra Palace London  →  2026-12-01-15.json
+Legally Blonde, 2027 London Coliseum  →  2026-12-01-15.json

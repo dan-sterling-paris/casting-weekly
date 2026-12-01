@@ -5730,6 +5730,106 @@
   "lookup_file": "2026-12-01-14.json"
  },
  {
+  "person": "Ed Gamester",
+  "role": "Writer",
+  "production": "Mythos: Ragnarök (Peacock Theatre)",
+  "venue": "Peacock Theatre, London",
+  "url": "https://theatreweekly.com/cult-hit-mythos-ragnarok-to-make-west-end-debut-at-peacock-theatre/",
+  "evidence": "The production stars writer and creator Ed Gamester as Loki, alongside a cast made up entirely of professional wrestlers.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Emma Rice",
+  "role": "Director",
+  "production": "Tristan & Yseult (UK tour)",
+  "venue": "UK tour",
+  "url": "https://nottinghamplayhouse.co.uk/?p=430740",
+  "evidence": "Adapted and directed by Emma Rice, this iconic show returns to the UK for the first time in ten years, offering a rare chance to encounter a modern masterpiece fresh and live on stage.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Anna Maria Murphy",
+  "role": "Writer",
+  "production": "Tristan & Yseult (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.westendbestfriend.co.uk/news/full-casting-announced-for-the-return-of-kneehigh-and-emma-rices-tristan-and-yseult",
+  "evidence": "Written by Anna Maria Murphy and Carl Grose and adapted and directed by Rice, the creative team is completed by Stu Barker (Composer), Simon Baker (Sound Designer), Malcolm Rippeth (Lighting Designer), Etta Murfitt (Choreographer & Intimacy Coordinator), with the original set and costume design by Bill Mitchell, refreshed by Vicki Mortimer.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Carl Grose",
+  "role": "Writer",
+  "production": "Tristan & Yseult (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.westendbestfriend.co.uk/news/full-casting-announced-for-the-return-of-kneehigh-and-emma-rices-tristan-and-yseult",
+  "evidence": "Written by Anna Maria Murphy and Carl Grose and adapted and directed by Rice, the creative team is completed by Stu Barker (Composer), Simon Baker (Sound Designer), Malcolm Rippeth (Lighting Designer), Etta Murfitt (Choreographer & Intimacy Coordinator), with the original set and costume design by Bill Mitchell, refreshed by Vicki Mortimer.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Emma Rice",
+  "role": "Writer",
+  "production": "Tristan & Yseult (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.westendbestfriend.co.uk/news/full-casting-announced-for-the-return-of-kneehigh-and-emma-rices-tristan-and-yseult",
+  "evidence": "With their production of Alfred Hitchcock’s North by Northwest currently on tour in the United States, the Emma Rice Company today announces full casting for Rice’s adaptation of Tristan & Yseult.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Harry Blumenau",
+  "role": "Casting director",
+  "production": "Legally Blonde The Musical (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/",
+  "evidence": "The creative team also includes set designer Colin Richmond, costume designer Tom Rogers, wigs, hair and make-up designer Sam Cox, lighting designer Ben Cracknell, sound designer Adam Fisher, casting director Harry Blumenau and additional casting by Jim Carnahan.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Nikolai Foster",
+  "role": "Director",
+  "production": "Legally Blonde The Musical (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/",
+  "evidence": "The production is directed by Curve artistic director Nikolai Foster and choreographed by Leah Hill, with musical supervision and additional arrangements by Matt Spencer-Smith.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Heather Hach",
+  "role": "Writer",
+  "production": "Legally Blonde The Musical (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/",
+  "evidence": "Legally Blonde The Musical features music and lyrics by Laurence O’Keefe and Nell Benjamin, with a book by Heather Hach.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Laurence O'Keefe",
+  "role": "Composer",
+  "production": "Legally Blonde The Musical (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/",
+  "evidence": "Legally Blonde The Musical features music and lyrics by Laurence O’Keefe and Nell Benjamin, with a book by Heather Hach.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
+  "person": "Nell Benjamin",
+  "role": "Composer",
+  "production": "Legally Blonde The Musical (London Coliseum)",
+  "venue": "London Coliseum, London",
+  "url": "https://www.whatsonstage.com/news/legally-blonde-with-amber-davies-to-transfer-to-the-west-end_1731715/",
+  "evidence": "Legally Blonde The Musical features music and lyrics by Laurence O’Keefe and Nell Benjamin, with a book by Heather Hach.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-15.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",
