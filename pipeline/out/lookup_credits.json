@@ -5610,6 +5610,126 @@
   "lookup_file": "2026-12-01-13.json"
  },
  {
+  "person": "Jill Green",
+  "role": "Casting director",
+  "production": "Little Dancer (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/",
+  "evidence": "The creative team also includes set designer Beowulf Boritt, lighting designer Ken Billington, costume designer William Ivey Long, sound designer Kai Harada and casting director Jill Green.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Susan Stroman",
+  "role": "Director",
+  "production": "Little Dancer (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/",
+  "evidence": "Susan Stroman to direct full-scale Little Dancer musical in the West End – with initial casting revealed",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Lynn Ahrens",
+  "role": "Writer",
+  "production": "Little Dancer (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/",
+  "evidence": "Based on the story of the young ballerina who posed for Edgar Degas’ sculpture, the piece is written by the Olivier and Tony Award-winning team of Lynn Ahrens (book and lyrics) and Stephen Flaherty (music), whose previous works include the likes of Ragtime, Anastasia, and Once on This Island.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Stephen Flaherty",
+  "role": "Composer",
+  "production": "Little Dancer (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/",
+  "evidence": "Based on the story of the young ballerina who posed for Edgar Degas’ sculpture, the piece is written by the Olivier and Tony Award-winning team of Lynn Ahrens (book and lyrics) and Stephen Flaherty (music), whose previous works include the likes of Ragtime, Anastasia, and Once on This Island.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Jim Carnahan",
+  "role": "Casting director",
+  "production": "The Popinjay Cavalier (Phoenix Theatre)",
+  "venue": "Phoenix Theatre, London",
+  "url": "https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/",
+  "evidence": "The creative team includes scenic and costume designer Tom Pye, lighting designer Natasha Chivers, sound designer Ian Dickinson, fight director Philip d’Orleans, action coordinator Sam Lyon-Behan, composer Tim Phillips and casting director Jim Carnahan.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Quentin Tarantino",
+  "role": "Director",
+  "production": "The Popinjay Cavalier (Phoenix Theatre)",
+  "venue": "Phoenix Theatre, London",
+  "url": "https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/",
+  "evidence": "Though rumoured for a long time, plans have now been officially confirmed for famed screen director’s Quentin Tarantino’s stage-writing debut with The Popinjay Cavalier.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Quentin Tarantino",
+  "role": "Writer",
+  "production": "The Popinjay Cavalier (Phoenix Theatre)",
+  "venue": "Phoenix Theatre, London",
+  "url": "https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/",
+  "evidence": "Though rumoured for a long time, plans have now been officially confirmed for famed screen director’s Quentin Tarantino’s stage-writing debut with The Popinjay Cavalier.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Jill Green Casting",
+  "role": "Casting director",
+  "production": "The Notebook (Judi Dench Theatre)",
+  "venue": "Judi Dench Theatre, London",
+  "url": "https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/",
+  "evidence": "…vin Steinberg, hair and wig design by Mia Neal, orchestrations by John Clancy and Dean, co-vocal arrangements by Michaelson and Dean, music direction by Jim Henson, and casting by Jill Green Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Michael Greif",
+  "role": "Director",
+  "production": "The Notebook (Judi Dench Theatre)",
+  "venue": "Judi Dench Theatre, London",
+  "url": "https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/",
+  "evidence": "With music and lyrics by Ingrid Michaelson and a book by Bekah Brunstetter, the production is directed by Michael Greif and Schele Williams, with choreography by Katie Spelman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Schele Williams",
+  "role": "Director",
+  "production": "The Notebook (Judi Dench Theatre)",
+  "venue": "Judi Dench Theatre, London",
+  "url": "https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/",
+  "evidence": "With music and lyrics by Ingrid Michaelson and a book by Bekah Brunstetter, the production is directed by Michael Greif and Schele Williams, with choreography by Katie Spelman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Bekah Brunstetter",
+  "role": "Writer",
+  "production": "The Notebook (Judi Dench Theatre)",
+  "venue": "Judi Dench Theatre, London",
+  "url": "https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/",
+  "evidence": "With music and lyrics by Ingrid Michaelson and a book by Bekah Brunstetter, the production is directed by Michael Greif and Schele Williams, with choreography by Katie Spelman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
+  "person": "Ingrid Michaelson",
+  "role": "Composer",
+  "production": "The Notebook (Judi Dench Theatre)",
+  "venue": "Judi Dench Theatre, London",
+  "url": "https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/",
+  "evidence": "With music and lyrics by Ingrid Michaelson and a book by Bekah Brunstetter, the production is directed by Michael Greif and Schele Williams, with choreography by Katie Spelman.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-14.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",

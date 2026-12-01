@@ -1933,5 +1933,26 @@
   "final": "https://theatreweekly.com/in-pieces-to-make-world-premiere-at-the-other-palace-in-2027/",
   "title": "In Pieces to make world premiere at The Other Palace in 2027 - Theatre Weekly",
   "file": "33d6970a45415d53.txt"
+ },
+ "https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T12:48:23Z",
+  "final": "https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/",
+  "title": "Susan Stroman to direct full-scale Little Dancer musical in the West End – with initial casting revealed",
+  "file": "8db691c1d26704cd.txt"
+ },
+ "https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T12:48:25Z",
+  "final": "https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/",
+  "title": "Quentin Tarantino’s The Popinjay Cavalier announces West End plans and initial star casting",
+  "file": "6a8810cd5d2aec48.txt"
+ },
+ "https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T12:48:27Z",
+  "final": "https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/",
+  "title": "The Notebook musical to open in the West End in 2027",
+  "file": "86fe9e09a4c3bad2.txt"
  }
 }

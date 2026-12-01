@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Little Dancer",
+    "Venue": "Theatre Royal Haymarket, London",
+    "Casting Director": "Jill Green",
+    "Director": "Susan Stroman",
+    "Writer": "Book and lyrics: Lynn Ahrens; Music: Stephen Flaherty",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/", "https://theatreweekly.com/little-dancer-to-make-west-end-premiere-at-theatre-royal-haymarket-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/tiler-peck-julian-ovenden-and-more-to-star-in-new-musical-little-dancer"],
+      "Casting Director": ["https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/", "https://theatreweekly.com/little-dancer-to-make-west-end-premiere-at-theatre-royal-haymarket-in-2027/"],
+      "Director": ["https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/", "https://theatreweekly.com/little-dancer-to-make-west-end-premiere-at-theatre-royal-haymarket-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/tiler-peck-julian-ovenden-and-more-to-star-in-new-musical-little-dancer"],
+      "Writer": ["https://www.whatsonstage.com/news/susan-stroman-to-direct-full-scale-little-dancer-musical-in-the-west-end-with-initial-casting-revealed_1734094/", "https://theatreweekly.com/little-dancer-to-make-west-end-premiere-at-theatre-royal-haymarket-in-2027/", "https://www.londontheatre.co.uk/theatre-news/news/tiler-peck-julian-ovenden-and-more-to-star-in-new-musical-little-dancer"]
+    }
+  },
+  {
+    "Production Name": "The Popinjay Cavalier",
+    "Venue": "Phoenix Theatre, London",
+    "Casting Director": "Jim Carnahan",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/", "https://officiallondontheatre.com/show/the-popinjay-cavalier-111478626/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/"],
+      "Director": ["https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/", "https://www.soniafriedman.com/productions/the-popinjay-cavalier", "https://officiallondontheatre.com/show/the-popinjay-cavalier-111478626/"],
+      "Writer": ["https://www.whatsonstage.com/news/quentin-tarantinos-the-popinjay-cavalier-announces-west-end-plans-and-initial-star-casting_1734816/", "https://www.soniafriedman.com/productions/the-popinjay-cavalier", "https://officiallondontheatre.com/show/the-popinjay-cavalier-111478626/"]
+    }
+  },
+  {
+    "Production Name": "The Notebook",
+    "Venue": "Judi Dench Theatre, London",
+    "Casting Director": "Jill Green Casting",
+    "Director": "Michael Greif; Schele Williams",
+    "Writer": "Book: Bekah Brunstetter; Music and lyrics: Ingrid Michaelson",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/", "https://theatreweekly.com/the-notebook-a-new-musical-to-make-uk-premiere-at-the-newly-renamed-judi-dench-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/uk-premiere-of-the-notebook-a-new-musical-to-open-in-2027"],
+      "Casting Director": ["https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/", "https://theatreweekly.com/the-notebook-a-new-musical-to-make-uk-premiere-at-the-newly-renamed-judi-dench-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/uk-premiere-of-the-notebook-a-new-musical-to-open-in-2027"],
+      "Director": ["https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/", "https://theatreweekly.com/the-notebook-a-new-musical-to-make-uk-premiere-at-the-newly-renamed-judi-dench-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/uk-premiere-of-the-notebook-a-new-musical-to-open-in-2027"],
+      "Writer": ["https://www.whatsonstage.com/news/the-notebook-musical-to-open-in-the-west-end-in-2027_1732196/", "https://theatreweekly.com/the-notebook-a-new-musical-to-make-uk-premiere-at-the-newly-renamed-judi-dench-theatre/", "https://www.londontheatre.co.uk/theatre-news/news/uk-premiere-of-the-notebook-a-new-musical-to-open-in-2027"]
+    }
+  }
+]

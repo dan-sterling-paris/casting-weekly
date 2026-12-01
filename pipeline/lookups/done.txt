@@ -162,3 +162,6 @@ John Proctor Is the Villain, 2027 Wyndham's Theatre London  →  2026-12-01-12.j
 Nerdy Prudes Must Die, 2027 Apollo Theatre London  →  2026-12-01-13.json
 In Pieces, 2027 The Other Palace London  →  2026-12-01-13.json
 Billy Elliot, 2027 Adelphi Theatre London  →  2026-12-01-13.json
+Little Dancer, 2027 Theatre Royal Haymarket London  →  2026-12-01-14.json
+The Popinjay Cavalier, 2027 Phoenix Theatre London  →  2026-12-01-14.json
+The Notebook, 2027 Judi Dench Theatre London  →  2026-12-01-14.json
