@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Nerdy Prudes Must Die",
+    "Venue": "Apollo Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Lauren Lopez",
+    "Writer": "Book: Nick Lang; Book: Matt Lang; Music and lyrics: Jeff Blim",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/starkids-nerdy-prudes-must-die-musical-to-run-in-the-west-end-with-cast-confirmed_1731614/", "https://theatreweekly.com/starkids-nerdy-prudes-must-die-returns-to-london-with-original-cast-for-apollo-theatre-season/", "https://www.londontheatre.co.uk/theatre-news/news/starkid-musical-nerdy-prudes-must-die-to-play-in-the-west-end"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/starkids-nerdy-prudes-must-die-musical-to-run-in-the-west-end-with-cast-confirmed_1731614/", "https://theatreweekly.com/starkids-nerdy-prudes-must-die-returns-to-london-with-original-cast-for-apollo-theatre-season/", "https://www.londontheatre.co.uk/theatre-news/news/starkid-musical-nerdy-prudes-must-die-to-play-in-the-west-end"],
+      "Writer": ["https://www.whatsonstage.com/news/starkids-nerdy-prudes-must-die-musical-to-run-in-the-west-end-with-cast-confirmed_1731614/", "https://theatreweekly.com/starkids-nerdy-prudes-must-die-returns-to-london-with-original-cast-for-apollo-theatre-season/", "https://www.londontheatre.co.uk/theatre-news/news/starkid-musical-nerdy-prudes-must-die-to-play-in-the-west-end"]
+    }
+  },
+  {
+    "Production Name": "In Pieces",
+    "Venue": "The Other Palace, London",
+    "Casting Director": "Harry Blumenau",
+    "Director": "Martha Geelan",
+    "Writer": "Joey Contreras",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/in-pieces-musical-to-receive-fully-staged-world-premiere_1734300/", "https://theatreweekly.com/in-pieces-to-make-world-premiere-at-the-other-palace-in-2027/", "https://www.broadwayworld.com/article/IN-PIECES-to-Make-World-Premiere-at-Londons-The-Other-Palace-20261005"],
+      "Casting Director": ["https://www.whatsonstage.com/news/in-pieces-musical-to-receive-fully-staged-world-premiere_1734300/", "https://theatreweekly.com/in-pieces-to-make-world-premiere-at-the-other-palace-in-2027/", "https://www.broadwayworld.com/article/IN-PIECES-to-Make-World-Premiere-at-Londons-The-Other-Palace-20261005"],
+      "Director": ["https://www.whatsonstage.com/news/in-pieces-musical-to-receive-fully-staged-world-premiere_1734300/", "https://theatreweekly.com/in-pieces-to-make-world-premiere-at-the-other-palace-in-2027/", "https://www.broadwayworld.com/article/IN-PIECES-to-Make-World-Premiere-at-Londons-The-Other-Palace-20261005"],
+      "Writer": ["https://www.whatsonstage.com/news/in-pieces-musical-to-receive-fully-staged-world-premiere_1734300/", "https://theatreweekly.com/in-pieces-to-make-world-premiere-at-the-other-palace-in-2027/"]
+    }
+  },
+  {
+    "Production Name": "Billy Elliot the Musical",
+    "Venue": "Adelphi Theatre, London",
+    "Casting Director": "Pippa Ailion; Natalie Gallacher; Nick Hockaday",
+    "Director": "Stephen Daldry",
+    "Writer": "Book and lyrics: Lee Hall; Music: Elton John",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/", "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-billy-elliot-in-the-west-end"],
+      "Casting Director": ["https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/"],
+      "Director": ["https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/", "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-billy-elliot-in-the-west-end"],
+      "Writer": ["https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/", "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-billy-elliot-in-the-west-end"]
+    }
+  }
+]

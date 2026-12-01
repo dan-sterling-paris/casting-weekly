@@ -5490,6 +5490,126 @@
   "lookup_file": "2026-12-01-12.json"
  },
  {
+  "person": "Lauren Lopez",
+  "role": "Director",
+  "production": "Nerdy Prudes Must Die (Apollo Theatre)",
+  "venue": "Apollo Theatre, London",
+  "url": "https://www.whatsonstage.com/news/starkids-nerdy-prudes-must-die-musical-to-run-in-the-west-end-with-cast-confirmed_1731614/",
+  "evidence": "Lauren Lopez directs and choreographs.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Matt Lang",
+  "role": "Writer",
+  "production": "Nerdy Prudes Must Die (Apollo Theatre)",
+  "venue": "Apollo Theatre, London",
+  "url": "https://www.whatsonstage.com/news/starkids-nerdy-prudes-must-die-musical-to-run-in-the-west-end-with-cast-confirmed_1731614/",
+  "evidence": "The production, written by Nick and Matt Lang with music and lyrics by Jeff Blim, will feature the musical’s entire original company from its 2023 Los Angeles premiere.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Jeff Blim",
+  "role": "Composer",
+  "production": "Nerdy Prudes Must Die (Apollo Theatre)",
+  "venue": "Apollo Theatre, London",
+  "url": "https://www.whatsonstage.com/news/starkids-nerdy-prudes-must-die-musical-to-run-in-the-west-end-with-cast-confirmed_1731614/",
+  "evidence": "The production, written by Nick and Matt Lang with music and lyrics by Jeff Blim, will feature the musical’s entire original company from its 2023 Los Angeles premiere.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Harry Blumenau",
+  "role": "Casting director",
+  "production": "In Pieces (The Other Palace)",
+  "venue": "The Other Palace, London",
+  "url": "https://www.whatsonstage.com/news/in-pieces-musical-to-receive-fully-staged-world-premiere_1734300/",
+  "evidence": "The creative team also comprises Sam Wilson Freeman as choreographer, Brian Russell Carey as music supervisor, and Harry Blumenau as casting director.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Martha Geelan",
+  "role": "Director",
+  "production": "In Pieces (The Other Palace)",
+  "venue": "The Other Palace, London",
+  "url": "https://www.whatsonstage.com/news/in-pieces-musical-to-receive-fully-staged-world-premiere_1734300/",
+  "evidence": "Martha Geelan is returning to direct.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Joey Contreras",
+  "role": "Writer",
+  "production": "In Pieces (The Other Palace)",
+  "venue": "The Other Palace, London",
+  "url": "https://theatreweekly.com/in-pieces-to-make-world-premiere-at-the-other-palace-in-2027/",
+  "evidence": "Written and composed by Joey Contreras, In Pieces is a contemporary musical exploring love, loss and self-discovery through the interconnected stories of six characters across three stages of life.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Pippa Ailion",
+  "role": "Casting director",
+  "production": "Billy Elliot the Musical (Adelphi Theatre)",
+  "venue": "Adelphi Theatre, London",
+  "url": "https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/",
+  "evidence": "Adult casting is by Pippa Ailion and Natalie Gallacher and children’s casting is by Nick Hockaday for Jessica Ronane Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Natalie Gallacher",
+  "role": "Casting director",
+  "production": "Billy Elliot the Musical (Adelphi Theatre)",
+  "venue": "Adelphi Theatre, London",
+  "url": "https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/",
+  "evidence": "Adult casting is by Pippa Ailion and Natalie Gallacher and children’s casting is by Nick Hockaday for Jessica Ronane Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Nick Hockaday",
+  "role": "Casting director",
+  "production": "Billy Elliot the Musical (Adelphi Theatre)",
+  "venue": "Adelphi Theatre, London",
+  "url": "https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/",
+  "evidence": "Adult casting is by Pippa Ailion and Natalie Gallacher and children’s casting is by Nick Hockaday for Jessica Ronane Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Stephen Daldry",
+  "role": "Director",
+  "production": "Billy Elliot the Musical (Adelphi Theatre)",
+  "venue": "Adelphi Theatre, London",
+  "url": "https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/",
+  "evidence": "On the creative team are writer Lee Hall (book and lyrics), director Stephen Daldry and choreographer, Peter Darling, joined by Elton John who composed the show’s score.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Lee Hall",
+  "role": "Writer",
+  "production": "Billy Elliot the Musical (Adelphi Theatre)",
+  "venue": "Adelphi Theatre, London",
+  "url": "https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/",
+  "evidence": "On the creative team are writer Lee Hall (book and lyrics), director Stephen Daldry and choreographer, Peter Darling, joined by Elton John who composed the show’s score.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
+  "person": "Elton John",
+  "role": "Composer",
+  "production": "Billy Elliot the Musical (Adelphi Theatre)",
+  "venue": "Adelphi Theatre, London",
+  "url": "https://www.whatsonstage.com/news/billy-elliot-revival-announces-full-casting_1731101/",
+  "evidence": "On the creative team are writer Lee Hall (book and lyrics), director Stephen Daldry and choreographer, Peter Darling, joined by Elton John who composed the show’s score.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-13.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",

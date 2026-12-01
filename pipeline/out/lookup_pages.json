@@ -1898,5 +1898,40 @@
   "final": "https://www.londontheatre.co.uk/theatre-news/news/full-cast-announced-for-west-end-transfer-of-john-proctor-is-the-villain",
   "title": "Full cast announced for West End transfer of 'John Proctor is the Villain' | London Theatre",
   "file": "8d4c442f3da0f27a.txt"
+ },
+ "https://www.whatsonstage.com/news/starkids-nerdy-prudes-must-die-musical-to-run-in-the-west-end-with-cast-confirmed_1731614/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T11:48:04Z",
+  "final": "https://www.whatsonstage.com/news/starkids-nerdy-prudes-must-die-musical-to-run-in-the-west-end-with-cast-confirmed_1731614/",
+  "title": "StarKid’s Nerdy Prudes Must Die musical to run in the West End – with cast confirmed",
+  "file": "c51408ae435b5488.txt"
+ },
+ "https://theatreweekly.com/starkids-nerdy-prudes-must-die-returns-to-london-with-original-cast-for-apollo-theatre-season/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T11:48:07Z",
+  "final": "https://theatreweekly.com/starkids-nerdy-prudes-must-die-returns-to-london-with-original-cast-for-apollo-theatre-season/",
+  "title": "StarKid’s Nerdy Prudes Must Die Returns to London with Original Cast for Apollo Theatre Season - Theatre Weekly",
+  "file": "7bbc823f16822eef.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/starkid-musical-nerdy-prudes-must-die-to-play-in-the-west-end": {
+  "status": 200,
+  "fetched_at": "2026-12-01T11:48:09Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/starkid-musical-nerdy-prudes-must-die-to-play-in-the-west-end",
+  "title": "StarKid musical 'Nerdy Prudes Must Die' to play in the West End | London Theatre",
+  "file": "b8493975cc22cdd3.txt"
+ },
+ "https://www.whatsonstage.com/news/in-pieces-musical-to-receive-fully-staged-world-premiere_1734300/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T11:48:10Z",
+  "final": "https://www.whatsonstage.com/news/in-pieces-musical-to-receive-fully-staged-world-premiere_1734300/",
+  "title": "In Pieces musical to receive fully staged world premiere",
+  "file": "54278239749fd371.txt"
+ },
+ "https://theatreweekly.com/in-pieces-to-make-world-premiere-at-the-other-palace-in-2027/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T11:48:12Z",
+  "final": "https://theatreweekly.com/in-pieces-to-make-world-premiere-at-the-other-palace-in-2027/",
+  "title": "In Pieces to make world premiere at The Other Palace in 2027 - Theatre Weekly",
+  "file": "33d6970a45415d53.txt"
  }
 }
