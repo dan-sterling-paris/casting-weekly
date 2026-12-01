@@ -5488,5 +5488,105 @@
   "evidence": "The production marks the latest collaboration between playwright Torben Betts and director Trevor Nunn, bringing a story of political intrigue, Hollywood glamour and true crime mystery to the London stage.",
   "rule": "K",
   "lookup_file": "2026-12-01-3.json"
+ },
+ {
+  "person": "Heather Basten",
+  "role": "Casting director",
+  "production": "Lear (The Yard Theatre)",
+  "venue": "The Yard Theatre, London",
+  "url": "https://theyardtheatre.co.uk/lear",
+  "evidence": "Heather Basten CDG / Casting Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Simon Stephens",
+  "role": "Writer",
+  "production": "Lear (The Yard Theatre)",
+  "venue": "The Yard Theatre, London",
+  "url": "https://theyardtheatre.co.uk/lear",
+  "evidence": "Creative / Simon Stephens",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Jay Miller",
+  "role": "Writer",
+  "production": "Lear (The Yard Theatre)",
+  "venue": "The Yard Theatre, London",
+  "url": "https://theyardtheatre.co.uk/lear",
+  "evidence": "Jay Miller / Co-writer + Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "David Grindrod",
+  "role": "Casting director",
+  "production": "A Christmas Carol (The Old Vic)",
+  "venue": "The Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/",
+  "evidence": "Casting is by David Grindrod, with original casting by Jessica Ronane.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Matthew Warchus",
+  "role": "Director",
+  "production": "A Christmas Carol (The Old Vic)",
+  "venue": "The Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/",
+  "evidence": "Directed by Matthew Warchus and adapted for the stage by Jack Thorne, the show has added two additional performances on 10 and 11 November after last year’s sell-out run.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Jack Thorne",
+  "role": "Writer",
+  "production": "A Christmas Carol (The Old Vic)",
+  "venue": "The Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/",
+  "evidence": "Directed by Matthew Warchus and adapted for the stage by Jack Thorne, the show has added two additional performances on 10 and 11 November after last year’s sell-out run.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Matt DiCarlo",
+  "role": "Director",
+  "production": "Christmas Carol Goes Wrong (Wyndham's Theatre)",
+  "venue": "Wyndham's Theatre, London",
+  "url": "https://www.whatsonstage.com/news/christmas-carol-goes-wrong-announces-west-end-and-2027-tour-cast_1731134/",
+  "evidence": "The show is written by original Mischief members Henry Lewis, Sayer and Shields, and directed by Matt DiCarlo.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Henry Lewis",
+  "role": "Writer",
+  "production": "Christmas Carol Goes Wrong (Wyndham's Theatre)",
+  "venue": "Wyndham's Theatre, London",
+  "url": "https://theatreweekly.com/mischief-announces-west-end-and-uk-tour-cast-for-christmas-carol-goes-wrong/",
+  "evidence": "Written by Henry Lewis, Jonathan Sayer and Henry Shields, and directed by Matt DiCarlo, the festive comedy sees the Cornley Amateur Drama Society attempt to stage Charles Dickens’ classic A Christmas Carol, with predictably disastrous results.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Jonathan Sayer",
+  "role": "Writer",
+  "production": "Christmas Carol Goes Wrong (Wyndham's Theatre)",
+  "venue": "Wyndham's Theatre, London",
+  "url": "https://theatreweekly.com/mischief-announces-west-end-and-uk-tour-cast-for-christmas-carol-goes-wrong/",
+  "evidence": "Written by Henry Lewis, Jonathan Sayer and Henry Shields, and directed by Matt DiCarlo, the festive comedy sees the Cornley Amateur Drama Society attempt to stage Charles Dickens’ classic A Christmas Carol, with predictably disastrous results.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
+ },
+ {
+  "person": "Henry Shields",
+  "role": "Writer",
+  "production": "Christmas Carol Goes Wrong (Wyndham's Theatre)",
+  "venue": "Wyndham's Theatre, London",
+  "url": "https://theatreweekly.com/mischief-announces-west-end-and-uk-tour-cast-for-christmas-carol-goes-wrong/",
+  "evidence": "Written by Henry Lewis, Jonathan Sayer and Henry Shields, and directed by Matt DiCarlo, the festive comedy sees the Cornley Amateur Drama Society attempt to stage Charles Dickens’ classic A Christmas Carol, with predictably disastrous results.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-4.json"
  }
 ]
