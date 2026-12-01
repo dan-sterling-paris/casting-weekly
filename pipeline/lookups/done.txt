@@ -156,3 +156,6 @@ Robin Hood and the Merry Mandem, 2026 Theatre Royal Stratford East London  →  
 Peter Pan, 2026 New Wimbledon Theatre London  →  2026-12-01-11.json
 Dick Whittington and His Cat, 2026 King's Head Theatre London  →  2026-12-01-11.json
 The Guilty, 2027 Harold Pinter Theatre London  →  2026-12-01-11.json
+August: Osage County, 2027 Noël Coward Theatre London  →  2026-12-01-12.json
+Dirty Dancing, 2027 Prince Edward Theatre London  →  2026-12-01-12.json
+John Proctor Is the Villain, 2027 Wyndham's Theatre London  →  2026-12-01-12.json

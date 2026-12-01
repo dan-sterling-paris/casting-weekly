@@ -1,22 +1,22 @@
 {
 "": [
-"aa8683ff9a5ea27bab427ec08f293750f40300aa",
+"f9da73a6849e85b8244cc4662da596e2a3f60e91",
 "2026-12-01"
 ],
 "about/": [
-"a4dbfcd87ad0a9414356a542dc416d17ed1f1cfc",
+"6fe645d0ae1f6a74bde58c0e6ff4a6ada375c2fc",
 "2026-12-01"
 ],
 "casting-directors/": [
-"59e61f8fc7ac6b525284cf9d14551f581e0a8d0c",
+"e70eb2b6d90e19e79251e5437cdf13199c4b4907",
 "2026-12-01"
 ],
 "corrections/": [
-"7994b78dd2cdc41f50f87d34f367d2ee0e5c3bf4",
+"fbd0005711ebbeb629d5e8081ba76a2ae57b8aee",
 "2026-12-01"
 ],
 "people/": [
-"44a3c447d1cccf3fe930fa9ec978f2f8d8111b76",
+"c343a4c50f625446bba0b2caf6618d31d4144c69",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -351,6 +351,10 @@
 "4a5d5cc6815131eed6ae36045325e353abba33eb",
 "2026-12-01"
 ],
+"people/danya-taymor/": [
+"8bc4c4c25a1057cf69ade1a3baea9bffa80269be",
+"2026-12-01"
+],
 "people/darren-clark/": [
 "05b05de52e6e289f0ec488d820834cc9b519f223",
 "2026-12-01"
@@ -428,7 +432,7 @@
 "2026-12-01"
 ],
 "people/eleanor-bergstein/": [
-"ec2063808a491bd131a48aa9339abf34e480fd21",
+"19fe18d6cd68d4f4ec3498e87fa5648cfbe9a7e4",
 "2026-12-01"
 ],
 "people/elle-while/": [
@@ -452,7 +456,7 @@
 "2026-12-01"
 ],
 "people/federico-bellone/": [
-"4392f7ecc27f271d9064e39f4239b5b3b9962e86",
+"bf4917b3f184d935a35fc125f0d7df519cc43fba",
 "2026-12-01"
 ],
 "people/felicity-french/": [
@@ -540,7 +544,7 @@
 "2026-12-01"
 ],
 "people/harry-blumenau/": [
-"d8cee788b02b5fdbfc634571c7407fb7d68aade5",
+"2dbe37c645d327846ef0483f79bbdd21a6f4a114",
 "2026-12-01"
 ],
 "people/harry-mcdonald/": [
@@ -696,7 +700,7 @@
 "2026-12-01"
 ],
 "people/jeremy-herrin/": [
-"9ffa538bf64acc9ad9aec480bc29c89b4e2cdc17",
+"5ea863b3857e54517d66547c04597284d37c3536",
 "2026-12-01"
 ],
 "people/jerry-mitchell/": [
@@ -852,7 +856,7 @@
 "2026-12-01"
 ],
 "people/julia-horan/": [
-"68bca9410c531af5e85a9b07c98e434ff823b743",
+"9bf19d27bc01ee4e68c2837d357452430e87f0ca",
 "2026-12-01"
 ],
 "people/julie-taymor/": [
@@ -897,6 +901,10 @@
 ],
 "people/kevin-del-aguila/": [
 "fe7465affc35931225ebd22106d63a2847d57d76",
+"2026-12-01"
+],
+"people/kimberly-belflower/": [
+"b12301d631a0b6001c9cc5d3811f6df5b6ac21cc",
 "2026-12-01"
 ],
 "people/kris-lythgoe/": [
@@ -1523,6 +1531,10 @@
 "f7fcbe10938f3e0cdacfc97fb50aa270f610d9d9",
 "2026-12-01"
 ],
+"people/tracy-letts/": [
+"3bc4457d319d0ab0cc9593f31871e33cafba75fb",
+"2026-12-01"
+],
 "people/trevor-nunn/": [
 "d995925e948e95656ba2ffedb7daa00eadd23d7c",
 "2026-12-01"
@@ -1600,7 +1612,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"ff190fae295fd3c9c8bfefc0d96b876b8fd029fe",
+"d008e2f198d56c5bb816eb129bb3e3c83ac2df64",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1643,6 +1655,10 @@
 "e4d71dd7dc7ba124272591a9f5a2aea2c74ae7a3",
 "2026-12-01"
 ],
+"productions/august-osage-county-noel-coward-theatre/": [
+"aa77528b7420abb02426a5b290333c72278d50be",
+"2026-12-01"
+],
 "productions/avenue-q-golden-theatre/": [
 "a371cd344e030678709f4d4c690c747cdd8f3eb2",
 "2026-12-01"
@@ -1660,7 +1676,7 @@
 "2026-12-01"
 ],
 "productions/beetlejuice-the-musical-prince-edward-theatre/": [
-"4725da5b9e0044015f6e8c68cab7dd5aab2fe531",
+"f111478eb3524bbd434f738a50dd7bbea1ca39ba",
 "2026-12-01"
 ],
 "productions/before-i-go-to-sleep-uk-and-ireland-tour/": [
@@ -1676,7 +1692,7 @@
 "2026-12-01"
 ],
 "productions/burlesque-the-musical-uk-tour/": [
-"d8b9739b2d4d2d38747d9f006c21ef8396998b6b",
+"de6520ea70cccbbffbb1f42d56ec3f45afc3b88a",
 "2026-12-01"
 ],
 "productions/cabaret-kit-kat-club/": [
@@ -1735,8 +1751,12 @@
 "53cdd698d15251d7a356c5503486c1dd9bd577ab",
 "2026-12-01"
 ],
+"productions/dirty-dancing-prince-edward-theatre/": [
+"3d7f470ccd98b909e8195d2036da5f188023b6be",
+"2026-12-01"
+],
 "productions/dirty-dancing-uk-tour/": [
-"294068ca7fa5410a66ef67585c3223246fe4473b",
+"7afa2c53c68f38841b667502c7874131420dd0d5",
 "2026-12-01"
 ],
 "productions/dog-man-the-musical-uk-tour/": [
@@ -1843,6 +1863,10 @@
 "7482c36e4668172bc974b26342585905f1e4e635",
 "2026-12-01"
 ],
+"productions/john-proctor-is-the-villain-wyndham-s-theatre/": [
+"17b73943fb7f916034e8273b90bc35ac07e6d588",
+"2026-12-01"
+],
 "productions/julius-caesar-sam-wanamaker-playhouse/": [
 "b267298a7387c1068f2ca4cf09dcc9e3f0503e9b",
 "2026-12-01"
@@ -1896,7 +1920,7 @@
 "2026-12-01"
 ],
 "productions/million-dollar-quartet-the-arts-at-marble-arch/": [
-"ba8f8932c990c6f5cc134cab72c3146311634c85",
+"f710e2d5e1f890807969a4552f3972951f68b2b9",
 "2026-12-01"
 ],
 "productions/miss-bennet-christmas-at-pemberley-park-theatre/": [
@@ -1928,7 +1952,7 @@
 "2026-12-01"
 ],
 "productions/nero-southwark-playhouse-elephant/": [
-"55e4a84b030d670f99c4a143bc965cc524a84f33",
+"765f36550d5253045e018b899bd8ababf97bb6a9",
 "2026-12-01"
 ],
 "productions/oh-mary-trafalgar-theatre/": [
@@ -2124,7 +2148,7 @@
 "2026-12-01"
 ],
 "productions/the-lives-of-others-adelphi-theatre/": [
-"ee336d6b7a3d50716fa371740e53b0d0da490119",
+"ec355970bea86962973ba146e7b41fde85d88e54",
 "2026-12-01"
 ],
 "productions/the-mousetrap-st-martin-s-theatre/": [
@@ -2148,7 +2172,7 @@
 "2026-12-01"
 ],
 "productions/the-silence-of-the-lambs-uk-and-ireland-tour/": [
-"6b97324c80f843c1607d4d33c57c98f171f7c9c1",
+"f3ca171460c6583a37f7e3bf9244145abfbf6e2b",
 "2026-12-01"
 ],
 "productions/the-smartest-giant-in-town-st-martin-s-theatre/": [
@@ -2200,7 +2224,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"2a45ece199ee10feaf0312dce85948483a45c052",
+"2b8c90252be4d63feb6151f72a7acebbf9e8532e",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2384,7 +2408,7 @@
 "2026-12-01"
 ],
 "venues/noel-coward-theatre-london/": [
-"520faf38ae711a86b503908ce27b791db077c4d4",
+"b1a740efd9a157dc0a25e74163dfec8822eb0f94",
 "2026-12-01"
 ],
 "venues/northern-stage-newcastle/": [
@@ -2436,7 +2460,7 @@
 "2026-12-01"
 ],
 "venues/prince-edward-theatre-london/": [
-"1ad3aee9f6bed8a0a6a369b135b83022d8a61dc2",
+"18894da4b43d7b02d9ac693f303f01d9fdd82e47",
 "2026-12-01"
 ],
 "venues/prince-of-wales-theatre-london/": [
@@ -2568,7 +2592,7 @@
 "2026-12-01"
 ],
 "venues/wyndham-s-theatre-london/": [
-"be47ee110b1fc2626566afd7b39e6adf8c94e32d",
+"1c3c08840ce1b5bc9b83a5ac994aa5df00a8b12f",
 "2026-12-01"
 ],
 "venues/young-vic-london/": [
