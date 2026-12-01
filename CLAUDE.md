@@ -21,7 +21,8 @@ scheduled "Casting Weekly lookup" message arrives:
    production, person and venue under `site/`, `site/sitemap.xml`, and `robots.txt` / `ads.txt` at the repository root.
 6. Commit and push to `claude/adoring-babbage-p2ckfa`. If the push is rejected, `git pull --no-edit` and push again. Never force-push.
    Then run `bash pipeline/push_main.sh` to copy the build onto `main`, which updates castingweekly.com/site/ (GitHub Pages).
-   It never changes the holding page (`index.html`), `proto.html` or `CNAME` on `main`, and never force-pushes.
+   It never changes the root `index.html` (now a redirect from castingweekly.com/ to /site/, carrying the AdSense
+   verification tag, so AdSense's domain review lands on the real site), `proto.html` or `CNAME` on `main`, and never force-pushes.
 7. Publish `site/artifact.html` with the Artifact tool to https://claude.ai/artifact/VeDkFx2Y9h3ykZVb2c8quL
    (same URL; read it first if this conversation hasn't published it). The site's own text must not mention
    crawling, scraping or AI.
@@ -34,7 +35,7 @@ scheduled "Casting Weekly lookup" message arrives:
 `/site/venues/<slug>/`, list pages, about, terms, privacy, corrections), each with a unique title and description, a
 canonical URL, Open Graph tags and schema.org data. Page URLs come from names and must stay stable: don't change `slug()`.
 Settings in `pipeline/settings.json`:
-- `search_indexing`: `false` keeps every page `noindex` (the state before launch). Set `true` to launch: pages become
+- `search_indexing`: `true` since 1 Dec 2026 (launched for AdSense review). `false` keeps every page `noindex`. With `true`, pages become
   indexable and `robots.txt` points to the sitemap. Then submit `https://castingweekly.com/site/sitemap.xml` in Google
   Search Console.
 - `adsense_client`: the AdSense publisher ID (`ca-pub-…`). When set, content pages load AdSense (Auto ads), `ads.txt` is

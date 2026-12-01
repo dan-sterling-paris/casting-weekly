@@ -1,3 +1,5 @@
 # castingweekly.com
 User-agent: *
 Allow: /
+
+Sitemap: https://castingweekly.com/site/sitemap.xml
