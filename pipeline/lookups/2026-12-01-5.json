@@ -1,0 +1,36 @@
+[
+  {
+    "Production Name": "Miss Bennet: Christmas at Pemberley",
+    "Venue": "Park Theatre, London",
+    "Casting Director": "Sarah-Jane Price",
+    "Director": "Sarah Meadows",
+    "Writer": "Lauren Gunderson; Margot Melcon",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/", "https://officiallondontheatre.com/show/miss-bennet-christmas-at-pemberley-111476422/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/", "https://theatreweekly.com/full-cast-announced-for-uk-premiere-of-miss-bennet-christmas-at-pemberley-at-park-theatre/", "https://officiallondontheatre.com/show/miss-bennet-christmas-at-pemberley-111476422/"],
+      "Director": ["https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/", "https://theatreweekly.com/full-cast-announced-for-uk-premiere-of-miss-bennet-christmas-at-pemberley-at-park-theatre/", "https://officiallondontheatre.com/show/miss-bennet-christmas-at-pemberley-111476422/"],
+      "Writer": ["https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/", "https://theatreweekly.com/full-cast-announced-for-uk-premiere-of-miss-bennet-christmas-at-pemberley-at-park-theatre/", "https://officiallondontheatre.com/show/miss-bennet-christmas-at-pemberley-111476422/"]
+    }
+  },
+  {
+    "Production Name": "Burlesque the Musical",
+    "Venue": "Unknown",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Unknown",
+    "Sources": {"Venue": [], "Casting Director": [], "Director": [], "Writer": []}
+  },
+  {
+    "Production Name": "Million Dollar Quartet",
+    "Venue": "The Arts at Marble Arch, London",
+    "Casting Director": "Harry Blumenau",
+    "Director": "Jonathan O'Boyle",
+    "Writer": "Book: Colin Escott; Book: Floyd Mutrux",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/", "https://theatreweekly.com/full-casting-announced-for-london-transfer-of-million-dollar-quartet-starring-darren-day/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/"],
+      "Director": ["https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/", "https://theatreweekly.com/full-casting-announced-for-london-transfer-of-million-dollar-quartet-starring-darren-day/"],
+      "Writer": ["https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/"]
+    }
+  }
+]

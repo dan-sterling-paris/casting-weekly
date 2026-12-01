@@ -1674,5 +1674,19 @@
   "final": "https://www.whatsonstage.com/news/old-vic-announces-scrooge-casting-for-a-christmas-carol_1730931/",
   "title": "Scrooge casting confirmed for Old Vic's Christmas Carol",
   "file": "ed88eba460e3d149.txt"
+ },
+ "https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T03:48:05Z",
+  "final": "https://www.whatsonstage.com/news/park-theatre-announces-cast-for-miss-bennet-christmas-at-pemberley_1736169/",
+  "title": "Park Theatre announces cast for Miss Bennet: Christmas at Pemberley",
+  "file": "e6d8e445074decab.txt"
+ },
+ "https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T03:48:07Z",
+  "final": "https://www.whatsonstage.com/news/million-dollar-quartet-confirms-full-london-transfer-cast_1729803/",
+  "title": "Million Dollar Quartet confirms full London transfer cast",
+  "file": "0e5291d9f88187a2.txt"
  }
 }
