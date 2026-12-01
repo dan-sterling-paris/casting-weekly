@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Raymond Briggs' Father Christmas",
+    "Venue": "Lyric Hammersmith, London",
+    "Casting Director": "Unknown",
+    "Director": "Emma Earle",
+    "Writer": "Music: Lucy Rivers",
+    "Sources": {
+      "Venue": ["https://lyric.co.uk/shows/raymond-briggs-father-christmas-2026/", "https://theatreweekly.com/full-casting-announced-for-raymond-briggs-father-christmas-as-festive-favourite-returns-to-lyric-hammersmith-and-belgrade-theatre/"],
+      "Casting Director": [],
+      "Director": ["https://lyric.co.uk/shows/raymond-briggs-father-christmas-2026/", "https://theatreweekly.com/full-casting-announced-for-raymond-briggs-father-christmas-as-festive-favourite-returns-to-lyric-hammersmith-and-belgrade-theatre/"],
+      "Writer": ["https://lyric.co.uk/shows/raymond-briggs-father-christmas-2026/"]
+    }
+  },
+  {
+    "Production Name": "Jack and the Beanstalk",
+    "Venue": "Hackney Empire, London",
+    "Casting Director": "Unknown",
+    "Director": "Clive Rowe",
+    "Writer": "Will Brenton; Music: Steven Edis",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/hackney-empire-announces-casting-for-jack-and-the-beanstalk_1731767/"],
+      "Casting Director": [],
+      "Director": ["https://www.whatsonstage.com/news/hackney-empire-announces-casting-for-jack-and-the-beanstalk_1731767/"],
+      "Writer": ["https://www.whatsonstage.com/news/hackney-empire-announces-casting-for-jack-and-the-beanstalk_1731767/"]
+    }
+  },
+  {
+    "Production Name": "Robin Hood and the Merry Mandem",
+    "Venue": "Stratford East, London",
+    "Casting Director": "Rob Kelly",
+    "Director": "Jade Lewis",
+    "Writer": "Yolanda Mercy; Music and lyrics: Robert Hyman",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/", "https://theatreweekly.com/stratford-east-reveals-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem/"],
+      "Casting Director": ["https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/", "https://theatreweekly.com/stratford-east-reveals-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem/"],
+      "Director": ["https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/", "https://theatreweekly.com/stratford-east-reveals-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem/"],
+      "Writer": ["https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/", "https://theatreweekly.com/stratford-east-reveals-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem/"]
+    }
+  }
+]

@@ -5270,6 +5270,96 @@
   "lookup_file": "2026-12-01-1.json"
  },
  {
+  "person": "Emma Earle",
+  "role": "Director",
+  "production": "Raymond Briggs' Father Christmas (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://lyric.co.uk/shows/raymond-briggs-father-christmas-2026/",
+  "evidence": "Emma Earle / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
+  "person": "Lucy Rivers",
+  "role": "Composer",
+  "production": "Raymond Briggs' Father Christmas (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://lyric.co.uk/shows/raymond-briggs-father-christmas-2026/",
+  "evidence": "Lucy Rivers / Composer",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
+  "person": "Clive Rowe",
+  "role": "Director",
+  "production": "Jack and the Beanstalk (Hackney Empire)",
+  "venue": "Hackney Empire, London",
+  "url": "https://www.whatsonstage.com/news/hackney-empire-announces-casting-for-jack-and-the-beanstalk_1731767/",
+  "evidence": "Award-winning performer Clive Rowe returns to direct and star as Dame Trot, alongside Kat B as Simple Simon Trot.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
+  "person": "Will Brenton",
+  "role": "Writer",
+  "production": "Jack and the Beanstalk (Hackney Empire)",
+  "venue": "Hackney Empire, London",
+  "url": "https://www.whatsonstage.com/news/hackney-empire-announces-casting-for-jack-and-the-beanstalk_1731767/",
+  "evidence": "The creative team comprises writer Will Brenton, original music and songs by Steven Edis, set and costume design by Cleo Pettitt, musical director, arranger, orchestrator and supervisor Wendy Gadian, choreographer Mike Ward, li…",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
+  "person": "Steven Edis",
+  "role": "Composer",
+  "production": "Jack and the Beanstalk (Hackney Empire)",
+  "venue": "Hackney Empire, London",
+  "url": "https://www.whatsonstage.com/news/hackney-empire-announces-casting-for-jack-and-the-beanstalk_1731767/",
+  "evidence": "The creative team comprises writer Will Brenton, original music and songs by Steven Edis, set and costume design by Cleo Pettitt, musical director, arranger, orchestrator and supervisor Wendy Gadian, choreographer Mike Ward, lighting designer Tim Mitchell, sound desig…",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
+  "person": "Rob Kelly",
+  "role": "Casting director",
+  "production": "Robin Hood and the Merry Mandem (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/",
+  "evidence": "Completing the creative team are choreographer Jade Hackett, lighting designer Craig West, sound designer Conrad Kira, musical director Rachel Wells, casting director Rob Kelly, and costume supervisor Chantal Short.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
+  "person": "Jade Lewis",
+  "role": "Director",
+  "production": "Robin Hood and the Merry Mandem (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/",
+  "evidence": "The piece is written by BAFTA-nominated writer Yolanda Mercy and directed by Olivier Award winner Jade Lewis, with music and lyrics by Robert Hyman and set and costume design by Stewart J.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
+  "person": "Yolanda Mercy",
+  "role": "Writer",
+  "production": "Robin Hood and the Merry Mandem (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/",
+  "evidence": "The piece is written by BAFTA-nominated writer Yolanda Mercy and directed by Olivier Award winner Jade Lewis, with music and lyrics by Robert Hyman and set and costume design by Stewart J.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
+  "person": "Robert Hyman",
+  "role": "Composer",
+  "production": "Robin Hood and the Merry Mandem (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-announces-cast-and-creative-team-for-2026-pantomime-robin-hood-and-the-merry-mandem_1732801/",
+  "evidence": "The piece is written by BAFTA-nominated writer Yolanda Mercy and directed by Olivier Award winner Jade Lewis, with music and lyrics by Robert Hyman and set and costume design by Stewart J.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-10.json"
+ },
+ {
   "person": "Becky Paris",
   "role": "Casting director",
   "production": "Julius Caesar (Sam Wanamaker Playhouse)",

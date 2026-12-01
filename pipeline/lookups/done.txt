@@ -150,3 +150,6 @@ Sherlock Holmes and the Twelve Days of Christmas, 2026 Alexandra Palace London  
 Potted Panto, 2026 Apollo Theatre London  →  2026-12-01-9.json
 Cinderella, 2026 London Palladium  →  2026-12-01-9.json
 Cinderella, 2026 Lyric Hammersmith London  →  2026-12-01-9.json
+Raymond Briggs' Father Christmas, 2026 Lyric Hammersmith London  →  2026-12-01-10.json
+Jack and the Beanstalk, 2026 Hackney Empire London  →  2026-12-01-10.json
+Robin Hood and the Merry Mandem, 2026 Theatre Royal Stratford East London  →  2026-12-01-10.json

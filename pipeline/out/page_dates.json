@@ -1,22 +1,22 @@
 {
 "": [
-"5050167ce659df735cca146a06b50d81aba55203",
+"448b4669d1378aa5a01936d5493822f1e565ec0b",
 "2026-12-01"
 ],
 "about/": [
-"fb2082c5db5bd62c4bd783d5b8a3546452e0d10b",
+"c8b78fbc3d0f0ecd18df3f0bc3fef6144ea2a8c7",
 "2026-12-01"
 ],
 "casting-directors/": [
-"ba793e9a5de2ffb5a50b054513f9ea6157d92445",
+"e4df82be8eb3aec5230728f887e57780bd02b9c0",
 "2026-12-01"
 ],
 "corrections/": [
-"62be157ef332c9e88dc74030a5183b5ae3ecd48c",
+"610f51b8caf29df941a490abd7950c0b1e684d5c",
 "2026-12-01"
 ],
 "people/": [
-"9a263a3acd994429396fb3e104d3400a1c4909e6",
+"bd3a2a16e89123432e802629b6a3cead5ad2b152",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -295,6 +295,10 @@
 "caa8aa68a19ea41ef5c4bd4d366f88653cb42b41",
 "2026-12-01"
 ],
+"people/clive-rowe/": [
+"b1dabfde03e703a7464a594679ddb5312039aed1",
+"2026-12-01"
+],
 "people/cole-escola/": [
 "11571e5f2f58eada61c99bd93ef29d39bd6beb6a",
 "2026-12-01"
@@ -429,6 +433,10 @@
 ],
 "people/emily-burns/": [
 "b3227e824d78f189701c9154442d4302fdda48d0",
+"2026-12-01"
+],
+"people/emma-earle/": [
+"12dd6a202384ee1a4533ccc9f13381c0a8ee6f5c",
 "2026-12-01"
 ],
 "people/emma-kilcoyne/": [
@@ -605,6 +613,10 @@
 ],
 "people/jacob-sparrow/": [
 "abc25a06eaacadbb8cab5255c0998d08ea49814f",
+"2026-12-01"
+],
+"people/jade-lewis/": [
+"c013f35ca7d6ee80499026668eae97f2315035a3",
 "2026-12-01"
 ],
 "people/james-brining/": [
@@ -971,6 +983,10 @@
 "0c00dc1ee5be8edeb57ffdd278d5a325dc4730b4",
 "2026-12-01"
 ],
+"people/lucy-rivers/": [
+"74b8866d9cb19c0b370770bd0141d6bb10a5cf3a",
+"2026-12-01"
+],
 "people/luke-sheppard/": [
 "8ac9576e133a01329c5ac27052f352c82fd7341e",
 "2026-12-01"
@@ -1251,12 +1267,20 @@
 "23f58bf9f3e1cd6143c6288f7a9f9c15683aa705",
 "2026-12-01"
 ],
+"people/rob-kelly/": [
+"4e4dc47113abf746ba3d159d90c4babe3b35580b",
+"2026-12-01"
+],
 "people/robert-goodale/": [
 "e5c407c5b99b83cdaa3163a5028e901b24e66a69",
 "2026-12-01"
 ],
 "people/robert-hastie/": [
 "49845d3ea59e2f956d031f341f24e1087738314d",
+"2026-12-01"
+],
+"people/robert-hyman/": [
+"61adc0b6c7bdfb267c71db4b49cf58f048058e06",
 "2026-12-01"
 ],
 "people/robert-icke/": [
@@ -1395,6 +1419,10 @@
 "78c4d68948802c3f94b40eb80f321c2f110f0d0f",
 "2026-12-01"
 ],
+"people/steven-edis/": [
+"16e7761fc522bcd30bda8006bb535407fb59c0e6",
+"2026-12-01"
+],
 "people/steven-hoggett/": [
 "531ef0813513589bf80d2766bc4c1f3dd5b10690",
 "2026-12-01"
@@ -1519,6 +1547,10 @@
 "294675ce30875d928297dc4aed09ffdb14f7348f",
 "2026-12-01"
 ],
+"people/will-brenton/": [
+"9686446f0ab436e4f4a2519c9616666ab1984108",
+"2026-12-01"
+],
 "people/will-burton/": [
 "a38b6f435317515f4085d320175d5d9429dd50d3",
 "2026-12-01"
@@ -1539,6 +1571,10 @@
 "2f7cac7baeb2642f15f3909e24c7355ab7322287",
 "2026-12-01"
 ],
+"people/yolanda-mercy/": [
+"dc9cb6d885ff15fb6474f9b448e705fac342cc5c",
+"2026-12-01"
+],
 "people/yvonne-lawlor/": [
 "1bc6a7ca8c908234b25b43ea35f4fb8d5bbfdd72",
 "2026-12-01"
@@ -1556,7 +1592,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"ec1ea78109142e0d6b5b61dcca821766ea95a4f8",
+"2176e8fcc9decd3e4c890ac3891792cb8310b70d",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1775,6 +1811,10 @@
 "607ea6f7b83b571ff8e5619f02756896c6c62088",
 "2026-12-01"
 ],
+"productions/jack-and-the-beanstalk-hackney-empire/": [
+"a755520958ac0c5ac432edd546f30d928b02aa57",
+"2026-12-01"
+],
 "productions/jeeves-and-wooster-in-perfect-nonsense-uk-tour/": [
 "aefbf58f6cf4241421783d7e519145ed7e466278",
 "2026-12-01"
@@ -1951,8 +1991,16 @@
 "48a445259f806d3708e0528767bbe36b5473592d",
 "2026-12-01"
 ],
+"productions/raymond-briggs-father-christmas-lyric-hammersmith/": [
+"fec0785ce6ef657b54993d5ee052a6225a844c4a",
+"2026-12-01"
+],
 "productions/rent-duke-of-york-s-theatre/": [
 "cc7d5f5316e2c91ba1ad5d64b719717f6998cae2",
+"2026-12-01"
+],
+"productions/robin-hood-and-the-merry-mandem-stratford-east/": [
+"2e4460a57b1dfd82619519d95e64f8434479e13d",
 "2026-12-01"
 ],
 "productions/romeo-and-juliet/": [
@@ -2136,7 +2184,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"5eb338b1925e7299d1902aedf3fc003a7296d7e5",
+"edd7bb981ea57bde4b4c64cc4af3b9c7d4a85cf2",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2243,6 +2291,10 @@
 "382468420c54bcd82263b332e6e481609bc53d08",
 "2026-12-01"
 ],
+"venues/hackney-empire-london/": [
+"fa70dcace1b4b8e47b1523a536792d4df2034249",
+"2026-12-01"
+],
 "venues/hampstead-theatre-downstairs-london/": [
 "b9130ce3f7038d771bdb8d5c699278fba78fa398",
 "2026-12-01"
@@ -2288,7 +2340,7 @@
 "2026-12-01"
 ],
 "venues/lyric-hammersmith-london/": [
-"b4dcf161ea6fb7fc80bb0e88976fc1213e5a64cc",
+"9a9696fc682880e5d9acc6a1a0fe77adc77072f5",
 "2026-12-01"
 ],
 "venues/lyric-theatre-london/": [
@@ -2421,6 +2473,10 @@
 ],
 "venues/stephen-joseph-theatre-scarborough/": [
 "1a3a76a3a529440461b65537dfb807f222d6a9a1",
+"2026-12-01"
+],
+"venues/stratford-east-london/": [
+"2181c795efeb0cee35b5b21fdcdd3ea44dfedce7",
 "2026-12-01"
 ],
 "venues/studio-theatre-curve-leicester/": [
