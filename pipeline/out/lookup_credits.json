@@ -5948,5 +5948,105 @@
   "evidence": "Writers Humphrey Ker and David Reed said: “We’ve basically done our absolute damnedest to pack in everything we love about Christmas into one show: Laughter, songs, fabulous costumes, goodwill to all and a series of gruesome and elaborate killings.",
   "rule": "K",
   "lookup_file": "2026-12-01-8.json"
+ },
+ {
+  "person": "Richard Hurst",
+  "role": "Director",
+  "production": "Potted Panto (Apollo Theatre)",
+  "venue": "Apollo Theatre, London",
+  "url": "https://theapollotheatre.co.uk/tickets/potted-panto/",
+  "evidence": "Richard Hurst / Author & Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Daniel Clarkson",
+  "role": "Writer",
+  "production": "Potted Panto (Apollo Theatre)",
+  "venue": "Apollo Theatre, London",
+  "url": "https://theapollotheatre.co.uk/tickets/potted-panto/",
+  "evidence": "Creative / Daniel Clarkson",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Jefferson Turner",
+  "role": "Writer",
+  "production": "Potted Panto (Apollo Theatre)",
+  "venue": "Apollo Theatre, London",
+  "url": "https://nimaxtheatres.com/shows/potted-panto",
+  "evidence": "Jefferson Turner / Writer/Performer",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Richard Hurst",
+  "role": "Writer",
+  "production": "Potted Panto (Apollo Theatre)",
+  "venue": "Apollo Theatre, London",
+  "url": "https://nimaxtheatres.com/shows/potted-panto",
+  "evidence": "Richard Hurst / Co-writer & Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Michael Harrison",
+  "role": "Director",
+  "production": "Cinderella (London Palladium)",
+  "venue": "London Palladium, London",
+  "url": "https://theatreweekly.com/french-and-saunders-reunite-for-cinderella-in-the-london-palladium-pantomime-2026/",
+  "evidence": "Producer and director Michael Harrison said: “Last year’s production of Sleeping Beauty broke all records at the London Palladium.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "George Dyer",
+  "role": "Composer",
+  "production": "Cinderella (London Palladium)",
+  "venue": "London Palladium, London",
+  "url": "https://www.whatsonstage.com/news/the-london-palladium-pantomime-cinderella-with-dawn-french-and-jennifer-saunders-adds-further-cast_1736295/",
+  "evidence": "This year’s Cinderella will feature set design by Mark Walters, costumes by Hugh Durrant, Teresa Nalton and Mike Coltman, choreography by Karen Bruce, lighting by Ben Cracknell, sound by Matt Peploe and music by George Dyer.",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Richard Johnston",
+  "role": "Casting director",
+  "production": "Cinderella (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://lyric.co.uk/shows/cinderella-2026",
+  "evidence": "Richard Johnston / Casting by",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Robin Belfield",
+  "role": "Director",
+  "production": "Cinderella (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://lyric.co.uk/shows/cinderella-2026",
+  "evidence": "Robin Belfield / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Joel Horwood",
+  "role": "Writer",
+  "production": "Cinderella (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://lyric.co.uk/shows/cinderella-2026",
+  "evidence": "Creative team / Joel Horwood",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Corin Buckeridge",
+  "role": "Composer",
+  "production": "Cinderella (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://lyric.co.uk/shows/cinderella-2026",
+  "evidence": "Corin Buckeridge / Composer",
+  "rule": "K",
+  "lookup_file": "2026-12-01-9.json"
  }
 ]

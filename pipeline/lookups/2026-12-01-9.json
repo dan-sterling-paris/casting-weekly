@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Potted Panto",
+    "Venue": "Apollo Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Richard Hurst",
+    "Writer": "Daniel Clarkson; Jefferson Turner; Richard Hurst",
+    "Sources": {
+      "Venue": ["https://theapollotheatre.co.uk/tickets/potted-panto/", "https://officiallondontheatre.com/show/potted-panto-111449808/"],
+      "Casting Director": [],
+      "Director": ["https://theapollotheatre.co.uk/tickets/potted-panto/", "https://nimaxtheatres.com/shows/potted-panto"],
+      "Writer": ["https://theapollotheatre.co.uk/tickets/potted-panto/", "https://nimaxtheatres.com/shows/potted-panto"]
+    }
+  },
+  {
+    "Production Name": "Cinderella",
+    "Venue": "London Palladium, London",
+    "Casting Director": "Unknown",
+    "Director": "Michael Harrison",
+    "Writer": "Music: George Dyer",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/the-london-palladium-pantomime-cinderella-with-dawn-french-and-jennifer-saunders-adds-further-cast_1736295/", "https://www.londontheatre.co.uk/theatre-news/news/dawn-french-and-jennifer-saunders-to-join-2026-palladium-pantomime"],
+      "Casting Director": [],
+      "Director": ["https://theatreweekly.com/french-and-saunders-reunite-for-cinderella-in-the-london-palladium-pantomime-2026/", "https://www.whatsonstage.com/news/the-london-palladium-pantomime-cinderella-with-dawn-french-and-jennifer-saunders-adds-further-cast_1736295/"],
+      "Writer": ["https://www.whatsonstage.com/news/the-london-palladium-pantomime-cinderella-with-dawn-french-and-jennifer-saunders-adds-further-cast_1736295/", "https://www.londontheatre.co.uk/theatre-news/news/dawn-french-and-jennifer-saunders-to-join-2026-palladium-pantomime"]
+    }
+  },
+  {
+    "Production Name": "Cinderella",
+    "Venue": "Lyric Hammersmith, London",
+    "Casting Director": "Richard Johnston",
+    "Director": "Robin Belfield",
+    "Writer": "Joel Horwood; Music: Corin Buckeridge",
+    "Sources": {
+      "Venue": ["https://lyric.co.uk/shows/cinderella-2026", "https://theatreweekly.com/full-cast-announced-for-lyric-hammersmith-theatres-cinderella-pantomime/"],
+      "Casting Director": ["https://lyric.co.uk/shows/cinderella-2026", "https://theatreweekly.com/full-cast-announced-for-lyric-hammersmith-theatres-cinderella-pantomime/"],
+      "Director": ["https://lyric.co.uk/shows/cinderella-2026", "https://theatreweekly.com/full-cast-announced-for-lyric-hammersmith-theatres-cinderella-pantomime/"],
+      "Writer": ["https://lyric.co.uk/shows/cinderella-2026", "https://theatreweekly.com/full-cast-announced-for-lyric-hammersmith-theatres-cinderella-pantomime/"]
+    }
+  }
+]
