@@ -1,22 +1,22 @@
 {
 "": [
-"b114a2adc408ae24e223d8e224e9060b4e41eab2",
+"52e6d3cc527c5790f84646b528152acfc46778bf",
 "2026-12-01"
 ],
 "about/": [
-"4e6c3e92bacc5e642ba18a71206010a841485e0b",
+"053f8f8df890772ba4b70da8f142ccfbbcf0732b",
 "2026-12-01"
 ],
 "casting-directors/": [
-"7959667a9b5fcc09a281d5b947fda7b952a175cb",
+"c0dbd10761d61eeab3e25a416f1820b86397d81d",
 "2026-12-01"
 ],
 "corrections/": [
-"77e0a2a47aff9781a105618aec0176f9beeee986",
+"89c569262d7cfb5540c29096b0fceca66e174248",
 "2026-12-01"
 ],
 "people/": [
-"f4ba86794043bcc25cf4bae00a78222c4ec3cbee",
+"c301cde55cf3ad4801b06f7b5f5de11945cb7b09",
 "2026-12-01"
 ],
 "people/abe-burrows/": [
@@ -40,7 +40,7 @@
 "2026-12-01"
 ],
 "people/alain-boublil/": [
-"a5633f72f9cdfe67e002c7a811342b8d943a0695",
+"430003304c34be576dfe1ec3ef199bee6304ed21",
 "2026-12-01"
 ],
 "people/alan-bennett/": [
@@ -316,7 +316,7 @@
 "2026-12-01"
 ],
 "people/claude-michel-schonberg/": [
-"caa8aa68a19ea41ef5c4bd4d366f88653cb42b41",
+"932a200e167af02e2e821d3d4ead9d602715ed18",
 "2026-12-01"
 ],
 "people/clive-rowe/": [
@@ -584,7 +584,7 @@
 "2026-12-01"
 ],
 "people/heather-basten/": [
-"b77df8cbd7898b2cf0666200d0cb2e283f98c6db",
+"7d12f426d1e82c7fe0555b6fc591097c5619c6b3",
 "2026-12-01"
 ],
 "people/heather-hach/": [
@@ -700,11 +700,15 @@
 "2026-12-01"
 ],
 "people/jay-miller/": [
-"329899d96db6523f093d1b41d73d200b5f369c9f",
+"dd2b1568bdb4366d8be48bff9d9bfe09431a3a13",
 "2026-12-01"
 ],
 "people/jean-marc-natel/": [
 "8360c75fe926af9cec2c3b4462f409e0cca47adf",
+"2026-12-01"
+],
+"people/jean-pierre-van-der-spuy/": [
+"c25aba7bbf202ab4b7c9ccc8f2c700162e9fb2b6",
 "2026-12-01"
 ],
 "people/jeff-blim/": [
@@ -1140,7 +1144,7 @@
 "2026-12-01"
 ],
 "people/matthew-dunster/": [
-"412033ba01549ae72e53bce84ebc9ac4b2a0e8f8",
+"b9ca64571ef9637d2bef0faeac45914ad70fae1d",
 "2026-12-01"
 ],
 "people/matthew-warchus/": [
@@ -1165,6 +1169,10 @@
 ],
 "people/michael-harrison/": [
 "b1ef13b04da71389be3f1871719b6849c9724e1d",
+"2026-12-01"
+],
+"people/michael-mahler/": [
+"dd552dd533cbbdebda296fb963cdeb7fc17b79ef",
 "2026-12-01"
 ],
 "people/mitch-donaldson/": [
@@ -1327,6 +1335,10 @@
 "a5ffd04ddc4bab2510d6463e710b9dcf2ebdaeba",
 "2026-12-01"
 ],
+"people/rebecca-reid/": [
+"2c412060ad58f9da3ea9a4a8b3a8b08d01ec074e",
+"2026-12-01"
+],
 "people/recent-cutbacks/": [
 "92ff188703fec5966b248176fd8d72e232cc5032",
 "2026-12-01"
@@ -1353,6 +1365,10 @@
 ],
 "people/richard-lewis/": [
 "6ba4ef7dc4836e307971890373f23a28f00a71de",
+"2026-12-01"
+],
+"people/richard-maltby-jr/": [
+"c090c6bea1ebef7e19b935fb01a31ab354324b3e",
 "2026-12-01"
 ],
 "people/richard-stilgoe/": [
@@ -1724,7 +1740,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"d07075358f99b7420b3e211e0d7502a8869368a6",
+"0a199b137e208cecc6de043ebb7f268755002661",
 "2026-12-01"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1867,6 +1883,10 @@
 "01cbca8c8bf0f4b45555f3a28b5ffe3bd8d5a214",
 "2026-12-01"
 ],
+"productions/company-the-yard-theatre/": [
+"4cb762acccb0f5860ee0aa4480ace265bd608319",
+"2026-12-01"
+],
 "productions/daisy-and-the-trouble-with-christmas-studio-theatre/": [
 "03af91a071cf79cb738b40ba9b87b3f9ce9d14f6",
 "2026-12-01"
@@ -1963,6 +1983,10 @@
 "1bf0fced02eb7342a7f722a6fdf541dc4f461959",
 "2026-12-01"
 ],
+"productions/history-wyndham-s-theatre/": [
+"86b6fd1b0e87b0d9607c7aff2cbff3a9cff6671b",
+"2026-12-01"
+],
 "productions/how-the-grinch-stole-christmas-quarry-theatre/": [
 "8404d907977b2a71d5fa809eb12b23a67f333b0d",
 "2026-12-01"
@@ -2012,7 +2036,7 @@
 "2026-12-01"
 ],
 "productions/lear-the-yard-theatre/": [
-"a53db046cd8fcec4b5c8d3b658aee9c31b2d09ab",
+"78709a08b7526807babc9d06113f5f652a8860b9",
 "2026-12-01"
 ],
 "productions/legally-blonde-the-musical-london-coliseum/": [
@@ -2065,6 +2089,10 @@
 ],
 "productions/miss-bennet-christmas-at-pemberley-park-theatre/": [
 "c02732561f94f6c74ff9e8eb950448cb220325cf",
+"2026-12-01"
+],
+"productions/miss-saigon-prince-edward-theatre/": [
+"639e8b3b2ee2f659c2e8c13e132983e198695fd6",
 "2026-12-01"
 ],
 "productions/monument/": [
@@ -2244,7 +2272,7 @@
 "2026-12-01"
 ],
 "productions/the-afronauts/": [
-"d00069fd5f0e96f1a55e746754cddc643e695e65",
+"3c33cd09d3ca823d2a475a9712c63904ae9e5846",
 "2026-12-01"
 ],
 "productions/the-animals-come-to-the-table-sam-wanamaker-playhouse/": [
@@ -2396,7 +2424,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"e4d2331064f4c2e8afa94e4251ab761287de3001",
+"9410ffba5f1b6a916b0936dfeee49c98ec7ac3e7",
 "2026-12-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2640,7 +2668,7 @@
 "2026-12-01"
 ],
 "venues/prince-edward-theatre-london/": [
-"18894da4b43d7b02d9ac693f303f01d9fdd82e47",
+"8e791252f8b32ca9850a25ba85a73535cbea1a8a",
 "2026-12-01"
 ],
 "venues/prince-of-wales-theatre-london/": [
@@ -2728,7 +2756,7 @@
 "2026-12-01"
 ],
 "venues/the-yard-theatre-london/": [
-"782dc8799f61156e9ea8b047bec7761d855f23cc",
+"e01eaa62e5e985f38dc47391817033b6a29cf453",
 "2026-12-01"
 ],
 "venues/theatre-royal-drury-lane-london/": [
@@ -2776,7 +2804,7 @@
 "2026-12-01"
 ],
 "venues/wyndham-s-theatre-london/": [
-"1c3c08840ce1b5bc9b83a5ac994aa5df00a8b12f",
+"e73ea14a88e091ef53fe7bc4b21c97137770b818",
 "2026-12-01"
 ],
 "venues/young-vic-london/": [

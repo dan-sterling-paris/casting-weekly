@@ -2059,5 +2059,26 @@
   "final": "https://www.whatsonstage.com/news/the-traitors-stage-version-announces-dates-venues-and-five-show-format_1725014/",
   "title": "The Traitors stage version announces dates, venues and five-show format",
   "file": "0085b432b26b79b0.txt"
+ },
+ "https://www.broadwayworld.com/article/MISS-SAIGON-to-Play-a-West-End-Season-at-the-Prince-Edward-Theatre-in-2027-20260202": {
+  "status": 200,
+  "fetched_at": "2026-12-01T18:47:57Z",
+  "final": "https://www.broadwayworld.com/westend/article/MISS-SAIGON-to-Play-a-West-End-Season-at-the-Prince-Edward-Theatre-in-2027-20260202",
+  "title": "MISS SAIGON to Play a West End Season at the Prince Edward Theatre in 2027",
+  "file": "2e978f655c76107d.txt"
+ },
+ "https://www.whatsonstage.com/news/rosalind-eleazar-and-john-malkovich-to-star-in-west-end-premiere-of-history_1737499/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T18:48:00Z",
+  "final": "https://www.whatsonstage.com/news/rosalind-eleazar-and-john-malkovich-to-star-in-west-end-premiere-of-history_1737499/",
+  "title": "Rosalind Eleazar and John Malkovich to star in West End premiere of History",
+  "file": "3d66cd7a1f48fd02.txt"
+ },
+ "https://www.whatsonstage.com/news/company-to-be-revived-for-london-run-and-tour_1737315/": {
+  "status": 200,
+  "fetched_at": "2026-12-01T18:48:02Z",
+  "final": "https://www.whatsonstage.com/news/company-to-be-revived-for-london-run-and-tour_1737315/",
+  "title": "Company to be revived for London run and tour",
+  "file": "a904e85f6e1eca9a.txt"
  }
 }
