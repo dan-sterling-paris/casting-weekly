@@ -184,3 +184,6 @@ Coriolanus, 2027 RSC  →  2026-12-01-20.json
 Savage, 2027 UK Tour  →  2026-12-01-20.json
 The King's Speech, 2027 UK Tour  →  2026-12-01-20.json
 Million Dollar Quartet, 2027 UK Tour  →  2026-12-01-21.json
+Three and a Bit, 2027 Almeida Theatre London  →  2026-12-03-1.json
+The Inequalities, 2027 Almeida Theatre London  →  2026-12-03-1.json
+Musculus, 2027 Almeida Theatre London  →  2026-12-03-1.json

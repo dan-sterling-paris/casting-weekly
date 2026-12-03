@@ -7128,5 +7128,75 @@
   "evidence": "Corin Buckeridge / Composer",
   "rule": "K",
   "lookup_file": "2026-12-01-9.json"
+ },
+ {
+  "person": "Amy Ball",
+  "role": "Casting director",
+  "production": "Three and a Bit (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.whatsonstage.com/news/almeida-theatre-reveals-cast-for-caryl-churchills-three-and-a-bit_1737166/",
+  "evidence": "Three and a Bit will also have set design by Miriam Buether, costume design by Evie Gurney, lighting design by Paule Constable, sound design by Christopher Shutt, illusions by Chris Fisher, casting by Amy Ball, costume supervision by Sabia Smith, props supervision by Laura Flowers, voice coaching by Hazel Holder and assistant direction by Marlie Haco.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-1.json"
+ },
+ {
+  "person": "James Macdonald",
+  "role": "Director",
+  "production": "Three and a Bit (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.whatsonstage.com/news/almeida-theatre-reveals-cast-for-caryl-churchills-three-and-a-bit_1737166/",
+  "evidence": "The series of new short plays will be directed by James Macdonald and will follow the premiere of the new short play Triumph.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-1.json"
+ },
+ {
+  "person": "Caryl Churchill",
+  "role": "Writer",
+  "production": "Three and a Bit (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://theatreweekly.com/almeida-theatre-announces-full-cast-for-caryl-churchills-world-premiere-of-three-and-a-bit/",
+  "evidence": "The Almeida Theatre has announced full casting for the world premiere of Three and a Bit, a new collection of plays by acclaimed playwright Caryl Churchill.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-1.json"
+ },
+ {
+  "person": "Jacob Sparrow",
+  "role": "Casting director",
+  "production": "The Inequalities (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.whatsonstage.com/news/alexander-zeldins-the-inequalities-to-transfer-to-rscs-the-other-place-after-london-run_1737991/",
+  "evidence": "Also on the creative team are set designer Rosanna Vize, costume designer Natasha Jenkins, lighting designer Marc Williams, sound designer Josh Anio Grigg, movement director Marcin Rudy and casting director Jacob Sparrow with original set designs by Natasha Jenkins.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-1.json"
+ },
+ {
+  "person": "Alexander Zeldin",
+  "role": "Director",
+  "production": "The Inequalities (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.whatsonstage.com/news/alexander-zeldins-the-inequalities-to-transfer-to-rscs-the-other-place-after-london-run_1737991/",
+  "evidence": "The RSC’s co-artistic directors, Tamara Harvey and Daniel Evans said today: “These three remarkable plays, written and directed by Alexander Zeldin, reflect our ambition to collaborate with the very best artists, to create thrilling, contemporary theatre that speaks to our world now.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-1.json"
+ },
+ {
+  "person": "Alexander Zeldin",
+  "role": "Writer",
+  "production": "The Inequalities (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.whatsonstage.com/news/alexander-zeldins-the-inequalities-to-transfer-to-rscs-the-other-place-after-london-run_1737991/",
+  "evidence": "The RSC’s co-artistic directors, Tamara Harvey and Daniel Evans said today: “These three remarkable plays, written and directed by Alexander Zeldin, reflect our ambition to collaborate with the very best artists, to create thrilling, contemporary theatre that speaks to our world now.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-1.json"
+ },
+ {
+  "person": "Dominic Cooke",
+  "role": "Director",
+  "production": "Musculus (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+  "evidence": "Almeida Theatre announces new season – the first for artistic director Dominic Cooke, including David Tennant, Caryl Churchill and more",
+  "rule": "K",
+  "lookup_file": "2026-12-03-1.json"
  }
 ]
