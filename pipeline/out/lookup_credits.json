@@ -7198,5 +7198,65 @@
   "evidence": "Almeida Theatre announces new season – the first for artistic director Dominic Cooke, including David Tennant, Caryl Churchill and more",
   "rule": "K",
   "lookup_file": "2026-12-03-1.json"
+ },
+ {
+  "person": "Sophie Drake",
+  "role": "Director",
+  "production": "The Right Woman (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+  "evidence": "Olivier Award winner Chris Bush returns to the Almeida with the world premiere of political thriller The Right Woman, directed by Sophie Drake.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-2.json"
+ },
+ {
+  "person": "Emily Burns",
+  "role": "Director",
+  "production": "Samira (National Theatre)",
+  "venue": "National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/cast-announced-for-samira-at-the-national-theatre",
+  "evidence": "Joining director Emily Burns in the artistic team are set and costume designer Frankie Bradshaw, lighting designer Joshua Pharo, sound designer George Dennis, video designer Akhila Krishnan, illusions designer Chris Fisher, and voice coach Shereen Ibrahim.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-2.json"
+ },
+ {
+  "person": "Carmen Nasr",
+  "role": "Writer",
+  "production": "Samira (National Theatre)",
+  "venue": "National Theatre, London",
+  "url": "https://www.london-theatreland.co.uk/shows/national-theatre-dorfman/samira",
+  "evidence": "Creative / Written by Carmen Nasr",
+  "rule": "K",
+  "lookup_file": "2026-12-03-2.json"
+ },
+ {
+  "person": "Naomi Downham",
+  "role": "Casting director",
+  "production": "Mr Loverman (National Theatre)",
+  "venue": "National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/",
+  "evidence": "Wigs, hair and make-up design will be by Cynthia De La Rosa, with casting by Naomi Downham, dialect coaching by Hazel Holder, and voice coaching by Cathleen McCarron.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-2.json"
+ },
+ {
+  "person": "Paulette Randall",
+  "role": "Director",
+  "production": "Mr Loverman (National Theatre)",
+  "venue": "National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/",
+  "evidence": "Paulette Randall will direct the staging, which spans six decades from Antigua to modern-day London.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-2.json"
+ },
+ {
+  "person": "Natasha Gordon",
+  "role": "Writer",
+  "production": "Mr Loverman (National Theatre)",
+  "venue": "National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/",
+  "evidence": "Natasha Gordon will adapt Bernardine Evaristo’s novel Mr Loverman for the stage at the Lyttelton Theatre.",
+  "rule": "K",
+  "lookup_file": "2026-12-03-2.json"
  }
 ]

@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "The Right Woman",
+    "Venue": "Almeida Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Sophie Drake",
+    "Writer": "Chris Bush",
+    "Sources": {
+      "Venue": ["https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season", "https://almeida.co.uk/whats-on/"],
+      "Casting Director": [],
+      "Director": ["https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season"],
+      "Writer": ["https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season"]
+    }
+  },
+  {
+    "Production Name": "Samira",
+    "Venue": "National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Emily Burns",
+    "Writer": "Carmen Nasr",
+    "Sources": {
+      "Venue": ["https://www.londontheatre.co.uk/theatre-news/news/cast-announced-for-samira-at-the-national-theatre", "https://www.london-theatreland.co.uk/shows/national-theatre-dorfman/samira"],
+      "Casting Director": [],
+      "Director": ["https://www.londontheatre.co.uk/theatre-news/news/cast-announced-for-samira-at-the-national-theatre", "https://www.london-theatreland.co.uk/shows/national-theatre-dorfman/samira"],
+      "Writer": ["https://www.london-theatreland.co.uk/shows/national-theatre-dorfman/samira", "https://www.londontheatre.co.uk/theatre-news/news/cast-announced-for-samira-at-the-national-theatre"]
+    }
+  },
+  {
+    "Production Name": "Mr Loverman",
+    "Venue": "National Theatre, London",
+    "Casting Director": "Naomi Downham",
+    "Director": "Paulette Randall",
+    "Writer": "Adapted by Natasha Gordon",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/", "https://www.londontheatre.co.uk/theatre-news/news/danny-sapani-gary-beadle-jo-martin-to-star-in-mr-loverman-at-the-national-theatre"],
+      "Casting Director": ["https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/"],
+      "Director": ["https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/", "https://www.londontheatre.co.uk/theatre-news/news/danny-sapani-gary-beadle-jo-martin-to-star-in-mr-loverman-at-the-national-theatre"],
+      "Writer": ["https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/", "https://www.londontheatre.co.uk/theatre-news/news/danny-sapani-gary-beadle-jo-martin-to-star-in-mr-loverman-at-the-national-theatre"]
+    }
+  }
+]

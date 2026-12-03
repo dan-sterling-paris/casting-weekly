@@ -187,3 +187,6 @@ Million Dollar Quartet, 2027 UK Tour  →  2026-12-01-21.json
 Three and a Bit, 2027 Almeida Theatre London  →  2026-12-03-1.json
 The Inequalities, 2027 Almeida Theatre London  →  2026-12-03-1.json
 Musculus, 2027 Almeida Theatre London  →  2026-12-03-1.json
+The Right Woman, 2027 Almeida Theatre London  →  2026-12-03-2.json
+Samira, 2027 National Theatre Dorfman London  →  2026-12-03-2.json
+Mr Loverman, 2027 National Theatre Lyttelton London  →  2026-12-03-2.json

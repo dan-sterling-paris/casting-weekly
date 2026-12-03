@@ -2192,5 +2192,33 @@
   "final": "https://almeida.co.uk/whats-on/",
   "title": "What's On & Tickets | Almeida Theatre, London",
   "file": "e0df5452fcfd35c6.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season": {
+  "status": 200,
+  "fetched_at": "2026-12-03T08:48:27Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+  "title": "David Tennant, Caryl Churchill, Chris Bush, and more attached to Almeida Theatre's new season | London Theatre",
+  "file": "11d43ffa0e885591.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/cast-announced-for-samira-at-the-national-theatre": {
+  "status": 200,
+  "fetched_at": "2026-12-03T08:48:29Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/cast-announced-for-samira-at-the-national-theatre",
+  "title": "Cast announced for 'Samira' at the National Theatre | London Theatre",
+  "file": "853cae9b1afa7f68.txt"
+ },
+ "https://www.london-theatreland.co.uk/shows/national-theatre-dorfman/samira": {
+  "status": 200,
+  "fetched_at": "2026-12-03T08:48:31Z",
+  "final": "https://www.london-theatreland.co.uk/shows/national-theatre-dorfman/samira",
+  "title": "Samira · National Theatre, Dorfman London, LON · 4 Feb 2027 - 13 Mar 2027 · Tickets, information, reviews",
+  "file": "775cc6911bb43191.txt"
+ },
+ "https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/": {
+  "status": 200,
+  "fetched_at": "2026-12-03T08:48:33Z",
+  "final": "https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/",
+  "title": "Bernardine Evaristo’s novel Mr Loverman to be adapted for the stage – with cast confirmed",
+  "file": "ee1c9ca022421a6f.txt"
  }
 }
