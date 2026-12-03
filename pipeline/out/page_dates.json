@@ -1,22 +1,22 @@
 {
 "": [
-"d3463c875729f9684a80137949ebc355e390f2be",
+"e243f0c52ca3d5ac6f0e45ab55b6827379e5c7ec",
 "2026-12-03"
 ],
 "about/": [
-"cd597e6d722d41117114ff2c42b1cff04be193aa",
+"3310e4f2991af0b5d5dfa73a2c2e9846bcbe7d24",
 "2026-12-03"
 ],
 "casting-directors/": [
-"7c10ab5e9ea2ef49c9d25502b15d75e76db05836",
+"0028dbf0fef62c9b5455692317767868699ca319",
 "2026-12-03"
 ],
 "corrections/": [
-"9559c2ae05ccde7cb13a6a5b55f16ac0c7aa3807",
+"56bfa6b21de5e9ce7dd98b3150d95a58e838f445",
 "2026-12-03"
 ],
 "people/": [
-"bbec25db5a4baecb3e4b1869f6582868a2069576",
+"d66c27b723d66c15c2a2cfe503cf4ecbdfbfd18a",
 "2026-12-03"
 ],
 "people/abe-burrows/": [
@@ -238,6 +238,10 @@
 "people/carl-grose/": [
 "3365af2d33a0548ad1173587c907837a3fa1786f",
 "2026-12-01"
+],
+"people/carmen-nasr/": [
+"714ebd5298ff6f30d9e94a07cda3afb6892c4351",
+"2026-12-03"
 ],
 "people/caroline-jay-ranger/": [
 "70936d93a04bc9a9b741f6efb200709afc97b688",
@@ -476,8 +480,8 @@
 "2026-12-01"
 ],
 "people/emily-burns/": [
-"b3227e824d78f189701c9154442d4302fdda48d0",
-"2026-12-01"
+"34f5c99a7e4728036318131600965928975b0daf",
+"2026-12-03"
 ],
 "people/emma-earle/": [
 "12dd6a202384ee1a4533ccc9f13381c0a8ee6f5c",
@@ -1216,8 +1220,8 @@
 "2026-12-01"
 ],
 "people/naomi-downham/": [
-"569aca40622c24c3e550789172a33f1580ed74c5",
-"2026-12-01"
+"f031c30dab20b0b611800f4b395c448a00457bdd",
+"2026-12-03"
 ],
 "people/natalie-gallacher/": [
 "1f6b7169fcc6a922f6ce24edb7d392e42795a7e8",
@@ -1226,6 +1230,10 @@
 "people/natalie-ibu/": [
 "627d5b326fd800ff18e251caf4bb8be454bfef32",
 "2026-12-01"
+],
+"people/natasha-gordon/": [
+"03dbc6c1952b0f4ba8b269770478240e36eb6b82",
+"2026-12-03"
 ],
 "people/natasha-hodgson/": [
 "b56927ec23646832ff8b202d0b831cf8372f8bb5",
@@ -1310,6 +1318,10 @@
 "people/paul-wooller/": [
 "642eda83368a46ae57bdcb31e50b2f9acebbd3c9",
 "2026-12-01"
+],
+"people/paulette-randall/": [
+"13e273a4aa8770e39283089e49308f58e42154b7",
+"2026-12-03"
 ],
 "people/pearson-casting/": [
 "868064f2c1104af06e9476294a679c723edcf9c0",
@@ -1551,6 +1563,10 @@
 "44bbda9fca03f009b6f3668c0927059bb82c5f59",
 "2026-12-01"
 ],
+"people/sophie-drake/": [
+"e6cdb00f5cf92b28ce3da58797c9faf28ef9c4f8",
+"2026-12-03"
+],
 "people/stephen-beresford/": [
 "c8f85ce7b8927ed34458a7730bbe2c571b834aa7",
 "2026-12-01"
@@ -1768,7 +1784,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"44e10bbb41d1ac9a01928865e846c41067bdb711",
+"548a64df04d6bff2e2d528d2d0c2f74efaf71ffa",
 "2026-12-03"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1916,8 +1932,8 @@
 "2026-12-01"
 ],
 "productions/cloud-9-lyttelton-theatre/": [
-"01cbca8c8bf0f4b45555f3a28b5ffe3bd8d5a214",
-"2026-12-01"
+"00b9df6b439c5bcfa32d94124d52da191a486c6f",
+"2026-12-03"
 ],
 "productions/company-the-yard-theatre/": [
 "4cb762acccb0f5860ee0aa4480ace265bd608319",
@@ -2151,6 +2167,10 @@
 "33482cb37ea483b27408740abddf964e822685c1",
 "2026-12-01"
 ],
+"productions/mr-loverman-national-theatre/": [
+"68112dfd4615fba5378848e705e54fd93a022923",
+"2026-12-03"
+],
 "productions/mrs-doubtfire/": [
 "a84eb7e3613b0001c5866b77e3cf27ae8e9c46d0",
 "2026-12-01"
@@ -2270,6 +2290,10 @@
 "productions/room-on-the-broom-live-on-stage-lyric-theatre/": [
 "8d03a114774f22c767b7ef2d17a09a51c587a36b",
 "2026-12-01"
+],
+"productions/samira-national-theatre/": [
+"8a519dfc3269f13c2186331f4a43b0bfc35883cb",
+"2026-12-03"
 ],
 "productions/savage-uk-tour/": [
 "afc77c3b8bef036c6e33aa7835cd5879e4f348a0",
@@ -2423,6 +2447,10 @@
 "31b177c29c2f914e1df6a1451d9bb137836ecfd5",
 "2026-12-01"
 ],
+"productions/the-right-woman-almeida-theatre/": [
+"c458174773be296e8c0d1b4eb48517d342a81bfd",
+"2026-12-03"
+],
 "productions/the-rise-and-fall-of-little-voice-uk-tour/": [
 "d5ee91ae6455e88d19d69dc3a9005ec2024a6d50",
 "2026-12-01"
@@ -2492,7 +2520,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"21cd97b49b81db1ed3185b2cc577b00cefbfca3c",
+"7b75fb8f050d2dba8dd7c25e323477067fc281dd",
 "2026-12-03"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2508,7 +2536,7 @@
 "2026-12-01"
 ],
 "venues/almeida-theatre-london/": [
-"3de93afe96b6b46ff2baf9925a4435d6d31b2866",
+"9ab969eba3d456196914aa820e2ac4dbb487353d",
 "2026-12-03"
 ],
 "venues/apollo-theatre-london/": [
@@ -2690,6 +2718,10 @@
 "venues/menier-chocolate-factory-london/": [
 "e87f816aa8901a98738e38282ccadbe68015ae6c",
 "2026-12-01"
+],
+"venues/national-theatre-london/": [
+"8b973ee6a8c2e166c2de884cf5f7d444ba40100c",
+"2026-12-03"
 ],
 "venues/new-vic-theatre-newcastle-under-lyme/": [
 "81198c6008a89280248ef9a954efa63b904f3dc0",
