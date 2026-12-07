@@ -193,3 +193,6 @@ Mr Loverman, 2027 National Theatre Lyttelton London  →  2026-12-03-2.json
 Major, 2027 National Theatre Olivier London  →  2026-12-07-1.json
 Glorious Madness, 2027 National Theatre Dorfman London  →  2026-12-07-1.json
 West Side Story, 2027 National Theatre Olivier London  →  2026-12-07-1.json
+No Man's Land, 2027 Donmar Warehouse London  →  2026-12-07-2.json
+The Truth, 2027 Theatre Royal Haymarket London  →  2026-12-07-2.json
+Nanny McPhee, 2027 Aldwych Theatre London  →  2026-12-07-2.json

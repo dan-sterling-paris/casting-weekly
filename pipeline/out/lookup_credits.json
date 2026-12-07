@@ -7388,5 +7388,85 @@
   "evidence": "With music by Leonard Bernstein and lyrics by Stephen Sondheim, the production will be co-directed by Marianne Elliott and Miranda Cromwell.",
   "rule": "K",
   "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Patrick Marber",
+  "role": "Director",
+  "production": "No Man's Land (Donmar Warehouse)",
+  "venue": "Donmar Warehouse, London",
+  "url": "https://playbill.com/article/simon-russell-beale-rupert-everett-will-lead-donmar-warehouse-no-mans-land",
+  "evidence": "Tony winner Patrick Marber (Leopoldstadt) will direct, with performances running February 13-April 10, 2027.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-2.json"
+ },
+ {
+  "person": "Lindsay Posner",
+  "role": "Director",
+  "production": "The Truth (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/the-truth-to-return-to-the-west-end-in-2027",
+  "evidence": "Directed by Lindsay Posner and written by Academy Award winner and Olivier nominee Florian Zeller, with a translation by Christopher Hampton, The Truth follows two intertwined couples whose loyalty to one another is thrown into question.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-2.json"
+ },
+ {
+  "person": "Florian Zeller",
+  "role": "Writer",
+  "production": "The Truth (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/the-truth-to-return-to-the-west-end-in-2027",
+  "evidence": "The show is written by Florian Zeller, in a translation by Christopher Hampton",
+  "rule": "K",
+  "lookup_file": "2026-12-07-2.json"
+ },
+ {
+  "person": "Christopher Hampton",
+  "role": "Writer",
+  "production": "The Truth (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/the-truth-to-return-to-the-west-end-in-2027",
+  "evidence": "The show is written by Florian Zeller, in a translation by Christopher Hampton",
+  "rule": "K",
+  "lookup_file": "2026-12-07-2.json"
+ },
+ {
+  "person": "Natalie Gallacher",
+  "role": "Casting director",
+  "production": "Nanny McPhee (Aldwych Theatre)",
+  "venue": "Aldwych Theatre, London",
+  "url": "https://www.whatsonstage.com/news/nanny-mcphee-musical-announces-west-end-dates-and-details_1734849/",
+  "evidence": "Casting is by Natalie Gallacher for Pippa Aillon and Natalie Gallacher Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-2.json"
+ },
+ {
+  "person": "Katy Rudd",
+  "role": "Director",
+  "production": "Nanny McPhee (Aldwych Theatre)",
+  "venue": "Aldwych Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/emma-thompsons-nanny-mcphee-musical-announces-further-details",
+  "evidence": "The creative team includes director Katy Rudd, with set and costume designs by Rob Howell, musical staging and choreography by Ellen Kane, orchestrations by Simon Hale, music supervision by Nigel Lilley, music arrangements by…",
+  "rule": "K",
+  "lookup_file": "2026-12-07-2.json"
+ },
+ {
+  "person": "Emma Thompson",
+  "role": "Writer",
+  "production": "Nanny McPhee (Aldwych Theatre)",
+  "venue": "Aldwych Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/emma-thompsons-nanny-mcphee-musical-announces-further-details",
+  "evidence": "Emma Thompson and Gary Clark have written the world premiere of new musical Nanny McPhee",
+  "rule": "K",
+  "lookup_file": "2026-12-07-2.json"
+ },
+ {
+  "person": "Gary Clark",
+  "role": "Composer",
+  "production": "Nanny McPhee (Aldwych Theatre)",
+  "venue": "Aldwych Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/emma-thompsons-nanny-mcphee-musical-announces-further-details",
+  "evidence": "With a book by Academy Award-winning actor and screenwriter Emma Thompson, and music by singer-songwriter Gary Clark, the show tells the story of a mysterious and magical Nanny, who arrives at the Browns’ door to discover a family in chaos.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-2.json"
  }
 ]

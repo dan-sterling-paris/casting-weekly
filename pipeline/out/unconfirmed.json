@@ -301,5 +301,15 @@
   "urls": [
    "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season"
   ]
+ },
+ {
+  "show": "No Man's Land",
+  "role": "Writer",
+  "name": "Harold Pinter",
+  "reason": "role_missing",
+  "urls": [
+   "https://playbill.com/article/simon-russell-beale-rupert-everett-will-lead-donmar-warehouse-no-mans-land",
+   "https://www.londontheatre.co.uk/theatre-news/news/simon-russell-beale-rupert-everett-and-more-to-star-in-donmar-warehouse-new-season"
+  ]
  }
 ]

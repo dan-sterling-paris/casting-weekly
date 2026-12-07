@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "No Man's Land",
+    "Venue": "Donmar Warehouse, London",
+    "Casting Director": "Unknown",
+    "Director": "Patrick Marber",
+    "Writer": "Harold Pinter",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/donmar-warehouse-unveils-2026-27-season-shows-featuring-simon-russell-beale-rupert-everett-and-elvis-corpse-comedy_1727908/", "https://playbill.com/article/simon-russell-beale-rupert-everett-will-lead-donmar-warehouse-no-mans-land"],
+      "Casting Director": [],
+      "Director": ["https://playbill.com/article/simon-russell-beale-rupert-everett-will-lead-donmar-warehouse-no-mans-land", "https://www.whatsonstage.com/news/donmar-warehouse-unveils-2026-27-season-shows-featuring-simon-russell-beale-rupert-everett-and-elvis-corpse-comedy_1727908/", "https://www.londontheatre.co.uk/theatre-news/news/simon-russell-beale-rupert-everett-and-more-to-star-in-donmar-warehouse-new-season"],
+      "Writer": ["https://playbill.com/article/simon-russell-beale-rupert-everett-will-lead-donmar-warehouse-no-mans-land", "https://www.londontheatre.co.uk/theatre-news/news/simon-russell-beale-rupert-everett-and-more-to-star-in-donmar-warehouse-new-season"]
+    }
+  },
+  {
+    "Production Name": "The Truth",
+    "Venue": "Theatre Royal Haymarket, London",
+    "Casting Director": "Unknown",
+    "Director": "Lindsay Posner",
+    "Writer": "Florian Zeller; Translation: Christopher Hampton",
+    "Sources": {
+      "Venue": ["https://www.londontheatre.co.uk/theatre-news/news/the-truth-to-return-to-the-west-end-in-2027", "https://www.whatsonstage.com/news/the-truth-to-return-to-the-west-end-and-tour-with-casting-confirmed_1734630/", "https://www.whatsonstage.com/shows/london-theatre/west-end-theatre/the-truth_1734636/"],
+      "Casting Director": [],
+      "Director": ["https://www.londontheatre.co.uk/theatre-news/news/the-truth-to-return-to-the-west-end-in-2027", "https://www.whatsonstage.com/news/the-truth-to-return-to-the-west-end-and-tour-with-casting-confirmed_1734630/"],
+      "Writer": ["https://www.londontheatre.co.uk/theatre-news/news/the-truth-to-return-to-the-west-end-in-2027", "https://www.whatsonstage.com/news/the-truth-to-return-to-the-west-end-and-tour-with-casting-confirmed_1734630/"]
+    }
+  },
+  {
+    "Production Name": "Nanny McPhee",
+    "Venue": "Aldwych Theatre, London",
+    "Casting Director": "Natalie Gallacher",
+    "Director": "Katy Rudd",
+    "Writer": "Book: Emma Thompson; Music: Gary Clark",
+    "Sources": {
+      "Venue": ["https://www.londontheatre.co.uk/theatre-news/news/emma-thompsons-nanny-mcphee-musical-announces-further-details", "https://www.whatsonstage.com/news/nanny-mcphee-musical-announces-west-end-dates-and-details_1734849/", "https://www.londonboxoffice.co.uk/news/post/nanny-mcphee-announces-dates-and-venue"],
+      "Casting Director": ["https://www.whatsonstage.com/news/nanny-mcphee-musical-announces-west-end-dates-and-details_1734849/"],
+      "Director": ["https://www.londontheatre.co.uk/theatre-news/news/emma-thompsons-nanny-mcphee-musical-announces-further-details", "https://www.whatsonstage.com/news/nanny-mcphee-musical-announces-west-end-dates-and-details_1734849/", "https://www.londonboxoffice.co.uk/news/post/nanny-mcphee-announces-dates-and-venue"],
+      "Writer": ["https://www.londontheatre.co.uk/theatre-news/news/emma-thompsons-nanny-mcphee-musical-announces-further-details", "https://www.whatsonstage.com/news/nanny-mcphee-musical-announces-west-end-dates-and-details_1734849/", "https://www.londonboxoffice.co.uk/news/post/nanny-mcphee-announces-dates-and-venue"]
+    }
+  }
+]
