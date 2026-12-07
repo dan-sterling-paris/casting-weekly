@@ -2248,5 +2248,47 @@
   "final": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
   "title": "Dates and creative team announced for 'West Side Story' | London Theatre",
   "file": "6b90cd6d58e879af.txt"
+ },
+ "https://www.whatsonstage.com/news/donmar-warehouse-unveils-2026-27-season-shows-featuring-simon-russell-beale-rupert-everett-and-elvis-corpse-comedy_1727908/": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:48:19Z",
+  "final": "https://www.whatsonstage.com/news/donmar-warehouse-unveils-2026-27-season-shows-featuring-simon-russell-beale-rupert-everett-and-elvis-corpse-comedy_1727908/",
+  "title": "Donmar Warehouse unveils 2026/27 season shows, featuring Simon Russell Beale, Rupert Everett and Elvis corpse comedy",
+  "file": "2b6389c78d38f920.txt"
+ },
+ "https://playbill.com/article/simon-russell-beale-rupert-everett-will-lead-donmar-warehouse-no-mans-land": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:48:21Z",
+  "final": "https://playbill.com/article/simon-russell-beale-rupert-everett-will-lead-donmar-warehouse-no-mans-land",
+  "title": "Simon Russell Beale, Rupert Everett Will Lead Donmar Warehouse No Man's Land | Playbill",
+  "file": "23069997044ebc11.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/simon-russell-beale-rupert-everett-and-more-to-star-in-donmar-warehouse-new-season": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:48:24Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/simon-russell-beale-rupert-everett-and-more-to-star-in-donmar-warehouse-new-season",
+  "title": "Simon Russell Beale, Rupert Everett, and more to star in Donmar Warehouse new season | London Theatre",
+  "file": "fbb2d19c48af8d2c.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/the-truth-to-return-to-the-west-end-in-2027": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:48:26Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/the-truth-to-return-to-the-west-end-in-2027",
+  "title": "'The Truth' to return to the West End in 2027 | London Theatre",
+  "file": "478212c90de978b1.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/emma-thompsons-nanny-mcphee-musical-announces-further-details": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:48:28Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/emma-thompsons-nanny-mcphee-musical-announces-further-details",
+  "title": "Emma Thompson's 'Nanny McPhee' musical announces further details | London Theatre",
+  "file": "293e364371ee9d41.txt"
+ },
+ "https://www.whatsonstage.com/news/nanny-mcphee-musical-announces-west-end-dates-and-details_1734849/": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:48:28Z",
+  "final": "https://www.whatsonstage.com/news/nanny-mcphee-musical-announces-west-end-dates-and-details_1734849/",
+  "title": "Nanny McPhee musical announces West End dates and details",
+  "file": "da65dbf462128b90.txt"
  }
 }

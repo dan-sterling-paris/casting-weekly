@@ -1,22 +1,22 @@
 {
 "": [
-"ffd4cf017bf35d0e0ba8f563bd12179d2b815f91",
+"6242eb54f53bc3eca9fd354a1062b586d7f95a04",
 "2026-12-07"
 ],
 "about/": [
-"09e1671ec11ed0afc1ce2a714189c1520a653c5a",
+"81a72db46e48cc10664df3407c9ca2e5eac3b493",
 "2026-12-07"
 ],
 "casting-directors/": [
-"53622da4a4291c6b547970196c2f6aa95c4d7827",
+"7d1c08ffecbbc25b787a2bd7360559a6e23a9550",
 "2026-12-07"
 ],
 "corrections/": [
-"3b4b06dbc5895d85fae87a6677d513ec90318752",
+"8588c59be29521480d54d61a75e7f6d8b20ec025",
 "2026-12-07"
 ],
 "people/": [
-"7b65ba35502d7eb099b5b24d0c08d4846b2ecde6",
+"c533b36f7194c1a620c59c0aaf9cc9af1afd1d4b",
 "2026-12-07"
 ],
 "people/abe-burrows/": [
@@ -312,8 +312,8 @@
 "2026-12-01"
 ],
 "people/christopher-hampton/": [
-"1627c9dbbe90aee15f1033d868a497bdf5a982b2",
-"2026-12-01"
+"e58787a4f6619ab929a4333e26054f5b77568b9a",
+"2026-12-07"
 ],
 "people/christopher-nightingale/": [
 "28890361922955a0245a24abd75d3f2d1d20ec69",
@@ -499,6 +499,10 @@
 "62f33ad6548b8067599696de2698d589f7b69031",
 "2026-12-01"
 ],
+"people/emma-thompson/": [
+"19e1b657bc072634ecb19cfdd556d6fa852aef75",
+"2026-12-07"
+],
 "people/federico-bellone/": [
 "bf4917b3f184d935a35fc125f0d7df519cc43fba",
 "2026-12-01"
@@ -518,6 +522,10 @@
 "people/finn-anderson/": [
 "06a415db4a86cbff7fd5c69041e57d3c7e592bc5",
 "2026-12-01"
+],
+"people/florian-zeller/": [
+"3ecd63d88720d12d64620aca39a86d6c0150187c",
+"2026-12-07"
 ],
 "people/floyd-mutrux/": [
 "9db33bbd006e2dd927bfca20d7f8dac920269ab8",
@@ -550,6 +558,10 @@
 "people/gary-barlow/": [
 "dcc3278bf14df9ddc2bcb99d08bfa57e666b51c5",
 "2026-12-01"
+],
+"people/gary-clark/": [
+"aaecbaa97733c7222b3133cef0072f45c278944f",
+"2026-12-07"
 ],
 "people/george-dyer/": [
 "f2ae0b8f0ff879e6646ae5b2b518beadc84b0824",
@@ -991,6 +1003,10 @@
 "0edc183acf03c71bba99df6be04cdcafa243e531",
 "2026-12-01"
 ],
+"people/katy-rudd/": [
+"6591004de90ad346c0ad250d3d3e3e7d80e8356c",
+"2026-12-07"
+],
 "people/kevin-del-aguila/": [
 "fe7465affc35931225ebd22106d63a2847d57d76",
 "2026-12-01"
@@ -1056,8 +1072,8 @@
 "2026-12-01"
 ],
 "people/lindsay-posner/": [
-"6bac46c55a04abc80c48f210246fae049135143e",
-"2026-12-01"
+"6fab92e8694c69e61b2fc2e9d578a071cbb8d1ce",
+"2026-12-07"
 ],
 "people/lionel-bart/": [
 "c702b2da05a678c610cd573d08300b6bf8f1163e",
@@ -1244,8 +1260,8 @@
 "2026-12-07"
 ],
 "people/natalie-gallacher/": [
-"1f6b7169fcc6a922f6ce24edb7d392e42795a7e8",
-"2026-12-01"
+"9bda12e7935f93b6fa661632f5f0d3b422d07ed7",
+"2026-12-07"
 ],
 "people/natalie-ibu/": [
 "627d5b326fd800ff18e251caf4bb8be454bfef32",
@@ -1318,6 +1334,10 @@
 "people/patrick-barlow/": [
 "6edcf31875ea7913bcf49a57148066a37f08157d",
 "2026-12-01"
+],
+"people/patrick-marber/": [
+"89db6c23ee2b0c7a5507d5c64fcc738127409bcc",
+"2026-12-07"
 ],
 "people/paul-hunter/": [
 "dcd9f77b08dbefb15fc08781ccfc7a2feb505306",
@@ -1804,7 +1824,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"d9ebbcf55b8ca3d796e5b69f5f6ff02f52e1dbca",
+"c939061c2cca7eb2aa39c54047f72795f14d5f9a",
 "2026-12-07"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -1888,12 +1908,12 @@
 "2026-12-01"
 ],
 "productions/billy-elliot-the-musical-adelphi-theatre/": [
-"1a260608498f71d7ca425f5fa0a4b82aaa97d7d7",
-"2026-12-01"
+"428ae724557188cff64ada59a4ed27f3b5a7950d",
+"2026-12-07"
 ],
 "productions/billy-elliot-the-musical-uk-and-ireland-tour/": [
-"54b662fe40966ca214cf61f0759c3de0f9103934",
-"2026-12-01"
+"754830ab48a313acabe2d6f73252c8176d267953",
+"2026-12-07"
 ],
 "productions/blood-brothers-uk-tour/": [
 "787d4665852355cceb3875b2321eb985e05cc173",
@@ -1968,8 +1988,8 @@
 "2026-12-01"
 ],
 "productions/death-note-the-musical-barbican-theatre/": [
-"2986e7b1fe3cf38248505bf9efcaaa8bc76fc087",
-"2026-12-01"
+"6401b12ae8ad377cf453d038d08adcfdfa8b0875",
+"2026-12-07"
 ],
 "productions/dick-whittington-and-his-cat-king-s-head-theatre/": [
 "53cdd698d15251d7a356c5503486c1dd9bd577ab",
@@ -2160,8 +2180,8 @@
 "2026-12-01"
 ],
 "productions/mean-girls-uk-tour/": [
-"692de2ab613c5a5e72b70f211ae2ad3bcfd6bd83",
-"2026-12-01"
+"3f87d9c706baf42e04ff00f124412f172c1c907a",
+"2026-12-07"
 ],
 "productions/middlemarch-swan-theatre/": [
 "db0775a6991f3981a4255b6cf902d82d023b16de",
@@ -2192,8 +2212,8 @@
 "2026-12-01"
 ],
 "productions/moulin-rouge-the-musical-piccadilly-theatre/": [
-"33482cb37ea483b27408740abddf964e822685c1",
-"2026-12-01"
+"4e7844bb144924751a2c3ae0a16cae1f1258ec0b",
+"2026-12-07"
 ],
 "productions/mr-loverman-national-theatre/": [
 "8c94eeae5055787c7de079621e62ff6ed8bf1115",
@@ -2219,6 +2239,10 @@
 "455dc086496100a454a84d0239097d1cfcf6ec73",
 "2026-12-01"
 ],
+"productions/nanny-mcphee-aldwych-theatre/": [
+"430c6dd6b166fe8324d96731b86a0b0307124618",
+"2026-12-07"
+],
 "productions/nerdy-prudes-must-die-apollo-theatre/": [
 "a18c0234bc893a19fd68bbe3d350e5fb27a988ec",
 "2026-12-01"
@@ -2226,6 +2250,10 @@
 "productions/nero-southwark-playhouse-elephant/": [
 "74fc739b51a9d69bd0ad0cf22269088d15121626",
 "2026-12-01"
+],
+"productions/no-man-s-land-donmar-warehouse/": [
+"955b9bc2a7bd50d21f21068a3540aa050f7aeec5",
+"2026-12-07"
 ],
 "productions/oh-mary-trafalgar-theatre/": [
 "efcea800485c65644ee195d35800b4a2c3640590",
@@ -2252,8 +2280,8 @@
 "2026-12-01"
 ],
 "productions/paddington-the-musical-savoy-theatre/": [
-"d309e2aec0a2f360c82c23713447d9d8023cbea0",
-"2026-12-01"
+"b64c37a99c75a3676a71df7ad0d920f1e35f21ba",
+"2026-12-07"
 ],
 "productions/paranormal-activity-uk-and-ireland-tour/": [
 "6760349dfa6313a12649a78cb6a67f7717236020",
@@ -2384,8 +2412,8 @@
 "2026-12-01"
 ],
 "productions/the-book-of-mormon-prince-of-wales-theatre/": [
-"1d4c09e96d9a8af916f502d1be0df8f88254b40d",
-"2026-12-01"
+"4a242a8ff22cd9864421e7ac2da6c0af571e9dd5",
+"2026-12-07"
 ],
 "productions/the-cherry-orchard-harold-pinter-theatre/": [
 "bd97f84d667fde2e9c7cf8eebd426377df19c9c9",
@@ -2408,8 +2436,8 @@
 "2026-12-01"
 ],
 "productions/the-greatest-showman-theatre-royal-drury-lane/": [
-"d3e0b5a061c6858dd64e6baa96206a66b373ca41",
-"2026-12-01"
+"1bfda4c9801d25a545f84dc621c884fb7ec3efd4",
+"2026-12-07"
 ],
 "productions/the-guilty-harold-pinter-theatre/": [
 "12961acafbf87310051ccd9ba8bdece83052e41f",
@@ -2440,8 +2468,8 @@
 "2026-12-01"
 ],
 "productions/the-lion-king-lyceum-theatre/": [
-"2eb7d4faee0fb7d4aafe31a0d69c7c29ca80192d",
-"2026-12-01"
+"542adfee81989cb165ed6f6fdfd8beba822321e8",
+"2026-12-07"
 ],
 "productions/the-lives-of-others-adelphi-theatre/": [
 "ec355970bea86962973ba146e7b41fde85d88e54",
@@ -2511,6 +2539,10 @@
 "82b7c49c8da30798cda2cde21ed4b9e7555b0304",
 "2026-12-01"
 ],
+"productions/the-truth-theatre-royal-haymarket/": [
+"f70ffbe1febdcca6493b267cc1ae7deaf9a8272a",
+"2026-12-07"
+],
 "productions/the-ugly-duckling/": [
 "df95430fc88f65c8852c20ef65f3e7bf9aafe6d8",
 "2026-12-01"
@@ -2552,7 +2584,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"2c57d4c4e2c5599a079c364053aba9114affcc1f",
+"1e09090007d2192d1d5df5663986d0ec4602b283",
 "2026-12-07"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2560,8 +2592,8 @@
 "2026-12-01"
 ],
 "venues/aldwych-theatre-london/": [
-"9ef4b71c61f869839964970eb65821425b4b9a4f",
-"2026-12-01"
+"b33892e3f31d816470f8956a681d9495175a91f7",
+"2026-12-07"
 ],
 "venues/alexandra-palace-theatre-london/": [
 "ace565562ea27016d492905a493410bd83511f87",
@@ -2628,8 +2660,8 @@
 "2026-12-01"
 ],
 "venues/donmar-warehouse-london/": [
-"67ae51882c6aaa017f95fc6e2169dff92dd7c255",
-"2026-12-01"
+"ded3fa24093a5011cf04169eadcbbf55ee12d96f",
+"2026-12-07"
 ],
 "venues/dorfman-theatre-national-theatre-london/": [
 "b959a730423d9484020af4dae6da84149b972a5f",
@@ -2912,8 +2944,8 @@
 "2026-12-01"
 ],
 "venues/theatre-royal-haymarket-london/": [
-"19e69bb0eb7e17e7163eb44c5c3fd4e50c1ffc2f",
-"2026-12-01"
+"cfc21531a544624fbdd18d23e0a8b6504f0d4ee6",
+"2026-12-07"
 ],
 "venues/trafalgar-theatre-london/": [
 "6a801ec7a2d1490840b00d83abdbb4576dd114c6",
