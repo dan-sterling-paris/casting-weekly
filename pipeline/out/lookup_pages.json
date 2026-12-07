@@ -2220,5 +2220,33 @@
   "final": "https://www.whatsonstage.com/news/bernardine-evaristos-novel-mr-loverman-to-be-adapted-for-the-stage-with-cast-confirmed_1731313/",
   "title": "Bernardine Evaristo’s novel Mr Loverman to be adapted for the stage – with cast confirmed",
   "file": "ee1c9ca022421a6f.txt"
+ },
+ "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:37:57Z",
+  "final": "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/",
+  "title": "National Theatre announces 2027 season including West Side Story, Emma Corrin, Uzo Aduba, Tracy Letts and Joan Armatrading musical",
+  "file": "869cd6dd28939ad2.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/james-graham-play-major-to-open-at-national-theatre": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:37:59Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/james-graham-play-major-to-open-at-national-theatre",
+  "title": "James Graham play 'Major' to open at National Theatre | London Theatre",
+  "file": "324f2ff5c2a4a5ea.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/new-musical-glorious-madness-to-premiere-at-the-national-theatre": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:38:01Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/new-musical-glorious-madness-to-premiere-at-the-national-theatre",
+  "title": "New musical 'Glorious Madness' to premiere at the National Theatre | London Theatre",
+  "file": "59911b0fe2837e90.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story": {
+  "status": 200,
+  "fetched_at": "2026-12-07T12:38:03Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
+  "title": "Dates and creative team announced for 'West Side Story' | London Theatre",
+  "file": "6b90cd6d58e879af.txt"
  }
 }
