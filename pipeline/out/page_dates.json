@@ -1,23 +1,23 @@
 {
 "": [
-"e243f0c52ca3d5ac6f0e45ab55b6827379e5c7ec",
-"2026-12-03"
+"ffd4cf017bf35d0e0ba8f563bd12179d2b815f91",
+"2026-12-07"
 ],
 "about/": [
-"3310e4f2991af0b5d5dfa73a2c2e9846bcbe7d24",
-"2026-12-03"
+"09e1671ec11ed0afc1ce2a714189c1520a653c5a",
+"2026-12-07"
 ],
 "casting-directors/": [
-"0028dbf0fef62c9b5455692317767868699ca319",
-"2026-12-03"
+"53622da4a4291c6b547970196c2f6aa95c4d7827",
+"2026-12-07"
 ],
 "corrections/": [
-"56bfa6b21de5e9ce7dd98b3150d95a58e838f445",
-"2026-12-03"
+"3b4b06dbc5895d85fae87a6677d513ec90318752",
+"2026-12-07"
 ],
 "people/": [
-"d66c27b723d66c15c2a2cfe503cf4ecbdfbfd18a",
-"2026-12-03"
+"7b65ba35502d7eb099b5b24d0c08d4846b2ecde6",
+"2026-12-07"
 ],
 "people/abe-burrows/": [
 "1cedf77393c0e3dd1830f96f086c6111e4e83b21",
@@ -135,6 +135,10 @@
 "bbff60540112257a5e8d4afd8c31c982b97b33b2",
 "2026-12-01"
 ],
+"people/arthur-laurents/": [
+"6ec1a68b64dec868c6b6dd4efa9c99725a830274",
+"2026-12-07"
+],
 "people/barb-jungr/": [
 "15ac4b4a7b428a7b63b7c5bdc4d04aa827c639ef",
 "2026-12-01"
@@ -228,8 +232,8 @@
 "2026-12-01"
 ],
 "people/bryony-jarvis-taylor/": [
-"09495c4073e6ee7c2d3ee15ffbbf9b6f0a706076",
-"2026-12-01"
+"93255f98dcdc2506bf497e5a47b1cc7c44ea697b",
+"2026-12-07"
 ],
 "people/candice-fox/": [
 "df5e0cce090ecd77bb1cc5053ccb1bc7c0b6c177",
@@ -639,6 +643,10 @@
 "1aa497ee784dd2c5a2463c52c13646bd12c39dec",
 "2026-12-01"
 ],
+"people/iman-qureshi/": [
+"20098941ba7dfd15023af120cc7a399ecbda349f",
+"2026-12-07"
+],
 "people/indhu-rubasingham/": [
 "fcf994e3114f07afd259197ad1751397c665cc8d",
 "2026-12-01"
@@ -684,8 +692,8 @@
 "2026-12-01"
 ],
 "people/james-graham/": [
-"bd751667733417585376ed257b18660e56ecd680",
-"2026-12-01"
+"563ba3abb0afbd6bbbe779585d27787dec240194",
+"2026-12-07"
 ],
 "people/james-lapine/": [
 "d8a5db4640fd5b4aae2731461757d12a4d4fbb32",
@@ -764,8 +772,8 @@
 "2026-12-01"
 ],
 "people/jeremy-herrin/": [
-"3b5e933c4fd9c7c6eed355f2be1524478a980e25",
-"2026-12-01"
+"760785cd4266fd23811cc607f9eb4bb8c91a7024",
+"2026-12-07"
 ],
 "people/jerry-mitchell/": [
 "ae1031a1581393c7d049f4628f5192616f68a996",
@@ -818,6 +826,10 @@
 "people/jo-swerling/": [
 "b2c5e0255583ac52384c2cc217c854beb2edee39",
 "2026-12-01"
+],
+"people/joan-armatrading/": [
+"71f388c600c6b8bc992457badd6639e258a2038e",
+"2026-12-07"
 ],
 "people/jodie-prenger/": [
 "219d18c24c5e544af0a8dbf61189ae8823dd3914",
@@ -1027,6 +1039,10 @@
 "087aefce05f3dae91bdddcb18244ef4ec4b5d084",
 "2026-12-01"
 ],
+"people/leonard-bernstein/": [
+"e03bec96118e2660847859f8546cb64c96224872",
+"2026-12-07"
+],
 "people/levi-holloway/": [
 "1aaa79c57d1f8b8ec6b8d304f97045e015399ac6",
 "2026-12-01"
@@ -1112,8 +1128,8 @@
 "2026-12-01"
 ],
 "people/marianne-elliott/": [
-"eee1a0a5b411a2e8515c384989942bd7322a2b15",
-"2026-12-01"
+"156bdc83f28f9c66e52b22f0975d84dee8041d3f",
+"2026-12-07"
 ],
 "people/mark-bell/": [
 "2214a0ac4e57441d2d011265ecbe09f716907bf0",
@@ -1203,6 +1219,10 @@
 "dd552dd533cbbdebda296fb963cdeb7fc17b79ef",
 "2026-12-01"
 ],
+"people/miranda-cromwell/": [
+"a220e80bd0b7bb696239d91e0b0095f470a479bc",
+"2026-12-07"
+],
 "people/mitch-donaldson/": [
 "25fcb45bf09fc52c0e54cb38feb74157ea421323",
 "2026-12-01"
@@ -1220,8 +1240,8 @@
 "2026-12-01"
 ],
 "people/naomi-downham/": [
-"f031c30dab20b0b611800f4b395c448a00457bdd",
-"2026-12-03"
+"f912ae4676765da2adc56842c9c09b9044dc6cf8",
+"2026-12-07"
 ],
 "people/natalie-gallacher/": [
 "1f6b7169fcc6a922f6ce24edb7d392e42795a7e8",
@@ -1340,8 +1360,8 @@
 "2026-12-01"
 ],
 "people/phyllida-lloyd/": [
-"ed3ee00b53fc36acb75c9275b975c66cd121619e",
-"2026-12-01"
+"c2b6798653a6aa286840e43fc06d4a33faef5d3d",
+"2026-12-07"
 ],
 "people/pippa-ailion/": [
 "570e2197468adba230757f0e3c94e3a3984512f7",
@@ -1584,8 +1604,8 @@
 "2026-12-01"
 ],
 "people/stephen-sondheim/": [
-"33b1b2defd58af82b1d7eb1284fa48e8bf60b4c8",
-"2026-12-01"
+"da0f2e3fefe1e2eb89bb151ca4a3896b5365b228",
+"2026-12-07"
 ],
 "people/stephen-whitson/": [
 "9cb536e170fa083cb3fd12b30b16d790bb3aa553",
@@ -1784,8 +1804,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"548a64df04d6bff2e2d528d2d0c2f74efaf71ffa",
-"2026-12-03"
+"d9ebbcf55b8ca3d796e5b69f5f6ff02f52e1dbca",
+"2026-12-07"
 ],
 "productions/a-christmas-carol-lowry/": [
 "9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
@@ -1932,8 +1952,8 @@
 "2026-12-01"
 ],
 "productions/cloud-9-lyttelton-theatre/": [
-"00b9df6b439c5bcfa32d94124d52da191a486c6f",
-"2026-12-03"
+"0fe24b9b635299ebfb6bdaf04285b44b0fec2705",
+"2026-12-07"
 ],
 "productions/company-the-yard-theatre/": [
 "4cb762acccb0f5860ee0aa4480ace265bd608319",
@@ -1994,6 +2014,10 @@
 "productions/global-majority-bush-theatre/": [
 "c5ea071deab9f191a5423ee1ca4d36491c0273a7",
 "2026-12-01"
+],
+"productions/glorious-madness-dorfman-theatre/": [
+"64b95821d4a2f0b2ae1abb6486647915df601fac",
+"2026-12-07"
 ],
 "productions/grease-the-musical-uk-tour/": [
 "f82bfad82cbd3a89da9572d0368ec39fdede62bc",
@@ -2119,6 +2143,10 @@
 "1a40f278beda661cc1f4f0bbf54ca981cf453752",
 "2026-12-01"
 ],
+"productions/major-olivier-theatre/": [
+"5f884c3ef9a16fb1a04ff853f5c7a0a0b960ad81",
+"2026-12-07"
+],
 "productions/mamma-mia-novello-theatre/": [
 "cb6cd6c6961e2f581181752c2255d134bd2ae66d",
 "2026-12-01"
@@ -2168,8 +2196,8 @@
 "2026-12-01"
 ],
 "productions/mr-loverman-national-theatre/": [
-"68112dfd4615fba5378848e705e54fd93a022923",
-"2026-12-03"
+"8c94eeae5055787c7de079621e62ff6ed8bf1115",
+"2026-12-07"
 ],
 "productions/mrs-doubtfire/": [
 "a84eb7e3613b0001c5866b77e3cf27ae8e9c46d0",
@@ -2400,8 +2428,8 @@
 "2026-12-03"
 ],
 "productions/the-jungle-book-olivier-theatre/": [
-"2eb674dd68a4155a822bd6ca68870d24a0f8f371",
-"2026-12-01"
+"4f3502f6de1359372c6d2ca2bbcb1691962a383d",
+"2026-12-07"
 ],
 "productions/the-king-s-ransom-donmar-warehouse/": [
 "756845591db8ccf5ca3a93d49eb03f799e7f4b55",
@@ -2507,6 +2535,10 @@
 "7c7c52fa9fec118d2076045aaf16f9ba422cc158",
 "2026-12-01"
 ],
+"productions/west-side-story-olivier-theatre/": [
+"54a5d33a941c2677a4118e27452dfcd56391b802",
+"2026-12-07"
+],
 "productions/who-s-afraid-of-virginia-woolf-sohoplace/": [
 "1ff57d9b6258113429e1c898d8729e416846f9da",
 "2026-12-01"
@@ -2520,8 +2552,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"7b75fb8f050d2dba8dd7c25e323477067fc281dd",
-"2026-12-03"
+"2c57d4c4e2c5599a079c364053aba9114affcc1f",
+"2026-12-07"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -2598,6 +2630,10 @@
 "venues/donmar-warehouse-london/": [
 "67ae51882c6aaa017f95fc6e2169dff92dd7c255",
 "2026-12-01"
+],
+"venues/dorfman-theatre-national-theatre-london/": [
+"b959a730423d9484020af4dae6da84149b972a5f",
+"2026-12-07"
 ],
 "venues/duchess-theatre-london/": [
 "d023021e61162ac8c8bd87200eb3b24738c04a98",
@@ -2756,8 +2792,8 @@
 "2026-12-01"
 ],
 "venues/olivier-theatre-national-theatre-london/": [
-"824284c842f5b135fb18856f1ede76a9039a546e",
-"2026-12-01"
+"e3ba3c44e8972fe74443810e2595a617b241c70c",
+"2026-12-07"
 ],
 "venues/palace-theatre-london/": [
 "678ad8161d174740487025a1d1bc44467db49330",

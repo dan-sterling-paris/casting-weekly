@@ -7258,5 +7258,135 @@
   "evidence": "Natasha Gordon will adapt Bernardine Evaristo’s novel Mr Loverman for the stage at the Lyttelton Theatre.",
   "rule": "K",
   "lookup_file": "2026-12-03-2.json"
+ },
+ {
+  "person": "Jeremy Herrin",
+  "role": "Director",
+  "production": "Major (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/james-graham-play-major-to-open-at-national-theatre",
+  "evidence": "James Graham, known for his plays Dear England, Punch, and Ink, will reunite with director Jeremy Herrin for Major.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "James Graham",
+  "role": "Writer",
+  "production": "Major (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/james-graham-play-major-to-open-at-national-theatre",
+  "evidence": "Leading playwright James Graham will bring his new play Major to the National's Olivier theatre in spring/summer 2027.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Phyllida Lloyd",
+  "role": "Director",
+  "production": "Glorious Madness (Dorfman Theatre)",
+  "venue": "Dorfman Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/new-musical-glorious-madness-to-premiere-at-the-national-theatre",
+  "evidence": "The show will be directed by Phyllida Lloyd (Grenfell: in the words of survivors), who brought the jukebox musicals MAMMA MIA! and Tina – The Tina Turner Musical to the stage.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Iman Qureshi",
+  "role": "Writer",
+  "production": "Glorious Madness (Dorfman Theatre)",
+  "venue": "Dorfman Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/",
+  "evidence": "Glorious Madness features music and lyrics by Joan Armatrading, with a book by Iman Qureshi and direction by Phyllida Lloyd.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Joan Armatrading",
+  "role": "Composer",
+  "production": "Glorious Madness (Dorfman Theatre)",
+  "venue": "Dorfman Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/",
+  "evidence": "Glorious Madness features music and lyrics by Joan Armatrading, with a book by Iman Qureshi and direction by Phyllida Lloyd.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Joan Armatrading",
+  "role": "Lyricist",
+  "production": "Glorious Madness (Dorfman Theatre)",
+  "venue": "Dorfman Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/",
+  "evidence": "Glorious Madness features music and lyrics by Joan Armatrading, with a book by Iman Qureshi and direction by Phyllida Lloyd.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Bryony Jarvis-Taylor",
+  "role": "Casting director",
+  "production": "West Side Story (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
+  "evidence": "…illibrand; choreography reproduced and adapted by Julio Monge; music director Nicholas Skilbeck; fight director Sam Lyon-Behan; intimacy director Ingrid Mackinnon, with casting by Bryony Jarvis-Taylor CDG and Naomi Downham.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Naomi Downham",
+  "role": "Casting director",
+  "production": "West Side Story (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
+  "evidence": "…duced and adapted by Julio Monge; music director Nicholas Skilbeck; fight director Sam Lyon-Behan; intimacy director Ingrid Mackinnon, with casting by Bryony Jarvis-Taylor CDG and Naomi Downham.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Marianne Elliott",
+  "role": "Director",
+  "production": "West Side Story (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
+  "evidence": "With music by Leonard Bernstein and lyrics by Stephen Sondheim, the production will be co-directed by Marianne Elliott and Miranda Cromwell.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Miranda Cromwell",
+  "role": "Director",
+  "production": "West Side Story (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
+  "evidence": "With music by Leonard Bernstein and lyrics by Stephen Sondheim, the production will be co-directed by Marianne Elliott and Miranda Cromwell.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Arthur Laurents",
+  "role": "Writer",
+  "production": "West Side Story (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
+  "evidence": "West Side Story was written by Book by Arthur Laurents, based on a conception of Jerome Robbins.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Leonard Bernstein",
+  "role": "Composer",
+  "production": "West Side Story (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
+  "evidence": "With music by Leonard Bernstein and lyrics by Stephen Sondheim, the production will be co-directed by Marianne Elliott and Miranda Cromwell.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
+ },
+ {
+  "person": "Stephen Sondheim",
+  "role": "Lyricist",
+  "production": "West Side Story (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story",
+  "evidence": "With music by Leonard Bernstein and lyrics by Stephen Sondheim, the production will be co-directed by Marianne Elliott and Miranda Cromwell.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-1.json"
  }
 ]

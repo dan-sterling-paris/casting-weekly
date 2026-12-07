@@ -1,0 +1,41 @@
+[
+  {
+    "Production Name": "Major",
+    "Venue": "Olivier Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Jeremy Herrin",
+    "Writer": "James Graham",
+    "Sources": {
+      "Venue": ["https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/", "https://www.londontheatre.co.uk/theatre-news/news/james-graham-play-major-to-open-at-national-theatre"],
+      "Casting Director": [],
+      "Director": ["https://www.londontheatre.co.uk/theatre-news/news/james-graham-play-major-to-open-at-national-theatre", "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/"],
+      "Writer": ["https://www.londontheatre.co.uk/theatre-news/news/james-graham-play-major-to-open-at-national-theatre", "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/"]
+    }
+  },
+  {
+    "Production Name": "Glorious Madness",
+    "Venue": "Dorfman Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Phyllida Lloyd",
+    "Writer": "Book: Iman Qureshi; Music: Joan Armatrading; Lyrics: Joan Armatrading",
+    "Sources": {
+      "Venue": ["https://www.londontheatre.co.uk/theatre-news/news/new-musical-glorious-madness-to-premiere-at-the-national-theatre", "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/"],
+      "Casting Director": [],
+      "Director": ["https://www.londontheatre.co.uk/theatre-news/news/new-musical-glorious-madness-to-premiere-at-the-national-theatre", "https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/", "https://www.whatsonstage.com/news/joan-armatrading-musical-to-have-world-premiere-at-the-national-theatre_1731276/"],
+      "Writer": ["https://www.whatsonstage.com/news/national-theatre-announces-2027-season-including-west-side-story-emma-corrin-uzo-aduba-tracy-letts-and-joan-armatrading-musical_1731260/", "https://www.londontheatre.co.uk/theatre-news/news/new-musical-glorious-madness-to-premiere-at-the-national-theatre", "https://www.whatsonstage.com/news/joan-armatrading-musical-to-have-world-premiere-at-the-national-theatre_1731276/"]
+    }
+  },
+  {
+    "Production Name": "West Side Story",
+    "Venue": "Olivier Theatre, National Theatre, London",
+    "Casting Director": "Bryony Jarvis-Taylor CDG; Naomi Downham",
+    "Director": "Marianne Elliott; Miranda Cromwell",
+    "Writer": "Book: Arthur Laurents; Music: Leonard Bernstein; Lyrics: Stephen Sondheim",
+    "Sources": {
+      "Venue": ["https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story", "https://www.whatsonstage.com/news/west-side-story-revival-reveals-dates-creative-team-and-poster_1736421/"],
+      "Casting Director": ["https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story", "https://www.whatsonstage.com/news/west-side-story-revival-reveals-dates-creative-team-and-poster_1736421/"],
+      "Director": ["https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story", "https://www.whatsonstage.com/news/west-side-story-revival-reveals-dates-creative-team-and-poster_1736421/"],
+      "Writer": ["https://www.londontheatre.co.uk/theatre-news/news/dates-and-creative-team-announced-for-west-side-story", "https://www.whatsonstage.com/news/west-side-story-revival-reveals-dates-creative-team-and-poster_1736421/"]
+    }
+  }
+]
