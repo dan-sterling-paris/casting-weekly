@@ -7468,5 +7468,35 @@
   "evidence": "With a book by Academy Award-winning actor and screenwriter Emma Thompson, and music by singer-songwriter Gary Clark, the show tells the story of a mysterious and magical Nanny, who arrives at the Browns’ door to discover a family in chaos.",
   "rule": "K",
   "lookup_file": "2026-12-07-2.json"
+ },
+ {
+  "person": "Emma Baggott",
+  "role": "Director",
+  "production": "Faith Healer (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+  "evidence": "The season opens with Brian Friel’s Faith Healer, directed by Emma Baggott, which runs from 20 March to 18 April 2027.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-3.json"
+ },
+ {
+  "person": "Sam Pritchard",
+  "role": "Director",
+  "production": "Talking to Boys (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+  "evidence": "Abbi Greenland’s Talking to Boys, directed by Sam Pritchard, will receive its world premiere in the Studio from 8 April to 8 May, becoming the first production in the space since March 2020.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-3.json"
+ },
+ {
+  "person": "Elin Schofield",
+  "role": "Director",
+  "production": "R Lady's (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+  "evidence": "Directed by Elin Schofield, the play is set in a Catholic primary school in Stockport and runs from 13 May to 5 June 2027.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-3.json"
  }
 ]

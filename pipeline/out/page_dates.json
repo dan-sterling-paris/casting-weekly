@@ -1,10 +1,10 @@
 {
 "": [
-"6242eb54f53bc3eca9fd354a1062b586d7f95a04",
+"7eb8dd29b9ff5f387381847b9ca5a38baceab919",
 "2026-12-07"
 ],
 "about/": [
-"81a72db46e48cc10664df3407c9ca2e5eac3b493",
+"98250854fb0acf47db1f00d1ca81064646a985e8",
 "2026-12-07"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-07"
 ],
 "corrections/": [
-"8588c59be29521480d54d61a75e7f6d8b20ec025",
+"c117716ab276a7f87bf80fb1692881a56672c406",
 "2026-12-07"
 ],
 "people/": [
-"c533b36f7194c1a620c59c0aaf9cc9af1afd1d4b",
+"605994b475bea62e0b925eed4ee7c7ff207fbd02",
 "2026-12-07"
 ],
 "people/abe-burrows/": [
@@ -471,6 +471,10 @@
 "19fe18d6cd68d4f4ec3498e87fa5648cfbe9a7e4",
 "2026-12-01"
 ],
+"people/elin-schofield/": [
+"8ab5f0dd536491eb5a81a39d8d558d60349b006c",
+"2026-12-07"
+],
 "people/elizabeth-freestone/": [
 "33dd95a3cd1dae2f16b9eb4869bc14f86795391a",
 "2026-12-01"
@@ -486,6 +490,10 @@
 "people/emily-burns/": [
 "34f5c99a7e4728036318131600965928975b0daf",
 "2026-12-03"
+],
+"people/emma-baggott/": [
+"bd113e00fe617e0db8e549500f64894eb3ac0072",
+"2026-12-07"
 ],
 "people/emma-earle/": [
 "12dd6a202384ee1a4533ccc9f13381c0a8ee6f5c",
@@ -1531,6 +1539,10 @@
 "6e2d8d67ba1bc53a22e6c0cd13458372f103b19a",
 "2026-12-01"
 ],
+"people/sam-pritchard/": [
+"ed03f96cd235446336bb0f6739adac95c8bab0db",
+"2026-12-07"
+],
 "people/samantha-lane/": [
 "8822ffe079b0bc5bac175cc0d109ecaede5afeca",
 "2026-12-01"
@@ -1824,7 +1836,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"c939061c2cca7eb2aa39c54047f72795f14d5f9a",
+"568efdf4b91dee76414deefb1e3b4e4d6ed103ff",
 "2026-12-07"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2022,6 +2034,10 @@
 "productions/everybody-s-talking-about-jamie-uk-tour/": [
 "019ab2d537c9afdc064adc58a28b5d27e49ead69",
 "2026-12-01"
+],
+"productions/faith-healer-royal-exchange-theatre/": [
+"eb19cd44e5d9e5cdef40f9f437e712dfbaa8edee",
+"2026-12-07"
 ],
 "productions/fly-you-fools-southwark-playhouse-borough/": [
 "8dc73d0e1cc8c67c995ba7e1d5870d0173c23013",
@@ -2327,6 +2343,10 @@
 "48a445259f806d3708e0528767bbe36b5473592d",
 "2026-12-01"
 ],
+"productions/r-lady-s-royal-exchange-theatre/": [
+"85475eb50745f48a2bcb05f0b4c4dab57addeb2f",
+"2026-12-07"
+],
 "productions/raymond-briggs-father-christmas-lyric-hammersmith/": [
 "fec0785ce6ef657b54993d5ee052a6225a844c4a",
 "2026-12-01"
@@ -2398,6 +2418,10 @@
 "productions/sunset-boulevard-octagon-theatre-bolton/": [
 "df087a14e5ef532a48a9c32f2a2ca6e0a4f0a8b4",
 "2026-12-01"
+],
+"productions/talking-to-boys-royal-exchange-theatre/": [
+"c78d2a0dd1ef93fcb805cbb8165fe44f192a0c34",
+"2026-12-07"
 ],
 "productions/the-39-steps-new-vic-theatre/": [
 "d5dd8d35c4bc9cfae077110718174136b8a4dc4e",
@@ -2584,7 +2608,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"1e09090007d2192d1d5df5663986d0ec4602b283",
+"cd94ad5790f69b6175b3a22030bf1beeb4f9ed70",
 "2026-12-07"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2860,8 +2884,8 @@
 "2026-12-01"
 ],
 "venues/royal-exchange-theatre-manchester/": [
-"cffaf3c999333f746098d947b1f9edbdc8b11d93",
-"2026-12-01"
+"58636ca1b6cc9a271a50604405062aa200edb8cb",
+"2026-12-07"
 ],
 "venues/royal-lyceum-theatre-edinburgh/": [
 "23dbde936a2d34e50a9c0be17b7f44669eeba145",
