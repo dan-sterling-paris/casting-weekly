@@ -196,3 +196,6 @@ West Side Story, 2027 National Theatre Olivier London  →  2026-12-07-1.json
 No Man's Land, 2027 Donmar Warehouse London  →  2026-12-07-2.json
 The Truth, 2027 Theatre Royal Haymarket London  →  2026-12-07-2.json
 Nanny McPhee, 2027 Aldwych Theatre London  →  2026-12-07-2.json
+Faith Healer, 2027 Royal Exchange Manchester  →  2026-12-07-3.json
+Talking to Boys, 2027 Royal Exchange Manchester  →  2026-12-07-3.json
+R Lady's, 2027 Royal Exchange Manchester  →  2026-12-07-3.json

@@ -311,5 +311,35 @@
    "https://playbill.com/article/simon-russell-beale-rupert-everett-will-lead-donmar-warehouse-no-mans-land",
    "https://www.londontheatre.co.uk/theatre-news/news/simon-russell-beale-rupert-everett-and-more-to-star-in-donmar-warehouse-new-season"
   ]
+ },
+ {
+  "show": "Faith Healer",
+  "role": "Writer",
+  "name": "Brian Friel",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+   "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+  ]
+ },
+ {
+  "show": "Talking to Boys",
+  "role": "Writer",
+  "name": "Abbi Greenland",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+   "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+  ]
+ },
+ {
+  "show": "R Lady's",
+  "role": "Writer",
+  "name": "Daisy Miles",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+   "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+  ]
  }
 ]

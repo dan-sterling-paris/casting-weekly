@@ -2290,5 +2290,19 @@
   "final": "https://www.whatsonstage.com/news/nanny-mcphee-musical-announces-west-end-dates-and-details_1734849/",
   "title": "Nanny McPhee musical announces West End dates and details",
   "file": "da65dbf462128b90.txt"
+ },
+ "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/": {
+  "status": 200,
+  "fetched_at": "2026-12-07T16:47:55Z",
+  "final": "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+  "title": "Royal Exchange announces new season with Guys and Dolls, Beverley Knight and more",
+  "file": "c0798a693df2ba95.txt"
+ },
+ "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/": {
+  "status": 200,
+  "fetched_at": "2026-12-07T16:47:59Z",
+  "final": "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/",
+  "title": "Royal Exchange Theatre Company Unveils Ambitious 2027-28 Season and Reopens Studio Theatre - Theatre Weekly",
+  "file": "1d79adc2330beca3.txt"
  }
 }
