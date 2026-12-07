@@ -341,5 +341,33 @@
    "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
    "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
   ]
+ },
+ {
+  "show": "The First Blue Thing",
+  "role": "Writer",
+  "name": "Simon Stephens",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+   "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+  ]
+ },
+ {
+  "show": "Much Ado About Nothing",
+  "role": "Writer",
+  "name": "Shakespeare",
+  "reason": "role_missing",
+  "urls": [
+   "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+  ]
+ },
+ {
+  "show": "Guys and Dolls",
+  "role": "Writer",
+  "name": "Frank Loesser",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/"
+  ]
  }
 ]

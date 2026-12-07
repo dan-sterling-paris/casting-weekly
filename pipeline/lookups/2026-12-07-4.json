@@ -1,0 +1,66 @@
+[
+  {
+    "Production Name": "The First Blue Thing",
+    "Venue": "Royal Exchange Theatre, Manchester",
+    "Casting Director": "Unknown",
+    "Director": "Selina Cartmell",
+    "Writer": "Simon Stephens",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+        "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/",
+        "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+        "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Much Ado About Nothing",
+    "Venue": "Royal Exchange Theatre, Manchester",
+    "Casting Director": "Unknown",
+    "Director": "Michael Buffong",
+    "Writer": "Shakespeare",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+        "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+        "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+      ],
+      "Writer": [
+        "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Guys and Dolls",
+    "Venue": "Royal Exchange Theatre, Manchester",
+    "Casting Director": "Unknown",
+    "Director": "Natalie Abrahami",
+    "Writer": "Frank Loesser",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+        "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+        "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/"
+      ]
+    }
+  }
+]
