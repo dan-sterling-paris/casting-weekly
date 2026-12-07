@@ -1,10 +1,10 @@
 {
 "": [
-"7eb8dd29b9ff5f387381847b9ca5a38baceab919",
+"131fae79b0e5b92ff8fed82bdc3cd93951042fb4",
 "2026-12-07"
 ],
 "about/": [
-"98250854fb0acf47db1f00d1ca81064646a985e8",
+"a58de6126a96d88acf11af9cf94713544d157b5c",
 "2026-12-07"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-07"
 ],
 "corrections/": [
-"c117716ab276a7f87bf80fb1692881a56672c406",
+"0d925516c1609e15db9428cc0e1b8a8bc1c51025",
 "2026-12-07"
 ],
 "people/": [
-"605994b475bea62e0b925eed4ee7c7ff207fbd02",
+"b84e5a77451e8f4105e51f5644e9b82cbe210be7",
 "2026-12-07"
 ],
 "people/abe-burrows/": [
@@ -1227,6 +1227,10 @@
 "f09a41c2320093a64050b22ea47e34e47272478a",
 "2026-12-01"
 ],
+"people/michael-buffong/": [
+"e852adb2ab2ee35d9a48bc97a88283b9a158da77",
+"2026-12-07"
+],
 "people/michael-fentiman/": [
 "88624b7b4d83ff9d5080dc6a96f82456c5838efe",
 "2026-12-01"
@@ -1265,6 +1269,10 @@
 ],
 "people/naomi-downham/": [
 "f912ae4676765da2adc56842c9c09b9044dc6cf8",
+"2026-12-07"
+],
+"people/natalie-abrahami/": [
+"6439b790377a162ec010b2b021f982b1cc03e96c",
 "2026-12-07"
 ],
 "people/natalie-gallacher/": [
@@ -1588,8 +1596,8 @@
 "2026-12-01"
 ],
 "people/selina-cartmell/": [
-"401c9602dad7863d6390e5e6ba83cc292e884c6c",
-"2026-12-01"
+"7f04ec0010f6ab98e5416e4aa5c109fb1f059845",
+"2026-12-07"
 ],
 "people/seth-sklar-heyn/": [
 "dd63b4909fd62c1bb93aff932f22449ec0d9791c",
@@ -1836,7 +1844,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"568efdf4b91dee76414deefb1e3b4e4d6ed103ff",
+"94987b890f309a46be9be518971252ffb4c35143",
 "2026-12-07"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2059,9 +2067,13 @@
 "f82bfad82cbd3a89da9572d0368ec39fdede62bc",
 "2026-12-01"
 ],
+"productions/guys-and-dolls-royal-exchange-theatre/": [
+"da0f57e6452e495d42e3608413d81e3d770ac8ea",
+"2026-12-07"
+],
 "productions/guys-and-dolls-royal-lyceum-theatre/": [
-"cfc3153448f056704a8942eb044dd946b7a1ee80",
-"2026-12-01"
+"c05aca3ed04012bf2f16e143e727cb37da79eeea",
+"2026-12-07"
 ],
 "productions/hadestown-lyric-theatre/": [
 "8c69e2db5d64f31a71a838d61636a19c90cb752f",
@@ -2238,6 +2250,10 @@
 "productions/mrs-doubtfire/": [
 "a84eb7e3613b0001c5866b77e3cf27ae8e9c46d0",
 "2026-12-01"
+],
+"productions/much-ado-about-nothing-royal-exchange-theatre/": [
+"6418b377d9e245667c781748a3e9069e84c0b7b9",
+"2026-12-07"
 ],
 "productions/musculus-almeida-theatre/": [
 "935de8d9c9d003e75739af1a363b1a002d3bd18b",
@@ -2459,6 +2475,10 @@
 "144ba25ebe61e7c445a63817fd16d91446f271bc",
 "2026-12-01"
 ],
+"productions/the-first-blue-thing-royal-exchange-theatre/": [
+"e9817e2be760c2c880ebe9ddc8d48e3ab65e2366",
+"2026-12-07"
+],
 "productions/the-greatest-showman-theatre-royal-drury-lane/": [
 "1bfda4c9801d25a545f84dc621c884fb7ec3efd4",
 "2026-12-07"
@@ -2608,7 +2628,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"cd94ad5790f69b6175b3a22030bf1beeb4f9ed70",
+"c5ffd88976f6baa7f5ed798f3d701fcd8632d3c0",
 "2026-12-07"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2884,7 +2904,7 @@
 "2026-12-01"
 ],
 "venues/royal-exchange-theatre-manchester/": [
-"58636ca1b6cc9a271a50604405062aa200edb8cb",
+"7c78d175eab8c5e546876cc60926746ef438c90f",
 "2026-12-07"
 ],
 "venues/royal-lyceum-theatre-edinburgh/": [

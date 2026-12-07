@@ -7498,5 +7498,35 @@
   "evidence": "Directed by Elin Schofield, the play is set in a Catholic primary school in Stockport and runs from 13 May to 5 June 2027.",
   "rule": "K",
   "lookup_file": "2026-12-07-3.json"
+ },
+ {
+  "person": "Selina Cartmell",
+  "role": "Director",
+  "production": "The First Blue Thing (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/",
+  "evidence": "Artistic Director and Co-CEO Selina Cartmell has announced a programme of eight productions featuring four world premieres, a UK premiere, a new Shakespeare production, a contemporary classic and a major musical, while also confirming the reopening of the theatre’s Studio space for the first time since March 2020.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-4.json"
+ },
+ {
+  "person": "Michael Buffong",
+  "role": "Director",
+  "production": "Much Ado About Nothing (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+  "evidence": "Michael Buffong will direct a new production of Much Ado About Nothing, co-produced with Talawa Theatre Company.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-4.json"
+ },
+ {
+  "person": "Natalie Abrahami",
+  "role": "Director",
+  "production": "Guys and Dolls (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/",
+  "evidence": "The season also includes a new production of Frank Loesser’s Guys and Dolls, directed by Natalie Abrahami and running from 19 November 2027 to 9 January 2028.",
+  "rule": "K",
+  "lookup_file": "2026-12-07-4.json"
  }
 ]

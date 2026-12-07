@@ -199,3 +199,6 @@ Nanny McPhee, 2027 Aldwych Theatre London  →  2026-12-07-2.json
 Faith Healer, 2027 Royal Exchange Manchester  →  2026-12-07-3.json
 Talking to Boys, 2027 Royal Exchange Manchester  →  2026-12-07-3.json
 R Lady's, 2027 Royal Exchange Manchester  →  2026-12-07-3.json
+The First Blue Thing, 2027 Royal Exchange Manchester  →  2026-12-07-4.json
+Much Ado About Nothing, 2027 Royal Exchange Manchester  →  2026-12-07-4.json
+Guys and Dolls, 2027 Royal Exchange Manchester  →  2026-12-07-4.json
