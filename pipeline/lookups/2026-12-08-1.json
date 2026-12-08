@@ -1,0 +1,81 @@
+[
+  {
+    "Production Name": "Sirens",
+    "Venue": "Leeds Playhouse, Leeds",
+    "Casting Director": "Unknown",
+    "Director": "Tom Wright",
+    "Writer": "Tom Wright",
+    "Sources": {
+      "Venue": [
+        "https://www.leedsplayhouse.org.uk/?p=48723",
+        "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.leedsplayhouse.org.uk/?p=48723",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430",
+        "https://theatreweekly.com/leeds-playhouse-announces-tom-wrights-first-season-as-artistic-director/"
+      ],
+      "Writer": [
+        "https://www.leedsplayhouse.org.uk/?p=48723",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430",
+        "https://theatreweekly.com/leeds-playhouse-announces-tom-wrights-first-season-as-artistic-director/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Secret Garden",
+    "Venue": "Leeds Playhouse, Leeds",
+    "Casting Director": "Unknown",
+    "Director": "Amy Leach",
+    "Writer": "Linda Marshall Griffiths",
+    "Sources": {
+      "Venue": [
+        "https://www.leedsplayhouse.org.uk/?p=48723",
+        "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.leedsplayhouse.org.uk/?p=48723",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430",
+        "https://theatreweekly.com/leeds-playhouse-announces-tom-wrights-first-season-as-artistic-director/"
+      ],
+      "Writer": [
+        "https://www.leedsplayhouse.org.uk/?p=48723",
+        "https://theatreweekly.com/leeds-playhouse-announces-tom-wrights-first-season-as-artistic-director/",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430"
+      ]
+    }
+  },
+  {
+    "Production Name": "Frankenstein",
+    "Venue": "Leeds Playhouse, Leeds",
+    "Casting Director": "Unknown",
+    "Director": "Jeff James",
+    "Writer": "Jeff James",
+    "Sources": {
+      "Venue": [
+        "https://www.leedsplayhouse.org.uk/?p=48723",
+        "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430",
+        "https://www.broadwayworld.com/article/FRANKENSTEIN-Will-Come-to-the-Rose-Theatre-in-Spring-2027-20260501"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.leedsplayhouse.org.uk/?p=48723",
+        "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430",
+        "https://theatreweekly.com/leeds-playhouse-announces-tom-wrights-first-season-as-artistic-director/",
+        "https://www.broadwayworld.com/article/FRANKENSTEIN-Will-Come-to-the-Rose-Theatre-in-Spring-2027-20260501"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/",
+        "https://www.broadwayworld.com/article/FENCES-LITTLE-SHOP-OF-HORRORS-and-More-Set-For-Leeds-Playhouse-2026-27-Season-20260430",
+        "https://theatreweekly.com/leeds-playhouse-announces-tom-wrights-first-season-as-artistic-director/",
+        "https://www.broadwayworld.com/article/FRANKENSTEIN-Will-Come-to-the-Rose-Theatre-in-Spring-2027-20260501"
+      ]
+    }
+  }
+]

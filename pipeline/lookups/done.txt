@@ -202,3 +202,6 @@ R Lady's, 2027 Royal Exchange Manchester  →  2026-12-07-3.json
 The First Blue Thing, 2027 Royal Exchange Manchester  →  2026-12-07-4.json
 Much Ado About Nothing, 2027 Royal Exchange Manchester  →  2026-12-07-4.json
 Guys and Dolls, 2027 Royal Exchange Manchester  →  2026-12-07-4.json
+Sirens, 2027 Leeds Playhouse  →  2026-12-08-1.json
+The Secret Garden, 2027 Leeds Playhouse  →  2026-12-08-1.json
+Frankenstein, 2027 Leeds Playhouse  →  2026-12-08-1.json

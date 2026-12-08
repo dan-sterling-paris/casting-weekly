@@ -7528,5 +7528,65 @@
   "evidence": "The season also includes a new production of Frank Loesser’s Guys and Dolls, directed by Natalie Abrahami and running from 19 November 2027 to 9 January 2028.",
   "rule": "K",
   "lookup_file": "2026-12-07-4.json"
+ },
+ {
+  "person": "Tom Wright",
+  "role": "Director",
+  "production": "Sirens (Leeds Playhouse)",
+  "venue": "Leeds Playhouse, Leeds",
+  "url": "https://www.leedsplayhouse.org.uk/?p=48723",
+  "evidence": "Leeds Playhouse announces Artistic Director Tom Wright’s first season of productions",
+  "rule": "K",
+  "lookup_file": "2026-12-08-1.json"
+ },
+ {
+  "person": "Tom Wright",
+  "role": "Writer",
+  "production": "Sirens (Leeds Playhouse)",
+  "venue": "Leeds Playhouse, Leeds",
+  "url": "https://www.leedsplayhouse.org.uk/?p=48723",
+  "evidence": "SIRENS, a new play written and directed by Tom Wright will debut in the Courtyard theatre, produced in association with Belgrade Theatre.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-1.json"
+ },
+ {
+  "person": "Amy Leach",
+  "role": "Director",
+  "production": "The Secret Garden (Leeds Playhouse)",
+  "venue": "Leeds Playhouse, Leeds",
+  "url": "https://www.leedsplayhouse.org.uk/?p=48723",
+  "evidence": "A new adaptation of a beloved classic THE SECRET GARDEN in co-production with Theatr Clwyd, written by Linda Marshall Griffiths, inspired by the novel by Frances Hodgson Burnett, and directed by Amy Leach, will play in the Courtyard theatre.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-1.json"
+ },
+ {
+  "person": "Linda Marshall Griffiths",
+  "role": "Writer",
+  "production": "The Secret Garden (Leeds Playhouse)",
+  "venue": "Leeds Playhouse, Leeds",
+  "url": "https://www.leedsplayhouse.org.uk/?p=48723",
+  "evidence": "A new adaptation of a beloved classic THE SECRET GARDEN in co-production with Theatr Clwyd, written by Linda Marshall Griffiths, inspired by the novel by Frances Hodgson Burnett, and directed by Amy Leach, will play in the Courtyard theatre.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-1.json"
+ },
+ {
+  "person": "Jeff James",
+  "role": "Director",
+  "production": "Frankenstein (Leeds Playhouse)",
+  "venue": "Leeds Playhouse, Leeds",
+  "url": "https://www.leedsplayhouse.org.uk/?p=48723",
+  "evidence": "A gripping adaptation of Mary Shelley’s FRANKENSTEIN, with Leeds-born adaptor and director Jeff James making his Quarry theatre debut in this co-production with Rose Theatre Kingston.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-1.json"
+ },
+ {
+  "person": "Jeff James",
+  "role": "Writer",
+  "production": "Frankenstein (Leeds Playhouse)",
+  "venue": "Leeds Playhouse, Leeds",
+  "url": "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/",
+  "evidence": "Adapted and directed by Leeds-raised Jeff James, the co-production with Rose Theatre Kingston will play in the Quarry from 12 to 29 May 2027.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-1.json"
  }
 ]
