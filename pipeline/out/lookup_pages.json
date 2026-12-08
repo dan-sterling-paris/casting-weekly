@@ -2353,5 +2353,26 @@
   "final": "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
   "title": "Titanique to embark on first UK tour, with initial casting revealed",
   "file": "d43dca16def887ec.txt"
+ },
+ "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T08:47:33Z",
+  "final": "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/",
+  "title": "Dominic Cooke Unveils First Almeida Theatre Season Featuring David Tennant, Caryl Churchill and Four World Premieres - Theatre Weekly",
+  "file": "c80a0035e6e15627.txt"
+ },
+ "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T08:47:35Z",
+  "final": "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/",
+  "title": "Tony and Pulitzer Prize-winning drama Purpose to receive London premiere with cast confirmed",
+  "file": "5ebfd3e5cdfab27f.txt"
+ },
+ "https://theatreweekly.com/royal-court-to-stage-european-premiere-of-purpose-in-january-2027/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T08:47:37Z",
+  "final": "https://theatreweekly.com/royal-court-to-stage-european-premiere-of-purpose-in-january-2027/",
+  "title": "Royal Court to stage European premiere of Purpose in January 2027 - Theatre Weekly",
+  "file": "9286ef378fa5e837.txt"
  }
 }

@@ -208,3 +208,6 @@ Frankenstein, 2027 Leeds Playhouse  →  2026-12-08-1.json
 Pericles, Prince of Lebanon, 2027 Bristol Old Vic  →  2026-12-08-2.json
 Once Upon a Time in Sokoto, 2027 Bristol Old Vic  →  2026-12-08-2.json
 Titanique, 2027 UK Tour  →  2026-12-08-2.json
+The Island, 2027 Almeida Theatre London  →  2026-12-08-3.json
+The Winslow Boy, 2027 Almeida Theatre London  →  2026-12-08-3.json
+Purpose, 2027 Royal Court Theatre London  →  2026-12-08-3.json
