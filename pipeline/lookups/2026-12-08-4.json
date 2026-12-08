@@ -1,0 +1,77 @@
+[
+  {
+    "Production Name": "The Apology",
+    "Venue": "Royal Court Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Simon McBurney",
+    "Writer": "V",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://www.londontheatre.co.uk/theatre-news/news/royal-court-theatre-announces-2027-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/",
+        "https://www.londontheatre.co.uk/theatre-news/news/royal-court-theatre-announces-2027-season",
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/",
+        "https://www.londontheatre.co.uk/theatre-news/news/royal-court-theatre-announces-2027-season"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Briar Patch",
+    "Venue": "Royal Court Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "David Byrne",
+    "Writer": "Ciara Elizabeth Smyth",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48505-the-briar-patch",
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://www.whatsonstage.com/shows/london-theatre/west-end-theatre/the-briar-patch_1736635/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londontheatre.co.uk/show/48505-the-briar-patch",
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/",
+        "https://www.londontheatre.co.uk/theatre-news/news/royal-court-theatre-announces-2027-season",
+        "https://www.whatsonstage.com/shows/london-theatre/west-end-theatre/the-briar-patch_1736635/"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/show/48505-the-briar-patch",
+        "https://www.londontheatre.co.uk/theatre-news/news/royal-court-theatre-announces-2027-season",
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/",
+        "https://www.whatsonstage.com/shows/london-theatre/west-end-theatre/the-briar-patch_1736635/"
+      ]
+    }
+  },
+  {
+    "Production Name": "We're Gonna Kill Billy",
+    "Venue": "Royal Court Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Aneesha Srinivasan",
+    "Writer": "Alex Medland",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/",
+        "https://www.londontheatre.co.uk/theatre-news/news/royal-court-theatre-announces-2027-season"
+      ]
+    }
+  }
+]

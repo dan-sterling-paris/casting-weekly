@@ -1,10 +1,10 @@
 {
 "": [
-"dc368c2678c2e48185ff60d4de9bf9d61d4e7089",
+"dfecb702b7e4383ed1e9fd14987045abd3b79452",
 "2026-12-08"
 ],
 "about/": [
-"91700b7179a9ca5483aa202f9300b19bfc953ae6",
+"5df53399905b73f4d234acd3b030ba0db0baaf0b",
 "2026-12-08"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-08"
 ],
 "corrections/": [
-"b8201de820fd260390b9a199eff06cae59f21df8",
+"9d8f07475221824eff4a358928a3be4b3b38a079",
 "2026-12-08"
 ],
 "people/": [
-"b5991da57ef95c092949842397e85a4e339aac97",
+"998030acedf62a151b9644af4b03ba6719f2a5e4",
 "2026-12-08"
 ],
 "people/abe-burrows/": [
@@ -62,6 +62,10 @@
 "people/alastair-coomer/": [
 "5268cf248de206eb4c4a56b4d4ff1cb5408888c9",
 "2026-12-01"
+],
+"people/alex-medland/": [
+"6f5cb6007846d591c4cfe37ff488d97a2301707f",
+"2026-12-08"
 ],
 "people/alex-timbers/": [
 "48aa977dbe18519504e764e9fe13574a57b5e400",
@@ -114,6 +118,10 @@
 "people/andy-shaw/": [
 "e49e728e60bbd1becbc287e8df9ead95b55811a7",
 "2026-12-01"
+],
+"people/aneesha-srinivasan/": [
+"a24fe8c1ae7609ab2d1710bc5e2603051341fb30",
+"2026-12-08"
 ],
 "people/anna-cooper/": [
 "f5d4697ae6dec65aa63f755b6e914b2fc3a114a9",
@@ -335,6 +343,10 @@
 "3fe222bf030e06d175895f6275c93c51cb7e0e2e",
 "2026-12-01"
 ],
+"people/ciara-elizabeth-smyth/": [
+"82cd580c574236a629ea2651b3f5a8c683eb0e1e",
+"2026-12-08"
+],
 "people/cindy-tolan/": [
 "6d647cce68bc5c44c01937a959881f47966d276f",
 "2026-12-01"
@@ -398,6 +410,10 @@
 "people/darren-clark/": [
 "05b05de52e6e289f0ec488d820834cc9b519f223",
 "2026-12-01"
+],
+"people/david-byrne/": [
+"bf86ae7468f004c3e6fcaf6079a9d4f83340b4f7",
+"2026-12-08"
 ],
 "people/david-cumming/": [
 "21deada14bf7ff3f6333b2822887b19ac605cd9c",
@@ -1663,6 +1679,10 @@
 "088039aeaf30dc0cb8e9bbb14a2b0987d47a6dc1",
 "2026-12-01"
 ],
+"people/simon-mcburney/": [
+"1eb7c6bd4ab0d26db2d1db68d4ec1fa55fd1c736",
+"2026-12-08"
+],
 "people/simon-reade/": [
 "e25403defe14dd4a776132f35a09abbb5a919a14",
 "2026-12-01"
@@ -1831,6 +1851,10 @@
 "1b466ebca826cc14e15f2911eaf4891546997f37",
 "2026-12-08"
 ],
+"people/v/": [
+"b73a0372650edb02fedf1dafe6748b609c050152",
+"2026-12-08"
+],
 "people/verity-naughton/": [
 "9c5cd8da7729cde118add36d83bf3823a19306fa",
 "2026-12-01"
@@ -1896,7 +1920,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"d0340d36e690a4ce502569ee72113964b76d9186",
+"52fe64c9bbe23619ba1ab93b862f883abd7d7616",
 "2026-12-08"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2523,9 +2547,17 @@
 "cb33945c732ee5a2754badafefc1ce3b4f7df7cd",
 "2026-12-01"
 ],
+"productions/the-apology-royal-court-theatre/": [
+"c2f0f954aed6840cddcbb09b9f1b6ed23c03fc36",
+"2026-12-08"
+],
 "productions/the-book-of-mormon-prince-of-wales-theatre/": [
 "4a242a8ff22cd9864421e7ac2da6c0af571e9dd5",
 "2026-12-07"
+],
+"productions/the-briar-patch-royal-court-theatre/": [
+"e6945f9c7b94271d4047db3cf7133c4feeb2bfa2",
+"2026-12-08"
 ],
 "productions/the-cherry-orchard-harold-pinter-theatre/": [
 "bd97f84d667fde2e9c7cf8eebd426377df19c9c9",
@@ -2699,6 +2731,10 @@
 "7c7c52fa9fec118d2076045aaf16f9ba422cc158",
 "2026-12-01"
 ],
+"productions/we-re-gonna-kill-billy-royal-court-theatre/": [
+"15e93c526a57a6a969253b74d5aab0040654e73e",
+"2026-12-08"
+],
 "productions/west-side-story-olivier-theatre/": [
 "54a5d33a941c2677a4118e27452dfcd56391b802",
 "2026-12-07"
@@ -2716,7 +2752,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"5aafc240b96d6265339a79b5f23b3c1e489cdda6",
+"6479f9ca8cfbf9290381124a882fe90e951b0de6",
 "2026-12-08"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2992,7 +3028,7 @@
 "2026-12-01"
 ],
 "venues/royal-court-theatre-london/": [
-"81846d577f8b93fe8ddd10ec79cb1db585f677cf",
+"5cfe7c5f9d7145ed8ac3f0b99918fa4576c11875",
 "2026-12-08"
 ],
 "venues/royal-exchange-theatre-manchester/": [
