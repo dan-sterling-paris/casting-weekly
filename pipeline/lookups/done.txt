@@ -217,3 +217,6 @@ We're Gonna Kill Billy, 2027 Royal Court Theatre London  →  2026-12-08-4.json
 Working Men, 2027 Royal Court Theatre London  →  2026-12-08-5.json
 Portrait of a Man, 2027 Hampstead Theatre London  →  2026-12-08-5.json
 Democracy, 2027 Hampstead Theatre London  →  2026-12-08-5.json
+The Rabbi, The Wife & The Prick, 2027 Hampstead Theatre London  →  2026-12-08-6.json
+It Never Rains in Kennebunkport, 2027 Hampstead Theatre London  →  2026-12-08-6.json
+Driftweed, 2027 Hampstead Theatre London  →  2026-12-08-6.json
