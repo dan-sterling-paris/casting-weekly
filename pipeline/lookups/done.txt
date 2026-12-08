@@ -214,3 +214,6 @@ Purpose, 2027 Royal Court Theatre London  →  2026-12-08-3.json
 The Apology, 2027 Royal Court Theatre London  →  2026-12-08-4.json
 The Briar Patch, 2027 Royal Court Theatre London  →  2026-12-08-4.json
 We're Gonna Kill Billy, 2027 Royal Court Theatre London  →  2026-12-08-4.json
+Working Men, 2027 Royal Court Theatre London  →  2026-12-08-5.json
+Portrait of a Man, 2027 Hampstead Theatre London  →  2026-12-08-5.json
+Democracy, 2027 Hampstead Theatre London  →  2026-12-08-5.json

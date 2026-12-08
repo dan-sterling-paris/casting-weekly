@@ -2395,5 +2395,26 @@
   "final": "https://www.londontheatre.co.uk/show/48505-the-briar-patch",
   "title": "The Briar Patch Tickets | Royal Court | London Theatre",
   "file": "9377f4e9b3f14af4.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48506-working-men": {
+  "status": 200,
+  "fetched_at": "2026-12-08T20:27:15Z",
+  "final": "https://www.londontheatre.co.uk/show/48506-working-men",
+  "title": "Working Men Tickets | Royal Court | London Theatre",
+  "file": "db0e822a72cad3b2.txt"
+ },
+ "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T20:27:17Z",
+  "final": "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+  "title": "Hampstead Theatre unveils 2027 season shows",
+  "file": "187ee833307df20d.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season": {
+  "status": 200,
+  "fetched_at": "2026-12-08T20:27:17Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season",
+  "title": "Hampstead Theatre announces 2027 season | London Theatre",
+  "file": "5f758e2861f52446.txt"
  }
 }

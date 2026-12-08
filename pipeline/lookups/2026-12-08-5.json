@@ -1,0 +1,65 @@
+[
+  {
+    "Production Name": "Working Men",
+    "Venue": "Royal Court Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Benjamin Kuffuor",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48506-working-men",
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://www.londontheatre.co.uk/show/48506-working-men"
+      ]
+    }
+  },
+  {
+    "Production Name": "Portrait of a Man",
+    "Venue": "Hampstead Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Anna Ledwich",
+    "Writer": "Alexis Zegerman",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+        "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+        "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+        "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season"
+      ]
+    }
+  },
+  {
+    "Production Name": "Democracy",
+    "Venue": "Hampstead Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Jeremy Sams",
+    "Writer": "Michael Frayn",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season",
+        "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+        "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+        "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season"
+      ]
+    }
+  }
+]

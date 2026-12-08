@@ -1,10 +1,10 @@
 {
 "": [
-"dfecb702b7e4383ed1e9fd14987045abd3b79452",
+"eae3b5e75e7608aa75dee3a5936a847f51ce44e3",
 "2026-12-08"
 ],
 "about/": [
-"5df53399905b73f4d234acd3b030ba0db0baaf0b",
+"d077bd081660da7ddf8b8ec9d3e6e804d9fc3f3f",
 "2026-12-08"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-08"
 ],
 "corrections/": [
-"9d8f07475221824eff4a358928a3be4b3b38a079",
+"7cad22bff6c659d2e8eb9de15b1113fab5c3b361",
 "2026-12-08"
 ],
 "people/": [
-"998030acedf62a151b9644af4b03ba6719f2a5e4",
+"a4479307f2a2ce577f1e14b799c8fad6308306d4",
 "2026-12-08"
 ],
 "people/abe-burrows/": [
@@ -75,6 +75,10 @@
 "c73da971a56bd298d85b27d7348ff038163f9d46",
 "2026-12-03"
 ],
+"people/alexis-zegerman/": [
+"d5a21d8bebd34f24cd55d9edb0b87b5a5eb50603",
+"2026-12-08"
+],
 "people/alison-faulk/": [
 "5808713ab95d8bb973bc2e6dfe6a258ae010ba1a",
 "2026-12-01"
@@ -126,6 +130,10 @@
 "people/anna-cooper/": [
 "f5d4697ae6dec65aa63f755b6e914b2fc3a114a9",
 "2026-12-01"
+],
+"people/anna-ledwich/": [
+"ea8201faaf0299f43f6f31196b53707497a4b018",
+"2026-12-08"
 ],
 "people/anna-maria-murphy/": [
 "7614116b8484264ed2d90418a6131f32be312097",
@@ -835,6 +843,10 @@
 "760785cd4266fd23811cc607f9eb4bb8c91a7024",
 "2026-12-07"
 ],
+"people/jeremy-sams/": [
+"5a8a29d4b43be9c3553cb08c1ed51b609ae402e1",
+"2026-12-08"
+],
 "people/jerry-mitchell/": [
 "ae1031a1581393c7d049f4628f5192616f68a996",
 "2026-12-01"
@@ -1278,6 +1290,10 @@
 "people/michael-fentiman/": [
 "88624b7b4d83ff9d5080dc6a96f82456c5838efe",
 "2026-12-01"
+],
+"people/michael-frayn/": [
+"111f3900505cb0f37ded0e5f109071d8633a5529",
+"2026-12-08"
 ],
 "people/michael-greif/": [
 "662a81f964aa53388c7f1178ebd8e411f01a063f",
@@ -1920,7 +1936,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"52fe64c9bbe23619ba1ab93b862f883abd7d7616",
+"8d975689550c974e2cbcd95630352fc400d186e7",
 "2026-12-08"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2086,6 +2102,10 @@
 "productions/death-note-the-musical-barbican-theatre/": [
 "6401b12ae8ad377cf453d038d08adcfdfa8b0875",
 "2026-12-07"
+],
+"productions/democracy-hampstead-theatre/": [
+"7d9fd2927144ea061b2bd3868d61a1ab418fe334",
+"2026-12-08"
 ],
 "productions/dick-whittington-and-his-cat-king-s-head-theatre/": [
 "53cdd698d15251d7a356c5503486c1dd9bd577ab",
@@ -2427,6 +2447,10 @@
 "72d233eec19aebb95dc0c146c613c10fb9fc9b68",
 "2026-12-01"
 ],
+"productions/portrait-of-a-man-hampstead-theatre/": [
+"d935d68c7649f0b7db28aed17d1c0458d510a4c0",
+"2026-12-08"
+],
 "productions/potted-panto-apollo-theatre/": [
 "f396a59b83028c2bbdcf899196f2c1c8fb232737",
 "2026-12-01"
@@ -2752,7 +2776,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"6479f9ca8cfbf9290381124a882fe90e951b0de6",
+"dd1b18c71d00b99f7e3412819cc4eaa402427197",
 "2026-12-08"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2880,8 +2904,8 @@
 "2026-12-01"
 ],
 "venues/hampstead-theatre-london/": [
-"7a35171d0ee7ad5b840e753cef51f3fe7036be76",
-"2026-12-01"
+"f91e9b97da5586b7ac51088c952eb93363a4af20",
+"2026-12-08"
 ],
 "venues/harold-pinter-theatre-london/": [
 "27ba3225a4079bf3fba5d9aeb8c1b2a2ed4ef0fc",
