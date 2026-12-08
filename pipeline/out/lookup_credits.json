@@ -7828,5 +7828,45 @@
   "evidence": "The Jerwood Theatre Upstairs season begins with We’re Gonna Kill Billy, the professional debut of Alex Medland, whose play won the Concord Theatricals Unpublished Playwright Award.",
   "rule": "K",
   "lookup_file": "2026-12-08-4.json"
+ },
+ {
+  "person": "Anna Ledwich",
+  "role": "Director",
+  "production": "Portrait of a Man (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+  "evidence": "The programme opens on the main stage with the world premiere of Alexis Zegerman’s Portrait of a Man, directed by Anna Ledwich, running from 11 February to 20 March.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-5.json"
+ },
+ {
+  "person": "Alexis Zegerman",
+  "role": "Writer",
+  "production": "Portrait of a Man (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season",
+  "evidence": "Photo credit: Alexis Zegerman, Michael Frayn, and Isabella Waldron - all writers in Hampstead's 2027 season. (Courtesy of production)",
+  "rule": "K",
+  "lookup_file": "2026-12-08-5.json"
+ },
+ {
+  "person": "Jeremy Sams",
+  "role": "Director",
+  "production": "Democracy (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+  "evidence": "Michael Frayn’s Democracy will receive its first major London revival from 26 March to 1 May, directed by Jeremy Sams.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-5.json"
+ },
+ {
+  "person": "Michael Frayn",
+  "role": "Writer",
+  "production": "Democracy (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season",
+  "evidence": "Photo credit: Alexis Zegerman, Michael Frayn, and Isabella Waldron - all writers in Hampstead's 2027 season. (Courtesy of production)",
+  "rule": "K",
+  "lookup_file": "2026-12-08-5.json"
  }
 ]
