@@ -2318,5 +2318,40 @@
   "final": "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/",
   "title": "Leeds Playhouse reveals new season of shows for 2026 and 2027",
   "file": "85bcc70378334512.txt"
+ },
+ "https://www.whatsonstage.com/news/cast-announced-for-pericles-the-prince-of-lebanon-based-on-the-shakespeare-play_1737353/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T04:47:59Z",
+  "final": "https://www.whatsonstage.com/news/cast-announced-for-pericles-the-prince-of-lebanon-based-on-the-shakespeare-play_1737353/",
+  "title": "Cast announced for Pericles, The Prince of Lebanon, based on the Shakespeare play",
+  "file": "7744b853fb894ebe.txt"
+ },
+ "https://ett.org.uk/our-work/pericles/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T04:48:03Z",
+  "final": "https://ett.org.uk/our-work/pericles/",
+  "title": "Pericles, Prince of Lebanon - English Touring Theatre",
+  "file": "0dd9fc38fffeb02b.txt"
+ },
+ "https://www.broadwayworld.com/article/Cast-Set-For-ONCE-UPON-A-TIME-IN-SOKOTO-UK-Tour-20260728": {
+  "status": 200,
+  "fetched_at": "2026-12-08T04:48:05Z",
+  "final": "https://www.broadwayworld.com/uk-regional/article/Cast-Set-For-ONCE-UPON-A-TIME-IN-SOKOTO-UK-Tour-20260728",
+  "title": "Cast Set For ONCE UPON A TIME IN SOKOTO  UK Tour",
+  "file": "ee1370289f82da36.txt"
+ },
+ "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T04:48:08Z",
+  "final": "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/",
+  "title": "Once Upon a Time in Sokoto - Fuel TheatreABB73C5B-A51C-4932-BDF3-C60C9D79146A",
+  "file": "58083a1283618f3a.txt"
+ },
+ "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T04:48:09Z",
+  "final": "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+  "title": "Titanique to embark on first UK tour, with initial casting revealed",
+  "file": "d43dca16def887ec.txt"
  }
 }

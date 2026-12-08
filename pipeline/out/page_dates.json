@@ -1,22 +1,22 @@
 {
 "": [
-"f9c979a31cc0e6b90c2343b5b032974b174ba703",
+"3e072f41f39c7c4c4cb19039ea4e3e819ef9eb53",
 "2026-12-08"
 ],
 "about/": [
-"a994f722a99aa3e30f6eb70e3adb29cd8fcf1b68",
+"6529be954d7184e1184928d2dabb570bf96e158f",
 "2026-12-08"
 ],
 "casting-directors/": [
-"7d1c08ffecbbc25b787a2bd7360559a6e23a9550",
-"2026-12-07"
+"58a2207a6ab6d40d5589c0665fbfd3a77bd855a1",
+"2026-12-08"
 ],
 "corrections/": [
-"90790f8c71c276cf2a6a9646046c2c0904f7a3d2",
+"73ac9c443c9f96d4a3b49e57b200b68bb553b59f",
 "2026-12-08"
 ],
 "people/": [
-"c922a4d922b700c47263fdf100d1cb684b63d410",
+"602ddcd7ceb0a664a3c68ee5b07b4b8841782087",
 "2026-12-08"
 ],
 "people/abe-burrows/": [
@@ -356,8 +356,8 @@
 "2026-12-01"
 ],
 "people/constantine-rousouli/": [
-"639678607e9dde7e8b698c08fd57ae5fce957dab",
-"2026-12-01"
+"1fb2b3341537be03dc3bfd4f32705caf140e4734",
+"2026-12-08"
 ],
 "people/corin-buckeridge/": [
 "e677ecd611f24a2e89e505b1ef4bc014a3fe89d8",
@@ -628,8 +628,8 @@
 "2026-12-01"
 ],
 "people/heather-basten/": [
-"7d12f426d1e82c7fe0555b6fc591097c5619c6b3",
-"2026-12-01"
+"7b823ccc1da0a426778e941a379be5c07e012a7c",
+"2026-12-08"
 ],
 "people/heather-hach/": [
 "8a6476d64537caf2697729e2d67a96a2eafa6ac6",
@@ -683,6 +683,10 @@
 "c145ffa0f963c7bea6a9a510d7a4137d28e70540",
 "2026-12-01"
 ],
+"people/inua-ellams/": [
+"0a08cdba20ed9a3b271f081fa54cf300563c28dc",
+"2026-12-08"
+],
 "people/irene-mecchi/": [
 "821e30e4bc06b564bef449efa97a22337d83af7c",
 "2026-12-01"
@@ -704,8 +708,8 @@
 "2026-12-01"
 ],
 "people/jacob-sparrow/": [
-"4ced26f99aaa5857fde7074d9449abc8e8905666",
-"2026-12-03"
+"4e89b847b0b7242ef1a1035744bd7265bd1bea80",
+"2026-12-08"
 ],
 "people/jade-lewis/": [
 "c013f35ca7d6ee80499026668eae97f2315035a3",
@@ -1180,8 +1184,8 @@
 "2026-12-01"
 ],
 "people/marla-mindelle/": [
-"e4ad9269e26a59bf6cee4bd6e907a23ad5d01980",
-"2026-12-01"
+"166982ebab8e9837be6356fdcc0dc5fbb6527d48",
+"2026-12-08"
 ],
 "people/marshall-brickman/": [
 "98156dd2c8b5940fa7cba70ec229bba80ced6f9b",
@@ -1392,8 +1396,8 @@
 "2026-12-03"
 ],
 "people/pearson-casting/": [
-"868064f2c1104af06e9476294a679c723edcf9c0",
-"2026-12-01"
+"1ccf4bb14e2e7e6cbb3285cf3a73ad2c5b6861a9",
+"2026-12-08"
 ],
 "people/phelim-mcdermott/": [
 "d4aaf70f257acc7df69eedbb4dfe47a286b24d3d",
@@ -1464,8 +1468,8 @@
 "2026-12-01"
 ],
 "people/richard-johnston/": [
-"348f1628125dd95905bb70c9d914a3e8d23ad935",
-"2026-12-01"
+"9b68a01a2f5415de90ff65b1a5fa034f44257eb3",
+"2026-12-08"
 ],
 "people/richard-lewis/": [
 "6ba4ef7dc4836e307971890373f23a28f00a71de",
@@ -1478,6 +1482,10 @@
 "people/richard-stilgoe/": [
 "a4f7a34d9ddf0a947ac0cd9419108f77a855580d",
 "2026-12-01"
+],
+"people/richard-twyman/": [
+"fa39fa1357eda431cbf2fe86d1a9f1b7d02fc15b",
+"2026-12-08"
 ],
 "people/rick-elice/": [
 "23f58bf9f3e1cd6143c6288f7a9f9c15683aa705",
@@ -1523,6 +1531,10 @@
 "521551c9beef73eedea963dbaad3f146351c9082",
 "2026-12-01"
 ],
+"people/roy-alexander-weise/": [
+"cec1557a7d212f6bfc0597492bb18bf866694f00",
+"2026-12-08"
+],
 "people/ruby-gilmour/": [
 "9c5c27839920aed002f40f8e2c7da4bcd3150ede",
 "2026-12-01"
@@ -1566,6 +1578,10 @@
 "people/samantha-lane/": [
 "8822ffe079b0bc5bac175cc0d109ecaede5afeca",
 "2026-12-01"
+],
+"people/sami-ibrahim/": [
+"f003fb6cd0566cc8823ffab103cb4d36314c3a7c",
+"2026-12-08"
 ],
 "people/samson-hawkins/": [
 "696d2c8be067d3b2710cfb88aecb2104308b40a1",
@@ -1788,8 +1804,8 @@
 "2026-12-01"
 ],
 "people/tye-blue/": [
-"9650e5dce6780b722b5f20c9c3817db0d80e3c6e",
-"2026-12-01"
+"1b466ebca826cc14e15f2911eaf4891546997f37",
+"2026-12-08"
 ],
 "people/verity-naughton/": [
 "9c5cd8da7729cde118add36d83bf3823a19306fa",
@@ -1856,7 +1872,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"3720aabd27bd3719bf05c45b89fb917158d7e139",
+"f3a8c0bc946fb3843b38b3cf973873ecda157e36",
 "2026-12-08"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2000,16 +2016,16 @@
 "2026-12-01"
 ],
 "productions/cinderella-lyric-hammersmith/": [
-"8a6257ac18f8f46f3ab30b78fac55892cf62f437",
-"2026-12-01"
+"4c9147bb92052a851ebb26f8e08f4414fa7eb53d",
+"2026-12-08"
 ],
 "productions/cloud-9-lyttelton-theatre/": [
 "0fe24b9b635299ebfb6bdaf04285b44b0fec2705",
 "2026-12-07"
 ],
 "productions/company-the-yard-theatre/": [
-"4cb762acccb0f5860ee0aa4480ace265bd608319",
-"2026-12-01"
+"9b66bd2014a430cae3cba7ac7979323ab7de699e",
+"2026-12-08"
 ],
 "productions/coriolanus-royal-shakespeare-theatre/": [
 "2e53a8222c2b856aac227f3a3fd7f90459c61a17",
@@ -2092,8 +2108,8 @@
 "2026-12-07"
 ],
 "productions/hadestown-lyric-theatre/": [
-"8c69e2db5d64f31a71a838d61636a19c90cb752f",
-"2026-12-03"
+"19d8bf0f204d2cbf6fe08a0b19d0b0ad3f745b50",
+"2026-12-08"
 ],
 "productions/hadestown-uk-and-ireland-tour/": [
 "283609d84b2596af47e27f04f97e451bd1b01fa9",
@@ -2180,8 +2196,8 @@
 "2026-12-01"
 ],
 "productions/lear-the-yard-theatre/": [
-"78709a08b7526807babc9d06113f5f652a8860b9",
-"2026-12-01"
+"c1a317640b0a73a9540689999d928de8f045fb60",
+"2026-12-08"
 ],
 "productions/legally-blonde-the-musical-london-coliseum/": [
 "b2c0965a230239c9a5797213d55570667967c0b0",
@@ -2311,6 +2327,10 @@
 "7cbf13053bb80595427a07567864cc61743226a7",
 "2026-12-01"
 ],
+"productions/once-upon-a-time-in-sokoto-bristol-old-vic/": [
+"e932b324de3fd25bb701ccc537e20285333ab611",
+"2026-12-08"
+],
 "productions/one-day-the-musical-garrick-theatre/": [
 "6ad022751a44e396298bde5ad3ff486ddb42551f",
 "2026-12-01"
@@ -2338,6 +2358,10 @@
 "productions/peppa-pig-s-big-family-show-theatre-royal-haymarket/": [
 "42a5e390ce7e342a0832bb506832af58cc6b188d",
 "2026-12-01"
+],
+"productions/pericles-prince-of-lebanon-bristol-old-vic/": [
+"63e3fa5006b8cb6687c168b08fea404e981051d2",
+"2026-12-08"
 ],
 "productions/peter-pan/": [
 "93e7a31fbba3d04cabb5230da2b322f449d0632c",
@@ -2404,8 +2428,8 @@
 "2026-12-03"
 ],
 "productions/savage-uk-tour/": [
-"afc77c3b8bef036c6e33aa7835cd5879e4f348a0",
-"2026-12-01"
+"d74876949f9a52fadbc87d0cf13cada38a9a8459",
+"2026-12-08"
 ],
 "productions/sherlock-holmes-and-the-twelve-days-of-christmas-alexandra-palace-theatre/": [
 "ef013d1bb8b5554708506792c18ba56c73448997",
@@ -2464,8 +2488,8 @@
 "2026-12-01"
 ],
 "productions/the-afronauts/": [
-"3c33cd09d3ca823d2a475a9712c63904ae9e5846",
-"2026-12-01"
+"15e7b02e794f4130dd822704f43c6d8a0225bfea",
+"2026-12-08"
 ],
 "productions/the-animals-come-to-the-table-sam-wanamaker-playhouse/": [
 "cb33945c732ee5a2754badafefc1ce3b4f7df7cd",
@@ -2516,8 +2540,8 @@
 "2026-12-03"
 ],
 "productions/the-inequalities-almeida-theatre/": [
-"bcb7e1894a44d0d99fd9674145e7f22980aa32f2",
-"2026-12-03"
+"7b01a2866a3a3e683983b132017410e968867295",
+"2026-12-08"
 ],
 "productions/the-jungle-book-olivier-theatre/": [
 "4f3502f6de1359372c6d2ca2bbcb1691962a383d",
@@ -2620,8 +2644,12 @@
 "2026-12-03"
 ],
 "productions/titanique-criterion-theatre/": [
-"c3ad3eadb5968be038a972db16afd76017624892",
-"2026-12-01"
+"d950a460641b5653edbbd8238d7019f9091fa2a0",
+"2026-12-08"
+],
+"productions/titanique-uk-tour/": [
+"937caefdb81b769842c2710d337e2d1d1d998dee",
+"2026-12-08"
 ],
 "productions/to-sir-with-love-uk-tour/": [
 "038b30fd789e97f65900049616a8f768ece73a74",
@@ -2652,7 +2680,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"5223b03e656652d75bfe36ab9952e7dc2cd74f0f",
+"a9cf8da21290308c0635dea034a74d320e5c18f9",
 "2026-12-08"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2700,8 +2728,8 @@
 "2026-12-01"
 ],
 "venues/bristol-old-vic-bristol/": [
-"a24dd282bb63413a7540c758a831f054ac6817bc",
-"2026-12-01"
+"4c46237d119445da73241d672d2f13dc73de22c4",
+"2026-12-08"
 ],
 "venues/bush-theatre-london/": [
 "ba3f2168cb203dcef534294b48f92c2718deb276",
@@ -3036,8 +3064,8 @@
 "2026-12-01"
 ],
 "venues/uk-tour/": [
-"ad4b933039b90ae1010c48c85c73f361de408488",
-"2026-12-01"
+"db1e0e78ee99c6543dd7285c955c0c6d8b550304",
+"2026-12-08"
 ],
 "venues/vaudeville-theatre-london/": [
 "7f4a2db740379d7cca673d3dd85d44365b7e505f",
