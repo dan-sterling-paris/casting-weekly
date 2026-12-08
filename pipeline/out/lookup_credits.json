@@ -7868,5 +7868,55 @@
   "evidence": "Photo credit: Alexis Zegerman, Michael Frayn, and Isabella Waldron - all writers in Hampstead's 2027 season. (Courtesy of production)",
   "rule": "K",
   "lookup_file": "2026-12-08-5.json"
+ },
+ {
+  "person": "Hannah Hauer-King",
+  "role": "Director",
+  "production": "The Rabbi, The Wife & The Prick (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+  "evidence": "Directed by Hannah Hauer-King and presented by MMXX, the dark comedy follows Rene, who has obtained a civil divorce but still needs her former husband to sign a traditional Jewish divorce document, known as a Get.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-6.json"
+ },
+ {
+  "person": "Alice Hamilton",
+  "role": "Director",
+  "production": "It Never Rains in Kennebunkport (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+  "evidence": "Directed by Hampstead Theatre associate director Alice Hamilton, the play follows teenager Sadie, who becomes convinced that former US President George W Bush is her father and sets out to attract his attention by raising money for a September 11 memorial garden in Devon.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-6.json"
+ },
+ {
+  "person": "Isabella Waldron",
+  "role": "Writer",
+  "production": "It Never Rains in Kennebunkport (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season",
+  "evidence": "Photo credit: Alexis Zegerman, Michael Frayn, and Isabella Waldron - all writers in Hampstead's 2027 season. (Courtesy of production)",
+  "rule": "K",
+  "lookup_file": "2026-12-08-6.json"
+ },
+ {
+  "person": "Júlia Levai",
+  "role": "Director",
+  "production": "Driftweed (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
+  "evidence": "Chloë Lawrence-Taylor returns to Hampstead following her 2025 play Personal Values with the world premiere of Driftweed, directed by Júlia Levai.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-6.json"
+ },
+ {
+  "person": "Chloë Lawrence-Taylor",
+  "role": "Writer",
+  "production": "Driftweed (Hampstead Theatre)",
+  "venue": "Hampstead Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season",
+  "evidence": "Personal Values writer Chloë Lawrence-Taylor returns to Hampstead with Driftweed, directed by Júlia Levai from 4 June – 10 July.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-6.json"
  }
 ]

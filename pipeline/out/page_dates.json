@@ -1,6 +1,6 @@
 {
 "": [
-"eae3b5e75e7608aa75dee3a5936a847f51ce44e3",
+"1887f97c8909e78c05bc6793a47a029117d5d06f",
 "2026-12-08"
 ],
 "about/": [
@@ -12,11 +12,11 @@
 "2026-12-08"
 ],
 "corrections/": [
-"7cad22bff6c659d2e8eb9de15b1113fab5c3b361",
+"e2baac49883c97703ce8679170188db2f4ce4a6c",
 "2026-12-08"
 ],
 "people/": [
-"a4479307f2a2ce577f1e14b799c8fad6308306d4",
+"a3001fad01f87c9d2ab99b82a63ee533f3d28eb1",
 "2026-12-08"
 ],
 "people/abe-burrows/": [
@@ -77,6 +77,10 @@
 ],
 "people/alexis-zegerman/": [
 "d5a21d8bebd34f24cd55d9edb0b87b5a5eb50603",
+"2026-12-08"
+],
+"people/alice-hamilton/": [
+"2757f174c052e7d20eb3998b845303135dec862c",
 "2026-12-08"
 ],
 "people/alison-faulk/": [
@@ -322,6 +326,10 @@
 "people/cheri-steinkellner/": [
 "aa7186366f62e6df7cecd75b939cfbb8e2c0a4d2",
 "2026-12-01"
+],
+"people/chloe-lawrence-taylor/": [
+"c3019aafeb19d3bbe7f1f672cadb0a5bd77a7db2",
+"2026-12-08"
 ],
 "people/chloe-moss/": [
 "2c54f89ba7e6cb378878ca5289b4bfe813945c87",
@@ -635,6 +643,10 @@
 "40e2224a144d1842b899e53d1ee8041f7e06bd87",
 "2026-12-01"
 ],
+"people/hannah-hauer-king/": [
+"abc4f6a1e0d865004bed6e165ffc6c34aebc4928",
+"2026-12-08"
+],
 "people/hannah-miller/": [
 "ee721577ef19e7f64203ba363d133a0d8dfcb649",
 "2026-12-01"
@@ -722,6 +734,10 @@
 "people/irene-mecchi/": [
 "821e30e4bc06b564bef449efa97a22337d83af7c",
 "2026-12-01"
+],
+"people/isabella-waldron/": [
+"aafccca464ffc959092394f06b26120b0edbc27f",
+"2026-12-08"
 ],
 "people/ivan-menchell/": [
 "09ce3d2448b0e2530a2bbfe1fd3863a78998ede3",
@@ -1018,6 +1034,10 @@
 "people/julia-horan/": [
 "9bf19d27bc01ee4e68c2837d357452430e87f0ca",
 "2026-12-01"
+],
+"people/julia-levai/": [
+"fc9c1ef28df1c62f4dc3639372022cf43fc89eb1",
+"2026-12-08"
 ],
 "people/julie-taymor/": [
 "3a1ed1f58a1d88c9356dd61f7e2c987bb3a1d1e4",
@@ -1936,7 +1956,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"8d975689550c974e2cbcd95630352fc400d186e7",
+"bb2188b6a9791bc58f9c2ac8103fa578c88d60b9",
 "2026-12-08"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2127,6 +2147,10 @@
 "a9f1dcf50276b66131eaea45f5155598cd6111ab",
 "2026-12-01"
 ],
+"productions/driftweed-hampstead-theatre/": [
+"3d031fe3f7ce4cc71767f7e408ef102a5f419bdb",
+"2026-12-08"
+],
 "productions/electra-persona-lyttelton-theatre/": [
 "7b50683ebaa78ea0b7db7096222b3055184cf006",
 "2026-12-01"
@@ -2226,6 +2250,10 @@
 "productions/into-the-woods-noel-coward-theatre/": [
 "607ea6f7b83b571ff8e5619f02756896c6c62088",
 "2026-12-01"
+],
+"productions/it-never-rains-in-kennebunkport-hampstead-theatre/": [
+"70aab85628edb08caa84107933895648cd083813",
+"2026-12-08"
 ],
 "productions/jack-and-the-beanstalk-hackney-empire/": [
 "a755520958ac0c5ac432edd546f30d928b02aa57",
@@ -2675,6 +2703,10 @@
 "05ebaa795a8e163d5f6fe64763a668a99e816426",
 "2026-12-01"
 ],
+"productions/the-rabbi-the-wife-and-the-prick-hampstead-theatre/": [
+"bf892c849a33282c75634452001ccea2e0854cf1",
+"2026-12-08"
+],
 "productions/the-reluctant-dragon-marlowe-theatre/": [
 "31b177c29c2f914e1df6a1451d9bb137836ecfd5",
 "2026-12-01"
@@ -2776,7 +2808,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"dd1b18c71d00b99f7e3412819cc4eaa402427197",
+"69e8a8002cccdf24a13925a2c434bc343fd71e6b",
 "2026-12-08"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2904,7 +2936,7 @@
 "2026-12-01"
 ],
 "venues/hampstead-theatre-london/": [
-"f91e9b97da5586b7ac51088c952eb93363a4af20",
+"17a4a431e84da5b42e819bb54b7466085f0b0faa",
 "2026-12-08"
 ],
 "venues/harold-pinter-theatre-london/": [
