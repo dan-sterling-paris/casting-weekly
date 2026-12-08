@@ -1,22 +1,22 @@
 {
 "": [
-"3e072f41f39c7c4c4cb19039ea4e3e819ef9eb53",
+"dc368c2678c2e48185ff60d4de9bf9d61d4e7089",
 "2026-12-08"
 ],
 "about/": [
-"6529be954d7184e1184928d2dabb570bf96e158f",
+"91700b7179a9ca5483aa202f9300b19bfc953ae6",
 "2026-12-08"
 ],
 "casting-directors/": [
-"58a2207a6ab6d40d5589c0665fbfd3a77bd855a1",
+"3e249918e1bd414c2054f1ead02b5483f2e61a06",
 "2026-12-08"
 ],
 "corrections/": [
-"73ac9c443c9f96d4a3b49e57b200b68bb553b59f",
+"b8201de820fd260390b9a199eff06cae59f21df8",
 "2026-12-08"
 ],
 "people/": [
-"602ddcd7ceb0a664a3c68ee5b07b4b8841782087",
+"b5991da57ef95c092949842397e85a4e339aac97",
 "2026-12-08"
 ],
 "people/abe-burrows/": [
@@ -227,6 +227,10 @@
 "cd5effa297326f9e5fc0a57977c3b6254214c823",
 "2026-12-01"
 ],
+"people/branden-jacobs-jenkins/": [
+"bc92f1b876f587fd6098b27e691825e33d3ee5b6",
+"2026-12-08"
+],
 "people/brenda-edwards/": [
 "a216ce0908df75e5fd4fb2219f64c74e5e15c4b8",
 "2026-12-01"
@@ -238,6 +242,10 @@
 "people/bryony-jarvis-taylor/": [
 "93255f98dcdc2506bf497e5a47b1cc7c44ea697b",
 "2026-12-07"
+],
+"people/calleri-jensen-davis/": [
+"6c7cdab24d1f6791d8e6ddf9e6df074c51d721b4",
+"2026-12-08"
 ],
 "people/candice-fox/": [
 "df5e0cce090ecd77bb1cc5053ccb1bc7c0b6c177",
@@ -758,6 +766,10 @@
 "people/jay-miller/": [
 "dd2b1568bdb4366d8be48bff9d9bfe09431a3a13",
 "2026-12-01"
+],
+"people/jc-clementz/": [
+"cba974d23544deeac61e38e64aadd8e7fe74ff7c",
+"2026-12-08"
 ],
 "people/jean-marc-natel/": [
 "8360c75fe926af9cec2c3b4462f409e0cca47adf",
@@ -1351,6 +1363,10 @@
 "404090fc5cb3202dc30312523a742a5d27783b5f",
 "2026-12-01"
 ],
+"people/ola-ince/": [
+"efc50909d3e5adbf234a391cfc160fef71c4c781",
+"2026-12-08"
+],
 "people/olivia-jacobs/": [
 "ccdba749ce7b1762330d95af99081af4023d62af",
 "2026-12-01"
@@ -1410,6 +1426,10 @@
 "people/phillip-breen/": [
 "9e3b7d4282cd71f2be1093319c9e46e1d014329b",
 "2026-12-01"
+],
+"people/phylicia-rashad/": [
+"b4867d220ec01fc881eb0e12ae609a6bb713593a",
+"2026-12-08"
 ],
 "people/phyllida-lloyd/": [
 "c2b6798653a6aa286840e43fc06d4a33faef5d3d",
@@ -1554,6 +1574,10 @@
 "people/ryan-calais-cameron/": [
 "0d39bdaf77d95772935e1747edd9262d36638fa2",
 "2026-12-01"
+],
+"people/sacha-wares/": [
+"51508f8a0e3035ad6005191d1d082f7e69c6530d",
+"2026-12-08"
 ],
 "people/saffeya-shebli/": [
 "339b0a7634ba17fee517c54b800a6fe510ba4c44",
@@ -1872,7 +1896,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"f3a8c0bc946fb3843b38b3cf973873ecda157e36",
+"d0340d36e690a4ce502569ee72113964b76d9186",
 "2026-12-08"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2395,6 +2419,10 @@
 "75b5e7d1617d5a1bedb08e4f5fa6d64611e35880",
 "2026-12-01"
 ],
+"productions/purpose-royal-court-theatre/": [
+"2b407e50e461cfc2cb20851fcc499211426db2a9",
+"2026-12-08"
+],
 "productions/puss-in-boots-stephen-joseph-theatre/": [
 "48a445259f806d3708e0528767bbe36b5473592d",
 "2026-12-01"
@@ -2543,6 +2571,10 @@
 "7b01a2866a3a3e683983b132017410e968867295",
 "2026-12-08"
 ],
+"productions/the-island-almeida-theatre/": [
+"fb6aac3708446fe4e985b54b63a8bda1e4e1c16b",
+"2026-12-08"
+],
 "productions/the-jungle-book-olivier-theatre/": [
 "4f3502f6de1359372c6d2ca2bbcb1691962a383d",
 "2026-12-07"
@@ -2639,6 +2671,10 @@
 "df95430fc88f65c8852c20ef65f3e7bf9aafe6d8",
 "2026-12-01"
 ],
+"productions/the-winslow-boy-almeida-theatre/": [
+"66fb6619008287f4a7c37d09666bea584c60b41f",
+"2026-12-08"
+],
 "productions/three-and-a-bit-almeida-theatre/": [
 "20523b14425f10832da844b02e1853533552c5b6",
 "2026-12-03"
@@ -2680,7 +2716,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"a9cf8da21290308c0635dea034a74d320e5c18f9",
+"5aafc240b96d6265339a79b5f23b3c1e489cdda6",
 "2026-12-08"
 ],
 "venues/adelphi-theatre-london/": [
@@ -2696,8 +2732,8 @@
 "2026-12-01"
 ],
 "venues/almeida-theatre-london/": [
-"9ab969eba3d456196914aa820e2ac4dbb487353d",
-"2026-12-03"
+"8c9d7b49e71101e1948861723d48e8da95cbca30",
+"2026-12-08"
 ],
 "venues/apollo-theatre-london/": [
 "b611f18fc401878099bbe6abe9f494f052d44068",
@@ -2954,6 +2990,10 @@
 "venues/quarry-theatre-leeds-playhouse-leeds/": [
 "f80a14ff16fd22ee88c26a7c26bc820cf874795c",
 "2026-12-01"
+],
+"venues/royal-court-theatre-london/": [
+"81846d577f8b93fe8ddd10ec79cb1db585f677cf",
+"2026-12-08"
 ],
 "venues/royal-exchange-theatre-manchester/": [
 "7c78d175eab8c5e546876cc60926746ef438c90f",

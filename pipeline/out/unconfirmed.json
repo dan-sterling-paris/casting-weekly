@@ -369,5 +369,49 @@
   "urls": [
    "https://www.whatsonstage.com/news/royal-exchange-announces-anniversary-season-with-guys-and-dolls-beverley-knight-and-more_1735475/"
   ]
+ },
+ {
+  "show": "The Island",
+  "role": "Writer",
+  "name": "Athol Fugard",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+   "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+   "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/"
+  ]
+ },
+ {
+  "show": "The Island",
+  "role": "Writer",
+  "name": "John Kani",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+   "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+   "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/"
+  ]
+ },
+ {
+  "show": "The Island",
+  "role": "Writer",
+  "name": "Winston Ntshona",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+   "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+   "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/"
+  ]
+ },
+ {
+  "show": "The Winslow Boy",
+  "role": "Writer",
+  "name": "Terence Rattigan",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+   "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+   "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/"
+  ]
  }
 ]

@@ -7708,5 +7708,65 @@
   "evidence": "Written by Tye Blue, Marla Mindelle and Constantine Rousouli, Titanique takes the story of Titanic and sets it to songs by Céline Dion, including “My Heart Will Go On”, “All by Myself” and “To Love You More”.",
   "rule": "K",
   "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Ola Ince",
+  "role": "Director",
+  "production": "The Island (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+  "evidence": "Almeida Associate Director Ola Ince directs The Island, the Tony Award-winning play devised by",
+  "rule": "K",
+  "lookup_file": "2026-12-08-3.json"
+ },
+ {
+  "person": "Sacha Wares",
+  "role": "Director",
+  "production": "The Winslow Boy (Almeida Theatre)",
+  "venue": "Almeida Theatre, London",
+  "url": "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+  "evidence": "Sacha Wares will direct Terence Rattigan’s The Winslow Boy in December 2027 and January 2028.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-3.json"
+ },
+ {
+  "person": "JC Clementz",
+  "role": "Casting director",
+  "production": "Purpose (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/",
+  "evidence": "Casting for this production is by JC Clementz and Calleri Jensen Davis.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-3.json"
+ },
+ {
+  "person": "Calleri Jensen Davis",
+  "role": "Casting director",
+  "production": "Purpose (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/",
+  "evidence": "Casting for this production is by JC Clementz and Calleri Jensen Davis.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-3.json"
+ },
+ {
+  "person": "Phylicia Rashad",
+  "role": "Director",
+  "production": "Purpose (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/",
+  "evidence": "Directed by Phylicia Rashad, the new play centres on a family that struggles to live up to its own legacy, and explores race, politics, sexuality and more.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-3.json"
+ },
+ {
+  "person": "Branden Jacobs-Jenkins",
+  "role": "Writer",
+  "production": "Purpose (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://theatreweekly.com/royal-court-to-stage-european-premiere-of-purpose-in-january-2027/",
+  "evidence": "Branden Jacobs-Jenkins said: “I imagine for most writers a play at the Royal Court is a bit of a dream and I am no exception.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-3.json"
  }
 ]

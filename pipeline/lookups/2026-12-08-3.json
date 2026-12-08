@@ -1,0 +1,76 @@
+[
+  {
+    "Production Name": "The Island",
+    "Venue": "Almeida Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Ola Ince",
+    "Writer": "Athol Fugard; John Kani; Winston Ntshona",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+        "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+        "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+        "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+        "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Winslow Boy",
+    "Venue": "Almeida Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Sacha Wares",
+    "Writer": "Terence Rattigan",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+        "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+        "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+        "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/almeida-theatre-announces-new-season-the-first-for-artistic-director-dominic-cooke-including-david-tennant-caryl-churchill-and-more_1735075/",
+        "https://www.londontheatre.co.uk/theatre-news/news/david-tennant-caryl-churchill-chris-bush-and-more-attached-to-almeida-theatres-new-season",
+        "https://theatreweekly.com/dominic-cooke-unveils-first-almeida-theatre-season-featuring-david-tennant-caryl-churchill-and-four-world-premieres/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Purpose",
+    "Venue": "Royal Court Theatre, London",
+    "Casting Director": "JC Clementz; Calleri Jensen Davis",
+    "Director": "Phylicia Rashad",
+    "Writer": "Branden Jacobs-Jenkins",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/",
+        "https://theatreweekly.com/royal-court-to-stage-european-premiere-of-purpose-in-january-2027/",
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/",
+        "https://theatreweekly.com/royal-court-to-stage-european-premiere-of-purpose-in-january-2027/",
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/tony-and-pulitzer-prize-winning-drama-purpose-to-receive-london-premiere-with-cast-confirmed_1736083/",
+        "https://theatreweekly.com/royal-court-to-stage-european-premiere-of-purpose-in-january-2027/",
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/"
+      ]
+    }
+  }
+]

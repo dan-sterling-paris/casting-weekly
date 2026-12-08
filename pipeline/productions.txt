@@ -6,9 +6,6 @@
 # Regional and touring
 # Added 2026-12-03 (weekday refill)
 # Added 2026-12-08 (weekday refill)
-The Island, 2027 Almeida Theatre London
-The Winslow Boy, 2027 Almeida Theatre London
-Purpose, 2027 Royal Court Theatre London
 The Apology, 2027 Royal Court Theatre London
 The Briar Patch, 2027 Royal Court Theatre London
 We're Gonna Kill Billy, 2027 Royal Court Theatre London
