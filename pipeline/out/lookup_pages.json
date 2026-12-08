@@ -2374,5 +2374,26 @@
   "final": "https://theatreweekly.com/royal-court-to-stage-european-premiere-of-purpose-in-january-2027/",
   "title": "Royal Court to stage European premiere of Purpose in January 2027 - Theatre Weekly",
   "file": "9286ef378fa5e837.txt"
+ },
+ "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T12:47:40Z",
+  "final": "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+  "title": "Royal Court announces 2027 season with Jessie Buckley, Purpose, Complicité and more",
+  "file": "a3e3addab5558892.txt"
+ },
+ "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T12:47:44Z",
+  "final": "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/",
+  "title": "Royal Court Theatre Announces 2027 Season Featuring Tobias Menzies, Jessie Buckley and Juliet Stevenson - Theatre Weekly",
+  "file": "2bd4a1a903bef56b.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48505-the-briar-patch": {
+  "status": 200,
+  "fetched_at": "2026-12-08T12:47:47Z",
+  "final": "https://www.londontheatre.co.uk/show/48505-the-briar-patch",
+  "title": "The Briar Patch Tickets | Royal Court | London Theatre",
+  "file": "9377f4e9b3f14af4.txt"
  }
 }

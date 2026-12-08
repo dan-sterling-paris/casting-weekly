@@ -7768,5 +7768,65 @@
   "evidence": "Branden Jacobs-Jenkins said: “I imagine for most writers a play at the Royal Court is a bit of a dream and I am no exception.",
   "rule": "K",
   "lookup_file": "2026-12-08-3.json"
+ },
+ {
+  "person": "Simon McBurney",
+  "role": "Director",
+  "production": "The Apology (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://theatreweekly.com/royal-court-theatre-announces-2027-season-featuring-tobias-menzies-jessie-buckley-and-juliet-stevenson/",
+  "evidence": "Directed by Simon McBurney and featuring Tobias Menzies alongside V herself, the production explores themes of sexual violence, justice and atonement, with set design by Es Devlin.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-4.json"
+ },
+ {
+  "person": "V",
+  "role": "Writer",
+  "production": "The Apology (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+  "evidence": "Complicité returns to the Royal Court with the world premiere of The Apology, written by and starring V, formerly known as Eve Ensler.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-4.json"
+ },
+ {
+  "person": "David Byrne",
+  "role": "Director",
+  "production": "The Briar Patch (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.londontheatre.co.uk/show/48505-the-briar-patch",
+  "evidence": "Olivier Award-winner Juliet Stevenson (The Doctor, Truly Madly Deeply) stars in this world premiere, directed by Royal Court Artistic Director and Olivier Award nominee David Byrne.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-4.json"
+ },
+ {
+  "person": "Ciara Elizabeth Smyth",
+  "role": "Writer",
+  "production": "The Briar Patch (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.londontheatre.co.uk/show/48505-the-briar-patch",
+  "evidence": "A domestic thriller about losing trust in the people closest to you, from playwright Ciara Elizabeth Smyth (Lie Low).",
+  "rule": "K",
+  "lookup_file": "2026-12-08-4.json"
+ },
+ {
+  "person": "Aneesha Srinivasan",
+  "role": "Director",
+  "production": "We're Gonna Kill Billy (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+  "evidence": "Royal Court associate director Aneesha Srinivasan directs, with set and costume design by Shankho Chaudhuri.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-4.json"
+ },
+ {
+  "person": "Alex Medland",
+  "role": "Writer",
+  "production": "We're Gonna Kill Billy (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+  "evidence": "The Jerwood Theatre Upstairs season begins with We’re Gonna Kill Billy, the professional debut of Alex Medland, whose play won the Concord Theatricals Unpublished Playwright Award.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-4.json"
  }
 ]
