@@ -1,0 +1,81 @@
+[
+  {
+    "Production Name": "Pericles, Prince of Lebanon",
+    "Venue": "Bristol Old Vic, Bristol",
+    "Casting Director": "Jacob Sparrow",
+    "Director": "Richard Twyman",
+    "Writer": "Sami Ibrahim",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/cast-announced-for-pericles-the-prince-of-lebanon-based-on-the-shakespeare-play_1737353/",
+        "https://bristololdvic.org.uk/blog/2026-season-1",
+        "https://ett.org.uk/our-work/pericles/"
+      ],
+      "Casting Director": [
+        "https://ett.org.uk/our-work/pericles/",
+        "https://www.whatsonstage.com/news/cast-announced-for-pericles-the-prince-of-lebanon-based-on-the-shakespeare-play_1737353/"
+      ],
+      "Director": [
+        "https://ett.org.uk/our-work/pericles/",
+        "https://www.whatsonstage.com/news/cast-announced-for-pericles-the-prince-of-lebanon-based-on-the-shakespeare-play_1737353/",
+        "https://bristololdvic.org.uk/blog/2026-season-1"
+      ],
+      "Writer": [
+        "https://ett.org.uk/our-work/pericles/",
+        "https://bristololdvic.org.uk/whats-on/pericles-prince-of-lebanon",
+        "https://www.whatsonstage.com/news/cast-announced-for-pericles-the-prince-of-lebanon-based-on-the-shakespeare-play_1737353/",
+        "https://bristololdvic.org.uk/blog/2026-season-1"
+      ]
+    }
+  },
+  {
+    "Production Name": "Once Upon a Time in Sokoto",
+    "Venue": "Bristol Old Vic, Bristol",
+    "Casting Director": "Heather Basten",
+    "Director": "Roy Alexander Weise",
+    "Writer": "Inua Ellams",
+    "Sources": {
+      "Venue": [
+        "https://www.broadwayworld.com/article/Cast-Set-For-ONCE-UPON-A-TIME-IN-SOKOTO-UK-Tour-20260728",
+        "https://bristololdvic.org.uk/blog/2026-season-1",
+        "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/"
+      ],
+      "Casting Director": [
+        "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/",
+        "https://www.broadwayworld.com/article/Cast-Set-For-ONCE-UPON-A-TIME-IN-SOKOTO-UK-Tour-20260728"
+      ],
+      "Director": [
+        "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/",
+        "https://www.broadwayworld.com/article/Cast-Set-For-ONCE-UPON-A-TIME-IN-SOKOTO-UK-Tour-20260728",
+        "https://bristololdvic.org.uk/blog/2026-season-1"
+      ],
+      "Writer": [
+        "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/",
+        "https://www.broadwayworld.com/article/Cast-Set-For-ONCE-UPON-A-TIME-IN-SOKOTO-UK-Tour-20260728"
+      ]
+    }
+  },
+  {
+    "Production Name": "Titanique",
+    "Venue": "UK tour",
+    "Casting Director": "Pearson Casting; Richard Johnston",
+    "Director": "Tye Blue",
+    "Writer": "Tye Blue; Marla Mindelle; Constantine Rousouli",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+        "https://theatreweekly.com/titanique-to-close-west-end-run-in-january-2027-ahead-of-first-ever-uk-tour/"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+        "https://theatreweekly.com/titanique-to-close-west-end-run-in-january-2027-ahead-of-first-ever-uk-tour/"
+      ]
+    }
+  }
+]

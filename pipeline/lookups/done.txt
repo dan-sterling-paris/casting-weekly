@@ -205,3 +205,6 @@ Guys and Dolls, 2027 Royal Exchange Manchester  →  2026-12-07-4.json
 Sirens, 2027 Leeds Playhouse  →  2026-12-08-1.json
 The Secret Garden, 2027 Leeds Playhouse  →  2026-12-08-1.json
 Frankenstein, 2027 Leeds Playhouse  →  2026-12-08-1.json
+Pericles, Prince of Lebanon, 2027 Bristol Old Vic  →  2026-12-08-2.json
+Once Upon a Time in Sokoto, 2027 Bristol Old Vic  →  2026-12-08-2.json
+Titanique, 2027 UK Tour  →  2026-12-08-2.json

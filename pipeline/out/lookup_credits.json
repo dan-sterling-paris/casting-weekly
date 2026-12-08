@@ -7588,5 +7588,125 @@
   "evidence": "Adapted and directed by Leeds-raised Jeff James, the co-production with Rose Theatre Kingston will play in the Quarry from 12 to 29 May 2027.",
   "rule": "K",
   "lookup_file": "2026-12-08-1.json"
+ },
+ {
+  "person": "Jacob Sparrow",
+  "role": "Casting director",
+  "production": "Pericles, Prince of Lebanon (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://ett.org.uk/our-work/pericles/",
+  "evidence": "Casting Director / Jacob Sparrow",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Richard Twyman",
+  "role": "Director",
+  "production": "Pericles, Prince of Lebanon (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://ett.org.uk/our-work/pericles/",
+  "evidence": "Director / Richard Twyman",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Sami Ibrahim",
+  "role": "Writer",
+  "production": "Pericles, Prince of Lebanon (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://ett.org.uk/our-work/pericles/",
+  "evidence": "Writer / Sami Ibrahim",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Heather Basten",
+  "role": "Casting director",
+  "production": "Once Upon a Time in Sokoto (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/",
+  "evidence": "Casting Director / Heather Basten",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Roy Alexander Weise",
+  "role": "Director",
+  "production": "Once Upon a Time in Sokoto (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/",
+  "evidence": "Directed by / Roy Alexander Weise",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Inua Ellams",
+  "role": "Writer",
+  "production": "Once Upon a Time in Sokoto (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://fueltheatre.com/projects/once-upon-a-time-in-sokoto/",
+  "evidence": "Written by / Inua Ellams",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Pearson Casting",
+  "role": "Casting director",
+  "production": "Titanique (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+  "evidence": "Casting is by Pearson Casting and Richard Johnston.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Richard Johnston",
+  "role": "Casting director",
+  "production": "Titanique (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+  "evidence": "Casting is by Pearson Casting and Richard Johnston.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Tye Blue",
+  "role": "Director",
+  "production": "Titanique (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+  "evidence": "The production is directed by Tye Blue and choreographed by Ellenore Scott, with music supervision, arrangements and orchestrations by Nicholas James Connell.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Tye Blue",
+  "role": "Writer",
+  "production": "Titanique (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+  "evidence": "Written by Tye Blue, Marla Mindelle and Constantine Rousouli, Titanique takes the story of Titanic and sets it to songs by Céline Dion, including “My Heart Will Go On”, “All by Myself” and “To Love You More”.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Marla Mindelle",
+  "role": "Writer",
+  "production": "Titanique (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+  "evidence": "Written by Tye Blue, Marla Mindelle and Constantine Rousouli, Titanique takes the story of Titanic and sets it to songs by Céline Dion, including “My Heart Will Go On”, “All by Myself” and “To Love You More”.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
+ },
+ {
+  "person": "Constantine Rousouli",
+  "role": "Writer",
+  "production": "Titanique (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/titanique-to-embark-on-first-uk-tour-with-initial-casting-revealed_1731905/",
+  "evidence": "Written by Tye Blue, Marla Mindelle and Constantine Rousouli, Titanique takes the story of Titanic and sets it to songs by Céline Dion, including “My Heart Will Go On”, “All by Myself” and “To Love You More”.",
+  "rule": "K",
+  "lookup_file": "2026-12-08-2.json"
  }
 ]
