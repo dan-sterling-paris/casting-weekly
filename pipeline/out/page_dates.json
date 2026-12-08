@@ -1,23 +1,23 @@
 {
 "": [
-"131fae79b0e5b92ff8fed82bdc3cd93951042fb4",
-"2026-12-07"
+"f9c979a31cc0e6b90c2343b5b032974b174ba703",
+"2026-12-08"
 ],
 "about/": [
-"a58de6126a96d88acf11af9cf94713544d157b5c",
-"2026-12-07"
+"a994f722a99aa3e30f6eb70e3adb29cd8fcf1b68",
+"2026-12-08"
 ],
 "casting-directors/": [
 "7d1c08ffecbbc25b787a2bd7360559a6e23a9550",
 "2026-12-07"
 ],
 "corrections/": [
-"0d925516c1609e15db9428cc0e1b8a8bc1c51025",
-"2026-12-07"
+"90790f8c71c276cf2a6a9646046c2c0904f7a3d2",
+"2026-12-08"
 ],
 "people/": [
-"b84e5a77451e8f4105e51f5644e9b82cbe210be7",
-"2026-12-07"
+"c922a4d922b700c47263fdf100d1cb684b63d410",
+"2026-12-08"
 ],
 "people/abe-burrows/": [
 "1cedf77393c0e3dd1830f96f086c6111e4e83b21",
@@ -86,6 +86,10 @@
 "people/amy-beadel/": [
 "88bfe0987fd9e10384a989662232596a66c274fb",
 "2026-12-01"
+],
+"people/amy-leach/": [
+"cbce373835a760c54c444efd7182e3e5c7f55a9b",
+"2026-12-08"
 ],
 "people/anais-mitchell/": [
 "af1578d03e36aca744b70c25c8c2310285e78d41",
@@ -763,6 +767,10 @@
 "c1f250349f19032038edf1e5e61315a04a6acd8e",
 "2026-12-01"
 ],
+"people/jeff-james/": [
+"111ddf8c5bd3e3b793367cc2bf2eb248fcbe69df",
+"2026-12-08"
+],
 "people/jeff-marx/": [
 "3add7b1c7edac4e756c1738ba1de2672052918ad",
 "2026-12-01"
@@ -1074,6 +1082,10 @@
 "people/lin-manuel-miranda/": [
 "2ce32eae00ec275f25f4d55d63c4b1b12e960e06",
 "2026-12-01"
+],
+"people/linda-marshall-griffiths/": [
+"a65f816604910854e2a6bca76e99f6e869bd5517",
+"2026-12-08"
 ],
 "people/linda-mclean/": [
 "5356ee436a5c34700f22df62340075d0d1587ec5",
@@ -1756,8 +1768,8 @@
 "2026-12-01"
 ],
 "people/tom-wright/": [
-"92c44bb27b7bb1285bea1c4e347565542e328ff3",
-"2026-12-01"
+"28427453fdda988124d21850c32f338ac4e19f77",
+"2026-12-08"
 ],
 "people/torben-betts/": [
 "f7fcbe10938f3e0cdacfc97fb50aa270f610d9d9",
@@ -1844,8 +1856,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"94987b890f309a46be9be518971252ffb4c35143",
-"2026-12-07"
+"3720aabd27bd3719bf05c45b89fb917158d7e139",
+"2026-12-08"
 ],
 "productions/a-christmas-carol-lowry/": [
 "9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
@@ -2054,6 +2066,10 @@
 "productions/fourteen-again-menier-chocolate-factory/": [
 "c4163a3d8150a1abf3eadd261ddcd409cba7cddb",
 "2026-12-01"
+],
+"productions/frankenstein-leeds-playhouse/": [
+"3f6ba103bc9eaf300d597043c1281cf5b06e2537",
+"2026-12-08"
 ],
 "productions/global-majority-bush-theatre/": [
 "c5ea071deab9f191a5423ee1ca4d36491c0273a7",
@@ -2407,6 +2423,10 @@
 "3e0f75e8d6ae0e3ba87bf52f5417ae59ffd30eae",
 "2026-12-01"
 ],
+"productions/sirens-leeds-playhouse/": [
+"d4a394a3ca4d5c01a94f4fc9d70468cc4f18db27",
+"2026-12-08"
+],
 "productions/sister-act-uk-and-ireland-tour/": [
 "49d14e0cd059cb2f7d0aa2e4bfd76106c051ae3e",
 "2026-12-01"
@@ -2555,6 +2575,10 @@
 "d5ee91ae6455e88d19d69dc3a9005ec2024a6d50",
 "2026-12-01"
 ],
+"productions/the-secret-garden-leeds-playhouse/": [
+"00fc5c885e35aad5e5f7be7a5202110f96a81258",
+"2026-12-08"
+],
 "productions/the-silence-of-the-lambs-uk-and-ireland-tour/": [
 "b953eacd8e53922666279fe2b3b9c511fe66e24e",
 "2026-12-01"
@@ -2628,8 +2652,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"c5ffd88976f6baa7f5ed798f3d701fcd8632d3c0",
-"2026-12-07"
+"5223b03e656652d75bfe36ab9952e7dc2cd74f0f",
+"2026-12-08"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -2784,8 +2808,8 @@
 "2026-12-01"
 ],
 "venues/leeds-playhouse-leeds/": [
-"71165ecfe877eea19b356d8bc895445d397d85a5",
-"2026-12-01"
+"cb1dc7e4f75bbef1966b38c71eee44298026e786",
+"2026-12-08"
 ],
 "venues/liverpool-everyman-liverpool/": [
 "89054be8865237ee1b06fbd24dd919e7f807c795",

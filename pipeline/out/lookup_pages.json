@@ -2304,5 +2304,19 @@
   "final": "https://theatreweekly.com/royal-exchange-theatre-company-unveils-ambitious-2027-28-season-and-reopens-studio-theatre/",
   "title": "Royal Exchange Theatre Company Unveils Ambitious 2027-28 Season and Reopens Studio Theatre - Theatre Weekly",
   "file": "1d79adc2330beca3.txt"
+ },
+ "https://www.leedsplayhouse.org.uk/?p=48723": {
+  "status": 200,
+  "fetched_at": "2026-12-08T00:47:32Z",
+  "final": "https://www.leedsplayhouse.org.uk/aw26-ss26-season-announcement/",
+  "title": "Leeds Playhouse announces Artistic Director Tom Wright’s first season of productions - Leeds Playhouse",
+  "file": "9da5d660bfcac4c3.txt"
+ },
+ "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/": {
+  "status": 200,
+  "fetched_at": "2026-12-08T00:47:34Z",
+  "final": "https://www.whatsonstage.com/news/leeds-playhouse-reveals-new-season-of-shows-for-2026-and-2027_1719952/",
+  "title": "Leeds Playhouse reveals new season of shows for 2026 and 2027",
+  "file": "85bcc70378334512.txt"
  }
 }
