@@ -2437,5 +2437,33 @@
   "final": "https://www.birmingham-rep.co.uk/news/autumn-2026-spring-2027-season-announcement/",
   "title": "Autumn 2026/Spring 2027 Season Announcement | Birmingham Rep",
   "file": "719facac82bc1282.txt"
+ },
+ "https://www.birmingham-rep.co.uk/whats-on/chains/": {
+  "status": 200,
+  "fetched_at": "2026-12-11T20:47:18Z",
+  "final": "https://www.birmingham-rep.co.uk/whats-on/chains/",
+  "title": "Chains | Birmingham Rep",
+  "file": "1bdea14cd78c46a8.txt"
+ },
+ "https://www.whatsonlive.co.uk/birmingham/news/birmingham-rep-announces-additional-202627-programming/64960": {
+  "status": 200,
+  "fetched_at": "2026-12-11T20:47:21Z",
+  "final": "https://www.whatsonlive.co.uk/birmingham/news/birmingham-rep-announces-additional-202627-programming/64960",
+  "title": "Birmingham Rep announces additional 2026/27 programming",
+  "file": "3e4d8d5e239b10f8.txt"
+ },
+ "https://www.rsc.org.uk/mrs-dalloway": {
+  "status": 200,
+  "fetched_at": "2026-12-11T20:47:24Z",
+  "final": "https://www.rsc.org.uk/mrs-dalloway",
+  "title": "Mrs Dalloway | About the Play | Royal Shakespeare Company",
+  "file": "add26dc65c83749a.txt"
+ },
+ "https://www.rsc.org.uk/piranesi": {
+  "status": 200,
+  "fetched_at": "2026-12-11T20:47:26Z",
+  "final": "https://www.rsc.org.uk/piranesi",
+  "title": "Piranesi | About the Play | Royal Shakespeare Company",
+  "file": "b30f23e4598acda6.txt"
  }
 }
