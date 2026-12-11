@@ -1,0 +1,67 @@
+[
+  {
+    "Production Name": "A Hunger Artist",
+    "Venue": "Young Vic, London",
+    "Casting Director": "Unknown",
+    "Director": "Arthur Pita",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+        "https://www.londontheatre.co.uk/theatre-news/news/young-vic-announces-final-shows-in-2026-27-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+        "https://www.londontheatre.co.uk/theatre-news/news/young-vic-announces-final-shows-in-2026-27-season"
+      ],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "What's the F**king Point?",
+    "Venue": "Young Vic, London",
+    "Casting Director": "Unknown",
+    "Director": "Josh Roche",
+    "Writer": "Samuel Brewer; Aarian Mehrabani; Chloe Palmer; Josh Roche",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+        "https://www.londontheatre.co.uk/theatre-news/news/young-vic-announces-final-shows-in-2026-27-season",
+        "https://www.londontheatre.co.uk/show/48305-whats-the-f-king-point"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+        "https://www.londontheatre.co.uk/theatre-news/news/young-vic-announces-final-shows-in-2026-27-season"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+        "https://www.londontheatre.co.uk/theatre-news/news/young-vic-announces-final-shows-in-2026-27-season"
+      ]
+    }
+  },
+  {
+    "Production Name": "A Thousand Splendid Suns",
+    "Venue": "Birmingham Repertory Theatre, Birmingham",
+    "Casting Director": "Helena Palmer CDG",
+    "Director": "Kimberley Sykes",
+    "Writer": "Ursula Rani Sarma",
+    "Sources": {
+      "Venue": [
+        "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/",
+        "https://www.birmingham-rep.co.uk/news/autumn-2026-spring-2027-season-announcement/"
+      ],
+      "Casting Director": [
+        "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/"
+      ],
+      "Director": [
+        "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/"
+      ],
+      "Writer": [
+        "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/",
+        "https://www.birmingham-rep.co.uk/news/autumn-2026-spring-2027-season-announcement/"
+      ]
+    }
+  }
+]

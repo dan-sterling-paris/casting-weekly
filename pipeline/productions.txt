@@ -6,9 +6,6 @@
 # Regional and touring
 # Added 2026-12-03 (weekday refill)
 # Added 2026-12-08 (weekday refill)
-A Hunger Artist, 2027 Young Vic London
-What's the F**king Point?, 2027 Young Vic London
-A Thousand Splendid Suns, 2027 Birmingham Rep
 Chains, 2027 Birmingham Rep
 Mrs Dalloway, 2027 RSC Stratford-upon-Avon
 Piranesi, 2027 RSC Stratford-upon-Avon
