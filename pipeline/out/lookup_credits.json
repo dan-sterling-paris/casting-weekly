@@ -7918,5 +7918,95 @@
   "evidence": "Personal Values writer Chloë Lawrence-Taylor returns to Hampstead with Driftweed, directed by Júlia Levai from 4 June – 10 July.",
   "rule": "K",
   "lookup_file": "2026-12-08-6.json"
+ },
+ {
+  "person": "Arthur Pita",
+  "role": "Director",
+  "production": "A Hunger Artist (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+  "evidence": "Reuniting the team behind the Olivier Award-winning dance adaptation of The Metamorphoses, choreographer Arthur Pita directs, with live music by Frank Moon.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Josh Roche",
+  "role": "Director",
+  "production": "What's the F**king Point? (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+  "evidence": "It is written by Samuel Brewer, Aarian Mehrabani, Chloe Palmer and Josh Roche, who also directs.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Samuel Brewer",
+  "role": "Writer",
+  "production": "What's the F**king Point? (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+  "evidence": "It is written by Samuel Brewer, Aarian Mehrabani, Chloe Palmer and Josh Roche, who also directs.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Aarian Mehrabani",
+  "role": "Writer",
+  "production": "What's the F**king Point? (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+  "evidence": "It is written by Samuel Brewer, Aarian Mehrabani, Chloe Palmer and Josh Roche, who also directs.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Chloe Palmer",
+  "role": "Writer",
+  "production": "What's the F**king Point? (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+  "evidence": "It is written by Samuel Brewer, Aarian Mehrabani, Chloe Palmer and Josh Roche, who also directs.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Josh Roche",
+  "role": "Writer",
+  "production": "What's the F**king Point? (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+  "evidence": "It is written by Samuel Brewer, Aarian Mehrabani, Chloe Palmer and Josh Roche, who also directs.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Helena Palmer",
+  "role": "Casting director",
+  "production": "A Thousand Splendid Suns",
+  "venue": "Venue not stated",
+  "url": "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/",
+  "evidence": "Casting Director / Helena Palmer CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Kimberley Sykes",
+  "role": "Director",
+  "production": "A Thousand Splendid Suns",
+  "venue": "Venue not stated",
+  "url": "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/",
+  "evidence": "Directed by / Kimberley Sykes",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Ursula Rani Sarma",
+  "role": "Writer",
+  "production": "A Thousand Splendid Suns",
+  "venue": "Venue not stated",
+  "url": "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/",
+  "evidence": "Ursula Rani Sarma / Based on the book by",
+  "rule": "K",
+  "lookup_file": "2026-12-11-1.json"
  }
 ]

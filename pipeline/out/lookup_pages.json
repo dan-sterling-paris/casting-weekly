@@ -2416,5 +2416,26 @@
   "final": "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season",
   "title": "Hampstead Theatre announces 2027 season | London Theatre",
   "file": "5f758e2861f52446.txt"
+ },
+ "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/": {
+  "status": 200,
+  "fetched_at": "2026-12-11T16:48:24Z",
+  "final": "https://www.whatsonstage.com/news/young-vic-announces-final-shows-in-2026-2027-season-including-the-pelicot-trial_1733804/",
+  "title": "Young Vic announces final shows in 2026/2027 season including The Pelicot Trial",
+  "file": "5c657749882f4eef.txt"
+ },
+ "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/": {
+  "status": 200,
+  "fetched_at": "2026-12-11T16:48:27Z",
+  "final": "https://www.birmingham-rep.co.uk/whats-on/a-thousand-splendid-suns-2027/",
+  "title": "A Thousand Splendid Suns | Birmingham Rep",
+  "file": "8287f965031f1d48.txt"
+ },
+ "https://www.birmingham-rep.co.uk/news/autumn-2026-spring-2027-season-announcement/": {
+  "status": 200,
+  "fetched_at": "2026-12-11T16:48:29Z",
+  "final": "https://www.birmingham-rep.co.uk/news/autumn-2026-spring-2027-season-announcement/",
+  "title": "Autumn 2026/Spring 2027 Season Announcement | Birmingham Rep",
+  "file": "719facac82bc1282.txt"
  }
 }

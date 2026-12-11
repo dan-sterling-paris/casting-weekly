@@ -1,23 +1,27 @@
 {
 "": [
-"1887f97c8909e78c05bc6793a47a029117d5d06f",
-"2026-12-08"
+"71eefd6cdd232da3166ed349e1841912cc48822d",
+"2026-12-11"
 ],
 "about/": [
-"d077bd081660da7ddf8b8ec9d3e6e804d9fc3f3f",
-"2026-12-08"
+"706c1a1118beccaab315610de1313d10aaeab423",
+"2026-12-11"
 ],
 "casting-directors/": [
-"3e249918e1bd414c2054f1ead02b5483f2e61a06",
-"2026-12-08"
+"90535256bf196b5c6a3d0a745852f1dd85b12634",
+"2026-12-11"
 ],
 "corrections/": [
-"e2baac49883c97703ce8679170188db2f4ce4a6c",
-"2026-12-08"
+"b35d0604616a6569f58c37fa85e22b0e0bf24af7",
+"2026-12-11"
 ],
 "people/": [
-"a3001fad01f87c9d2ab99b82a63ee533f3d28eb1",
-"2026-12-08"
+"db5f5b047b201d968275616ec21938719c5bcbbe",
+"2026-12-11"
+],
+"people/aarian-mehrabani/": [
+"807c067da7ce0074149ddf402a83fede45b9f027",
+"2026-12-11"
 ],
 "people/abe-burrows/": [
 "1cedf77393c0e3dd1830f96f086c6111e4e83b21",
@@ -162,6 +166,10 @@
 "people/arthur-laurents/": [
 "6ec1a68b64dec868c6b6dd4efa9c99725a830274",
 "2026-12-07"
+],
+"people/arthur-pita/": [
+"1f153d821da3d5bc0f3eb37095c384adb3c1aa02",
+"2026-12-11"
 ],
 "people/barb-jungr/": [
 "15ac4b4a7b428a7b63b7c5bdc4d04aa827c639ef",
@@ -334,6 +342,10 @@
 "people/chloe-moss/": [
 "2c54f89ba7e6cb378878ca5289b4bfe813945c87",
 "2026-12-01"
+],
+"people/chloe-palmer/": [
+"897929b17b51d564ef19f0a83988470be5b0f6e0",
+"2026-12-11"
 ],
 "people/chris-fung/": [
 "7bc416719e301bc97366e0b7e6261fc4946fd4e5",
@@ -680,8 +692,8 @@
 "2026-12-01"
 ],
 "people/helena-palmer/": [
-"d49070f011251cd3224ed1707234532a39ca72e2",
-"2026-12-01"
+"7ca150f92d9b700c055182189c936b67e0986adc",
+"2026-12-11"
 ],
 "people/henry-lewis/": [
 "f9d7d2f1727e1dadf11bf8750795cd8b4df8b389",
@@ -1031,6 +1043,10 @@
 "bb75c57f733191fa35716907f358ad23dbad98cb",
 "2026-12-01"
 ],
+"people/josh-roche/": [
+"1a507af8173f86ab90445f67816ded6a9a8e2968",
+"2026-12-11"
+],
 "people/julia-horan/": [
 "9bf19d27bc01ee4e68c2837d357452430e87f0ca",
 "2026-12-01"
@@ -1090,6 +1106,10 @@
 "people/kevin-del-aguila/": [
 "fe7465affc35931225ebd22106d63a2847d57d76",
 "2026-12-01"
+],
+"people/kimberley-sykes/": [
+"83ebeda976705194844f66387136f39940ebf9bb",
+"2026-12-11"
 ],
 "people/kimberly-belflower/": [
 "b12301d631a0b6001c9cc5d3811f6df5b6ac21cc",
@@ -1663,6 +1683,10 @@
 "696d2c8be067d3b2710cfb88aecb2104308b40a1",
 "2026-12-01"
 ],
+"people/samuel-brewer/": [
+"864ec267ddc3e562820462581aee147746b54e6a",
+"2026-12-11"
+],
 "people/sarah-jane-price/": [
 "9f80b9ce7b8b62b0c9b46963c1580a9c49865c86",
 "2026-12-01"
@@ -1887,6 +1911,10 @@
 "1b466ebca826cc14e15f2911eaf4891546997f37",
 "2026-12-08"
 ],
+"people/ursula-rani-sarma/": [
+"5ac581b195292c66514810c6b14efcfc7b2500b7",
+"2026-12-11"
+],
 "people/v/": [
 "b73a0372650edb02fedf1dafe6748b609c050152",
 "2026-12-08"
@@ -1956,8 +1984,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"bb2188b6a9791bc58f9c2ac8103fa578c88d60b9",
-"2026-12-08"
+"993523c07f0d05049f9925bf5e5814f1a65d213d",
+"2026-12-11"
 ],
 "productions/a-christmas-carol-lowry/": [
 "9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
@@ -1975,6 +2003,10 @@
 "f7cef0666ddf538e40d38ee77c37dc0ac1c137a3",
 "2026-12-01"
 ],
+"productions/a-hunger-artist-young-vic/": [
+"4cb44994ec2216a204e404daa398a8def1bdcac3",
+"2026-12-11"
+],
 "productions/a-little-night-music-royal-exchange-theatre/": [
 "652e33abdf579a1a887ec0ff992be986b357cbc9",
 "2026-12-01"
@@ -1984,8 +2016,12 @@
 "2026-12-01"
 ],
 "productions/a-tale-of-two-cities-uk-tour/": [
-"c7d1687130aa827837cdbd01e297a64b5c8c5188",
-"2026-12-01"
+"13cacbe2937f2ff3b7598111b916c057e085a790",
+"2026-12-11"
+],
+"productions/a-thousand-splendid-suns/": [
+"b3f3f3c4ad84cf0e6013ce891667107629bd6e99",
+"2026-12-11"
 ],
 "productions/agatha-christie-s-the-hollow-uk-and-ireland-tour/": [
 "9ff5442e96056c26f2201b5c8f9e91333ba62bd7",
@@ -2460,8 +2496,8 @@
 "2026-12-08"
 ],
 "productions/peter-pan/": [
-"93e7a31fbba3d04cabb5230da2b322f449d0632c",
-"2026-12-01"
+"48b6e1714b14b257a145de8a8f4dab19c9174930",
+"2026-12-11"
 ],
 "productions/pinocchio-globe-theatre/": [
 "d36c3d9be4f6ac6031b0258af20603cd2d5f6523",
@@ -2536,8 +2572,8 @@
 "2026-12-08"
 ],
 "productions/sherlock-holmes-and-the-twelve-days-of-christmas-alexandra-palace-theatre/": [
-"ef013d1bb8b5554708506792c18ba56c73448997",
-"2026-12-01"
+"ccaa732552e16806e35d63725aa7989be2dc3577",
+"2026-12-11"
 ],
 "productions/sinatra-the-musical-aldwych-theatre/": [
 "9bbc2277062e87e5b551ac6b9b39e32960a9ea25",
@@ -2795,6 +2831,10 @@
 "54a5d33a941c2677a4118e27452dfcd56391b802",
 "2026-12-07"
 ],
+"productions/what-s-the-f-king-point-young-vic/": [
+"8d8a78c218fceebec11764f1b1fbd4455b9f912e",
+"2026-12-11"
+],
 "productions/who-s-afraid-of-virginia-woolf-sohoplace/": [
 "1ff57d9b6258113429e1c898d8729e416846f9da",
 "2026-12-01"
@@ -2808,8 +2848,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"69e8a8002cccdf24a13925a2c434bc343fd71e6b",
-"2026-12-08"
+"95c7a9c8f50783582c809a02a2a25a94d374312a",
+"2026-12-11"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3216,7 +3256,7 @@
 "2026-12-01"
 ],
 "venues/young-vic-london/": [
-"8fc30c32468395c318a67ec97f93457e753948e5",
-"2026-12-01"
+"0527ee834531d566c083c77d1389a1d7d0f4a0b3",
+"2026-12-11"
 ]
 }

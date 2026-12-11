@@ -220,3 +220,6 @@ Democracy, 2027 Hampstead Theatre London  →  2026-12-08-5.json
 The Rabbi, The Wife & The Prick, 2027 Hampstead Theatre London  →  2026-12-08-6.json
 It Never Rains in Kennebunkport, 2027 Hampstead Theatre London  →  2026-12-08-6.json
 Driftweed, 2027 Hampstead Theatre London  →  2026-12-08-6.json
+A Hunger Artist, 2027 Young Vic London  →  2026-12-11-1.json
+What's the F**king Point?, 2027 Young Vic London  →  2026-12-11-1.json
+A Thousand Splendid Suns, 2027 Birmingham Rep  →  2026-12-11-1.json
