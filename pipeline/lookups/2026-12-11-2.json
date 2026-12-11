@@ -1,0 +1,79 @@
+[
+  {
+    "Production Name": "Chains",
+    "Venue": "Birmingham Repertory Theatre, Birmingham",
+    "Casting Director": "Unknown",
+    "Director": "Madeleine Kludje",
+    "Writer": "Rem Conway",
+    "Sources": {
+      "Venue": [
+        "https://www.birmingham-rep.co.uk/whats-on/chains/",
+        "https://www.birmingham-rep.co.uk/news/autumn-2026-spring-2027-season-announcement/",
+        "https://www.whatsonlive.co.uk/birmingham/news/birmingham-rep-announces-additional-202627-programming/64960"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.birmingham-rep.co.uk/whats-on/chains/",
+        "https://www.birmingham-rep.co.uk/news/autumn-2026-spring-2027-season-announcement/",
+        "https://www.whatsonlive.co.uk/birmingham/news/birmingham-rep-announces-additional-202627-programming/64960"
+      ],
+      "Writer": [
+        "https://www.birmingham-rep.co.uk/whats-on/chains/",
+        "https://www.birmingham-rep.co.uk/news/autumn-2026-spring-2027-season-announcement/",
+        "https://www.whatsonlive.co.uk/birmingham/news/birmingham-rep-announces-additional-202627-programming/64960"
+      ]
+    }
+  },
+  {
+    "Production Name": "Mrs Dalloway",
+    "Venue": "Swan Theatre, Stratford-upon-Avon",
+    "Casting Director": "Charlotte Sutton CDG",
+    "Director": "Tamara Harvey",
+    "Writer": "Adapted by Zoe Cooper from the novel by Virginia Woolf",
+    "Sources": {
+      "Venue": [
+        "https://www.rsc.org.uk/mrs-dalloway",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/"
+      ],
+      "Casting Director": [
+        "https://www.rsc.org.uk/mrs-dalloway",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/"
+      ],
+      "Director": [
+        "https://www.rsc.org.uk/mrs-dalloway",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/",
+        "https://www.timeout.com/uk/news/rsc-stratford-upon-avon-spring-summer-2027-full-programme-100126"
+      ],
+      "Writer": [
+        "https://www.rsc.org.uk/mrs-dalloway",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Piranesi",
+    "Venue": "Swan Theatre, Stratford-upon-Avon",
+    "Casting Director": "Matthew Dewsbury CDG",
+    "Director": "Ned Bennett",
+    "Writer": "Adapted by Sami Ibrahim from the novel by Susanna Clarke",
+    "Sources": {
+      "Venue": [
+        "https://www.rsc.org.uk/piranesi",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/"
+      ],
+      "Casting Director": [
+        "https://www.rsc.org.uk/piranesi"
+      ],
+      "Director": [
+        "https://www.rsc.org.uk/piranesi",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/",
+        "https://booksofbrilliance.com/2026/10/01/piranesi-stage-play-rsc-dates/"
+      ],
+      "Writer": [
+        "https://www.rsc.org.uk/piranesi",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/",
+        "https://booksofbrilliance.com/2026/10/01/piranesi-stage-play-rsc-dates/"
+      ]
+    }
+  }
+]

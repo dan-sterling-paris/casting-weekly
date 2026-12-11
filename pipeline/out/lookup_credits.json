@@ -8008,5 +8008,85 @@
   "evidence": "Ursula Rani Sarma / Based on the book by",
   "rule": "K",
   "lookup_file": "2026-12-11-1.json"
+ },
+ {
+  "person": "Madeleine Kludje",
+  "role": "Director",
+  "production": "Chains",
+  "venue": "Venue not stated",
+  "url": "https://www.birmingham-rep.co.uk/whats-on/chains/",
+  "evidence": "Directed by / Madeleine Kludje",
+  "rule": "K",
+  "lookup_file": "2026-12-11-2.json"
+ },
+ {
+  "person": "Rem Conway",
+  "role": "Writer",
+  "production": "Chains",
+  "venue": "Venue not stated",
+  "url": "https://www.birmingham-rep.co.uk/whats-on/chains/",
+  "evidence": "Written by / Rem Conway",
+  "rule": "K",
+  "lookup_file": "2026-12-11-2.json"
+ },
+ {
+  "person": "Charlotte Sutton",
+  "role": "Casting director",
+  "production": "Mrs Dalloway (Swan Theatre)",
+  "venue": "Swan Theatre, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/mrs-dalloway",
+  "evidence": "Director Tamara Harvey | Set and Costume Designer Anna Fleischle | Lighting Designer Ryan Day | Sound Designer Claire Windsor | Movement Director Lucie Pankhurst | Dramaturg Elizabeth Freestone | Casting Director Charlotte Sutton CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-11-2.json"
+ },
+ {
+  "person": "Tamara Harvey",
+  "role": "Director",
+  "production": "Mrs Dalloway (Swan Theatre)",
+  "venue": "Swan Theatre, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/mrs-dalloway",
+  "evidence": "Co-Artistic Director Tamara Harvey directs Zoe Cooper's artful adaptation of Virginia Woolf's pioneering novel.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-2.json"
+ },
+ {
+  "person": "Zoe Cooper",
+  "role": "Writer",
+  "production": "Mrs Dalloway (Swan Theatre)",
+  "venue": "Swan Theatre, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/mrs-dalloway",
+  "evidence": "Co-Artistic Director Tamara Harvey directs Zoe Cooper's artful adaptation of Virginia Woolf's pioneering novel.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-2.json"
+ },
+ {
+  "person": "Matthew Dewsbury",
+  "role": "Casting director",
+  "production": "Piranesi (Swan Theatre)",
+  "venue": "Swan Theatre, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/piranesi",
+  "evidence": "Director Ned Bennett | Set and Costume Designer Georgia Lowe | Lighting Designer Jessica Hung Han Yun | Dramaturg Rebecca Latham | Casting Director Matthew Dewsbury CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-11-2.json"
+ },
+ {
+  "person": "Ned Bennett",
+  "role": "Director",
+  "production": "Piranesi (Swan Theatre)",
+  "venue": "Swan Theatre, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/piranesi",
+  "evidence": "Adapted for the stage by Sami Ibrahim and directed by Ned Bennett, Piranesi is based on Susanna Clarke’s award-winning novel.",
+  "rule": "K",
+  "lookup_file": "2026-12-11-2.json"
+ },
+ {
+  "person": "Sami Ibrahim",
+  "role": "Writer",
+  "production": "Piranesi (Swan Theatre)",
+  "venue": "Swan Theatre, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/piranesi",
+  "evidence": "Adapted by Sami Ibrahim",
+  "rule": "K",
+  "lookup_file": "2026-12-11-2.json"
  }
 ]

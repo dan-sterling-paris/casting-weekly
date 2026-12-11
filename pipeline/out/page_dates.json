@@ -1,22 +1,22 @@
 {
 "": [
-"71eefd6cdd232da3166ed349e1841912cc48822d",
+"74ce1daf8ef78d57fa0fde0e34c418db9b738999",
 "2026-12-11"
 ],
 "about/": [
-"706c1a1118beccaab315610de1313d10aaeab423",
+"9e12aeee40d111403d21cc86357c6506263d857c",
 "2026-12-11"
 ],
 "casting-directors/": [
-"90535256bf196b5c6a3d0a745852f1dd85b12634",
+"fe2a5550a40512eef3d460c7ea5b48ad64dd0df2",
 "2026-12-11"
 ],
 "corrections/": [
-"b35d0604616a6569f58c37fa85e22b0e0bf24af7",
+"1b3ec40f67fc7e23c43a62c4e4104be00cbbead3",
 "2026-12-11"
 ],
 "people/": [
-"db5f5b047b201d968275616ec21938719c5bcbbe",
+"475060717f57a48f3f558a1471359049c4b00bd4",
 "2026-12-11"
 ],
 "people/aarian-mehrabani/": [
@@ -324,8 +324,8 @@
 "2026-12-01"
 ],
 "people/charlotte-sutton/": [
-"4a6dd9bc20506fdd7ba2a1200b02ce0fe1dd92d3",
-"2026-12-01"
+"f67da6b336d70c60c8e5196638a2dc00b60bacf5",
+"2026-12-11"
 ],
 "people/chelsea-walker/": [
 "4cafc48b7af5865645aa16402a626ce2d50ea8ce",
@@ -1235,6 +1235,10 @@
 "29c3a7b49a8c1a85d58786b78d9fc296e84ecb63",
 "2026-12-01"
 ],
+"people/madeleine-kludje/": [
+"7cb9b1767b0c5119ebbb75438de2ab885d290f22",
+"2026-12-11"
+],
 "people/marc-frankum/": [
 "d1961f4add16e3768abeb2c990d11212eab2c3a1",
 "2026-12-01"
@@ -1304,8 +1308,8 @@
 "2026-12-01"
 ],
 "people/matthew-dewsbury/": [
-"49248afcb49c04e81cdc85fbe82a97bc7d3e3294",
-"2026-12-01"
+"619f841254f97de71c310620b8e4dfc87e417c15",
+"2026-12-11"
 ],
 "people/matthew-dunster/": [
 "b9ca64571ef9637d2bef0faeac45914ad70fae1d",
@@ -1398,6 +1402,10 @@
 "people/nathan-powell/": [
 "992cfddec8f298e9fd0edd34b1014d96a7b8f015",
 "2026-12-01"
+],
+"people/ned-bennett/": [
+"86bd6510ad4cbae9ce14bf256dba400ff9dd406f",
+"2026-12-11"
 ],
 "people/neil-hurst/": [
 "737f35747538b1db54be883d4c06114872de4fa0",
@@ -1547,6 +1555,10 @@
 "43f5cc798f96e8b37c396bc24f48a9666d06c5fd",
 "2026-12-01"
 ],
+"people/rem-conway/": [
+"093aa35e15e3fd23945f82569a4433d30cff8f23",
+"2026-12-11"
+],
 "people/rhys-warrington/": [
 "4dc29fb7e89e25f933508f6cb9cf27f00e259de0",
 "2026-12-01"
@@ -1676,8 +1688,8 @@
 "2026-12-01"
 ],
 "people/sami-ibrahim/": [
-"f003fb6cd0566cc8823ffab103cb4d36314c3a7c",
-"2026-12-08"
+"840a5fddff8a37164b2ade3520b639bf1ca99b8e",
+"2026-12-11"
 ],
 "people/samson-hawkins/": [
 "696d2c8be067d3b2710cfb88aecb2104308b40a1",
@@ -1806,6 +1818,10 @@
 "people/susan-stroman/": [
 "18cce412bbf8be9498eab58d2e817dda29872bab",
 "2026-12-01"
+],
+"people/tamara-harvey/": [
+"5885925e1eb7f1f446f46777718ff749a52fab01",
+"2026-12-11"
 ],
 "people/tania-azevedo/": [
 "f68a80fede74408dee608caf3a1714c738afa5a8",
@@ -1975,6 +1991,10 @@
 "553b5f7b9fe008080dbbdc0441ee22e3c75d4242",
 "2026-12-01"
 ],
+"people/zoe-cooper/": [
+"bcb176ea4ac75b56f93990f1c5024c89c77bb61f",
+"2026-12-11"
+],
 "people/zoe-roberts/": [
 "4db7ca4fa2e8114d18b7dacdd6b6fb2f34280e26",
 "2026-12-01"
@@ -1984,7 +2004,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"993523c07f0d05049f9925bf5e5814f1a65d213d",
+"896b4e3380fa878d7a3d32e842c353520bd2532d",
 "2026-12-11"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2103,6 +2123,10 @@
 "7d2cb81786c3018fa874513306e107b61aa564ff",
 "2026-12-01"
 ],
+"productions/chains/": [
+"52e73b02fa843b4cbc3b1f130e5c87b486c8d1f3",
+"2026-12-11"
+],
 "productions/charlie-and-the-chocolate-factory-curve/": [
 "60569bdf32d59dbb0360b43c065aa32b2b9b093b",
 "2026-12-01"
@@ -2148,8 +2172,8 @@
 "2026-12-08"
 ],
 "productions/coriolanus-royal-shakespeare-theatre/": [
-"2e53a8222c2b856aac227f3a3fd7f90459c61a17",
-"2026-12-01"
+"5905fd3d691190cd3dd0267536f9f09042a2da94",
+"2026-12-11"
 ],
 "productions/daisy-and-the-trouble-with-christmas-studio-theatre/": [
 "03af91a071cf79cb738b40ba9b87b3f9ce9d14f6",
@@ -2252,8 +2276,8 @@
 "2026-12-01"
 ],
 "productions/hamlet-hail-to-the-thief-barbican-theatre/": [
-"168a466c9aa62be32d3e99bb875dc96d3a5a90ee",
-"2026-12-01"
+"50e78290453354010816f05f3dcef1ac9a70f881",
+"2026-12-11"
 ],
 "productions/harry-potter-and-the-cursed-child-palace-theatre/": [
 "7ea7319dd8cff31ae001f5399193f209738986bf",
@@ -2376,8 +2400,8 @@
 "2026-12-07"
 ],
 "productions/middlemarch-swan-theatre/": [
-"db0775a6991f3981a4255b6cf902d82d023b16de",
-"2026-12-01"
+"9dfce286d791c4ba1523420e7da723ba546199b3",
+"2026-12-11"
 ],
 "productions/million-dollar-quartet-the-arts-at-marble-arch/": [
 "cc13c0fa9f6c7990634c76303637696f81fde8c8",
@@ -2410,6 +2434,10 @@
 "productions/mr-loverman-national-theatre/": [
 "8c94eeae5055787c7de079621e62ff6ed8bf1115",
 "2026-12-07"
+],
+"productions/mrs-dalloway-swan-theatre/": [
+"755418c1178886edab234078b97396d7054b0c6d",
+"2026-12-11"
 ],
 "productions/mrs-doubtfire/": [
 "a84eb7e3613b0001c5866b77e3cf27ae8e9c46d0",
@@ -2506,6 +2534,10 @@
 "productions/pinocchio-watermill-theatre/": [
 "16a363e6beaa56f7fc6287dbf0c4483784ffdf10",
 "2026-12-01"
+],
+"productions/piranesi-swan-theatre/": [
+"7581c0417d71d0957dff852010bf18ec6733c858",
+"2026-12-11"
 ],
 "productions/police-cops-the-musical-battersea-arts-centre/": [
 "72d233eec19aebb95dc0c146c613c10fb9fc9b68",
@@ -2780,8 +2812,8 @@
 "2026-12-01"
 ],
 "productions/the-three-musketeers-royal-shakespeare-theatre/": [
-"bb8fa472d1b81a2541031fe2608c76bf76471d03",
-"2026-12-01"
+"f97bc86d72b48c3974124a332a1e9ec8aa184ae1",
+"2026-12-11"
 ],
 "productions/the-traitors-acts-of-betrayal-gillian-lynne-theatre/": [
 "82b7c49c8da30798cda2cde21ed4b9e7555b0304",
@@ -2848,7 +2880,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"95c7a9c8f50783582c809a02a2a25a94d374312a",
+"f7f63dace6fafaa66c288d1f02f3fb94ecf71385",
 "2026-12-11"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3184,8 +3216,8 @@
 "2026-12-01"
 ],
 "venues/swan-theatre-stratford-upon-avon/": [
-"b5546e9677ad6d75075f6cf26d7acff0f72f9f00",
-"2026-12-01"
+"fab454ecdff1b2459d2b5af5868eb4b04f2de2c6",
+"2026-12-11"
 ],
 "venues/the-arts-at-marble-arch-london/": [
 "eb953f3b3c9c2ec97ed8f83e29f05918c7ffa121",

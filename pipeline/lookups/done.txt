@@ -223,3 +223,6 @@ Driftweed, 2027 Hampstead Theatre London  →  2026-12-08-6.json
 A Hunger Artist, 2027 Young Vic London  →  2026-12-11-1.json
 What's the F**king Point?, 2027 Young Vic London  →  2026-12-11-1.json
 A Thousand Splendid Suns, 2027 Birmingham Rep  →  2026-12-11-1.json
+Chains, 2027 Birmingham Rep  →  2026-12-11-2.json
+Mrs Dalloway, 2027 RSC Stratford-upon-Avon  →  2026-12-11-2.json
+Piranesi, 2027 RSC Stratford-upon-Avon  →  2026-12-11-2.json
