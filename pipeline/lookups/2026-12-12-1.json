@@ -1,0 +1,72 @@
+[
+  {
+    "Production Name": "The Comedy of Errors",
+    "Venue": "The Other Place, Stratford-upon-Avon",
+    "Casting Director": "Unknown",
+    "Director": "Francesca Goodridge",
+    "Writer": "William Shakespeare",
+    "Sources": {
+      "Venue": [
+        "https://www.rsc.org.uk/the-comedy-of-errors",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.rsc.org.uk/the-comedy-of-errors",
+        "https://www.whatsonstage.com/news/rsc-announces-2027-summer-season-including-damien-molony-elizabeth-debicki-and-new-mrs-dalloway-and-piranesi-adaptations_1734080/"
+      ],
+      "Writer": [
+        "https://www.rsc.org.uk/the-comedy-of-errors"
+      ]
+    }
+  },
+  {
+    "Production Name": "Henry V",
+    "Venue": "Old Vic, London",
+    "Casting Director": "Bryony Jarvis-Taylor",
+    "Director": "Rupert Goold",
+    "Writer": "William Shakespeare",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season",
+        "https://www.timeout.com/london/theatre/henry-v-24"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ]
+    }
+  },
+  {
+    "Production Name": "Julie",
+    "Venue": "Old Vic, London",
+    "Casting Director": "Amy Ball",
+    "Director": "Rebecca Frecknall",
+    "Writer": "Rebecca Frecknall",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season",
+        "https://www.timeout.com/london/theatre/julie-1"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ]
+    }
+  }
+]

@@ -8088,5 +8088,65 @@
   "evidence": "Adapted by Sami Ibrahim",
   "rule": "K",
   "lookup_file": "2026-12-11-2.json"
+ },
+ {
+  "person": "Francesca Goodridge",
+  "role": "Director",
+  "production": "The Comedy of Errors (The Other Place)",
+  "venue": "The Other Place, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/the-comedy-of-errors",
+  "evidence": "Francesca Goodridge directs this First Encounters production of Shakespeare's first comedy.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-1.json"
+ },
+ {
+  "person": "Bryony Jarvis-Taylor",
+  "role": "Casting director",
+  "production": "Henry V (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "evidence": "The creative team for Henry V includes set designer Miriam Buether, costume designer Evie Gurney, lighting designer Jack Knowles, sound designer and composer Adam Cork, choreographer Hannes Langolf and casting director Bryony Jarvis-Taylor.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-1.json"
+ },
+ {
+  "person": "Rupert Goold",
+  "role": "Director",
+  "production": "Henry V (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "evidence": "The Old Vic announces Rupert Goold as new artistic director, with Rebecca Frecknall as associate director",
+  "rule": "K",
+  "lookup_file": "2026-12-12-1.json"
+ },
+ {
+  "person": "Amy Ball",
+  "role": "Casting director",
+  "production": "Julie (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "evidence": "Julie has set design by Chloe Lamford, costume design by An D’Huys, lighting by Jack Knowles, sound by George Dennis, casting by Amy Ball and intimacy direction by Ingrid Mackinnon, with fights by Sam Lyon-Behan.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-1.json"
+ },
+ {
+  "person": "Rebecca Frecknall",
+  "role": "Director",
+  "production": "Julie (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "evidence": "The Old Vic announces Rupert Goold as new artistic director, with Rebecca Frecknall as associate director",
+  "rule": "K",
+  "lookup_file": "2026-12-12-1.json"
+ },
+ {
+  "person": "Rebecca Frecknall",
+  "role": "Writer",
+  "production": "Julie (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "evidence": "In April, Milly Alcock will star in Julie, Rebecca Frecknall’s adaptation of August Strindberg’s Miss Julie.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-1.json"
  }
 ]

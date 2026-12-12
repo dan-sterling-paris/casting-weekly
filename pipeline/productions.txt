@@ -6,8 +6,5 @@
 # Regional and touring
 # Added 2026-12-03 (weekday refill)
 # Added 2026-12-08 (weekday refill)
-The Comedy of Errors, 2027 RSC Stratford-upon-Avon
-Henry V, 2027 Old Vic London
-Julie, 2027 Old Vic London
 Assassins, 2027 Old Vic London
 Kohlhaas, 2027 Old Vic London

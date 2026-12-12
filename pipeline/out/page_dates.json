@@ -1,23 +1,23 @@
 {
 "": [
-"74ce1daf8ef78d57fa0fde0e34c418db9b738999",
-"2026-12-11"
+"9e9d9623f0bc077a9161428e4f2eb3f51d5560b2",
+"2026-12-12"
 ],
 "about/": [
-"9e12aeee40d111403d21cc86357c6506263d857c",
-"2026-12-11"
+"e81b8d589730d685bcbd5a2a3efdd3f68904cd27",
+"2026-12-12"
 ],
 "casting-directors/": [
-"fe2a5550a40512eef3d460c7ea5b48ad64dd0df2",
-"2026-12-11"
+"8956e0238ba26de1f0947a0d7160a46644add45e",
+"2026-12-12"
 ],
 "corrections/": [
-"1b3ec40f67fc7e23c43a62c4e4104be00cbbead3",
-"2026-12-11"
+"fc8ae7c7e6df6d6c09ae099c7b544dc58e1ce150",
+"2026-12-12"
 ],
 "people/": [
-"475060717f57a48f3f558a1471359049c4b00bd4",
-"2026-12-11"
+"18869ff53b88c6870cb75e6a87f847f8018d6ce5",
+"2026-12-12"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -96,8 +96,8 @@
 "2026-12-01"
 ],
 "people/amy-ball/": [
-"294426d17da791851ab465bfab9327d3d032be1b",
-"2026-12-03"
+"e072201249916cb4c990fbb8135c492e9259a958",
+"2026-12-12"
 ],
 "people/amy-beadel/": [
 "88bfe0987fd9e10384a989662232596a66c274fb",
@@ -268,8 +268,8 @@
 "2026-12-01"
 ],
 "people/bryony-jarvis-taylor/": [
-"93255f98dcdc2506bf497e5a47b1cc7c44ea697b",
-"2026-12-07"
+"89c415669d73e5dd510be5d9d9c75594a5464ca2",
+"2026-12-12"
 ],
 "people/calleri-jensen-davis/": [
 "6c7cdab24d1f6791d8e6ddf9e6df074c51d721b4",
@@ -596,8 +596,8 @@
 "2026-12-01"
 ],
 "people/francesca-goodridge/": [
-"75bbce5ef2acdfb727ecbaee50f21a97db2993e6",
-"2026-12-01"
+"27e82cd9a96d049538d95f5ec2821689f37af328",
+"2026-12-12"
 ],
 "people/frank-loesser/": [
 "1c216befa670ab9dacbed29cdf228591d10ea01c",
@@ -1540,8 +1540,8 @@
 "2026-12-01"
 ],
 "people/rebecca-frecknall/": [
-"a5ffd04ddc4bab2510d6463e710b9dcf2ebdaeba",
-"2026-12-01"
+"c88aa01413a3641a70cd56acbec350526869cb53",
+"2026-12-12"
 ],
 "people/rebecca-reid/": [
 "2c412060ad58f9da3ea9a4a8b3a8b08d01ec074e",
@@ -1644,8 +1644,8 @@
 "2026-12-01"
 ],
 "people/rupert-goold/": [
-"8b1caaa9cb635494244fd265b439877d5c960028",
-"2026-12-01"
+"7aebb5470af0a6d315e1da8aa5a9b659d8cc5d1a",
+"2026-12-12"
 ],
 "people/rupert-hands/": [
 "9420af507f73e506766c83df78cdd3a45fdd1ac8",
@@ -2004,8 +2004,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"896b4e3380fa878d7a3d32e842c353520bd2532d",
-"2026-12-11"
+"04420c1b4f4f6b6d852efe90dc120b8dc3f3473e",
+"2026-12-12"
 ],
 "productions/a-christmas-carol-lowry/": [
 "9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
@@ -2291,6 +2291,10 @@
 "49ca362eb9c28375e34ce99ca29cb4ee8d1e974c",
 "2026-12-01"
 ],
+"productions/henry-v-old-vic/": [
+"57e19905391920c4d74edd5c6b7c547a1531ef93",
+"2026-12-12"
+],
 "productions/high-school-musical-troubadour-wembley-park-theatre/": [
 "1bf0fced02eb7342a7f722a6fdf541dc4f461959",
 "2026-12-01"
@@ -2338,6 +2342,10 @@
 "productions/john-proctor-is-the-villain-wyndham-s-theatre/": [
 "17b73943fb7f916034e8273b90bc35ac07e6d588",
 "2026-12-01"
+],
+"productions/julie-old-vic/": [
+"82825b9d99b234a98216fd1c39cc64dd7a7acc3c",
+"2026-12-12"
 ],
 "productions/julius-caesar-sam-wanamaker-playhouse/": [
 "b267298a7387c1068f2ca4cf09dcc9e3f0503e9b",
@@ -2680,8 +2688,8 @@
 "2026-12-08"
 ],
 "productions/the-cherry-orchard-harold-pinter-theatre/": [
-"bd97f84d667fde2e9c7cf8eebd426377df19c9c9",
-"2026-12-03"
+"9f76bfa829efed14aa762984716f5ad31fda0ff6",
+"2026-12-12"
 ],
 "productions/the-choir-of-man-arts-at-marble-arch/": [
 "36a99ef16dcb247d21b21522849b48bd761ae8ea",
@@ -2690,6 +2698,10 @@
 "productions/the-choir-of-man-arts-theatre/": [
 "aeecd42a2c1343cf686a640094a4c59e29624fc0",
 "2026-12-01"
+],
+"productions/the-comedy-of-errors-the-other-place/": [
+"30f2541885afc8fc52d45d3091e423c01f51a95e",
+"2026-12-12"
 ],
 "productions/the-devil-wears-prada-dominion-theatre/": [
 "a258e993a6e44db03dd8dd46047721af85158f36",
@@ -2716,8 +2728,8 @@
 "2026-12-01"
 ],
 "productions/the-hunger-games-on-stage-troubadour-canary-wharf-theatre/": [
-"788976d8fb66a80129a7470465a9ceba35bfcbcc",
-"2026-12-03"
+"cb05558057bee84f7b5a58a66ab839fc574713e7",
+"2026-12-12"
 ],
 "productions/the-inequalities-almeida-theatre/": [
 "7b01a2866a3a3e683983b132017410e968867295",
@@ -2728,8 +2740,8 @@
 "2026-12-08"
 ],
 "productions/the-jungle-book-olivier-theatre/": [
-"4f3502f6de1359372c6d2ca2bbcb1691962a383d",
-"2026-12-07"
+"ea409b50bd2cf2c8d3bb7451d187a42b7a065c8c",
+"2026-12-12"
 ],
 "productions/the-king-s-ransom-donmar-warehouse/": [
 "756845591db8ccf5ca3a93d49eb03f799e7f4b55",
@@ -2832,8 +2844,8 @@
 "2026-12-08"
 ],
 "productions/three-and-a-bit-almeida-theatre/": [
-"20523b14425f10832da844b02e1853533552c5b6",
-"2026-12-03"
+"85c44d55771b37248aa5b10c64b82645b807c1b3",
+"2026-12-12"
 ],
 "productions/titanique-criterion-theatre/": [
 "d950a460641b5653edbbd8238d7019f9091fa2a0",
@@ -2860,8 +2872,8 @@
 "2026-12-08"
 ],
 "productions/west-side-story-olivier-theatre/": [
-"54a5d33a941c2677a4118e27452dfcd56391b802",
-"2026-12-07"
+"cc4fcbd3314de92c0d15136262045100d9c36a43",
+"2026-12-12"
 ],
 "productions/what-s-the-f-king-point-young-vic/": [
 "8d8a78c218fceebec11764f1b1fbd4455b9f912e",
@@ -2880,8 +2892,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"f7f63dace6fafaa66c288d1f02f3fb94ecf71385",
-"2026-12-11"
+"becaf8236928903ae90a0aa43f59eb7d97ffb474",
+"2026-12-12"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3119,6 +3131,10 @@
 "28527cd78784eb3494d046f9b4bec06cd3e65cc6",
 "2026-12-01"
 ],
+"venues/old-vic-london/": [
+"96f4c5af2e366c31d1f44eec7f1047e0d256bbed",
+"2026-12-12"
+],
 "venues/olivier-theatre-national-theatre-london/": [
 "e3ba3c44e8972fe74443810e2595a617b241c70c",
 "2026-12-07"
@@ -3234,6 +3250,10 @@
 "venues/the-other-palace-studio-london/": [
 "13a68ade72c326bb88d73fe9767fbe91fa110c95",
 "2026-12-01"
+],
+"venues/the-other-place-stratford-upon-avon/": [
+"334b8e6415abe5520b14a0fa28a7fb1d6dddb7bd",
+"2026-12-12"
 ],
 "venues/the-yard-theatre-london/": [
 "e01eaa62e5e985f38dc47391817033b6a29cf453",

@@ -2465,5 +2465,26 @@
   "final": "https://www.rsc.org.uk/piranesi",
   "title": "Piranesi | About the Play | Royal Shakespeare Company",
   "file": "b30f23e4598acda6.txt"
+ },
+ "https://www.rsc.org.uk/the-comedy-of-errors": {
+  "status": 200,
+  "fetched_at": "2026-12-12T00:47:49Z",
+  "final": "https://www.rsc.org.uk/the-comedy-of-errors",
+  "title": "First Encounters - The Comedy of Errors | Royal Shakespeare Company | Royal Shakespeare Company",
+  "file": "f29d0887bf3e84d4.txt"
+ },
+ "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/": {
+  "status": 200,
+  "fetched_at": "2026-12-12T00:47:51Z",
+  "final": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "title": "The Old Vic announces new season, the first for Rupert Goold",
+  "file": "b0d72da199359ea8.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season": {
+  "status": 200,
+  "fetched_at": "2026-12-12T00:47:53Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season",
+  "title": "Damian Lewis, Milly Alcock, Arinzé Kene to star in Old Vic 2027 season | London Theatre",
+  "file": "5c95c1c7b4709fc3.txt"
  }
 }
