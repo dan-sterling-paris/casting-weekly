@@ -451,5 +451,16 @@
   "urls": [
    "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
   ]
+ },
+ {
+  "show": "Assassins",
+  "role": "Composer",
+  "name": "Stephen Sondheim",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.londontheatre.co.uk/show/48595-assassins",
+   "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+   "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+  ]
  }
 ]

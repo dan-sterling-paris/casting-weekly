@@ -1,0 +1,52 @@
+[
+  {
+    "Production Name": "Assassins",
+    "Venue": "Old Vic, London",
+    "Casting Director": "Bryony Jarvis-Taylor",
+    "Director": "Rupert Goold",
+    "Writer": "Book: John Weidman; Music and lyrics: Stephen Sondheim",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48595-assassins",
+        "https://www.timeout.com/london/theatre/assassins-1",
+        "https://www.whatsonstage.com/news/assassins-to-be-revived-in-2027_1737035/"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/assassins-to-be-revived-in-2027_1737035/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/assassins-to-be-revived-in-2027_1737035/",
+        "https://www.londontheatre.co.uk/show/48595-assassins",
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/show/48595-assassins",
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ]
+    }
+  },
+  {
+    "Production Name": "Kohlhaas",
+    "Venue": "Old Vic, London",
+    "Casting Director": "Unknown",
+    "Director": "Omar Elerian",
+    "Writer": "Marco Baliani; Remo Rostagno; Translation: Omar Elerian",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+        "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+      ]
+    }
+  }
+]

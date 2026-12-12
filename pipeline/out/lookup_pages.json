@@ -2486,5 +2486,19 @@
   "final": "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season",
   "title": "Damian Lewis, Milly Alcock, Arinzé Kene to star in Old Vic 2027 season | London Theatre",
   "file": "5c95c1c7b4709fc3.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48595-assassins": {
+  "status": 200,
+  "fetched_at": "2026-12-12T04:47:48Z",
+  "final": "https://www.londontheatre.co.uk/show/48595-assassins",
+  "title": "Assassins Tickets | Old Vic | London Theatre",
+  "file": "9f24a124ebd91407.txt"
+ },
+ "https://www.whatsonstage.com/news/assassins-to-be-revived-in-2027_1737035/": {
+  "status": 200,
+  "fetched_at": "2026-12-12T04:47:50Z",
+  "final": "https://www.whatsonstage.com/news/assassins-to-be-revived-in-2027_1737035/",
+  "title": "Assassins to be revived in 2027",
+  "file": "9e24b34bbaf4b2ab.txt"
  }
 }

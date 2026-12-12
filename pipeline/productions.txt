@@ -6,5 +6,3 @@
 # Regional and touring
 # Added 2026-12-03 (weekday refill)
 # Added 2026-12-08 (weekday refill)
-Assassins, 2027 Old Vic London
-Kohlhaas, 2027 Old Vic London
