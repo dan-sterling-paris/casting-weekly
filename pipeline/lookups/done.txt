@@ -229,3 +229,5 @@ Piranesi, 2027 RSC Stratford-upon-Avon  →  2026-12-11-2.json
 The Comedy of Errors, 2027 RSC Stratford-upon-Avon  →  2026-12-12-1.json
 Henry V, 2027 Old Vic London  →  2026-12-12-1.json
 Julie, 2027 Old Vic London  →  2026-12-12-1.json
+Assassins, 2027 Old Vic London  →  2026-12-12-2.json
+Kohlhaas, 2027 Old Vic London  →  2026-12-12-2.json

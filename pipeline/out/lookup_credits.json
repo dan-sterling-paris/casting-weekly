@@ -8148,5 +8148,75 @@
   "evidence": "In April, Milly Alcock will star in Julie, Rebecca Frecknall’s adaptation of August Strindberg’s Miss Julie.",
   "rule": "K",
   "lookup_file": "2026-12-12-1.json"
+ },
+ {
+  "person": "Bryony Jarvis-Taylor",
+  "role": "Casting director",
+  "production": "Assassins (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/assassins-to-be-revived-in-2027_1737035/",
+  "evidence": "Assassins has set design by Chloe Lamford and casting by Bryony Jarvis-Taylor.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-2.json"
+ },
+ {
+  "person": "Rupert Goold",
+  "role": "Director",
+  "production": "Assassins (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/assassins-to-be-revived-in-2027_1737035/",
+  "evidence": "The revival will be directed by Rupert Goold as part of his first season at the venue – which we’ll cover in more detail soon.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-2.json"
+ },
+ {
+  "person": "John Weidman",
+  "role": "Writer",
+  "production": "Assassins (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.londontheatre.co.uk/show/48595-assassins",
+  "evidence": "Assassins cast and creative team / By: Stephen Sondheim and John Weidman",
+  "rule": "K",
+  "lookup_file": "2026-12-12-2.json"
+ },
+ {
+  "person": "Omar Elerian",
+  "role": "Director",
+  "production": "Kohlhaas (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "evidence": "Translated and directed by Omar Elerian, the production follows a man who seeks justice after a nobleman wrongfully seizes his horses.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-2.json"
+ },
+ {
+  "person": "Marco Baliani",
+  "role": "Writer",
+  "production": "Kohlhaas (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "evidence": "Arinzé Kene will perform in Kohlhaas, a one-person show adapted by Marco Baliani and Remo Rostagno from Heinrich von Kleist’s 1810 novella.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-2.json"
+ },
+ {
+  "person": "Remo Rostagno",
+  "role": "Writer",
+  "production": "Kohlhaas (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
+  "evidence": "Arinzé Kene will perform in Kohlhaas, a one-person show adapted by Marco Baliani and Remo Rostagno from Heinrich von Kleist’s 1810 novella.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-2.json"
+ },
+ {
+  "person": "Omar Elerian",
+  "role": "Writer",
+  "production": "Kohlhaas (Old Vic)",
+  "venue": "Old Vic, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season",
+  "evidence": "This true story — and adaptation of the novella Michael Kohlhaas — by Marco Baliani and Remo Rostagno, translated and directed by Omar Elerian, explores the line between justice and revenge when a 16th-century horse dealer takes law and order into his own hands.",
+  "rule": "K",
+  "lookup_file": "2026-12-12-2.json"
  }
 ]

@@ -1,22 +1,22 @@
 {
 "": [
-"9e9d9623f0bc077a9161428e4f2eb3f51d5560b2",
+"8d28652c9869fb4ff9ad2c4b9424bf84b437e8c8",
 "2026-12-12"
 ],
 "about/": [
-"e81b8d589730d685bcbd5a2a3efdd3f68904cd27",
+"4cc279e2ba39f4bf832d0d13ad5665b95fac18af",
 "2026-12-12"
 ],
 "casting-directors/": [
-"8956e0238ba26de1f0947a0d7160a46644add45e",
+"54ff73b0cb6773a6b28d570e658e45aa208232e3",
 "2026-12-12"
 ],
 "corrections/": [
-"fc8ae7c7e6df6d6c09ae099c7b544dc58e1ce150",
+"30ecbb0d17b32be27dd97151a390b099bccf5a34",
 "2026-12-12"
 ],
 "people/": [
-"18869ff53b88c6870cb75e6a87f847f8018d6ce5",
+"a7c40befd593865231114be707ffd00f864f465d",
 "2026-12-12"
 ],
 "people/aarian-mehrabani/": [
@@ -268,7 +268,7 @@
 "2026-12-01"
 ],
 "people/bryony-jarvis-taylor/": [
-"89c415669d73e5dd510be5d9d9c75594a5464ca2",
+"1b251072f887188b92cfb8926d18e7d753c13902",
 "2026-12-12"
 ],
 "people/calleri-jensen-davis/": [
@@ -1007,6 +1007,10 @@
 "5b74d9739512b3544fc9f594ebefdfebf71f6011",
 "2026-12-01"
 ],
+"people/john-weidman/": [
+"90de090836210b12d8008ddba87c3a8852b8b1ff",
+"2026-12-12"
+],
 "people/jon-fiber/": [
 "f5950d21c65eeaef6d7a472bd5537cc819a636bf",
 "2026-12-01"
@@ -1247,6 +1251,10 @@
 "7acb74ec042f8d7edfb7da25420f520f1aca2d3b",
 "2026-12-01"
 ],
+"people/marco-baliani/": [
+"2787f716d7a75c422eba71bd068fae7084c1512e",
+"2026-12-12"
+],
 "people/margot-melcon/": [
 "1ff1e898e521b3cd4353e602cc5633376e071b9c",
 "2026-12-01"
@@ -1455,6 +1463,10 @@
 "05e7ea27fbac4bcf54b93b14c3e00cf0328aef61",
 "2026-12-01"
 ],
+"people/omar-elerian/": [
+"e174c3549845689d0138dedcc2785bda4fe7ffb4",
+"2026-12-12"
+],
 "people/oscar-toeman/": [
 "56b8814af5e7c66074c11e9d5b11283973c1040a",
 "2026-12-01"
@@ -1559,6 +1571,10 @@
 "093aa35e15e3fd23945f82569a4433d30cff8f23",
 "2026-12-11"
 ],
+"people/remo-rostagno/": [
+"3a8c6cfd3966f31c101343515f81676bf84d5642",
+"2026-12-12"
+],
 "people/rhys-warrington/": [
 "4dc29fb7e89e25f933508f6cb9cf27f00e259de0",
 "2026-12-01"
@@ -1644,7 +1660,7 @@
 "2026-12-01"
 ],
 "people/rupert-goold/": [
-"7aebb5470af0a6d315e1da8aa5a9b659d8cc5d1a",
+"cb28c44a97e4fa1dea206ac06dde29d93ef36150",
 "2026-12-12"
 ],
 "people/rupert-hands/": [
@@ -2004,7 +2020,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"04420c1b4f4f6b6d852efe90dc120b8dc3f3473e",
+"74b0a6024266c6fcae652cd4f7271e9471fe10e8",
 "2026-12-12"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2062,6 +2078,10 @@
 "productions/annie-uk-tour/": [
 "e4d71dd7dc7ba124272591a9f5a2aea2c74ae7a3",
 "2026-12-01"
+],
+"productions/assassins-old-vic/": [
+"2210b1fae3f5e1137785aee7ef971420cbc629e6",
+"2026-12-12"
 ],
 "productions/august-osage-county-noel-coward-theatre/": [
 "aa77528b7420abb02426a5b290333c72278d50be",
@@ -2292,7 +2312,7 @@
 "2026-12-01"
 ],
 "productions/henry-v-old-vic/": [
-"57e19905391920c4d74edd5c6b7c547a1531ef93",
+"f5f263067a06949e4d79c85075ca927bd7f9d045",
 "2026-12-12"
 ],
 "productions/high-school-musical-troubadour-wembley-park-theatre/": [
@@ -2358,6 +2378,10 @@
 "productions/just-for-one-day-the-live-aid-musical-uk-and-ireland-tour/": [
 "a9bb790288295294a1cc8e9387efbf8932bccc25",
 "2026-12-01"
+],
+"productions/kohlhaas-old-vic/": [
+"16f3544628c825ff05478dd8233e279c9a7ced9d",
+"2026-12-12"
 ],
 "productions/lear-the-yard-theatre/": [
 "c1a317640b0a73a9540689999d928de8f045fb60",
@@ -2740,7 +2764,7 @@
 "2026-12-08"
 ],
 "productions/the-jungle-book-olivier-theatre/": [
-"ea409b50bd2cf2c8d3bb7451d187a42b7a065c8c",
+"c191c7e802a725cd893ad8f34a59e9eaa45b26f5",
 "2026-12-12"
 ],
 "productions/the-king-s-ransom-donmar-warehouse/": [
@@ -2872,7 +2896,7 @@
 "2026-12-08"
 ],
 "productions/west-side-story-olivier-theatre/": [
-"cc4fcbd3314de92c0d15136262045100d9c36a43",
+"606e2b74628782cc5f696f7ca49f92eb1660b92c",
 "2026-12-12"
 ],
 "productions/what-s-the-f-king-point-young-vic/": [
@@ -2892,7 +2916,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"becaf8236928903ae90a0aa43f59eb7d97ffb474",
+"4ef225dfddf69650db81a9f23996eb46a0527bac",
 "2026-12-12"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3132,7 +3156,7 @@
 "2026-12-01"
 ],
 "venues/old-vic-london/": [
-"96f4c5af2e366c31d1f44eec7f1047e0d256bbed",
+"6ca9aa9a1f56501bf93154d69df11f5505f7e089",
 "2026-12-12"
 ],
 "venues/olivier-theatre-national-theatre-london/": [
