@@ -433,5 +433,23 @@
    "https://www.whatsonstage.com/news/hampstead-theatre-unveils-2027-season-shows_1737210/",
    "https://www.londontheatre.co.uk/theatre-news/news/hampstead-theatre-announces-2027-season"
   ]
+ },
+ {
+  "show": "The Comedy of Errors",
+  "role": "Writer",
+  "name": "William Shakespeare",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.rsc.org.uk/the-comedy-of-errors"
+  ]
+ },
+ {
+  "show": "Henry V",
+  "role": "Writer",
+  "name": "William Shakespeare",
+  "reason": "not_on_page",
+  "urls": [
+   "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
+  ]
  }
 ]

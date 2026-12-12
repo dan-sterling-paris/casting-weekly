@@ -226,3 +226,6 @@ A Thousand Splendid Suns, 2027 Birmingham Rep  →  2026-12-11-1.json
 Chains, 2027 Birmingham Rep  →  2026-12-11-2.json
 Mrs Dalloway, 2027 RSC Stratford-upon-Avon  →  2026-12-11-2.json
 Piranesi, 2027 RSC Stratford-upon-Avon  →  2026-12-11-2.json
+The Comedy of Errors, 2027 RSC Stratford-upon-Avon  →  2026-12-12-1.json
+Henry V, 2027 Old Vic London  →  2026-12-12-1.json
+Julie, 2027 Old Vic London  →  2026-12-12-1.json
