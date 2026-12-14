@@ -234,3 +234,6 @@ Kohlhaas, 2027 Old Vic London  →  2026-12-12-2.json
 Cranford, 2026 Orange Tree Theatre Richmond  →  2026-12-14-1.json
 King Lear, 2027 Orange Tree Theatre Richmond  →  2026-12-14-1.json
 Richard II, 2027 Orange Tree Theatre Richmond  →  2026-12-14-1.json
+The Vortex, 2027 Orange Tree Theatre Richmond  →  2026-12-14-2.json
+Sapling, 2027 Orange Tree Theatre Richmond  →  2026-12-14-2.json
+Infamous Anne, 2027 Orange Tree Theatre Richmond  →  2026-12-14-2.json

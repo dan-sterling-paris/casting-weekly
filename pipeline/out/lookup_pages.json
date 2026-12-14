@@ -2521,5 +2521,47 @@
   "final": "https://orangetreetheatre.co.uk/whats-on/richard-ii/",
   "title": "Richard II - Orange Tree Theatre",
   "file": "cb53f5dbbdbb9ae0.txt"
+ },
+ "https://www.whatsonstage.com/news/orange-tree-theatre-unveils-new-season-with-tamsin-greig-olivia-williams-and-claire-skinner_1730534/": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:47:27Z",
+  "final": "https://www.whatsonstage.com/news/orange-tree-theatre-unveils-new-season-with-tamsin-greig-olivia-williams-and-claire-skinner_1730534/",
+  "title": "Orange Tree Theatre unveils new season with Tamsin Greig, Olivia Williams and Claire Skinner",
+  "file": "69301e538b8048c1.txt"
+ },
+ "https://orangetreetheatre.co.uk/whats-on/the-vortex/": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:47:31Z",
+  "final": "https://orangetreetheatre.co.uk/whats-on/the-vortex/",
+  "title": "The Vortex - Orange Tree Theatre",
+  "file": "4798b58f88213df9.txt"
+ },
+ "https://theatreweekly.com/sapling-to-receive-world-premiere-at-orange-tree-theatre-following-womens-prize-for-playwriting-win/": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:47:34Z",
+  "final": "https://theatreweekly.com/sapling-to-receive-world-premiere-at-orange-tree-theatre-following-womens-prize-for-playwriting-win/",
+  "title": "Sapling to receive world premiere at Orange Tree Theatre following Women’s Prize for Playwriting win - Theatre Weekly",
+  "file": "8d4b2a282ce18742.txt"
+ },
+ "https://orangetreetheatre.co.uk/?p=27259": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:47:36Z",
+  "final": "https://orangetreetheatre.co.uk/whats-on/sapling/",
+  "title": "Sapling - Orange Tree Theatre",
+  "file": "455d7c68f127b12b.txt"
+ },
+ "https://www.ents24.com/richmond-events/orange-tree-theatre/infamous-anne/7529078": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:47:39Z",
+  "final": "https://www.ents24.com/richmond-events/orange-tree-theatre/infamous-anne/7529078",
+  "title": "Infamous Anne Richmond tickets at Orange Tree Theatre, Richmond on 10 July 2027 | Ents24",
+  "file": "5f524673e758f4d4.txt"
+ },
+ "https://orangetreetheatre.co.uk/whats-on/infamous-anne/": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:47:39Z",
+  "final": "https://orangetreetheatre.co.uk/whats-on/infamous-anne/",
+  "title": "Infamous Anne - Orange Tree Theatre",
+  "file": "96733a4f3d09b65e.txt"
  }
 }

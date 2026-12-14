@@ -8318,5 +8318,65 @@
   "evidence": "Creative Team / William Shakespeare",
   "rule": "K",
   "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "Jonathan Munby",
+  "role": "Director",
+  "production": "The Vortex (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/whats-on/the-vortex/",
+  "evidence": "Jonathan Munby / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-14-2.json"
+ },
+ {
+  "person": "Noël Coward",
+  "role": "Writer",
+  "production": "The Vortex (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/whats-on/the-vortex/",
+  "evidence": "Creative Team / Noël Coward",
+  "rule": "K",
+  "lookup_file": "2026-12-14-2.json"
+ },
+ {
+  "person": "Claire O'Reilly",
+  "role": "Director",
+  "production": "Sapling (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/?p=27259",
+  "evidence": "Claire O’Reilly / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-14-2.json"
+ },
+ {
+  "person": "Georgina Duncan",
+  "role": "Writer",
+  "production": "Sapling (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/?p=27259",
+  "evidence": "Creative Team / Georgina Duncan",
+  "rule": "K",
+  "lookup_file": "2026-12-14-2.json"
+ },
+ {
+  "person": "Charlotte Gwinner",
+  "role": "Director",
+  "production": "Infamous Anne (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/whats-on/infamous-anne/",
+  "evidence": "Charlotte Gwinner / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-14-2.json"
+ },
+ {
+  "person": "Penelope Skinner",
+  "role": "Writer",
+  "production": "Infamous Anne (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/whats-on/infamous-anne/",
+  "evidence": "Creative Team / Penelope Skinner",
+  "rule": "K",
+  "lookup_file": "2026-12-14-2.json"
  }
 ]
