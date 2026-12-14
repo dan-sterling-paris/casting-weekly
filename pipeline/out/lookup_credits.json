@@ -8378,5 +8378,65 @@
   "evidence": "Creative Team / Penelope Skinner",
   "rule": "K",
   "lookup_file": "2026-12-14-2.json"
+ },
+ {
+  "person": "Lucy Bailey",
+  "role": "Director",
+  "production": "Berlin (Kiln Theatre)",
+  "venue": "Kiln Theatre, London",
+  "url": "https://kilntheatre.com/whats-on/berlin_2027/",
+  "evidence": "Lucy Bailey / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-14-3.json"
+ },
+ {
+  "person": "Joanna Murray-Smith",
+  "role": "Writer",
+  "production": "Berlin (Kiln Theatre)",
+  "venue": "Kiln Theatre, London",
+  "url": "https://kilntheatre.com/whats-on/berlin_2027/",
+  "evidence": "by Joanna Murray-Smith / Book Now",
+  "rule": "K",
+  "lookup_file": "2026-12-14-3.json"
+ },
+ {
+  "person": "Francesca Goodridge",
+  "role": "Director",
+  "production": "Macbeth [re]imagined (Sherman Theatre)",
+  "venue": "Sherman Theatre, Cardiff",
+  "url": "https://www.shermantheatre.co.uk/?p=60421",
+  "evidence": "FRANCESCA GOODRIDGE’S FIRST SEASON AS SHERMAN THEATRE’S ARTISTIC DIRECTOR ANNOUNCED",
+  "rule": "K",
+  "lookup_file": "2026-12-14-3.json"
+ },
+ {
+  "person": "Rebecca Jade Hammond",
+  "role": "Writer",
+  "production": "Macbeth [re]imagined (Sherman Theatre)",
+  "venue": "Sherman Theatre, Cardiff",
+  "url": "https://www.shermantheatre.co.uk/?p=60421",
+  "evidence": "This female-driven Made by Sherman production includes additional scenes and dialogue by writer and actor Rebecca Jade Hammond (Hot Chicks, Sherman Theatre & Grand Ambition).",
+  "rule": "K",
+  "lookup_file": "2026-12-14-3.json"
+ },
+ {
+  "person": "Kwame Owusu",
+  "role": "Director",
+  "production": "Civilisation (Sherman Theatre)",
+  "venue": "Sherman Theatre, Cardiff",
+  "url": "https://www.shermantheatre.co.uk/?p=60421",
+  "evidence": "The 2027 Sherman commission for NEW is Civilisation by playwright and actor Matthew Bulgo (Constellation Street, The Other Room) which will be directed by Kwame Owusu (Assistant Director Romeo & Julie, Sherman Theatre & National Theatre).",
+  "rule": "K",
+  "lookup_file": "2026-12-14-3.json"
+ },
+ {
+  "person": "Matthew Bulgo",
+  "role": "Writer",
+  "production": "Civilisation (Sherman Theatre)",
+  "venue": "Sherman Theatre, Cardiff",
+  "url": "https://www.shermantheatre.co.uk/?p=60421",
+  "evidence": "The 2027 Sherman commission for NEW is Civilisation by playwright and actor Matthew Bulgo (Constellation Street, The Other Room) which will be directed by Kwame Owusu (Assistant Director Romeo & Julie, Sherman Theatre & National Theatre).",
+  "rule": "K",
+  "lookup_file": "2026-12-14-3.json"
  }
 ]

@@ -2563,5 +2563,19 @@
   "final": "https://orangetreetheatre.co.uk/whats-on/infamous-anne/",
   "title": "Infamous Anne - Orange Tree Theatre",
   "file": "96733a4f3d09b65e.txt"
+ },
+ "https://kilntheatre.com/whats-on/berlin_2027/": {
+  "status": 200,
+  "fetched_at": "2026-12-14T16:47:44Z",
+  "final": "https://kilntheatre.com/whats-on/berlin_2027/",
+  "title": "Berlin at Kiln Theatre | 10 March - 17 April 2027",
+  "file": "cf24355332792c49.txt"
+ },
+ "https://www.shermantheatre.co.uk/?p=60421": {
+  "status": 200,
+  "fetched_at": "2026-12-14T16:47:49Z",
+  "final": "https://www.shermantheatre.co.uk/francesca-goodridges-first-season-as-sherman-theatres-artistic-director-announced/",
+  "title": "FRANCESCA GOODRIDGE’S FIRST SEASON AS SHERMAN THEATRE’S ARTISTIC DIRECTOR ANNOUNCED | Sherman Theatre",
+  "file": "8b730f643c893447.txt"
  }
 }
