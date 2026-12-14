@@ -2500,5 +2500,26 @@
   "final": "https://www.whatsonstage.com/news/assassins-to-be-revived-in-2027_1737035/",
   "title": "Assassins to be revived in 2027",
   "file": "9e24b34bbaf4b2ab.txt"
+ },
+ "https://orangetreetheatre.co.uk/whats-on/cranford/": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:19:55Z",
+  "final": "https://orangetreetheatre.co.uk/whats-on/cranford/",
+  "title": "Cranford - Orange Tree Theatre",
+  "file": "13a5638000cdaf34.txt"
+ },
+ "https://orangetreetheatre.co.uk/?p=27080": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:19:58Z",
+  "final": "https://orangetreetheatre.co.uk/whats-on/king-lear-2/",
+  "title": "King Lear - Orange Tree Theatre",
+  "file": "c4afe728942bb322.txt"
+ },
+ "https://orangetreetheatre.co.uk/?p=27121": {
+  "status": 200,
+  "fetched_at": "2026-12-14T12:20:02Z",
+  "final": "https://orangetreetheatre.co.uk/whats-on/richard-ii/",
+  "title": "Richard II - Orange Tree Theatre",
+  "file": "cb53f5dbbdbb9ae0.txt"
  }
 }

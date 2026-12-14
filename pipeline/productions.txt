@@ -7,9 +7,6 @@
 # Added 2026-12-03 (weekday refill)
 # Added 2026-12-08 (weekday refill)
 # Added 2026-12-14 (weekday refill)
-Cranford, 2026 Orange Tree Theatre Richmond
-King Lear, 2027 Orange Tree Theatre Richmond
-Richard II, 2027 Orange Tree Theatre Richmond
 The Vortex, 2027 Orange Tree Theatre Richmond
 Sapling, 2027 Orange Tree Theatre Richmond
 Infamous Anne, 2027 Orange Tree Theatre Richmond

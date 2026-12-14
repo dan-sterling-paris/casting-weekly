@@ -1,0 +1,81 @@
+[
+  {
+    "Production Name": "Cranford",
+    "Venue": "Orange Tree Theatre, Richmond",
+    "Casting Director": "Jacob Sparrow",
+    "Director": "Josh Roche",
+    "Writer": "Lin Coghlan; Shaun McKenna",
+    "Sources": {
+      "Venue": [
+        "https://orangetreetheatre.co.uk/whats-on/cranford/",
+        "https://www.whatsonstage.com/news/full-cast-for-cranford-stage-adaptation-confirmed_1732070/",
+        "https://theatreweekly.com/orange-tree-theatre-reveals-full-cast-for-cranford-starring-tamsin-greig/"
+      ],
+      "Casting Director": [
+        "https://orangetreetheatre.co.uk/whats-on/cranford/",
+        "https://www.whatsonstage.com/news/full-cast-for-cranford-stage-adaptation-confirmed_1732070/",
+        "https://theatreweekly.com/orange-tree-theatre-reveals-full-cast-for-cranford-starring-tamsin-greig/"
+      ],
+      "Director": [
+        "https://orangetreetheatre.co.uk/whats-on/cranford/",
+        "https://www.whatsonstage.com/news/full-cast-for-cranford-stage-adaptation-confirmed_1732070/",
+        "https://theatreweekly.com/orange-tree-theatre-reveals-full-cast-for-cranford-starring-tamsin-greig/"
+      ],
+      "Writer": [
+        "https://orangetreetheatre.co.uk/whats-on/cranford/",
+        "https://www.whatsonstage.com/news/full-cast-for-cranford-stage-adaptation-confirmed_1732070/",
+        "https://theatreweekly.com/orange-tree-theatre-reveals-full-cast-for-cranford-starring-tamsin-greig/"
+      ]
+    }
+  },
+  {
+    "Production Name": "King Lear",
+    "Venue": "Orange Tree Theatre, Richmond",
+    "Casting Director": "Matilda James CDG",
+    "Director": "Tom Littler",
+    "Writer": "William Shakespeare",
+    "Sources": {
+      "Venue": [
+        "https://orangetreetheatre.co.uk/?p=27080",
+        "https://www.whatsonstage.com/news/cast-joining-roger-allam-and-freddie-fox-in-rep-productions-of-king-lear-and-richard-ii-confirmed_1738415/"
+      ],
+      "Casting Director": [
+        "https://orangetreetheatre.co.uk/?p=27080",
+        "https://www.whatsonstage.com/news/cast-joining-roger-allam-and-freddie-fox-in-rep-productions-of-king-lear-and-richard-ii-confirmed_1738415/"
+      ],
+      "Director": [
+        "https://orangetreetheatre.co.uk/?p=27080",
+        "https://www.whatsonstage.com/news/cast-joining-roger-allam-and-freddie-fox-in-rep-productions-of-king-lear-and-richard-ii-confirmed_1738415/",
+        "https://theatreweekly.com/orange-tree-theatre-announces-full-casting-for-shakespeare-repertory-productions-king-lear-and-richard-ii/"
+      ],
+      "Writer": [
+        "https://orangetreetheatre.co.uk/?p=27080"
+      ]
+    }
+  },
+  {
+    "Production Name": "Richard II",
+    "Venue": "Orange Tree Theatre, Richmond",
+    "Casting Director": "Matilda James CDG",
+    "Director": "Tom Littler",
+    "Writer": "William Shakespeare",
+    "Sources": {
+      "Venue": [
+        "https://orangetreetheatre.co.uk/?p=27121",
+        "https://www.whatsonstage.com/news/cast-joining-roger-allam-and-freddie-fox-in-rep-productions-of-king-lear-and-richard-ii-confirmed_1738415/"
+      ],
+      "Casting Director": [
+        "https://orangetreetheatre.co.uk/?p=27121",
+        "https://www.whatsonstage.com/news/cast-joining-roger-allam-and-freddie-fox-in-rep-productions-of-king-lear-and-richard-ii-confirmed_1738415/"
+      ],
+      "Director": [
+        "https://orangetreetheatre.co.uk/?p=27121",
+        "https://www.whatsonstage.com/news/cast-joining-roger-allam-and-freddie-fox-in-rep-productions-of-king-lear-and-richard-ii-confirmed_1738415/",
+        "https://theatreweekly.com/orange-tree-theatre-announces-full-casting-for-shakespeare-repertory-productions-king-lear-and-richard-ii/"
+      ],
+      "Writer": [
+        "https://orangetreetheatre.co.uk/?p=27121"
+      ]
+    }
+  }
+]
