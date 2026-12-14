@@ -1,10 +1,10 @@
 {
 "": [
-"f05fb8dbe38f79d73a52d505d130e14eaab1986c",
+"d289ff24f8a546a06ac0ed917ce9411bc0e5f65a",
 "2026-12-14"
 ],
 "about/": [
-"2e3e4095cc8c284506646fe411e2b174285a536e",
+"10a171140a8b2192ddf11256bf7faada4e6a07dd",
 "2026-12-14"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-14"
 ],
 "corrections/": [
-"7d3de4f269cd82bccc2100f1973a6c6416b551ef",
+"ff30962ceaf48ce17f2ed889b012f85ad1d1a659",
 "2026-12-14"
 ],
 "people/": [
-"5cbf341326b5aa0b07d8ce37d5e9c53c4fa061d5",
+"d245d4d30175960a5966141b10f391369691d941",
 "2026-12-14"
 ],
 "people/aarian-mehrabani/": [
@@ -423,6 +423,10 @@
 "6f6707eecc072be4f6949e6b4a46cbc1a86357a1",
 "2026-12-01"
 ],
+"people/daf-james/": [
+"c86e0ef429f56536614722063f7c6350f8e91613",
+"2026-12-14"
+],
 "people/daisy-hall/": [
 "2eb748aa56ded3b9d134c798d4589ba052614569",
 "2026-12-01"
@@ -486,6 +490,10 @@
 "people/deborah-mcandrew/": [
 "59c39f56874d23fef558286ff372951ac380ba7a",
 "2026-12-01"
+],
+"people/dena-davis/": [
+"358358a43da2b527873065cd532e680bac7b03ff",
+"2026-12-14"
 ],
 "people/denise-silvey/": [
 "3adc93a367663a249d84422e5c07e878641c5716",
@@ -1107,6 +1115,10 @@
 "104478dfa5a6c2bf770cac7b55956f3e16ecb5f1",
 "2026-12-01"
 ],
+"people/kate-wasserberg/": [
+"e19ae27da4deadd3977abb4a028719a1ba44d44e",
+"2026-12-14"
+],
 "people/kate-wetherhead/": [
 "f6e2422241597107c3b7fa863e7e6e6a79b708d1",
 "2026-12-01"
@@ -1234,6 +1246,10 @@
 "people/loveday-ingram/": [
 "f7f750cbeecbabf1f576b039f980fba1baee2088",
 "2026-12-01"
+],
+"people/lucie-lovatt/": [
+"86241bf14855eb681e124bcd1e0e2f31fc60328e",
+"2026-12-14"
 ],
 "people/lucy-bailey/": [
 "65cd9afa55f065e00e5926a3097458ddaf7c3bdc",
@@ -1824,8 +1840,8 @@
 "2026-12-01"
 ],
 "people/simon-stephens/": [
-"26966fda696b2a48f50a7b0019991541604d2867",
-"2026-12-01"
+"b232c6276489f84190d46ec67f5d2a92d9852fbe",
+"2026-12-14"
 ],
 "people/sooki-mcshane/": [
 "44bbda9fca03f009b6f3668c0927059bb82c5f59",
@@ -2076,7 +2092,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"d77718d99e00337953e196a0489d333fcb46e259",
+"66e06b62a8573fa93b25f5a03267581267a310db",
 "2026-12-14"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2090,6 +2106,10 @@
 "productions/a-christmas-carol-the-old-vic/": [
 "b7f46e85859bf41ef4b95e1af15abcd5595841cb",
 "2026-12-01"
+],
+"productions/a-doll-s-house-theatr-clwyd/": [
+"bd4bea8fb40dbb0373b326f5a00dfae3e0ce7c2f",
+"2026-12-14"
 ],
 "productions/a-homo-alone-2-yikes-we-did-it-again-the-other-palace-studio/": [
 "f7cef0666ddf538e40d38ee77c37dc0ac1c137a3",
@@ -2671,6 +2691,10 @@
 "cc14674638353af45b0ccc72b941420328763c98",
 "2026-12-01"
 ],
+"productions/princess-of-wales-sherman-theatre/": [
+"9f984006788788b6dffabe276fef0ed3d81cafe4",
+"2026-12-14"
+],
 "productions/punch-uk-and-ireland-tour/": [
 "75b5e7d1617d5a1bedb08e4f5fa6d64611e35880",
 "2026-12-01"
@@ -2863,6 +2887,10 @@
 "315211ab0c3ea1c65a868ac91a0591ccd025b199",
 "2026-12-01"
 ],
+"productions/the-last-train-for-hope-theatr-clwyd/": [
+"6e9120f6edac588a9fecd7d607712485751ef80b",
+"2026-12-14"
+],
 "productions/the-lion-king-lyceum-theatre/": [
 "542adfee81989cb165ed6f6fdfd8beba822321e8",
 "2026-12-07"
@@ -3008,7 +3036,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"7a7d2a9251122883b6fd7632108f16638d9320c9",
+"98465f613bb325d38cd34228a033316d6e5bf3a3",
 "2026-12-14"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3324,7 +3352,7 @@
 "2026-12-01"
 ],
 "venues/sherman-theatre-cardiff/": [
-"00a274aba8c95ec2c7336496f783a74b06c3a700",
+"a10eb28855e4602b44c1abbb9c4316d726fc6ec7",
 "2026-12-14"
 ],
 "venues/sohoplace-london/": [
@@ -3386,6 +3414,10 @@
 "venues/the-yard-theatre-london/": [
 "e01eaa62e5e985f38dc47391817033b6a29cf453",
 "2026-12-01"
+],
+"venues/theatr-clwyd-mold/": [
+"ef2ea5b46e144aa230c8e99ffeee2a9b41226831",
+"2026-12-14"
 ],
 "venues/theatre-royal-drury-lane-london/": [
 "21fb601fb4ba14feaeb6a595764c1d2f15281896",

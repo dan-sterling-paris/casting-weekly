@@ -8438,5 +8438,55 @@
   "evidence": "The 2027 Sherman commission for NEW is Civilisation by playwright and actor Matthew Bulgo (Constellation Street, The Other Room) which will be directed by Kwame Owusu (Assistant Director Romeo & Julie, Sherman Theatre & National Theatre).",
   "rule": "K",
   "lookup_file": "2026-12-14-3.json"
+ },
+ {
+  "person": "Daf James",
+  "role": "Writer",
+  "production": "Princess of Wales (Sherman Theatre)",
+  "venue": "Sherman Theatre, Cardiff",
+  "url": "https://www.shermantheatre.co.uk/?p=60421",
+  "evidence": "The Sherman’s Associate Artists are: playwright and screenwriter Azuka Oforka, writer, composer and performer Daf James, composer, sound designer and musical director Dyfan Jones, writer, director and actor Hannah McPake, set and costume designer Hayley Grindle, movement director and choreographer …",
+  "rule": "K",
+  "lookup_file": "2026-12-14-4.json"
+ },
+ {
+  "person": "Dena Davis",
+  "role": "Director",
+  "production": "A Doll's House (Theatr Clwyd)",
+  "venue": "Theatr Clwyd, Mold",
+  "url": "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/",
+  "evidence": "The show is directed by Wales’ Dena Davis, who has recently finished their professional training at Theatr Clwyd.",
+  "rule": "K",
+  "lookup_file": "2026-12-14-4.json"
+ },
+ {
+  "person": "Simon Stephens",
+  "role": "Writer",
+  "production": "A Doll's House (Theatr Clwyd)",
+  "venue": "Theatr Clwyd, Mold",
+  "url": "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/",
+  "evidence": "Theatr Clwyd has announced the productions which will form its Spring 2027 season, beginning with Simon Stephens’ adaptation of Ibsen’s A Doll’s House.",
+  "rule": "K",
+  "lookup_file": "2026-12-14-4.json"
+ },
+ {
+  "person": "Kate Wasserberg",
+  "role": "Director",
+  "production": "The Last Train For Hope (Theatr Clwyd)",
+  "venue": "Theatr Clwyd, Mold",
+  "url": "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/",
+  "evidence": "Directed by Theatr Clwyd Artistic Director Kate Wasserberg, the show follows Emerald and Gethin, whose future is called into question as their farm dies.",
+  "rule": "K",
+  "lookup_file": "2026-12-14-4.json"
+ },
+ {
+  "person": "Lucie Lovatt",
+  "role": "Writer",
+  "production": "The Last Train For Hope (Theatr Clwyd)",
+  "venue": "Theatr Clwyd, Mold",
+  "url": "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/",
+  "evidence": "Finally, the world premiere of acclaimed Welsh playwright Lucie Lovatt’s latest dark thriller, The Last Train For Hope, will play from 22 May until 12 June.",
+  "rule": "K",
+  "lookup_file": "2026-12-14-4.json"
  }
 ]
