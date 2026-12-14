@@ -1,0 +1,74 @@
+[
+  {
+    "Production Name": "Berlin",
+    "Venue": "Kiln Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Lucy Bailey",
+    "Writer": "Joanna Murray-Smith",
+    "Sources": {
+      "Venue": [
+        "https://kilntheatre.com/whats-on/berlin_2027/",
+        "https://www.londontheatre.co.uk/show/47136-berlin"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://kilntheatre.com/whats-on/berlin_2027/",
+        "https://www.whatsonstage.com/news/kiln-theatre-announces-2026-27-season-including-marisha-wallace-and-nine-night_1723486/",
+        "https://www.londontheatre.co.uk/show/47136-berlin"
+      ],
+      "Writer": [
+        "https://kilntheatre.com/whats-on/berlin_2027/",
+        "https://www.whatsonstage.com/news/kiln-theatre-announces-2026-27-season-including-marisha-wallace-and-nine-night_1723486/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Macbeth [re]imagined",
+    "Venue": "Sherman Theatre, Cardiff",
+    "Casting Director": "Unknown",
+    "Director": "Francesca Goodridge",
+    "Writer": "Rebecca Jade Hammond",
+    "Sources": {
+      "Venue": [
+        "https://www.shermantheatre.co.uk/?p=60421",
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.shermantheatre.co.uk/?p=60421",
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/",
+        "https://theatreweekly.com/sherman-theatre-unveils-francesca-goodridges-first-season-as-artistic-director-with-ambitious-2027-programme/",
+        "https://nation.cymru/culture/weekend-sherman-theatre-reveals-first-season-under-francesca-goodridges-artistic-leadership/"
+      ],
+      "Writer": [
+        "https://www.shermantheatre.co.uk/?p=60421",
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/",
+        "https://theatreweekly.com/sherman-theatre-unveils-francesca-goodridges-first-season-as-artistic-director-with-ambitious-2027-programme/",
+        "https://nation.cymru/culture/weekend-sherman-theatre-reveals-first-season-under-francesca-goodridges-artistic-leadership/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Civilisation",
+    "Venue": "Sherman Theatre, Cardiff",
+    "Casting Director": "Unknown",
+    "Director": "Kwame Owusu",
+    "Writer": "Matthew Bulgo",
+    "Sources": {
+      "Venue": [
+        "https://www.shermantheatre.co.uk/?p=60421",
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.shermantheatre.co.uk/?p=60421",
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/"
+      ],
+      "Writer": [
+        "https://www.shermantheatre.co.uk/?p=60421",
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/",
+        "https://nation.cymru/culture/weekend-sherman-theatre-reveals-first-season-under-francesca-goodridges-artistic-leadership/"
+      ]
+    }
+  }
+]

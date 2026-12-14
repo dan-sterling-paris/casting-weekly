@@ -1,10 +1,10 @@
 {
 "": [
-"37a6f5a93c865bf27612040c05a9d9335b97303d",
+"f05fb8dbe38f79d73a52d505d130e14eaab1986c",
 "2026-12-14"
 ],
 "about/": [
-"e260d0e819b114f25bdf40d2a676806f45ece32f",
+"2e3e4095cc8c284506646fe411e2b174285a536e",
 "2026-12-14"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-14"
 ],
 "corrections/": [
-"963f69d790b3ab13d2461419a3ede60d96fe76f9",
+"7d3de4f269cd82bccc2100f1973a6c6416b551ef",
 "2026-12-14"
 ],
 "people/": [
-"4d1b924a017b777c79339ee4b00b16876a2d192a",
+"5cbf341326b5aa0b07d8ce37d5e9c53c4fa061d5",
 "2026-12-14"
 ],
 "people/aarian-mehrabani/": [
@@ -604,8 +604,8 @@
 "2026-12-01"
 ],
 "people/francesca-goodridge/": [
-"27e82cd9a96d049538d95f5ec2821689f37af328",
-"2026-12-12"
+"f7753c02dbe29e1fbb9c3433a537747d706c3baf",
+"2026-12-14"
 ],
 "people/frank-loesser/": [
 "1c216befa670ab9dacbed29cdf228591d10ea01c",
@@ -943,6 +943,10 @@
 "71f388c600c6b8bc992457badd6639e258a2038e",
 "2026-12-07"
 ],
+"people/joanna-murray-smith/": [
+"7f9362bed99005860db144041e3dd0cb8d6621eb",
+"2026-12-14"
+],
 "people/jodie-prenger/": [
 "219d18c24c5e544af0a8dbf61189ae8823dd3914",
 "2026-12-01"
@@ -1143,6 +1147,10 @@
 "eb3f3e7ec92411b35a6104f9d9436a08f6fb2da0",
 "2026-12-01"
 ],
+"people/kwame-owusu/": [
+"60b293b3cc1d9544916801c98f048f6507d0ee64",
+"2026-12-14"
+],
 "people/laura-checkley/": [
 "89f838d6c83862e7fa2edf37a5bf30cdc899adb0",
 "2026-12-01"
@@ -1228,8 +1236,8 @@
 "2026-12-01"
 ],
 "people/lucy-bailey/": [
-"666ec3543e6be087ea458d92886caedd356ae61c",
-"2026-12-01"
+"65cd9afa55f065e00e5926a3097458ddaf7c3bdc",
+"2026-12-14"
 ],
 "people/lucy-jenkins/": [
 "4791f3c02aba0d91ab98a0df09e0e339ff8c7903",
@@ -1338,6 +1346,10 @@
 "people/matthew-bourne/": [
 "568511e9b859931edb24a6e02323cc86ca00e485",
 "2026-12-01"
+],
+"people/matthew-bulgo/": [
+"0bab096686f5aab6ac42af4414fd991c54d7626f",
+"2026-12-14"
 ],
 "people/matthew-dewsbury/": [
 "619f841254f97de71c310620b8e4dfc87e417c15",
@@ -1582,6 +1594,10 @@
 "people/rebecca-frecknall/": [
 "c88aa01413a3641a70cd56acbec350526869cb53",
 "2026-12-12"
+],
+"people/rebecca-jade-hammond/": [
+"a4855c15925c5977b9d1671fead5f2d2ea84a776",
+"2026-12-14"
 ],
 "people/rebecca-reid/": [
 "2c412060ad58f9da3ea9a4a8b3a8b08d01ec074e",
@@ -2060,7 +2076,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"1ef932dba3849c5c223f1c41de3527562ec224e1",
+"d77718d99e00337953e196a0489d333fcb46e259",
 "2026-12-14"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2155,6 +2171,10 @@
 "84efd81a66d1fd874961b26d73dc6d8767958b94",
 "2026-12-01"
 ],
+"productions/berlin-kiln-theatre/": [
+"703fed7e92e1d5d84a9b94ba413f7930e90b7afc",
+"2026-12-14"
+],
 "productions/billy-elliot-the-musical-adelphi-theatre/": [
 "428ae724557188cff64ada59a4ed27f3b5a7950d",
 "2026-12-07"
@@ -2222,6 +2242,10 @@
 "productions/cinderella-lyric-hammersmith/": [
 "4c9147bb92052a851ebb26f8e08f4414fa7eb53d",
 "2026-12-08"
+],
+"productions/civilisation-sherman-theatre/": [
+"626f230b550abbfa27d34509d9f97d40cd192eeb",
+"2026-12-14"
 ],
 "productions/cloud-9-lyttelton-theatre/": [
 "0fe24b9b635299ebfb6bdaf04285b44b0fec2705",
@@ -2458,6 +2482,10 @@
 "productions/little-shop-of-horrors-leeds-playhouse/": [
 "f9e7ce99e3b0b5c7f0cf89b6a2632d11dc9460b5",
 "2026-12-01"
+],
+"productions/macbeth-re-imagined-sherman-theatre/": [
+"27392208b042924bc9f153822397dfa7404e11bf",
+"2026-12-14"
 ],
 "productions/magic-mike-live-hippodrome-casino/": [
 "1a40f278beda661cc1f4f0bbf54ca981cf453752",
@@ -2980,7 +3008,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"096ecf2761954088b51d6ea6258d700365efa69b",
+"7a7d2a9251122883b6fd7632108f16638d9320c9",
 "2026-12-14"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3126,6 +3154,10 @@
 "venues/judi-dench-theatre-london/": [
 "07cdfa1ed5d130b52e11d36bc2a62f3d5bccee37",
 "2026-12-01"
+],
+"venues/kiln-theatre-london/": [
+"01ef4cee413a0c043636ee7ddb5bf32d965e41fc",
+"2026-12-14"
 ],
 "venues/king-s-head-theatre-london/": [
 "51891b1a78b11df5af26eecd49eac8766cc114f8",
@@ -3290,6 +3322,10 @@
 "venues/shaftesbury-theatre-london/": [
 "863884895baf85280d8de4c47c4a3e387eb7bb4b",
 "2026-12-01"
+],
+"venues/sherman-theatre-cardiff/": [
+"00a274aba8c95ec2c7336496f783a74b06c3a700",
+"2026-12-14"
 ],
 "venues/sohoplace-london/": [
 "1d3a68065df74119a88ce0c96465ff1e536234e8",

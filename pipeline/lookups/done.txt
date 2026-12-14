@@ -237,3 +237,6 @@ Richard II, 2027 Orange Tree Theatre Richmond  →  2026-12-14-1.json
 The Vortex, 2027 Orange Tree Theatre Richmond  →  2026-12-14-2.json
 Sapling, 2027 Orange Tree Theatre Richmond  →  2026-12-14-2.json
 Infamous Anne, 2027 Orange Tree Theatre Richmond  →  2026-12-14-2.json
+Berlin, 2027 Kiln Theatre London  →  2026-12-14-3.json
+Macbeth [re]imagined, 2027 Sherman Theatre Cardiff  →  2026-12-14-3.json
+Civilisation, 2027 Sherman Theatre Cardiff  →  2026-12-14-3.json
