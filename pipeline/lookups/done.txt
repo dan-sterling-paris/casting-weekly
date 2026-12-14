@@ -231,3 +231,6 @@ Henry V, 2027 Old Vic London  →  2026-12-12-1.json
 Julie, 2027 Old Vic London  →  2026-12-12-1.json
 Assassins, 2027 Old Vic London  →  2026-12-12-2.json
 Kohlhaas, 2027 Old Vic London  →  2026-12-12-2.json
+Cranford, 2026 Orange Tree Theatre Richmond  →  2026-12-14-1.json
+King Lear, 2027 Orange Tree Theatre Richmond  →  2026-12-14-1.json
+Richard II, 2027 Orange Tree Theatre Richmond  →  2026-12-14-1.json

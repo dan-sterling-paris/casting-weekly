@@ -8218,5 +8218,105 @@
   "evidence": "This true story — and adaptation of the novella Michael Kohlhaas — by Marco Baliani and Remo Rostagno, translated and directed by Omar Elerian, explores the line between justice and revenge when a 16th-century horse dealer takes law and order into his own hands.",
   "rule": "K",
   "lookup_file": "2026-12-12-2.json"
+ },
+ {
+  "person": "Jacob Sparrow",
+  "role": "Casting director",
+  "production": "Cranford (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/whats-on/cranford/",
+  "evidence": "Jacob Sparrow / Casting Consultant",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "Josh Roche",
+  "role": "Director",
+  "production": "Cranford (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/whats-on/cranford/",
+  "evidence": "Co-Created and Directed by Josh Roche",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "Lin Coghlan",
+  "role": "Writer",
+  "production": "Cranford (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/whats-on/cranford/",
+  "evidence": "Creative Team / Lin Coghlan",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "Shaun McKenna",
+  "role": "Writer",
+  "production": "Cranford (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/whats-on/cranford/",
+  "evidence": "Co-Creator & Writer / Shaun McKenna",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "Matilda James",
+  "role": "Casting director",
+  "production": "King Lear (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/?p=27080",
+  "evidence": "Matilda James CDG / Casting Director",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "Tom Littler",
+  "role": "Director",
+  "production": "King Lear (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/?p=27080",
+  "evidence": "Tom Littler / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "William Shakespeare",
+  "role": "Writer",
+  "production": "King Lear (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/?p=27080",
+  "evidence": "Creative Team / William Shakespeare",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "Matilda James",
+  "role": "Casting director",
+  "production": "Richard II (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/?p=27121",
+  "evidence": "Matilda James CDG / Casting Director",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "Tom Littler",
+  "role": "Director",
+  "production": "Richard II (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/?p=27121",
+  "evidence": "Tom Littler / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
+ },
+ {
+  "person": "William Shakespeare",
+  "role": "Writer",
+  "production": "Richard II (Orange Tree Theatre)",
+  "venue": "Orange Tree Theatre, Richmond",
+  "url": "https://orangetreetheatre.co.uk/?p=27121",
+  "evidence": "Creative Team / William Shakespeare",
+  "rule": "K",
+  "lookup_file": "2026-12-14-1.json"
  }
 ]

@@ -1,23 +1,23 @@
 {
 "": [
-"8d28652c9869fb4ff9ad2c4b9424bf84b437e8c8",
-"2026-12-12"
+"434a48bdb68cb2aab3901b82c0ec8350dcc6999a",
+"2026-12-14"
 ],
 "about/": [
-"4cc279e2ba39f4bf832d0d13ad5665b95fac18af",
-"2026-12-12"
+"6e3b47a531ce35e078e74f1ba3051d3519b3534f",
+"2026-12-14"
 ],
 "casting-directors/": [
-"54ff73b0cb6773a6b28d570e658e45aa208232e3",
-"2026-12-12"
+"1906ecb5fa7c481f07e91ac16063859d18e78374",
+"2026-12-14"
 ],
 "corrections/": [
-"30ecbb0d17b32be27dd97151a390b099bccf5a34",
-"2026-12-12"
+"ca85f303586ffaa072300bc7bd8ab5b6a583d41a",
+"2026-12-14"
 ],
 "people/": [
-"a7c40befd593865231114be707ffd00f864f465d",
-"2026-12-12"
+"e600d8d0fece73c35b11d693a2c9419a233cc91a",
+"2026-12-14"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -768,8 +768,8 @@
 "2026-12-01"
 ],
 "people/jacob-sparrow/": [
-"4e89b847b0b7242ef1a1035744bd7265bd1bea80",
-"2026-12-08"
+"4392df9637962eede71d496a035cc75693fa36e8",
+"2026-12-14"
 ],
 "people/jade-lewis/": [
 "c013f35ca7d6ee80499026668eae97f2315035a3",
@@ -1048,8 +1048,8 @@
 "2026-12-01"
 ],
 "people/josh-roche/": [
-"1a507af8173f86ab90445f67816ded6a9a8e2968",
-"2026-12-11"
+"51bfcd6af34c20fdfd18a8cb8e8252866aa4e0bc",
+"2026-12-14"
 ],
 "people/julia-horan/": [
 "9bf19d27bc01ee4e68c2837d357452430e87f0ca",
@@ -1166,6 +1166,10 @@
 "people/levi-holloway/": [
 "1aaa79c57d1f8b8ec6b8d304f97045e015399ac6",
 "2026-12-01"
+],
+"people/lin-coghlan/": [
+"4a6030a666f03d2efdbd2459944b975a52e23c66",
+"2026-12-14"
 ],
 "people/lin-manuel-miranda/": [
 "2ce32eae00ec275f25f4d55d63c4b1b12e960e06",
@@ -1294,6 +1298,10 @@
 "people/martin-poile/": [
 "c71254814a9b2a2dee96291d626717eae986c58e",
 "2026-12-01"
+],
+"people/matilda-james/": [
+"b2fb118c507c36722aae0bb90dacfce03c45a394",
+"2026-12-14"
 ],
 "people/matt-dicarlo/": [
 "8f4309221c49f2eb54b164cde2856b03d652357c",
@@ -1763,6 +1771,10 @@
 "31d0c6dd9f8283dff1899083f7d1573d42ebded1",
 "2026-12-01"
 ],
+"people/shaun-mckenna/": [
+"fbbf5625f4a0058729d1a688c0add950115b8388",
+"2026-12-14"
+],
 "people/sheldon-epps/": [
 "088039aeaf30dc0cb8e9bbb14a2b0987d47a6dc1",
 "2026-12-01"
@@ -1903,6 +1915,10 @@
 "74757519d83abeb2fdacba19f4332b95e37adb12",
 "2026-12-01"
 ],
+"people/tom-littler/": [
+"76442d645e98fd6b78b9287634a73d7fe2b0ec3d",
+"2026-12-14"
+],
 "people/tom-macrae/": [
 "0c48c6e022ffd0d9f327fb1b379fac0c62367152",
 "2026-12-01"
@@ -1983,6 +1999,10 @@
 "1a129070749bd41cf5ae1a030d245e38f298537d",
 "2026-12-01"
 ],
+"people/william-shakespeare/": [
+"011fc2601833c08c1ab2bca0e3cecf7b0c155d52",
+"2026-12-14"
+],
 "people/william-whelton/": [
 "32a4bced4854e1f818fc2eadba607cd0b400c826",
 "2026-12-01"
@@ -2020,8 +2040,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"74b0a6024266c6fcae652cd4f7271e9471fe10e8",
-"2026-12-12"
+"cbcac0fb1f3f4508b816505549e73935cb49917d",
+"2026-12-14"
 ],
 "productions/a-christmas-carol-lowry/": [
 "9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
@@ -2195,6 +2215,10 @@
 "5905fd3d691190cd3dd0267536f9f09042a2da94",
 "2026-12-11"
 ],
+"productions/cranford-orange-tree-theatre/": [
+"0ac78995a6a8f3fbb5192149490b0505e66cc4c6",
+"2026-12-14"
+],
 "productions/daisy-and-the-trouble-with-christmas-studio-theatre/": [
 "03af91a071cf79cb738b40ba9b87b3f9ce9d14f6",
 "2026-12-01"
@@ -2280,8 +2304,8 @@
 "2026-12-07"
 ],
 "productions/hadestown-lyric-theatre/": [
-"19d8bf0f204d2cbf6fe08a0b19d0b0ad3f745b50",
-"2026-12-08"
+"d7c54ffd5ea990cc36b0d6fe46407f038a9eadaf",
+"2026-12-14"
 ],
 "productions/hadestown-uk-and-ireland-tour/": [
 "283609d84b2596af47e27f04f97e451bd1b01fa9",
@@ -2378,6 +2402,10 @@
 "productions/just-for-one-day-the-live-aid-musical-uk-and-ireland-tour/": [
 "a9bb790288295294a1cc8e9387efbf8932bccc25",
 "2026-12-01"
+],
+"productions/king-lear-orange-tree-theatre/": [
+"c0aeb237ddabb91449aa62a234c93caba5ec0c93",
+"2026-12-14"
 ],
 "productions/kohlhaas-old-vic/": [
 "16f3544628c825ff05478dd8233e279c9a7ced9d",
@@ -2552,8 +2580,8 @@
 "2026-12-01"
 ],
 "productions/pericles-prince-of-lebanon-bristol-old-vic/": [
-"63e3fa5006b8cb6687c168b08fea404e981051d2",
-"2026-12-08"
+"716cd9d69c331c9e9230f73eacb5a77499830dfd",
+"2026-12-14"
 ],
 "productions/peter-pan/": [
 "48b6e1714b14b257a145de8a8f4dab19c9174930",
@@ -2614,6 +2642,10 @@
 "productions/rent-duke-of-york-s-theatre/": [
 "92ccf2d92a5f62e54e6c57b1bdcbb605abf0ffec",
 "2026-12-01"
+],
+"productions/richard-ii-orange-tree-theatre/": [
+"65872e00a8330de6a3bb1720185839ae2e5df848",
+"2026-12-14"
 ],
 "productions/robin-hood-and-the-merry-mandem-stratford-east/": [
 "2e4460a57b1dfd82619519d95e64f8434479e13d",
@@ -2756,8 +2788,8 @@
 "2026-12-12"
 ],
 "productions/the-inequalities-almeida-theatre/": [
-"7b01a2866a3a3e683983b132017410e968867295",
-"2026-12-08"
+"b2079f21bd79e7b6c2c8f7071c39da2d18fe6766",
+"2026-12-14"
 ],
 "productions/the-island-almeida-theatre/": [
 "fb6aac3708446fe4e985b54b63a8bda1e4e1c16b",
@@ -2916,8 +2948,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"4ef225dfddf69650db81a9f23996eb46a0527bac",
-"2026-12-12"
+"8d17d04085562d80301d79c58e535f9ac4c9daa5",
+"2026-12-14"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3162,6 +3194,10 @@
 "venues/olivier-theatre-national-theatre-london/": [
 "e3ba3c44e8972fe74443810e2595a617b241c70c",
 "2026-12-07"
+],
+"venues/orange-tree-theatre-richmond/": [
+"d361fcd0247e573e0b7c06ba9433798072a56399",
+"2026-12-14"
 ],
 "venues/palace-theatre-london/": [
 "678ad8161d174740487025a1d1bc44467db49330",
