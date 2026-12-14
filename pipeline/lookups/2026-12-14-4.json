@@ -1,0 +1,57 @@
+[
+  {
+    "Production Name": "Princess of Wales",
+    "Venue": "Sherman Theatre, Cardiff",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Daf James",
+    "Sources": {
+      "Venue": [
+        "https://www.shermantheatre.co.uk/?p=60421"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": [
+        "https://www.shermantheatre.co.uk/?p=60421"
+      ]
+    }
+  },
+  {
+    "Production Name": "A Doll's House",
+    "Venue": "Theatr Clwyd, Mold",
+    "Casting Director": "Unknown",
+    "Director": "Dena Davis",
+    "Writer": "Simon Stephens",
+    "Sources": {
+      "Venue": [
+        "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/"
+      ],
+      "Writer": [
+        "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Last Train For Hope",
+    "Venue": "Theatr Clwyd, Mold",
+    "Casting Director": "Unknown",
+    "Director": "Kate Wasserberg",
+    "Writer": "Lucie Lovatt",
+    "Sources": {
+      "Venue": [
+        "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/"
+      ],
+      "Writer": [
+        "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/"
+      ]
+    }
+  }
+]
