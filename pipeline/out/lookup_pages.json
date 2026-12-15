@@ -2584,5 +2584,40 @@
   "final": "https://nation.cymru/news/welsh-theatre-unveils-three-productions-for-spring-2027/",
   "title": "Welsh theatre unveils three productions for spring 2027",
   "file": "1d5f23f082b55f31.txt"
+ },
+ "https://citz.co.uk/whats-on/mary-queen-of-scots-got-her-head-chopped-off/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T00:47:44Z",
+  "final": "https://citz.co.uk/whats-on/mary-queen-of-scots-got-her-head-chopped-off/",
+  "title": "See Liz Lochhead’s renowned Scottish classic at the Citz 13 Feb - 06 Mar 2027.Citizens Theatre Logo",
+  "file": "d7ec4733cf3ece67.txt"
+ },
+ "https://www.yorktheatreroyal.co.uk/?p=116665": {
+  "status": 200,
+  "fetched_at": "2026-12-15T00:47:47Z",
+  "final": "https://www.yorktheatreroyal.co.uk/show/death-of-a-salesman/",
+  "title": "Death Of A Salesman | York Theatre Royal",
+  "file": "f3c1c234fd605f32.txt"
+ },
+ "https://citz.co.uk/whats-on/death-of-a-salesman/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T00:47:48Z",
+  "final": "https://citz.co.uk/whats-on/death-of-a-salesman/",
+  "title": "Death of a Salesman at the Citizens Theatre Citizens Theatre Logo",
+  "file": "c56e8f96cc1a0d90.txt"
+ },
+ "https://theatreweekly.com/john-simm-to-star-in-blackbird-at-theatre-royal-baths-ustinov-studio/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T00:47:52Z",
+  "final": "https://theatreweekly.com/john-simm-to-star-in-blackbird-at-theatre-royal-baths-ustinov-studio/",
+  "title": "John Simm to Star in Blackbird at Theatre Royal Bath’s Ustinov Studio - Theatre Weekly",
+  "file": "a806b56b9bf4fc2c.txt"
+ },
+ "https://www.theatreroyal.org.uk/events/blackbird/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T00:47:54Z",
+  "final": "https://www.theatreroyal.org.uk/events/blackbird/",
+  "title": "Blackbird — Theatre Royal BathBlackbird",
+  "file": "ef8613643a87cf32.txt"
  }
 }

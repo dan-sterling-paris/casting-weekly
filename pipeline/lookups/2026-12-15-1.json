@@ -1,0 +1,76 @@
+[
+  {
+    "Production Name": "Mary Queen of Scots Got Her Head Chopped Off",
+    "Venue": "Citizens Theatre, Glasgow",
+    "Casting Director": "Unknown",
+    "Director": "Finn den Hertog",
+    "Writer": "Liz Lochhead",
+    "Sources": {
+      "Venue": [
+        "https://citz.co.uk/whats-on/mary-queen-of-scots-got-her-head-chopped-off/",
+        "https://citz.co.uk/news-and-stories/iconic-classics-award-winning-drama-and-a-spectacular-new-musical-for-2027/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://citz.co.uk/whats-on/mary-queen-of-scots-got-her-head-chopped-off/",
+        "https://citz.co.uk/news-and-stories/iconic-classics-award-winning-drama-and-a-spectacular-new-musical-for-2027/"
+      ],
+      "Writer": [
+        "https://citz.co.uk/whats-on/mary-queen-of-scots-got-her-head-chopped-off/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Death of a Salesman",
+    "Venue": "York Theatre Royal, York",
+    "Casting Director": "Arthur Carrington CDG",
+    "Director": "Dominic Hill",
+    "Writer": "Arthur Miller",
+    "Sources": {
+      "Venue": [
+        "https://www.yorktheatreroyal.co.uk/?p=116665",
+        "https://www.whatsonstage.com/news/cast-for-death-of-a-salesman-revival-announced_1739590/",
+        "https://theatreweekly.com/full-casting-revealed-for-york-theatre-royal-and-citizens-theatre-revival-of-arthur-millers-death-of-a-salesman/"
+      ],
+      "Casting Director": [
+        "https://www.yorktheatreroyal.co.uk/?p=116665",
+        "https://theatreweekly.com/full-casting-revealed-for-york-theatre-royal-and-citizens-theatre-revival-of-arthur-millers-death-of-a-salesman/",
+        "https://citz.co.uk/whats-on/death-of-a-salesman/"
+      ],
+      "Director": [
+        "https://www.yorktheatreroyal.co.uk/?p=116665",
+        "https://www.whatsonstage.com/news/cast-for-death-of-a-salesman-revival-announced_1739590/",
+        "https://theatreweekly.com/full-casting-revealed-for-york-theatre-royal-and-citizens-theatre-revival-of-arthur-millers-death-of-a-salesman/",
+        "https://citz.co.uk/whats-on/death-of-a-salesman/"
+      ],
+      "Writer": [
+        "https://www.yorktheatreroyal.co.uk/?p=116665",
+        "https://citz.co.uk/whats-on/death-of-a-salesman/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Blackbird",
+    "Venue": "Theatre Royal Bath, Bath",
+    "Casting Director": "Ginny Schiller CDG",
+    "Director": "Matthew Dunster",
+    "Writer": "David Harrower",
+    "Sources": {
+      "Venue": [
+        "https://theatreweekly.com/john-simm-to-star-in-blackbird-at-theatre-royal-baths-ustinov-studio/",
+        "https://www.theatreroyal.org.uk/events/blackbird/"
+      ],
+      "Casting Director": [
+        "https://www.theatreroyal.org.uk/events/blackbird/"
+      ],
+      "Director": [
+        "https://www.theatreroyal.org.uk/events/blackbird/",
+        "https://www.whatsonstage.com/news/john-simm-to-star-in-new-blackbird-revival_1701639",
+        "https://theatreweekly.com/john-simm-to-star-in-blackbird-at-theatre-royal-baths-ustinov-studio/"
+      ],
+      "Writer": [
+        "https://www.theatreroyal.org.uk/events/blackbird/"
+      ]
+    }
+  }
+]
