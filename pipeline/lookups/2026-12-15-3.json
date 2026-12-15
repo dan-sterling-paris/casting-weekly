@@ -1,0 +1,67 @@
+[
+  {
+    "Production Name": "Quartet in Autumn",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Dominic Dromgoole",
+    "Writer": "Samantha Harvey",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/",
+        "https://www.arcolatheatre.com/event/quartet-in-autumn/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/quartet-in-autumn/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/",
+        "https://theatreweekly.com/arcola-theatre-unveils-ambitious-2027-season-featuring-world-premieres-returning-hits-and-new-voices/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/quartet-in-autumn/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Luna Gale",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Matthew Dewsbury",
+    "Director": "Marlie Haco",
+    "Writer": "Rebecca Gilman",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/",
+        "https://www.arcolatheatre.com/event/luna-gale/"
+      ],
+      "Casting Director": [
+        "https://www.arcolatheatre.com/event/luna-gale/"
+      ],
+      "Director": [
+        "https://www.arcolatheatre.com/event/luna-gale/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/luna-gale/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Bedlam",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Denzel Westley-Sanderson",
+    "Writer": "Peter Imms",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/",
+        "https://www.arcolatheatre.com/event/bedlam/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/bedlam/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/bedlam/"
+      ]
+    }
+  }
+]
