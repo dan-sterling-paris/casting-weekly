@@ -2668,5 +2668,40 @@
   "final": "https://www.arcolatheatre.com/event/bedlam/",
   "title": "Bedlam - Arcola Theatre",
   "file": "d62835a4e7ea84a5.txt"
+ },
+ "https://www.arcolatheatre.com/event/private-peaceful/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T12:47:28Z",
+  "final": "https://www.arcolatheatre.com/event/private-peaceful/",
+  "title": "Private Peaceful - Arcola Theatre",
+  "file": "dfa14699d3daee19.txt"
+ },
+ "https://www.whatsonstage.com/news/martin-mcdonaghs-a-skull-in-connemara-to-be-revived-for-30th-anniversary_1730617/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T12:47:31Z",
+  "final": "https://www.whatsonstage.com/news/martin-mcdonaghs-a-skull-in-connemara-to-be-revived-for-30th-anniversary_1730617/",
+  "title": "Martin McDonagh’s A Skull in Connemara to be revived for 30th anniversary",
+  "file": "3e86479e3dd0e241.txt"
+ },
+ "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T12:47:33Z",
+  "final": "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/",
+  "title": "WhatsOnStage.com",
+  "file": "a06ad9177c412c92.txt"
+ },
+ "https://www.everymanplayhouse.com/whats-on/a-skull-in-connemara": {
+  "status": 200,
+  "fetched_at": "2026-12-15T12:47:39Z",
+  "final": "https://everymanplayhouse.com/event/a-skull-in-connemara/",
+  "title": "A Skull in Connemara - Liverpool Everyman & Playhouse Theatres",
+  "file": "e001422047bd9741.txt"
+ },
+ "https://everymanplayhouse.com/event/constellations/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T12:47:42Z",
+  "final": "https://everymanplayhouse.com/event/constellations/",
+  "title": "Constellations - Liverpool Everyman & Playhouse Theatres",
+  "file": "38865b7148fcbe85.txt"
  }
 }

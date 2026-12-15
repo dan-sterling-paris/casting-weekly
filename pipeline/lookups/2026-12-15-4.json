@@ -1,0 +1,68 @@
+[
+  {
+    "Production Name": "Private Peaceful",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Simon Reade",
+    "Writer": "Simon Reade",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/",
+        "https://www.arcolatheatre.com/event/private-peaceful/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/private-peaceful/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/private-peaceful/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ]
+    }
+  },
+  {
+    "Production Name": "A Skull in Connemara",
+    "Venue": "Liverpool Everyman, Liverpool",
+    "Casting Director": "Unknown",
+    "Director": "Chris Sonnex",
+    "Writer": "Martin McDonagh",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/martin-mcdonaghs-a-skull-in-connemara-to-be-revived-for-30th-anniversary_1730617/",
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/",
+        "https://www.everymanplayhouse.com/whats-on/a-skull-in-connemara"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.everymanplayhouse.com/whats-on/a-skull-in-connemara",
+        "https://www.whatsonstage.com/news/martin-mcdonaghs-a-skull-in-connemara-to-be-revived-for-30th-anniversary_1730617/"
+      ],
+      "Writer": [
+        "https://www.everymanplayhouse.com/whats-on/a-skull-in-connemara"
+      ]
+    }
+  },
+  {
+    "Production Name": "Constellations",
+    "Venue": "Liverpool Everyman, Liverpool",
+    "Casting Director": "Unknown",
+    "Director": "Yusra Warsama",
+    "Writer": "Nick Payne",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/",
+        "https://everymanplayhouse.com/event/constellations/",
+        "https://www.everymanplayhouse.com/whats-on/constellations"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://everymanplayhouse.com/event/constellations/",
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/"
+      ],
+      "Writer": [
+        "https://everymanplayhouse.com/event/constellations/"
+      ]
+    }
+  }
+]

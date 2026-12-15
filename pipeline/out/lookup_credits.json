@@ -8638,5 +8638,65 @@
   "evidence": "Peter Imms / Writer",
   "rule": "K",
   "lookup_file": "2026-12-15-3.json"
+ },
+ {
+  "person": "Simon Reade",
+  "role": "Director",
+  "production": "Private Peaceful (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/private-peaceful/",
+  "evidence": "Simon Reade / Adaptor and Director",
+  "rule": "K",
+  "lookup_file": "2026-12-15-4.json"
+ },
+ {
+  "person": "Simon Reade",
+  "role": "Writer",
+  "production": "Private Peaceful (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/private-peaceful/",
+  "evidence": "Author of the Book / Open Bio for Simon Reade",
+  "rule": "K",
+  "lookup_file": "2026-12-15-4.json"
+ },
+ {
+  "person": "Chris Sonnex",
+  "role": "Director",
+  "production": "A Skull in Connemara (Liverpool Everyman)",
+  "venue": "Liverpool Everyman, Liverpool",
+  "url": "https://www.everymanplayhouse.com/whats-on/a-skull-in-connemara",
+  "evidence": "Chris Sonnex / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-15-4.json"
+ },
+ {
+  "person": "Martin McDonagh",
+  "role": "Writer",
+  "production": "A Skull in Connemara (Liverpool Everyman)",
+  "venue": "Liverpool Everyman, Liverpool",
+  "url": "https://www.everymanplayhouse.com/whats-on/a-skull-in-connemara",
+  "evidence": "Martin McDonagh / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-15-4.json"
+ },
+ {
+  "person": "Yusra Warsama",
+  "role": "Director",
+  "production": "Constellations (Liverpool Everyman)",
+  "venue": "Liverpool Everyman, Liverpool",
+  "url": "https://everymanplayhouse.com/event/constellations/",
+  "evidence": "Yusra Warsama / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-15-4.json"
+ },
+ {
+  "person": "Nick Payne",
+  "role": "Writer",
+  "production": "Constellations (Liverpool Everyman)",
+  "venue": "Liverpool Everyman, Liverpool",
+  "url": "https://everymanplayhouse.com/event/constellations/",
+  "evidence": "Nick Payne / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-15-4.json"
  }
 ]

@@ -1,22 +1,22 @@
 {
 "": [
-"1b9065e401a837b0658d106f87aec338252c1cb5",
+"7e982d72f543d8b7b0ab12e272d7471b2fad984c",
 "2026-12-15"
 ],
 "about/": [
-"a8dc4c5d1245ba25a8e568b99dce4df7fa3e533b",
+"94e34a99791335b2e418bafa4f27a042336e3f39",
 "2026-12-15"
 ],
 "casting-directors/": [
-"27045f0913e44df0c888f97636415545e3e3d9c2",
+"44a4a3ed7b96885b105a6e3f54dea6c11983adfe",
 "2026-12-15"
 ],
 "corrections/": [
-"7e362babdea376e79539781e52edf5d89f83dd7d",
+"60fbffc690fb2bcb23f5ce77233fd0955013a79d",
 "2026-12-15"
 ],
 "people/": [
-"f166f952538ea826b655484cfc5d99fa96d8e352",
+"e52fbea6d764c376e914b005a619b3ec1428d0d9",
 "2026-12-15"
 ],
 "people/aarian-mehrabani/": [
@@ -367,6 +367,10 @@
 "7ad2042bd5defb371610f1900c31a02d27fbcc6a",
 "2026-12-01"
 ],
+"people/chris-sonnex/": [
+"7e96c8637ff318855a791f1c94ed15a0adb71f9b",
+"2026-12-15"
+],
 "people/christine-jones/": [
 "89137701c0d77c24f24429c085e8ba63c477c2f5",
 "2026-12-01"
@@ -428,8 +432,8 @@
 "2026-12-01"
 ],
 "people/cydney-beech/": [
-"6f6707eecc072be4f6949e6b4a46cbc1a86357a1",
-"2026-12-01"
+"919b5ab400a4b79ddfc8848a171da85b18de531f",
+"2026-12-15"
 ],
 "people/daf-james/": [
 "c86e0ef429f56536614722063f7c6350f8e91613",
@@ -572,8 +576,8 @@
 "2026-12-01"
 ],
 "people/elle-while/": [
-"06fb6ee578da9011bf9ace7e5098f713d89155d7",
-"2026-12-01"
+"70e1baeb43024dfc9987e9b9bd634925dbd442fd",
+"2026-12-15"
 ],
 "people/elton-john/": [
 "19619896328fe56ab71b828da18372aaede0f4ed",
@@ -776,8 +780,8 @@
 "2026-12-01"
 ],
 "people/indiana-lown-collins/": [
-"8da662cf4feaafbe15c6850c09061a3b23bb363a",
-"2026-12-01"
+"9b81ac3c1a55db8b0698164d87bf27e57492b487",
+"2026-12-15"
 ],
 "people/ingrid-michaelson/": [
 "c145ffa0f963c7bea6a9a510d7a4137d28e70540",
@@ -1367,6 +1371,10 @@
 "88e4d783a2ae4b78c8d25d885fcea84388b42142",
 "2026-12-01"
 ],
+"people/martin-mcdonagh/": [
+"14c578212ee29c6936045263fb9e61a5b543f6ac",
+"2026-12-15"
+],
 "people/martin-poile/": [
 "c71254814a9b2a2dee96291d626717eae986c58e",
 "2026-12-01"
@@ -1522,6 +1530,10 @@
 "people/nick-lane/": [
 "8bd5649577c238da4ebd284c6786347b8d95f001",
 "2026-12-01"
+],
+"people/nick-payne/": [
+"616c7dac2d56bcf6ff69293b607d91cb1aedc711",
+"2026-12-15"
 ],
 "people/nikolai-foster/": [
 "addf0fe16aa004fa04029ba19ab5bc99d9ece822",
@@ -1884,8 +1896,8 @@
 "2026-12-08"
 ],
 "people/simon-reade/": [
-"e25403defe14dd4a776132f35a09abbb5a919a14",
-"2026-12-01"
+"8c83f4ee3fe55f7a31b5f0c2e80d1604a3cd8ce3",
+"2026-12-15"
 ],
 "people/simon-stephens/": [
 "b232c6276489f84190d46ec67f5d2a92d9852fbe",
@@ -2119,6 +2131,10 @@
 "dc9cb6d885ff15fb6474f9b448e705fac342cc5c",
 "2026-12-01"
 ],
+"people/yusra-warsama/": [
+"1669c85e572f956a04613aa237713e4d52d0dde1",
+"2026-12-15"
+],
 "people/yvonne-lawlor/": [
 "1bc6a7ca8c908234b25b43ea35f4fb8d5bbfdd72",
 "2026-12-01"
@@ -2140,7 +2156,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"d3614ae1c18ff563f36ad428cf84a98b1bc10fe7",
+"e74c0f3a5a8907216fd717a39fa986173a97e730",
 "2026-12-15"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2174,6 +2190,10 @@
 "productions/a-shoddy-detective-and-the-art-of-deception-uk-tour/": [
 "9bc03c2353a22cfb29e5a371b51e56805bc83910",
 "2026-12-01"
+],
+"productions/a-skull-in-connemara-liverpool-everyman/": [
+"cc879b8141a21a7ed49be3e65df957155264fb0b",
+"2026-12-15"
 ],
 "productions/a-tale-of-two-cities-uk-tour/": [
 "13cacbe2937f2ff3b7598111b916c057e085a790",
@@ -2330,6 +2350,10 @@
 "productions/company-the-yard-theatre/": [
 "9b66bd2014a430cae3cba7ac7979323ab7de699e",
 "2026-12-08"
+],
+"productions/constellations-liverpool-everyman/": [
+"a103b70876f527bf698ea8de8f4fcef78c3159cd",
+"2026-12-15"
 ],
 "productions/coriolanus-royal-shakespeare-theatre/": [
 "5e887c713f8c2fe39b28824922c517a4372e70f0",
@@ -2763,6 +2787,10 @@
 "9f984006788788b6dffabe276fef0ed3d81cafe4",
 "2026-12-14"
 ],
+"productions/private-peaceful-arcola-theatre/": [
+"0d96b17acdf0c4551cc1f2777106d3cf9e51e901",
+"2026-12-15"
+],
 "productions/punch-uk-and-ireland-tour/": [
 "75b5e7d1617d5a1bedb08e4f5fa6d64611e35880",
 "2026-12-01"
@@ -3112,7 +3140,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"f2e729d3dd47d744abf94d512a7e1ee4ec78f665",
+"1281dee275fde5224cceac2d74ceddbd73d0ad05",
 "2026-12-15"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3140,7 +3168,7 @@
 "2026-12-01"
 ],
 "venues/arcola-theatre-london/": [
-"bea2cb86f44e4279de8f03b096fa055579717e32",
+"63083bc5b70d780a17c88e71e568944c5f0fa06b",
 "2026-12-15"
 ],
 "venues/arts-at-marble-arch-london/": [
@@ -3284,8 +3312,8 @@
 "2026-12-08"
 ],
 "venues/liverpool-everyman-liverpool/": [
-"89054be8865237ee1b06fbd24dd919e7f807c795",
-"2026-12-01"
+"ace25a1c4e9a89ebf807cfed8cbc0f9c22a444f8",
+"2026-12-15"
 ],
 "venues/london-coliseum-london/": [
 "65ff3fcc4120fea7733f8da353304456422eaaac",
