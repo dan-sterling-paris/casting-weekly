@@ -8558,5 +8558,15 @@
   "evidence": "Directed by Matthew Dunster",
   "rule": "K",
   "lookup_file": "2026-12-15-1.json"
+ },
+ {
+  "person": "Richard Beecham",
+  "role": "Director",
+  "production": "Rockaby",
+  "venue": "Venue not stated",
+  "url": "https://www.welshnationaltheatre.com/programmelaunch26",
+  "evidence": "Today’s announcement sees Dame Siân Phillips return to the Welsh stage in Samuel Beckett’s Rockaby, presented in a triptych alongside Not I and Footfalls, directed by Richard Beecham.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-2.json"
  }
 ]

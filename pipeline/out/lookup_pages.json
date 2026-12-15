@@ -2619,5 +2619,26 @@
   "final": "https://www.theatreroyal.org.uk/events/blackbird/",
   "title": "Blackbird — Theatre Royal BathBlackbird",
   "file": "ef8613643a87cf32.txt"
+ },
+ "https://www.welshnationaltheatre.com/programmelaunch26": {
+  "status": 200,
+  "fetched_at": "2026-12-15T04:47:28Z",
+  "final": "https://www.welshnationaltheatre.com/programmelaunch26",
+  "title": "Programme Launch Release ENG — Welsh National Theatre",
+  "file": "aa284792d1a11a8f.txt"
+ },
+ "https://www.whatsonstage.com/news/welsh-national-theatre-announces-2027-28-season-plans_1722919/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T04:47:30Z",
+  "final": "https://www.whatsonstage.com/news/welsh-national-theatre-announces-2027-28-season-plans_1722919/",
+  "title": "Welsh National Theatre announces 2027/28 season plans",
+  "file": "e94076ed696f27ea.txt"
+ },
+ "https://nation.cymru/culture/welsh-national-theatre-launches-2027-28-programme-with-classics-collabs-and-star-names/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T04:47:32Z",
+  "final": "https://nation.cymru/culture/welsh-national-theatre-launches-2027-28-programme-with-classics-collabs-and-star-names/",
+  "title": "Welsh National Theatre  launches 2027/28 programme with classics, collabs and star names",
+  "file": "68ae8fe9584b273d.txt"
  }
 }
