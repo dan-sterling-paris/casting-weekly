@@ -8488,5 +8488,75 @@
   "evidence": "Finally, the world premiere of acclaimed Welsh playwright Lucie Lovatt’s latest dark thriller, The Last Train For Hope, will play from 22 May until 12 June.",
   "rule": "K",
   "lookup_file": "2026-12-14-4.json"
+ },
+ {
+  "person": "Finn den Hertog",
+  "role": "Director",
+  "production": "Mary Queen of Scots Got Her Head Chopped Off (Citizens Theatre)",
+  "venue": "Citizens Theatre, Glasgow",
+  "url": "https://citz.co.uk/whats-on/mary-queen-of-scots-got-her-head-chopped-off/",
+  "evidence": "Heaving with theatricality and gallus wit, Mary Queen of Scots Got Her Head Chopped Off weaves political relevance with fairytale storytelling. 40 years since it first premiered, this major new production directed by Finn den Hertog brings the Scottish classic to a new generation of audiences.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-1.json"
+ },
+ {
+  "person": "Liz Lochhead",
+  "role": "Writer",
+  "production": "Mary Queen of Scots Got Her Head Chopped Off (Citizens Theatre)",
+  "venue": "Citizens Theatre, Glasgow",
+  "url": "https://citz.co.uk/whats-on/mary-queen-of-scots-got-her-head-chopped-off/",
+  "evidence": "Written by Liz Lochhead",
+  "rule": "K",
+  "lookup_file": "2026-12-15-1.json"
+ },
+ {
+  "person": "Arthur Carrington",
+  "role": "Casting director",
+  "production": "Death of a Salesman (York Theatre Royal)",
+  "venue": "York Theatre Royal, York",
+  "url": "https://www.yorktheatreroyal.co.uk/?p=116665",
+  "evidence": "Casting Director / Arthur Carrington CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-15-1.json"
+ },
+ {
+  "person": "Dominic Hill",
+  "role": "Director",
+  "production": "Death of a Salesman (York Theatre Royal)",
+  "venue": "York Theatre Royal, York",
+  "url": "https://www.yorktheatreroyal.co.uk/?p=116665",
+  "evidence": "Director / Dominic Hill",
+  "rule": "K",
+  "lookup_file": "2026-12-15-1.json"
+ },
+ {
+  "person": "Arthur Miller",
+  "role": "Writer",
+  "production": "Death of a Salesman (York Theatre Royal)",
+  "venue": "York Theatre Royal, York",
+  "url": "https://citz.co.uk/whats-on/death-of-a-salesman/",
+  "evidence": "Creative Team / By Arthur Miller",
+  "rule": "K",
+  "lookup_file": "2026-12-15-1.json"
+ },
+ {
+  "person": "Ginny Schiller",
+  "role": "Casting director",
+  "production": "Blackbird (Theatre Royal Bath)",
+  "venue": "Theatre Royal Bath, Bath",
+  "url": "https://www.theatreroyal.org.uk/events/blackbird/",
+  "evidence": "Casting Director - Ginny Schiller CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-15-1.json"
+ },
+ {
+  "person": "Matthew Dunster",
+  "role": "Director",
+  "production": "Blackbird (Theatre Royal Bath)",
+  "venue": "Theatre Royal Bath, Bath",
+  "url": "https://www.theatreroyal.org.uk/events/blackbird/",
+  "evidence": "Directed by Matthew Dunster",
+  "rule": "K",
+  "lookup_file": "2026-12-15-1.json"
  }
 ]

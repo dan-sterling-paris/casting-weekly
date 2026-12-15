@@ -243,3 +243,6 @@ Civilisation, 2027 Sherman Theatre Cardiff  →  2026-12-14-3.json
 Princess of Wales, 2027 Sherman Theatre Cardiff  →  2026-12-14-4.json
 A Doll's House, 2027 Theatr Clwyd Mold  →  2026-12-14-4.json
 The Last Train For Hope, 2027 Theatr Clwyd Mold  →  2026-12-14-4.json
+Mary Queen of Scots Got Her Head Chopped Off, 2027 Citizens Theatre Glasgow  →  2026-12-15-1.json
+Death of a Salesman, 2027 York Theatre Royal  →  2026-12-15-1.json
+Blackbird, 2027 Theatre Royal Bath  →  2026-12-15-1.json

@@ -462,5 +462,14 @@
    "https://www.whatsonstage.com/news/the-old-vic-announces-new-season-the-first-for-rupert-goold_1737032/",
    "https://www.londontheatre.co.uk/theatre-news/news/damian-lewis-milly-alcock-arinze-kene-to-star-in-old-vic-2027-season"
   ]
+ },
+ {
+  "show": "Blackbird",
+  "role": "Writer",
+  "name": "David Harrower",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.theatreroyal.org.uk/events/blackbird/"
+  ]
  }
 ]

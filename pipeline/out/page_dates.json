@@ -1,23 +1,23 @@
 {
 "": [
-"d289ff24f8a546a06ac0ed917ce9411bc0e5f65a",
-"2026-12-14"
+"e6e90dc44051752783e14fe78f21aab5b97535d5",
+"2026-12-15"
 ],
 "about/": [
-"10a171140a8b2192ddf11256bf7faada4e6a07dd",
-"2026-12-14"
+"c1327329c882b0dc3c961fe2cfccebece02965a0",
+"2026-12-15"
 ],
 "casting-directors/": [
-"1906ecb5fa7c481f07e91ac16063859d18e78374",
-"2026-12-14"
+"70663cac99c470db15057ef68821ce35c2243b64",
+"2026-12-15"
 ],
 "corrections/": [
-"ff30962ceaf48ce17f2ed889b012f85ad1d1a659",
-"2026-12-14"
+"8b5581dd7cd0f94e30be084941f5d6423aa52673",
+"2026-12-15"
 ],
 "people/": [
-"d245d4d30175960a5966141b10f391369691d941",
-"2026-12-14"
+"4ff32eb3aae52bb7f4230f5d5b3816877adcb243",
+"2026-12-15"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -159,6 +159,10 @@
 "59c2948ccf1e0191a2f3e9a83380a8797693cc09",
 "2026-12-01"
 ],
+"people/arthur-carrington/": [
+"0933e482911eb6efd31434dad5c94bec95aca1b8",
+"2026-12-15"
+],
 "people/arthur-freed/": [
 "bbff60540112257a5e8d4afd8c31c982b97b33b2",
 "2026-12-01"
@@ -166,6 +170,10 @@
 "people/arthur-laurents/": [
 "6ec1a68b64dec868c6b6dd4efa9c99725a830274",
 "2026-12-07"
+],
+"people/arthur-miller/": [
+"7fe4c8482638a67a0c8bce7e6080dd947241d5aa",
+"2026-12-15"
 ],
 "people/arthur-pita/": [
 "1f153d821da3d5bc0f3eb37095c384adb3c1aa02",
@@ -515,6 +523,10 @@
 "3ccd3da26f2b2f0604b0d4c436401fbbf344814c",
 "2026-12-03"
 ],
+"people/dominic-hill/": [
+"a261f430ff56c079bbbaef982daf474224c3c8d5",
+"2026-12-15"
+],
 "people/don-black/": [
 "40e3a89f30504693396b085dae3da20ddf19e974",
 "2026-12-01"
@@ -603,6 +615,10 @@
 "06a415db4a86cbff7fd5c69041e57d3c7e592bc5",
 "2026-12-01"
 ],
+"people/finn-den-hertog/": [
+"92240c93e8739a3d385a62456f357747b42ce464",
+"2026-12-15"
+],
 "people/florian-zeller/": [
 "3ecd63d88720d12d64620aca39a86d6c0150187c",
 "2026-12-07"
@@ -656,8 +672,8 @@
 "2026-12-01"
 ],
 "people/ginny-schiller/": [
-"e563f3c94d56891d1d83df272ab70ee71133d58e",
-"2026-12-01"
+"c32ba8103a32fd673c490789e2b6ceaad1fe1879",
+"2026-12-15"
 ],
 "people/glen-ballard/": [
 "68d051740611bd9b82b6d61a0df1779b2443bc54",
@@ -1235,6 +1251,10 @@
 "608be945cdc8b4610d3aa16bb9b6cac88d061624",
 "2026-12-01"
 ],
+"people/liz-lochhead/": [
+"76ba86fa7dd1a29a1be230959e9841b28d3b2eb7",
+"2026-12-15"
+],
 "people/lotte-hines/": [
 "cea8bf491607c97ed9f7d07eda452be8df4a1e8d",
 "2026-12-01"
@@ -1372,8 +1392,8 @@
 "2026-12-11"
 ],
 "people/matthew-dunster/": [
-"b9ca64571ef9637d2bef0faeac45914ad70fae1d",
-"2026-12-01"
+"3b361c524925f4c1cc2f888a4f69a101aaa50034",
+"2026-12-15"
 ],
 "people/matthew-warchus/": [
 "8d795426167edd14ead58ea76d852efdfc18c66c",
@@ -2092,8 +2112,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"66e06b62a8573fa93b25f5a03267581267a310db",
-"2026-12-14"
+"ab46e93fff2845850bf5dc9fd458e9ab8f07cf0b",
+"2026-12-15"
 ],
 "productions/a-christmas-carol-lowry/": [
 "9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
@@ -2136,8 +2156,8 @@
 "2026-12-11"
 ],
 "productions/agatha-christie-s-the-hollow-uk-and-ireland-tour/": [
-"9ff5442e96056c26f2201b5c8f9e91333ba62bd7",
-"2026-12-01"
+"e79db6763198a4ce686b565b51e312ed45d848c1",
+"2026-12-15"
 ],
 "productions/aladdin-nottingham-playhouse/": [
 "d30e24ae8f2f73c3642534666e92327775afc233",
@@ -2202,6 +2222,10 @@
 "productions/billy-elliot-the-musical-uk-and-ireland-tour/": [
 "754830ab48a313acabe2d6f73252c8176d267953",
 "2026-12-07"
+],
+"productions/blackbird-theatre-royal-bath/": [
+"1989d439822de2fef849a00261105014fc1d15c6",
+"2026-12-15"
 ],
 "productions/blood-brothers-uk-tour/": [
 "787d4665852355cceb3875b2321eb985e05cc173",
@@ -2290,6 +2314,10 @@
 "productions/death-note-the-musical-barbican-theatre/": [
 "6401b12ae8ad377cf453d038d08adcfdfa8b0875",
 "2026-12-07"
+],
+"productions/death-of-a-salesman-york-theatre-royal/": [
+"46f4eb08d8922b08f8152c522bddb4720c34764a",
+"2026-12-15"
 ],
 "productions/democracy-hampstead-theatre/": [
 "7d9fd2927144ea061b2bd3868d61a1ab418fe334",
@@ -2523,6 +2551,10 @@
 "190b922423b5a0fd5be6ec5cec90e7fff92e35eb",
 "2026-12-01"
 ],
+"productions/mary-queen-of-scots-got-her-head-chopped-off-citizens-theatre/": [
+"6d2e320437faa47f2ccb2d83095fcd2ec2158c33",
+"2026-12-15"
+],
 "productions/matilda-the-musical-cambridge-theatre/": [
 "9ead6fc215792c954f6d5ede39a3e1d43d9981bc",
 "2026-12-01"
@@ -2644,8 +2676,8 @@
 "2026-12-07"
 ],
 "productions/paranormal-activity-uk-and-ireland-tour/": [
-"6760349dfa6313a12649a78cb6a67f7717236020",
-"2026-12-01"
+"709b56eb356716ad7a4db5c43d056cdbcad45845",
+"2026-12-15"
 ],
 "productions/peppa-pig-s-big-family-show-theatre-royal-haymarket/": [
 "42a5e390ce7e342a0832bb506832af58cc6b188d",
@@ -3036,8 +3068,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"98465f613bb325d38cd34228a033316d6e5bf3a3",
-"2026-12-14"
+"64f4cddae9cdc5597e829c554aca11c3391ccb0a",
+"2026-12-15"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3094,6 +3126,10 @@
 "venues/cambridge-theatre-london/": [
 "9c65a8f5068fcef283b8069521e0f97935627107",
 "2026-12-01"
+],
+"venues/citizens-theatre-glasgow/": [
+"8bcf2803a9d5e7823ed298be6732bda1694fa3fe",
+"2026-12-15"
 ],
 "venues/criterion-theatre-london/": [
 "aca67ee97038ad28de6ebb751ddf774ac4f0b7e1",
@@ -3419,6 +3455,10 @@
 "ef2ea5b46e144aa230c8e99ffeee2a9b41226831",
 "2026-12-14"
 ],
+"venues/theatre-royal-bath-bath/": [
+"f76acc1fb3607e083585fb1f78c5d30b708bc72a",
+"2026-12-15"
+],
 "venues/theatre-royal-drury-lane-london/": [
 "21fb601fb4ba14feaeb6a595764c1d2f15281896",
 "2026-12-01"
@@ -3466,6 +3506,10 @@
 "venues/wyndham-s-theatre-london/": [
 "e73ea14a88e091ef53fe7bc4b21c97137770b818",
 "2026-12-01"
+],
+"venues/york-theatre-royal-york/": [
+"dd0cf6f3b9d10997b983c76f056ebc31af69c916",
+"2026-12-15"
 ],
 "venues/young-vic-london/": [
 "0527ee834531d566c083c77d1389a1d7d0f4a0b3",
