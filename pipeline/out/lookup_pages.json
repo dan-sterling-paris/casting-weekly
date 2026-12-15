@@ -2703,5 +2703,12 @@
   "final": "https://everymanplayhouse.com/event/constellations/",
   "title": "Constellations - Liverpool Everyman & Playhouse Theatres",
   "file": "38865b7148fcbe85.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48574-brocks-mill": {
+  "status": 200,
+  "fetched_at": "2026-12-15T16:48:12Z",
+  "final": "https://www.londontheatre.co.uk/show/48574-brocks-mill",
+  "title": "Brock's Mill Tickets | Lyric Hammersmith | London Theatre",
+  "file": "b952e9b267378ab8.txt"
  }
 }

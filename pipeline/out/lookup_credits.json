@@ -8698,5 +8698,65 @@
   "evidence": "Nick Payne / Writer",
   "rule": "K",
   "lookup_file": "2026-12-15-4.json"
+ },
+ {
+  "person": "Nathan Powell",
+  "role": "Director",
+  "production": "Daffodils (Liverpool Everyman)",
+  "venue": "Liverpool Everyman, Liverpool",
+  "url": "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/",
+  "evidence": "Liverpool writer Sean McLoughlin’s Daffodils will run from 3 to 12 June, directed by Everyman and Playhouse Creative Director Nathan Powell.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-5.json"
+ },
+ {
+  "person": "Sean McLoughlin",
+  "role": "Writer",
+  "production": "Daffodils (Liverpool Everyman)",
+  "venue": "Liverpool Everyman, Liverpool",
+  "url": "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/",
+  "evidence": "Liverpool writer Sean McLoughlin’s Daffodils will run from 3 to 12 June, directed by Everyman and Playhouse Creative Director Nathan Powell.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-5.json"
+ },
+ {
+  "person": "Elin Schofield",
+  "role": "Director",
+  "production": "Medea (Liverpool Everyman)",
+  "venue": "Liverpool Everyman, Liverpool",
+  "url": "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/",
+  "evidence": "Olivier Award-winning writer Chris Bush has adapted Euripides’ Medea, with the production directed by Elin Schofield.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-5.json"
+ },
+ {
+  "person": "Chris Bush",
+  "role": "Writer",
+  "production": "Medea (Liverpool Everyman)",
+  "venue": "Liverpool Everyman, Liverpool",
+  "url": "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/",
+  "evidence": "Olivier Award-winning writer Chris Bush has adapted Euripides’ Medea, with the production directed by Elin Schofield.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-5.json"
+ },
+ {
+  "person": "Rufus Norris",
+  "role": "Director",
+  "production": "Brock's Mill (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.londontheatre.co.uk/show/48574-brocks-mill",
+  "evidence": "Former Artistic Director and Chief Executive of the National Theatre, Rufus Norris directs RSC Writer-in-Residence Stewart Pringle’s acutely observed, poignant new family drama.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-5.json"
+ },
+ {
+  "person": "Stewart Pringle",
+  "role": "Writer",
+  "production": "Brock's Mill (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.londontheatre.co.uk/show/48574-brocks-mill",
+  "evidence": "Former Artistic Director and Chief Executive of the National Theatre, Rufus Norris directs RSC Writer-in-Residence Stewart Pringle’s acutely observed, poignant new family drama.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-5.json"
  }
 ]

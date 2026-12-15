@@ -253,3 +253,6 @@ Bedlam, 2027 Arcola Theatre London  →  2026-12-15-3.json
 Private Peaceful, 2027 Arcola Theatre London  →  2026-12-15-4.json
 A Skull in Connemara, 2027 Liverpool Everyman  →  2026-12-15-4.json
 Constellations, 2027 Liverpool Everyman  →  2026-12-15-4.json
+Daffodils, 2027 Liverpool Everyman  →  2026-12-15-5.json
+Medea, 2027 Liverpool Everyman  →  2026-12-15-5.json
+Brock's Mill, 2027 Lyric Hammersmith London  →  2026-12-15-5.json
