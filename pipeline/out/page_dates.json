@@ -1,10 +1,10 @@
 {
 "": [
-"7e982d72f543d8b7b0ab12e272d7471b2fad984c",
+"94a01d84b0d2eef38aa3d449df0b052cbd46a5be",
 "2026-12-15"
 ],
 "about/": [
-"94e34a99791335b2e418bafa4f27a042336e3f39",
+"39338474ba5b575cef1da95245861b8b12a818ca",
 "2026-12-15"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-15"
 ],
 "corrections/": [
-"60fbffc690fb2bcb23f5ce77233fd0955013a79d",
+"166c5a01067942fabf0860df7ce7f3f70dfbd608",
 "2026-12-15"
 ],
 "people/": [
-"e52fbea6d764c376e914b005a619b3ec1428d0d9",
+"90dd0996a05688f974129937d5bae26afc504703",
 "2026-12-15"
 ],
 "people/aarian-mehrabani/": [
@@ -359,6 +359,10 @@
 "897929b17b51d564ef19f0a83988470be5b0f6e0",
 "2026-12-11"
 ],
+"people/chris-bush/": [
+"a6839fca0f9c0dc1bbf298a193dc232fc9064b95",
+"2026-12-15"
+],
 "people/chris-fung/": [
 "7bc416719e301bc97366e0b7e6261fc4946fd4e5",
 "2026-12-01"
@@ -568,8 +572,8 @@
 "2026-12-01"
 ],
 "people/elin-schofield/": [
-"8ab5f0dd536491eb5a81a39d8d558d60349b006c",
-"2026-12-07"
+"271bc255ee4dd57c4c464cd0632531a8b3530535",
+"2026-12-15"
 ],
 "people/elizabeth-freestone/": [
 "33dd95a3cd1dae2f16b9eb4869bc14f86795391a",
@@ -1500,8 +1504,8 @@
 "2026-12-01"
 ],
 "people/nathan-powell/": [
-"992cfddec8f298e9fd0edd34b1014d96a7b8f015",
-"2026-12-01"
+"f9aefac584b98b11aa160c13fa411a476c7b0db4",
+"2026-12-15"
 ],
 "people/ned-bennett/": [
 "86bd6510ad4cbae9ce14bf256dba400ff9dd406f",
@@ -1775,6 +1779,10 @@
 "9c5c27839920aed002f40f8e2c7da4bcd3150ede",
 "2026-12-01"
 ],
+"people/rufus-norris/": [
+"f8af86955f5704ad413ad4dd59da047a54ff8ccc",
+"2026-12-15"
+],
 "people/rupert-goold/": [
 "cb28c44a97e4fa1dea206ac06dde29d93ef36150",
 "2026-12-12"
@@ -1871,6 +1879,10 @@
 "5bdf4cb6ec573b3c01612a42e1f63dbd5317bdc0",
 "2026-12-01"
 ],
+"people/sean-mcloughlin/": [
+"361c04c4d7379233089efc93312280f04a57bad7",
+"2026-12-15"
+],
 "people/selina-cartmell/": [
 "7f04ec0010f6ab98e5416e4aa5c109fb1f059845",
 "2026-12-07"
@@ -1950,6 +1962,10 @@
 "people/steven-sater/": [
 "71d8e81573b1f263761ec30e776a71428e1bae93",
 "2026-12-01"
+],
+"people/stewart-pringle/": [
+"c6bf150c5802258977160c1700a59e282246c5ab",
+"2026-12-15"
 ],
 "people/stuart-burt/": [
 "41e6e11c89d801479884d353ac0aedb5cfa644b2",
@@ -2156,7 +2172,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"e74c0f3a5a8907216fd717a39fa986173a97e730",
+"3e06aeb5054b5669b959511f4655eb62c9d6577e",
 "2026-12-15"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2283,6 +2299,10 @@
 "787d4665852355cceb3875b2321eb985e05cc173",
 "2026-12-01"
 ],
+"productions/brock-s-mill-lyric-hammersmith/": [
+"fa54dfe38b842347759fd26c5779ce4c231f8487",
+"2026-12-15"
+],
 "productions/burlesque-the-musical-uk-tour/": [
 "ba25117b6623a7dac6139dcafac07a9d61ffab0f",
 "2026-12-01"
@@ -2362,6 +2382,10 @@
 "productions/cranford-orange-tree-theatre/": [
 "0ac78995a6a8f3fbb5192149490b0505e66cc4c6",
 "2026-12-14"
+],
+"productions/daffodils-liverpool-everyman/": [
+"23fca9e931d67f648a2c25ec0026820c804df26f",
+"2026-12-15"
 ],
 "productions/daisy-and-the-trouble-with-christmas-studio-theatre/": [
 "03af91a071cf79cb738b40ba9b87b3f9ce9d14f6",
@@ -2622,6 +2646,10 @@
 "productions/mean-girls-uk-tour/": [
 "3f87d9c706baf42e04ff00f124412f172c1c907a",
 "2026-12-07"
+],
+"productions/medea-liverpool-everyman/": [
+"5779aa284b39b67f6bd3f5dcd27f5f528f6d8f4a",
+"2026-12-15"
 ],
 "productions/middlemarch-swan-theatre/": [
 "9dfce286d791c4ba1523420e7da723ba546199b3",
@@ -3140,7 +3168,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"1281dee275fde5224cceac2d74ceddbd73d0ad05",
+"1beeb21ed6fef6792bd8d5c3c1b4925f89212fc4",
 "2026-12-15"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3312,7 +3340,7 @@
 "2026-12-08"
 ],
 "venues/liverpool-everyman-liverpool/": [
-"ace25a1c4e9a89ebf807cfed8cbc0f9c22a444f8",
+"99453dbe00e5657d7c3e4e49daae7200820ae5d5",
 "2026-12-15"
 ],
 "venues/london-coliseum-london/": [
@@ -3332,8 +3360,8 @@
 "2026-12-01"
 ],
 "venues/lyric-hammersmith-london/": [
-"9a9696fc682880e5d9acc6a1a0fe77adc77072f5",
-"2026-12-01"
+"5e4252e5b287538979867cd89b67d9f21d9ff2cf",
+"2026-12-15"
 ],
 "venues/lyric-theatre-london/": [
 "86061537dece077214dcc4d0a53e06be9aa7a63d",

@@ -1,0 +1,63 @@
+[
+  {
+    "Production Name": "Daffodils",
+    "Venue": "Liverpool Everyman, Liverpool",
+    "Casting Director": "Unknown",
+    "Director": "Nathan Powell",
+    "Writer": "Sean McLoughlin",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Medea",
+    "Venue": "Liverpool Everyman, Liverpool",
+    "Casting Director": "Unknown",
+    "Director": "Elin Schofield",
+    "Writer": "Chris Bush",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/liverpool-everyman-and-playhouse-unveils-2027-season_1736126/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Brock's Mill",
+    "Venue": "Lyric Hammersmith, London",
+    "Casting Director": "Unknown",
+    "Director": "Rufus Norris",
+    "Writer": "Stewart Pringle",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48574-brocks-mill",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londontheatre.co.uk/show/48574-brocks-mill",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/",
+        "https://www.londontheatre.co.uk/theatre-news/news/lyric-hammersmith-theatre-announces-2027-season"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/show/48574-brocks-mill",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/"
+      ]
+    }
+  }
+]
