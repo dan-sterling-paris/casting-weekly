@@ -8758,5 +8758,55 @@
   "evidence": "Former Artistic Director and Chief Executive of the National Theatre, Rufus Norris directs RSC Writer-in-Residence Stewart Pringle’s acutely observed, poignant new family drama.",
   "rule": "K",
   "lookup_file": "2026-12-15-5.json"
+ },
+ {
+  "person": "Conor McPherson",
+  "role": "Writer",
+  "production": "Before the Coffee Gets Cold (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.londontheatre.co.uk/show/48572-before-the-coffee-gets-cold",
+  "evidence": "Based on the bestselling novel by Toshikazu Kawaguchi, this major new adaptation by Conor McPherson (The Weir, The Brightening Air) brings this beloved story to the UK stage for the first time.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-6.json"
+ },
+ {
+  "person": "Rachel O'Riordan",
+  "role": "Director",
+  "production": "The Young Team (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.londontheatre.co.uk/show/48559-the-young-team",
+  "evidence": "Based on the award-winning novel by Graeme Armstrong, this searing new adaptation by Kieran Hurley (Beats) is directed by Artistic Director Rachel O’Riordan (Iphigenia in Splott, The Children), in a co-production with National Theatre of Scotland.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-6.json"
+ },
+ {
+  "person": "Kieran Hurley",
+  "role": "Writer",
+  "production": "The Young Team (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.londontheatre.co.uk/show/48559-the-young-team",
+  "evidence": "Based on the award-winning novel by Graeme Armstrong, this searing new adaptation by Kieran Hurley (Beats) is directed by Artistic Director Rachel O’Riordan (Iphigenia in Splott, The Children), in a co-production with National Theatre of Scotland.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-6.json"
+ },
+ {
+  "person": "Sarah Frankcom",
+  "role": "Director",
+  "production": "We Have Always Lived in the Castle (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.londontheatre.co.uk/show/48554-we-have-always-lived-in-the-castle",
+  "evidence": "Based on the classic psychological horror novel by Shirley Jackson (The Haunting of Hill House), this thrilling new adaptation by Alistair McDowall (Pomona; all of it) is directed by Sarah Frankcom (Fun Home; The Last Stand of Mrs.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-6.json"
+ },
+ {
+  "person": "Alistair McDowall",
+  "role": "Writer",
+  "production": "We Have Always Lived in the Castle (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.londontheatre.co.uk/show/48554-we-have-always-lived-in-the-castle",
+  "evidence": "Based on the classic psychological horror novel by Shirley Jackson (The Haunting of Hill House), this thrilling new adaptation by Alistair McDowall (Pomona; all of it) is directed by Sarah Frankcom (Fun Home; The Last Stand of Mrs.",
+  "rule": "K",
+  "lookup_file": "2026-12-15-6.json"
  }
 ]
