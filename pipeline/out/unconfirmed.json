@@ -471,5 +471,16 @@
   "urls": [
    "https://www.theatreroyal.org.uk/events/blackbird/"
   ]
+ },
+ {
+  "show": "Rockaby",
+  "role": "Writer",
+  "name": "Samuel Beckett",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.welshnationaltheatre.com/programmelaunch26",
+   "https://www.whatsonstage.com/news/welsh-national-theatre-announces-2027-28-season-plans_1722919/",
+   "https://nation.cymru/culture/welsh-national-theatre-launches-2027-28-programme-with-classics-collabs-and-star-names/"
+  ]
  }
 ]
