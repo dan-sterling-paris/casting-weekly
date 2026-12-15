@@ -2710,5 +2710,26 @@
   "final": "https://www.londontheatre.co.uk/show/48574-brocks-mill",
   "title": "Brock's Mill Tickets | Lyric Hammersmith | London Theatre",
   "file": "b952e9b267378ab8.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48572-before-the-coffee-gets-cold": {
+  "status": 200,
+  "fetched_at": "2026-12-15T20:47:41Z",
+  "final": "https://www.londontheatre.co.uk/show/48572-before-the-coffee-gets-cold",
+  "title": "Before the Coffee Gets Cold Tickets | Lyric Hammersmith | London Theatre",
+  "file": "22a3893115a0b1ca.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48559-the-young-team": {
+  "status": 200,
+  "fetched_at": "2026-12-15T20:47:43Z",
+  "final": "https://www.londontheatre.co.uk/show/48559-the-young-team",
+  "title": "The Young Team Tickets | Lyric Hammersmith | London Theatre",
+  "file": "b1a3724c9052ca33.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48554-we-have-always-lived-in-the-castle": {
+  "status": 200,
+  "fetched_at": "2026-12-15T20:47:45Z",
+  "final": "https://www.londontheatre.co.uk/show/48554-we-have-always-lived-in-the-castle",
+  "title": "We Have Always Lived in the Castle Tickets | Lyric Hammersmith | London Theatre",
+  "file": "7197d14102a862b6.txt"
  }
 }

@@ -1,10 +1,10 @@
 {
 "": [
-"94a01d84b0d2eef38aa3d449df0b052cbd46a5be",
+"c48d5b8224ace12cf2078654e9cb660493d8de08",
 "2026-12-15"
 ],
 "about/": [
-"39338474ba5b575cef1da95245861b8b12a818ca",
+"55fa5fa7fd2f03a61062c49200d19f7a5915ab85",
 "2026-12-15"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-15"
 ],
 "corrections/": [
-"166c5a01067942fabf0860df7ce7f3f70dfbd608",
+"dadce70193b479c07789e17b9d1e067cb859c2a9",
 "2026-12-15"
 ],
 "people/": [
-"90dd0996a05688f974129937d5bae26afc504703",
+"1e0b592b9d29034473c83c581f8c75fc7adbba80",
 "2026-12-15"
 ],
 "people/aarian-mehrabani/": [
@@ -90,6 +90,10 @@
 "people/alison-faulk/": [
 "5808713ab95d8bb973bc2e6dfe6a258ae010ba1a",
 "2026-12-01"
+],
+"people/alistair-mcdowall/": [
+"47a22db6daed11b318ccdf8b7d330207438f9638",
+"2026-12-15"
 ],
 "people/amanda-ramirez/": [
 "980a37ee7f77bacf728be4dc3bc1bab1a79c750c",
@@ -424,8 +428,8 @@
 "2026-12-01"
 ],
 "people/conor-mcpherson/": [
-"9c0421de4a5a5f7c716ca9d9498fe95fce6d5094",
-"2026-12-01"
+"f1dc3f32214a284a58b3e4f0d1cee89e07793a67",
+"2026-12-15"
 ],
 "people/constantine-rousouli/": [
 "1fb2b3341537be03dc3bfd4f32705caf140e4734",
@@ -1175,6 +1179,10 @@
 "fe7465affc35931225ebd22106d63a2847d57d76",
 "2026-12-01"
 ],
+"people/kieran-hurley/": [
+"d701e0c7993a917d6a20de6313531640dcd47fc7",
+"2026-12-15"
+],
 "people/kimberley-sykes/": [
 "83ebeda976705194844f66387136f39940ebf9bb",
 "2026-12-11"
@@ -1651,6 +1659,10 @@
 "3eadf5e13d6da79245d792d725de4305beadb9ae",
 "2026-12-01"
 ],
+"people/rachel-o-riordan/": [
+"a658cfe4036af5d6309fa0714c13a0eeff299141",
+"2026-12-15"
+],
 "people/rachel-wagstaff/": [
 "ea1c9103a03009c73ee098e4bcab328faa5408d1",
 "2026-12-01"
@@ -1842,6 +1854,10 @@
 "people/samuel-brewer/": [
 "864ec267ddc3e562820462581aee147746b54e6a",
 "2026-12-11"
+],
+"people/sarah-frankcom/": [
+"6f46f1e2f45568168981a9f0a12a238a805014a9",
+"2026-12-15"
 ],
 "people/sarah-jane-price/": [
 "9f80b9ce7b8b62b0c9b46963c1580a9c49865c86",
@@ -2172,7 +2188,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"3e06aeb5054b5669b959511f4655eb62c9d6577e",
+"92a4b1179648dccbe1ca46a2b72c1d351bf64d30",
 "2026-12-15"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2278,6 +2294,10 @@
 "productions/before-i-go-to-sleep-uk-and-ireland-tour/": [
 "84efd81a66d1fd874961b26d73dc6d8767958b94",
 "2026-12-01"
+],
+"productions/before-the-coffee-gets-cold-lyric-hammersmith/": [
+"ff88cb07aa9b79ca1454c403c327713127b9da1f",
+"2026-12-15"
 ],
 "productions/berlin-kiln-theatre/": [
 "703fed7e92e1d5d84a9b94ba413f7930e90b7afc",
@@ -3119,6 +3139,10 @@
 "66fb6619008287f4a7c37d09666bea584c60b41f",
 "2026-12-08"
 ],
+"productions/the-young-team-lyric-hammersmith/": [
+"06532f25aae4f111213141d1c91ff426f838c7f5",
+"2026-12-15"
+],
 "productions/three-and-a-bit-almeida-theatre/": [
 "85c44d55771b37248aa5b10c64b82645b807c1b3",
 "2026-12-12"
@@ -3142,6 +3166,10 @@
 "productions/victoria-wood-s-dinnerladies/": [
 "7c7c52fa9fec118d2076045aaf16f9ba422cc158",
 "2026-12-01"
+],
+"productions/we-have-always-lived-in-the-castle-lyric-hammersmith/": [
+"570115e9d8a92c002e5d0f72cf7366daac78949e",
+"2026-12-15"
 ],
 "productions/we-re-gonna-kill-billy-royal-court-theatre/": [
 "15e93c526a57a6a969253b74d5aab0040654e73e",
@@ -3168,7 +3196,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"1beeb21ed6fef6792bd8d5c3c1b4925f89212fc4",
+"9f93cd4fc66fc44e30df31e5a9ec02dc6f6bc0b1",
 "2026-12-15"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3360,7 +3388,7 @@
 "2026-12-01"
 ],
 "venues/lyric-hammersmith-london/": [
-"5e4252e5b287538979867cd89b67d9f21d9ff2cf",
+"69479cd50550159c794cbed63fb90724178c6577",
 "2026-12-15"
 ],
 "venues/lyric-theatre-london/": [

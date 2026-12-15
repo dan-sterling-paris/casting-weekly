@@ -1,0 +1,71 @@
+[
+  {
+    "Production Name": "Before the Coffee Gets Cold",
+    "Venue": "Lyric Hammersmith, London",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Conor McPherson",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48572-before-the-coffee-gets-cold",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": [
+        "https://www.londontheatre.co.uk/show/48572-before-the-coffee-gets-cold",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/",
+        "https://www.londontheatre.co.uk/theatre-news/news/lyric-hammersmith-theatre-announces-2027-season",
+        "https://www.londonboxoffice.co.uk/news/post/lyric-hammersmith-announces-2027-season"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Young Team",
+    "Venue": "Lyric Hammersmith, London",
+    "Casting Director": "Unknown",
+    "Director": "Rachel O'Riordan",
+    "Writer": "Kieran Hurley",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48559-the-young-team",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londontheatre.co.uk/show/48559-the-young-team",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/",
+        "https://www.londontheatre.co.uk/theatre-news/news/lyric-hammersmith-theatre-announces-2027-season"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/show/48559-the-young-team",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/",
+        "https://www.londontheatre.co.uk/theatre-news/news/lyric-hammersmith-theatre-announces-2027-season"
+      ]
+    }
+  },
+  {
+    "Production Name": "We Have Always Lived in the Castle",
+    "Venue": "Lyric Hammersmith, London",
+    "Casting Director": "Unknown",
+    "Director": "Sarah Frankcom",
+    "Writer": "Alistair McDowall",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48554-we-have-always-lived-in-the-castle",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londontheatre.co.uk/show/48554-we-have-always-lived-in-the-castle",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/",
+        "https://www.londontheatre.co.uk/theatre-news/news/lyric-hammersmith-theatre-announces-2027-season"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/show/48554-we-have-always-lived-in-the-castle",
+        "https://whatsonstage.com/news/lyric-hammersmith-theatre-announces-2027-season_1735985/",
+        "https://www.londontheatre.co.uk/theatre-news/news/lyric-hammersmith-theatre-announces-2027-season"
+      ]
+    }
+  }
+]
