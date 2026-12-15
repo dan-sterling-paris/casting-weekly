@@ -1,22 +1,22 @@
 {
 "": [
-"19535f0783c918566b2cac1fd91bfd21455043c7",
+"1b9065e401a837b0658d106f87aec338252c1cb5",
 "2026-12-15"
 ],
 "about/": [
-"fdd499dfc93413aedb9fcc2a567b3e7bacb9e045",
+"a8dc4c5d1245ba25a8e568b99dce4df7fa3e533b",
 "2026-12-15"
 ],
 "casting-directors/": [
-"70663cac99c470db15057ef68821ce35c2243b64",
+"27045f0913e44df0c888f97636415545e3e3d9c2",
 "2026-12-15"
 ],
 "corrections/": [
-"063050e3dccd45c3c0dd63dfbbea5b95f1852d4c",
+"7e362babdea376e79539781e52edf5d89f83dd7d",
 "2026-12-15"
 ],
 "people/": [
-"817a4ce338af25e8b32a1ce1c2587d6b2b1b17f1",
+"f166f952538ea826b655484cfc5d99fa96d8e352",
 "2026-12-15"
 ],
 "people/aarian-mehrabani/": [
@@ -511,6 +511,10 @@
 "63113ef5d1f808b19f157bb0c04d4bfbb812cbac",
 "2026-12-01"
 ],
+"people/denzel-westley-sanderson/": [
+"d38ff8634a9c0763f7afdfab45923da4c2dbabed",
+"2026-12-15"
+],
 "people/des-mcanuff/": [
 "f62c86590c9ed23f95c0aec98b43b98b03790123",
 "2026-12-01"
@@ -522,6 +526,10 @@
 "people/dominic-cooke/": [
 "3ccd3da26f2b2f0604b0d4c436401fbbf344814c",
 "2026-12-03"
+],
+"people/dominic-dromgoole/": [
+"36aaa16ac28e87c9192215fc41cf2bf3256f4b68",
+"2026-12-15"
 ],
 "people/dominic-hill/": [
 "a261f430ff56c079bbbaef982daf474224c3c8d5",
@@ -1343,6 +1351,10 @@
 "166982ebab8e9837be6356fdcc0dc5fbb6527d48",
 "2026-12-08"
 ],
+"people/marlie-haco/": [
+"0c3972d5b4bb20decffcddb4fda800526114b6f5",
+"2026-12-15"
+],
 "people/marshall-brickman/": [
 "98156dd2c8b5940fa7cba70ec229bba80ced6f9b",
 "2026-12-01"
@@ -1388,8 +1400,8 @@
 "2026-12-14"
 ],
 "people/matthew-dewsbury/": [
-"619f841254f97de71c310620b8e4dfc87e417c15",
-"2026-12-11"
+"f0a08b44cdb9863763e2df5fd21d59a1431fcb61",
+"2026-12-15"
 ],
 "people/matthew-dunster/": [
 "3b361c524925f4c1cc2f888a4f69a101aaa50034",
@@ -1583,6 +1595,10 @@
 "fb02ea1f314e97aceb19b37aaa94b88731d58616",
 "2026-12-14"
 ],
+"people/peter-imms/": [
+"6b8cae3c53b3add3c1291d30fe6bf22d61d8c1e3",
+"2026-12-15"
+],
 "people/phelim-mcdermott/": [
 "d4aaf70f257acc7df69eedbb4dfe47a286b24d3d",
 "2026-12-01"
@@ -1630,6 +1646,10 @@
 "people/rebecca-frecknall/": [
 "c88aa01413a3641a70cd56acbec350526869cb53",
 "2026-12-12"
+],
+"people/rebecca-gilman/": [
+"20d3af9ffa2e96c81bc9f28fc73ed6f102f8b193",
+"2026-12-15"
 ],
 "people/rebecca-jade-hammond/": [
 "a4855c15925c5977b9d1671fead5f2d2ea84a776",
@@ -1782,6 +1802,10 @@
 "people/sam-pritchard/": [
 "ed03f96cd235446336bb0f6739adac95c8bab0db",
 "2026-12-07"
+],
+"people/samantha-harvey/": [
+"a5fa7d008facf22aaee107004a0d8d022cf35698",
+"2026-12-15"
 ],
 "people/samantha-lane/": [
 "8822ffe079b0bc5bac175cc0d109ecaede5afeca",
@@ -2116,7 +2140,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"9a712c9aa867abbe6e56c308ca19bbb5346bb4ae",
+"d3614ae1c18ff563f36ad428cf84a98b1bc10fe7",
 "2026-12-15"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2206,6 +2230,10 @@
 "productions/beauty-and-the-beast-liverpool-everyman/": [
 "7938ced81405f444f7f55af8a875dd3556a38eb7",
 "2026-12-01"
+],
+"productions/bedlam-arcola-theatre/": [
+"8cef5070c53557dd767d30952623c280ce75b6e1",
+"2026-12-15"
 ],
 "productions/beetlejuice-the-musical-prince-edward-theatre/": [
 "f28a8bc67d9300144064389fcbce34e600d78aa1",
@@ -2304,8 +2332,8 @@
 "2026-12-08"
 ],
 "productions/coriolanus-royal-shakespeare-theatre/": [
-"5905fd3d691190cd3dd0267536f9f09042a2da94",
-"2026-12-11"
+"5e887c713f8c2fe39b28824922c517a4372e70f0",
+"2026-12-15"
 ],
 "productions/cranford-orange-tree-theatre/": [
 "0ac78995a6a8f3fbb5192149490b0505e66cc4c6",
@@ -2535,6 +2563,10 @@
 "f9e7ce99e3b0b5c7f0cf89b6a2632d11dc9460b5",
 "2026-12-01"
 ],
+"productions/luna-gale-arcola-theatre/": [
+"ef7d3e8d8f1481da9a6293bba75d341e0d4a6b65",
+"2026-12-15"
+],
 "productions/macbeth-re-imagined-sherman-theatre/": [
 "27392208b042924bc9f153822397dfa7404e11bf",
 "2026-12-14"
@@ -2704,8 +2736,8 @@
 "2026-12-01"
 ],
 "productions/piranesi-swan-theatre/": [
-"7581c0417d71d0957dff852010bf18ec6733c858",
-"2026-12-11"
+"a4d9ecf4768e5874fdf4970f3c98e9f7cdede46d",
+"2026-12-15"
 ],
 "productions/police-cops-the-musical-battersea-arts-centre/": [
 "72d233eec19aebb95dc0c146c613c10fb9fc9b68",
@@ -2742,6 +2774,10 @@
 "productions/puss-in-boots-stephen-joseph-theatre/": [
 "48a445259f806d3708e0528767bbe36b5473592d",
 "2026-12-01"
+],
+"productions/quartet-in-autumn-arcola-theatre/": [
+"23735fa56e2617151a5b48f8a8e66d91b4a3196d",
+"2026-12-15"
 ],
 "productions/r-lady-s-royal-exchange-theatre/": [
 "85475eb50745f48a2bcb05f0b4c4dab57addeb2f",
@@ -3004,8 +3040,8 @@
 "2026-12-01"
 ],
 "productions/the-three-musketeers-royal-shakespeare-theatre/": [
-"f97bc86d72b48c3974124a332a1e9ec8aa184ae1",
-"2026-12-11"
+"f8696dc20a56ab2520b3a88b4482ad179f29b8d1",
+"2026-12-15"
 ],
 "productions/the-traitors-acts-of-betrayal-gillian-lynne-theatre/": [
 "82b7c49c8da30798cda2cde21ed4b9e7555b0304",
@@ -3076,7 +3112,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"64f4cddae9cdc5597e829c554aca11c3391ccb0a",
+"f2e729d3dd47d744abf94d512a7e1ee4ec78f665",
 "2026-12-15"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3102,6 +3138,10 @@
 "venues/apollo-victoria-theatre-london/": [
 "f18a3cf647c35fbeb519c1156380cd359cad6cea",
 "2026-12-01"
+],
+"venues/arcola-theatre-london/": [
+"bea2cb86f44e4279de8f03b096fa055579717e32",
+"2026-12-15"
 ],
 "venues/arts-at-marble-arch-london/": [
 "aad4c7cab8aa195f13a7c65a3de561486d16394c",

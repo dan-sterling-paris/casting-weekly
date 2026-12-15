@@ -2640,5 +2640,33 @@
   "final": "https://nation.cymru/culture/welsh-national-theatre-launches-2027-28-programme-with-classics-collabs-and-star-names/",
   "title": "Welsh National Theatre  launches 2027/28 programme with classics, collabs and star names",
   "file": "68ae8fe9584b273d.txt"
+ },
+ "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T08:47:32Z",
+  "final": "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/",
+  "title": "Arcola Theatre announces 2027 season",
+  "file": "faae24c11835d4a4.txt"
+ },
+ "https://www.arcolatheatre.com/event/quartet-in-autumn/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T08:47:35Z",
+  "final": "https://www.arcolatheatre.com/event/quartet-in-autumn-2027/",
+  "title": "Quartet in Autumn - Arcola Theatre",
+  "file": "0916269ac114ecf8.txt"
+ },
+ "https://www.arcolatheatre.com/event/luna-gale/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T08:47:36Z",
+  "final": "https://www.arcolatheatre.com/event/luna-gale/",
+  "title": "Luna Gale - Arcola Theatre",
+  "file": "8b3c7a3756696c65.txt"
+ },
+ "https://www.arcolatheatre.com/event/bedlam/": {
+  "status": 200,
+  "fetched_at": "2026-12-15T08:47:38Z",
+  "final": "https://www.arcolatheatre.com/event/bedlam/",
+  "title": "Bedlam - Arcola Theatre",
+  "file": "d62835a4e7ea84a5.txt"
  }
 }

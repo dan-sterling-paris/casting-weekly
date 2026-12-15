@@ -8568,5 +8568,75 @@
   "evidence": "Today’s announcement sees Dame Siân Phillips return to the Welsh stage in Samuel Beckett’s Rockaby, presented in a triptych alongside Not I and Footfalls, directed by Richard Beecham.",
   "rule": "K",
   "lookup_file": "2026-12-15-2.json"
+ },
+ {
+  "person": "Dominic Dromgoole",
+  "role": "Director",
+  "production": "Quartet in Autumn (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/quartet-in-autumn/",
+  "evidence": "Dominic Dromgoole / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-15-3.json"
+ },
+ {
+  "person": "Samantha Harvey",
+  "role": "Writer",
+  "production": "Quartet in Autumn (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/quartet-in-autumn/",
+  "evidence": "Author of the book / Open Bio for Samantha Harvey",
+  "rule": "K",
+  "lookup_file": "2026-12-15-3.json"
+ },
+ {
+  "person": "Matthew Dewsbury",
+  "role": "Casting director",
+  "production": "Luna Gale (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/luna-gale/",
+  "evidence": "Matthew Dewsbury / Casting Director",
+  "rule": "K",
+  "lookup_file": "2026-12-15-3.json"
+ },
+ {
+  "person": "Marlie Haco",
+  "role": "Director",
+  "production": "Luna Gale (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/luna-gale/",
+  "evidence": "Marlie Haco / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-15-3.json"
+ },
+ {
+  "person": "Rebecca Gilman",
+  "role": "Writer",
+  "production": "Luna Gale (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/luna-gale/",
+  "evidence": "Rebecca Gilman / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-15-3.json"
+ },
+ {
+  "person": "Denzel Westley-Sanderson",
+  "role": "Director",
+  "production": "Bedlam (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/bedlam/",
+  "evidence": "Denzel Westley-Sanderson / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-15-3.json"
+ },
+ {
+  "person": "Peter Imms",
+  "role": "Writer",
+  "production": "Bedlam (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/bedlam/",
+  "evidence": "Peter Imms / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-15-3.json"
  }
 ]
