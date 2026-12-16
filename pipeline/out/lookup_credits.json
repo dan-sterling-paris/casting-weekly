@@ -8868,5 +8868,75 @@
   "evidence": "From 22 April to 15 May, Rikki Henry directs Uncle Vanya in a co-production with Stratford East.",
   "rule": "K",
   "lookup_file": "2026-12-16-1.json"
+ },
+ {
+  "person": "Robyn Grant",
+  "role": "Director",
+  "production": "Disco Dracula (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/",
+  "evidence": "The new musical has music by Charlie O’Connor and book and lyrics by Alena Henke and O’Connor, and is directed by Robyn Grant.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-2.json"
+ },
+ {
+  "person": "Charlie O'Connor",
+  "role": "Composer",
+  "production": "Disco Dracula (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/",
+  "evidence": "The new musical has music by Charlie O’Connor and book and lyrics by Alena Henke and O’Connor, and is directed by Robyn Grant.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-2.json"
+ },
+ {
+  "person": "Alena Henke",
+  "role": "Writer",
+  "production": "Disco Dracula (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/",
+  "evidence": "The new musical has music by Charlie O’Connor and book and lyrics by Alena Henke and O’Connor, and is directed by Robyn Grant.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-2.json"
+ },
+ {
+  "person": "Charlie O'Connor",
+  "role": "Writer",
+  "production": "Disco Dracula (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/",
+  "evidence": "The new musical has music by Charlie O’Connor and book and lyrics by Alena Henke and O’Connor, and is directed by Robyn Grant.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-2.json"
+ },
+ {
+  "person": "Nancy Medina",
+  "role": "Director",
+  "production": "Leave Taking (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/",
+  "evidence": "A 40th anniversary revival of Winsome Pinnock’s Leave Taking runs from 23 September to 16 October and is directed by Nancy Medina.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-2.json"
+ },
+ {
+  "person": "Emily Ling Williams",
+  "role": "Director",
+  "production": "Insane Asylum Seekers (Bush Theatre)",
+  "venue": "Bush Theatre, London",
+  "url": "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/",
+  "evidence": "Emily Ling Williams / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-16-2.json"
+ },
+ {
+  "person": "Laith Elzubaidi",
+  "role": "Writer",
+  "production": "Insane Asylum Seekers (Bush Theatre)",
+  "venue": "Bush Theatre, London",
+  "url": "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/",
+  "evidence": "Creative team / Laith Elzubaidi",
+  "rule": "K",
+  "lookup_file": "2026-12-16-2.json"
  }
 ]

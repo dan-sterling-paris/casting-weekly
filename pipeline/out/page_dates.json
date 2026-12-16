@@ -1,10 +1,10 @@
 {
 "": [
-"e5ba505908eb1a9a043c194315373b6111128b64",
+"2459e54b094c76862a2bf28e25a7bd9f781ea91d",
 "2026-12-16"
 ],
 "about/": [
-"ca529639af1677fd9c03b7869c9949a3a754be73",
+"10805d60d0f52781f94a3477f09d09db19b94f57",
 "2026-12-16"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-16"
 ],
 "corrections/": [
-"74a3fedb9cd08631143060e814d4eae869459b7a",
+"e299e7de65960ca2a7c4c7c8696662d78a4a745b",
 "2026-12-16"
 ],
 "people/": [
-"cd1fdac286b69aa8a593b1d2b36ca617377da50b",
+"5f7abf2f7679fd78283c05fa979951a521cc857e",
 "2026-12-16"
 ],
 "people/aarian-mehrabani/": [
@@ -66,6 +66,10 @@
 "people/alastair-coomer/": [
 "5268cf248de206eb4c4a56b4d4ff1cb5408888c9",
 "2026-12-01"
+],
+"people/alena-henke/": [
+"5ebd6368c80cd42a1fba805ca3f4d545d1178d5b",
+"2026-12-16"
 ],
 "people/alex-medland/": [
 "6f5cb6007846d591c4cfe37ff488d97a2301707f",
@@ -339,6 +343,10 @@
 "2a24d190c3a007c525f070ca41164ced8c71407c",
 "2026-12-01"
 ],
+"people/charlie-o-connor/": [
+"a9e766b1895ae98b5681e487d6cf93f132fe5d87",
+"2026-12-16"
+],
 "people/charlotte-gwinner/": [
 "320400d9a278e982de91a665c9ec0a1c5f59a4d7",
 "2026-12-14"
@@ -598,6 +606,10 @@
 "people/emily-burns/": [
 "34f5c99a7e4728036318131600965928975b0daf",
 "2026-12-03"
+],
+"people/emily-ling-williams/": [
+"ff026a63d7edfb349628d1ffb82f92b7a7272245",
+"2026-12-16"
 ],
 "people/emma-baggott/": [
 "bd113e00fe617e0db8e549500f64894eb3ac0072",
@@ -1215,6 +1227,10 @@
 "60b293b3cc1d9544916801c98f048f6507d0ee64",
 "2026-12-14"
 ],
+"people/laith-elzubaidi/": [
+"6b3626497b8313b04e6e87f3dc33bfe31549f534",
+"2026-12-16"
+],
 "people/laura-checkley/": [
 "89f838d6c83862e7fa2edf37a5bf30cdc899adb0",
 "2026-12-01"
@@ -1497,6 +1513,10 @@
 ],
 "people/nadine-rennie/": [
 "e4f3c62753ecd48f8c5cad6893092a255e6ed9dc",
+"2026-12-16"
+],
+"people/nancy-medina/": [
+"be8296c7c1c0339fd8f8a7efbfe490c8fae9c6ea",
 "2026-12-16"
 ],
 "people/naomi-downham/": [
@@ -1798,6 +1818,10 @@
 "people/robin-belfield/": [
 "f8e39b6efb2e2fa7940ae3516162d16cceea7226",
 "2026-12-01"
+],
+"people/robyn-grant/": [
+"efbe22e93564780dbe3c353d965464c59c9b0308",
+"2026-12-16"
 ],
 "people/roger-allers/": [
 "521551c9beef73eedea963dbaad3f146351c9082",
@@ -2208,7 +2232,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"2f78e7b667229fb1688527713171231667d999bb",
+"7a5c400cceb44c7adfa900f352d936ad0d98ea1a",
 "2026-12-16"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2459,6 +2483,10 @@
 "68eed3ae4c0b1e5674ecaad44d8d7d1e85c62bb3",
 "2026-12-01"
 ],
+"productions/disco-dracula-bristol-old-vic/": [
+"c9414deded5ae75726c8f2b731d7973b7a1dfd7c",
+"2026-12-16"
+],
 "productions/dog-man-the-musical-uk-tour/": [
 "dc1fad22bf54d5b6c7b322d8e095bebc50c1cadd",
 "2026-12-01"
@@ -2579,6 +2607,10 @@
 "9daab8a0e2831301cb5b64bef43cbf8703ba6625",
 "2026-12-14"
 ],
+"productions/insane-asylum-seekers-bush-theatre/": [
+"efd51c4b7951fdaed2e1457e6712521da4883ffb",
+"2026-12-16"
+],
 "productions/into-the-woods-noel-coward-theatre/": [
 "607ea6f7b83b571ff8e5619f02756896c6c62088",
 "2026-12-01"
@@ -2638,6 +2670,10 @@
 "productions/lear-the-yard-theatre/": [
 "c1a317640b0a73a9540689999d928de8f045fb60",
 "2026-12-08"
+],
+"productions/leave-taking-bristol-old-vic/": [
+"6451ddfc7e9500bfed976a0ed7607a993d9c818f",
+"2026-12-16"
 ],
 "productions/legally-blonde-the-musical-london-coliseum/": [
 "b2c0965a230239c9a5797213d55570667967c0b0",
@@ -3228,7 +3264,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"52706e6fde4eebbfc9ab5cc7133a9adfe0501068",
+"f582ee26ef1cb43062bd5fd96d0a1a8a2c48eee2",
 "2026-12-16"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3280,12 +3316,12 @@
 "2026-12-01"
 ],
 "venues/bristol-old-vic-bristol/": [
-"ebb6efb43839438f5c5194339791047c0533ed3b",
+"5bf4b36a176395a995b9e2b91b8e24070b467041",
 "2026-12-16"
 ],
 "venues/bush-theatre-london/": [
-"ba3f2168cb203dcef534294b48f92c2718deb276",
-"2026-12-01"
+"910b222c8222d80805a48a6e442f7040fa539ef9",
+"2026-12-16"
 ],
 "venues/cambridge-theatre-london/": [
 "9c65a8f5068fcef283b8069521e0f97935627107",

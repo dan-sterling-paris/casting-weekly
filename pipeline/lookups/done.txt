@@ -262,3 +262,6 @@ We Have Always Lived in the Castle, 2027 Lyric Hammersmith London  →  2026-12-
 Be My Baby, 2027 Nottingham Playhouse  →  2026-12-16-1.json
 Expendable, 2027 Nottingham Playhouse  →  2026-12-16-1.json
 Uncle Vanya, 2027 Bristol Old Vic  →  2026-12-16-1.json
+Disco Dracula, 2027 Bristol Old Vic  →  2026-12-16-2.json
+Leave Taking, 2027 Bristol Old Vic  →  2026-12-16-2.json
+Insane Asylum Seekers, 2027 Bush Theatre London  →  2026-12-16-2.json
