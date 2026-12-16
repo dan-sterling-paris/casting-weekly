@@ -1,23 +1,23 @@
 {
 "": [
-"c48d5b8224ace12cf2078654e9cb660493d8de08",
-"2026-12-15"
+"e5ba505908eb1a9a043c194315373b6111128b64",
+"2026-12-16"
 ],
 "about/": [
-"55fa5fa7fd2f03a61062c49200d19f7a5915ab85",
-"2026-12-15"
+"ca529639af1677fd9c03b7869c9949a3a754be73",
+"2026-12-16"
 ],
 "casting-directors/": [
-"44a4a3ed7b96885b105a6e3f54dea6c11983adfe",
-"2026-12-15"
+"b84d0365df19664d0278c7bbafa8a98d1a44558e",
+"2026-12-16"
 ],
 "corrections/": [
-"dadce70193b479c07789e17b9d1e067cb859c2a9",
-"2026-12-15"
+"74a3fedb9cd08631143060e814d4eae869459b7a",
+"2026-12-16"
 ],
 "people/": [
-"1e0b592b9d29034473c83c581f8c75fc7adbba80",
-"2026-12-15"
+"cd1fdac286b69aa8a593b1d2b36ca617377da50b",
+"2026-12-16"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -36,8 +36,8 @@
 "2026-12-01"
 ],
 "people/adam-penford/": [
-"6c71881225d2e1888aa097c438e0dfd510fa36af",
-"2026-12-01"
+"8e7fc61d1efd2bf6bf7c3586de496cd0fb93423c",
+"2026-12-16"
 ],
 "people/adolph-green/": [
 "21dd4aedd8f0502d9528e67fbbf7d9c0f648de21",
@@ -98,6 +98,10 @@
 "people/amanda-ramirez/": [
 "980a37ee7f77bacf728be4dc3bc1bab1a79c750c",
 "2026-12-01"
+],
+"people/amanda-whittington/": [
+"40c01bc6025aa20c26849cae3fee3743e180270f",
+"2026-12-16"
 ],
 "people/amy-ball/": [
 "e072201249916cb4c990fbb8135c492e9259a958",
@@ -614,6 +618,14 @@
 "people/emma-thompson/": [
 "19e1b657bc072634ecb19cfdd556d6fa852aef75",
 "2026-12-07"
+],
+"people/emteaz-hussain/": [
+"98091c59b06f744648578db1f4bec3046f35c382",
+"2026-12-16"
+],
+"people/esther-richardson/": [
+"a4816678a774d45e931b8f90e37e05e0917dbaec",
+"2026-12-16"
 ],
 "people/federico-bellone/": [
 "bf4917b3f184d935a35fc125f0d7df519cc43fba",
@@ -1483,6 +1495,10 @@
 "31aedf3747c0c6eacaafa424933323c00201ef13",
 "2026-12-01"
 ],
+"people/nadine-rennie/": [
+"e4f3c62753ecd48f8c5cad6893092a255e6ed9dc",
+"2026-12-16"
+],
 "people/naomi-downham/": [
 "f912ae4676765da2adc56842c9c09b9044dc6cf8",
 "2026-12-07"
@@ -1742,6 +1758,10 @@
 "people/rick-elice/": [
 "23f58bf9f3e1cd6143c6288f7a9f9c15683aa705",
 "2026-12-01"
+],
+"people/rikki-henry/": [
+"380250d0b7664f4bcbfc029f4d8cab74199f275f",
+"2026-12-16"
 ],
 "people/rob-kelly/": [
 "4e4dc47113abf746ba3d159d90c4babe3b35580b",
@@ -2188,8 +2208,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"92a4b1179648dccbe1ca46a2b72c1d351bf64d30",
-"2026-12-15"
+"2f78e7b667229fb1688527713171231667d999bb",
+"2026-12-16"
 ],
 "productions/a-christmas-carol-lowry/": [
 "9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
@@ -2278,6 +2298,10 @@
 "productions/ballad-lines-the-other-palace/": [
 "d6b303a24c84b04d6748e9aa573dd97e5bd57b93",
 "2026-12-01"
+],
+"productions/be-my-baby-the-musical-nottingham-playhouse/": [
+"136b6e36a8143a2cc3426541e92657d63d74d2c1",
+"2026-12-16"
 ],
 "productions/beauty-and-the-beast-liverpool-everyman/": [
 "7938ced81405f444f7f55af8a875dd3556a38eb7",
@@ -2458,6 +2482,10 @@
 "productions/everybody-s-talking-about-jamie-uk-tour/": [
 "019ab2d537c9afdc064adc58a28b5d27e49ead69",
 "2026-12-01"
+],
+"productions/expendable-nottingham-playhouse/": [
+"5843941528dc614c684748587df85b407c70b1ad",
+"2026-12-16"
 ],
 "productions/faith-healer-royal-exchange-theatre/": [
 "eb19cd44e5d9e5cdef40f9f437e712dfbaa8edee",
@@ -3163,6 +3191,10 @@
 "e2e7b66a0a508b3611ad55968ce14ef6448c2f24",
 "2026-12-01"
 ],
+"productions/uncle-vanya-bristol-old-vic/": [
+"c16151b3d60c23fd86d67b0e867c8d3b3351eb3c",
+"2026-12-16"
+],
 "productions/victoria-wood-s-dinnerladies/": [
 "7c7c52fa9fec118d2076045aaf16f9ba422cc158",
 "2026-12-01"
@@ -3196,8 +3228,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"9f93cd4fc66fc44e30df31e5a9ec02dc6f6bc0b1",
-"2026-12-15"
+"52706e6fde4eebbfc9ab5cc7133a9adfe0501068",
+"2026-12-16"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3248,8 +3280,8 @@
 "2026-12-01"
 ],
 "venues/bristol-old-vic-bristol/": [
-"4c46237d119445da73241d672d2f13dc73de22c4",
-"2026-12-08"
+"ebb6efb43839438f5c5194339791047c0533ed3b",
+"2026-12-16"
 ],
 "venues/bush-theatre-london/": [
 "ba3f2168cb203dcef534294b48f92c2718deb276",
@@ -3428,8 +3460,8 @@
 "2026-12-01"
 ],
 "venues/nottingham-playhouse-nottingham/": [
-"023afc485be1931fcc5f904045709b3acf43cfc0",
-"2026-12-01"
+"3567756e18aba0fa3d9c44c996f92ab79ad32f14",
+"2026-12-16"
 ],
 "venues/novello-theatre-london/": [
 "1c9f95840cad59f1131e5bab5f1c8f27cab6993f",

@@ -2731,5 +2731,26 @@
   "final": "https://www.londontheatre.co.uk/show/48554-we-have-always-lived-in-the-castle",
   "title": "We Have Always Lived in the Castle Tickets | Lyric Hammersmith | London Theatre",
   "file": "7197d14102a862b6.txt"
+ },
+ "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced": {
+  "status": 200,
+  "fetched_at": "2026-12-16T00:48:15Z",
+  "final": "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+  "title": "NEWS: Spring summer 2027 programme announced - Nottingham Playhouse",
+  "file": "9091dff2b89f8603.txt"
+ },
+ "https://nottinghamplayhouse.co.uk/events/expendable/": {
+  "status": 200,
+  "fetched_at": "2026-12-16T00:48:16Z",
+  "final": "https://nottinghamplayhouse.co.uk/events/expendable/",
+  "title": "Expendable - Nottingham Playhouse",
+  "file": "e90d0839c788852e.txt"
+ },
+ "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/": {
+  "status": 200,
+  "fetched_at": "2026-12-16T00:48:19Z",
+  "final": "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/",
+  "title": "Bristol Old Vic announces 2027 season including new musical Disco Dracula",
+  "file": "510d80cec35f3116.txt"
  }
 }

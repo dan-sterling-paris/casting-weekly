@@ -8,9 +8,6 @@
 # Added 2026-12-08 (weekday refill)
 # Added 2026-12-14 (weekday refill)
 # Added 2026-12-15 (weekday refill)
-Be My Baby, 2027 Nottingham Playhouse
-Expendable, 2027 Nottingham Playhouse
-Uncle Vanya, 2027 Bristol Old Vic
 Disco Dracula, 2027 Bristol Old Vic
 Leave Taking, 2027 Bristol Old Vic
 Insane Asylum Seekers, 2027 Bush Theatre London

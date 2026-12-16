@@ -259,3 +259,6 @@ Brock's Mill, 2027 Lyric Hammersmith London  →  2026-12-15-5.json
 Before the Coffee Gets Cold, 2027 Lyric Hammersmith London  →  2026-12-15-6.json
 The Young Team, 2027 Lyric Hammersmith London  →  2026-12-15-6.json
 We Have Always Lived in the Castle, 2027 Lyric Hammersmith London  →  2026-12-15-6.json
+Be My Baby, 2027 Nottingham Playhouse  →  2026-12-16-1.json
+Expendable, 2027 Nottingham Playhouse  →  2026-12-16-1.json
+Uncle Vanya, 2027 Bristol Old Vic  →  2026-12-16-1.json
