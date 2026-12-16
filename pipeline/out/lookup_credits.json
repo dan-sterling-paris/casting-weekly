@@ -8808,5 +8808,65 @@
   "evidence": "Based on the classic psychological horror novel by Shirley Jackson (The Haunting of Hill House), this thrilling new adaptation by Alistair McDowall (Pomona; all of it) is directed by Sarah Frankcom (Fun Home; The Last Stand of Mrs.",
   "rule": "K",
   "lookup_file": "2026-12-15-6.json"
+ },
+ {
+  "person": "Adam Penford",
+  "role": "Director",
+  "production": "Be My Baby: The Musical (Nottingham Playhouse)",
+  "venue": "Nottingham Playhouse, Nottingham",
+  "url": "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+  "evidence": "…: The Musical, based on Amanda Whittington’s (Ladies Day; Fishermen’s Friends: The Musical) acclaimed play of the same name, and directed by Nottingham Playhouse Artistic Director Adam Penford (Punch; Dear Evan Hansen), features a hit list of popular 1960s songs, such as Will You Still Love Me Tomorrow, Alfie, The Locomotion and I Only Want to Be With You.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-1.json"
+ },
+ {
+  "person": "Amanda Whittington",
+  "role": "Writer",
+  "production": "Be My Baby: The Musical (Nottingham Playhouse)",
+  "venue": "Nottingham Playhouse, Nottingham",
+  "url": "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+  "evidence": "Be My Baby: The Musical playwright Amanda Whittington said:",
+  "rule": "K",
+  "lookup_file": "2026-12-16-1.json"
+ },
+ {
+  "person": "Nadine Rennie",
+  "role": "Casting director",
+  "production": "Expendable (Nottingham Playhouse)",
+  "venue": "Nottingham Playhouse, Nottingham",
+  "url": "https://nottinghamplayhouse.co.uk/events/expendable/",
+  "evidence": "Casting Director / Nadine Rennie",
+  "rule": "K",
+  "lookup_file": "2026-12-16-1.json"
+ },
+ {
+  "person": "Esther Richardson",
+  "role": "Director",
+  "production": "Expendable (Nottingham Playhouse)",
+  "venue": "Nottingham Playhouse, Nottingham",
+  "url": "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+  "evidence": "The regional premiere of Emteaz Hussain’s Expendable, directed by Esther Richardson",
+  "rule": "K",
+  "lookup_file": "2026-12-16-1.json"
+ },
+ {
+  "person": "Emteaz Hussain",
+  "role": "Writer",
+  "production": "Expendable (Nottingham Playhouse)",
+  "venue": "Nottingham Playhouse, Nottingham",
+  "url": "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+  "evidence": "Expendable by East Midlands writer Emteaz Hussain (Still Life, Nottingham Playhouse; Crongton Knights, Pilot Theatre) has its regional premiere, in a revival of the 2024 Royal Court Theatre production, directed by Esther Richardson (Brighton Rock, Pilot Theatre and York Theatre Royal; Noughts and Crosses, Pilot Theatre and touring).",
+  "rule": "K",
+  "lookup_file": "2026-12-16-1.json"
+ },
+ {
+  "person": "Rikki Henry",
+  "role": "Director",
+  "production": "Uncle Vanya (Bristol Old Vic)",
+  "venue": "Bristol Old Vic, Bristol",
+  "url": "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/",
+  "evidence": "From 22 April to 15 May, Rikki Henry directs Uncle Vanya in a co-production with Stratford East.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-1.json"
  }
 ]

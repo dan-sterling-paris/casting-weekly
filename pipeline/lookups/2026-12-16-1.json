@@ -1,0 +1,69 @@
+[
+  {
+    "Production Name": "Be My Baby: The Musical",
+    "Venue": "Nottingham Playhouse, Nottingham",
+    "Casting Director": "Unknown",
+    "Director": "Adam Penford",
+    "Writer": "Amanda Whittington",
+    "Sources": {
+      "Venue": [
+        "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+        "https://nottinghamplayhouse.co.uk/events/be-my-baby-the-musical/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+        "https://www.whatsonstage.com/news/nottingham-playhouse-unveils-2027-spring-and-summer-season-including-be-my-baby-musical_1732164/",
+        "https://nottinghamplayhouse.co.uk/events/be-my-baby-the-musical/"
+      ],
+      "Writer": [
+        "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+        "https://www.whatsonstage.com/news/nottingham-playhouse-unveils-2027-spring-and-summer-season-including-be-my-baby-musical_1732164/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Expendable",
+    "Venue": "Nottingham Playhouse, Nottingham",
+    "Casting Director": "Nadine Rennie",
+    "Director": "Esther Richardson",
+    "Writer": "Emteaz Hussain",
+    "Sources": {
+      "Venue": [
+        "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+        "https://nottinghamplayhouse.co.uk/events/expendable/"
+      ],
+      "Casting Director": [
+        "https://nottinghamplayhouse.co.uk/events/expendable/"
+      ],
+      "Director": [
+        "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+        "https://www.whatsonstage.com/news/nottingham-playhouse-unveils-2027-spring-and-summer-season-including-be-my-baby-musical_1732164/",
+        "https://nottinghamplayhouse.co.uk/events/expendable/"
+      ],
+      "Writer": [
+        "https://nottinghamplayhouse.co.uk/news/news-spring-summer-2027-programme-announced",
+        "https://www.whatsonstage.com/news/nottingham-playhouse-unveils-2027-spring-and-summer-season-including-be-my-baby-musical_1732164/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Uncle Vanya",
+    "Venue": "Bristol Old Vic, Bristol",
+    "Casting Director": "Unknown",
+    "Director": "Rikki Henry",
+    "Writer": "David Lan",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ]
+    }
+  }
+]
