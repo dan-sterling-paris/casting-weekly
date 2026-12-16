@@ -2752,5 +2752,12 @@
   "final": "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/",
   "title": "Bristol Old Vic announces 2027 season including new musical Disco Dracula",
   "file": "510d80cec35f3116.txt"
+ },
+ "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/": {
+  "status": 200,
+  "fetched_at": "2026-12-16T04:47:34Z",
+  "final": "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/",
+  "title": "Insane Asylum Seekers | By Laith Elzubaidi | Bush Theatre",
+  "file": "3924b31691c01992.txt"
  }
 }

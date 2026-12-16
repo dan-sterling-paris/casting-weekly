@@ -1,0 +1,64 @@
+[
+  {
+    "Production Name": "Disco Dracula",
+    "Venue": "Bristol Old Vic, Bristol",
+    "Casting Director": "Unknown",
+    "Director": "Robyn Grant",
+    "Writer": "Music: Charlie O'Connor; Book and lyrics: Alena Henke; Charlie O'Connor",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Leave Taking",
+    "Venue": "Bristol Old Vic, Bristol",
+    "Casting Director": "Unknown",
+    "Director": "Nancy Medina",
+    "Writer": "Winsome Pinnock",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Insane Asylum Seekers",
+    "Venue": "Bush Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Emily Ling Williams",
+    "Writer": "Laith Elzubaidi",
+    "Sources": {
+      "Venue": [
+        "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/",
+        "https://www.whatsonstage.com/news/bush-theatre-announces-new-season-the-first-for-artistic-director-taio-lawson_1725383/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/",
+        "https://www.londontheatre.co.uk/theatre-news/news/bush-theatre-names-2026-27-season",
+        "https://www.whatsonstage.com/news/bush-theatre-announces-new-season-the-first-for-artistic-director-taio-lawson_1725383/"
+      ],
+      "Writer": [
+        "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/",
+        "https://www.londontheatre.co.uk/theatre-news/news/bush-theatre-names-2026-27-season",
+        "https://www.whatsonstage.com/news/bush-theatre-announces-new-season-the-first-for-artistic-director-taio-lawson_1725383/"
+      ]
+    }
+  }
+]
