@@ -8938,5 +8938,35 @@
   "evidence": "Creative team / Laith Elzubaidi",
   "rule": "K",
   "lookup_file": "2026-12-16-2.json"
+ },
+ {
+  "person": "Rosie MacPherson",
+  "role": "Director",
+  "production": "Ripples (Bush Theatre)",
+  "venue": "Bush Theatre, London",
+  "url": "https://www.bushtheatre.co.uk/event/ripples/",
+  "evidence": "Rosie MacPherson is a writer, director and activist.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-3.json"
+ },
+ {
+  "person": "Tafadzwa Muchenje",
+  "role": "Writer",
+  "production": "Ripples (Bush Theatre)",
+  "venue": "Bush Theatre, London",
+  "url": "https://www.bushtheatre.co.uk/event/ripples/",
+  "evidence": "Cast & Creatives / Tafadzwa Muchenje",
+  "rule": "K",
+  "lookup_file": "2026-12-16-3.json"
+ },
+ {
+  "person": "Rosie MacPherson",
+  "role": "Writer",
+  "production": "Ripples (Bush Theatre)",
+  "venue": "Bush Theatre, London",
+  "url": "https://www.bushtheatre.co.uk/event/ripples/",
+  "evidence": "Rosie MacPherson is a writer, director and activist.",
+  "rule": "K",
+  "lookup_file": "2026-12-16-3.json"
  }
 ]

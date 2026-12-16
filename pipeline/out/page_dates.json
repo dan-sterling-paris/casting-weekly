@@ -1,10 +1,10 @@
 {
 "": [
-"2459e54b094c76862a2bf28e25a7bd9f781ea91d",
+"fc599e2803ea8e7269b10800a6cda0eb82e36bf6",
 "2026-12-16"
 ],
 "about/": [
-"10805d60d0f52781f94a3477f09d09db19b94f57",
+"0826435e0a5599484edc3370e098ff4e699ee904",
 "2026-12-16"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-16"
 ],
 "corrections/": [
-"e299e7de65960ca2a7c4c7c8696662d78a4a745b",
+"b35c7f78ec1b70f60bf3ca1e2857ee88d6820347",
 "2026-12-16"
 ],
 "people/": [
-"5f7abf2f7679fd78283c05fa979951a521cc857e",
+"5bdfc84fb941583fb8bb70467865f2b8aa12826d",
 "2026-12-16"
 ],
 "people/aarian-mehrabani/": [
@@ -1827,6 +1827,10 @@
 "521551c9beef73eedea963dbaad3f146351c9082",
 "2026-12-01"
 ],
+"people/rosie-macpherson/": [
+"2ba6c67499ea54b2b18e8a15a926f2fc44350f89",
+"2026-12-16"
+],
 "people/roy-alexander-weise/": [
 "cec1557a7d212f6bfc0597492bb18bf866694f00",
 "2026-12-08"
@@ -2035,6 +2039,10 @@
 "18cce412bbf8be9498eab58d2e817dda29872bab",
 "2026-12-01"
 ],
+"people/tafadzwa-muchenje/": [
+"caa7f57f1d585fca7d953d9981c024b78392a57f",
+"2026-12-16"
+],
 "people/tamara-harvey/": [
 "5885925e1eb7f1f446f46777718ff749a52fab01",
 "2026-12-11"
@@ -2232,7 +2240,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"7a5c400cceb44c7adfa900f352d936ad0d98ea1a",
+"66cfddf4ce3063ae344e89b395a4f36c8f4ac238",
 "2026-12-16"
 ],
 "productions/a-christmas-carol-lowry/": [
@@ -2935,6 +2943,10 @@
 "65872e00a8330de6a3bb1720185839ae2e5df848",
 "2026-12-14"
 ],
+"productions/ripples-bush-theatre/": [
+"393f6d3010d9e97c6a718c6f48880a0506fabca5",
+"2026-12-16"
+],
 "productions/robin-hood-and-the-merry-mandem-stratford-east/": [
 "2e4460a57b1dfd82619519d95e64f8434479e13d",
 "2026-12-01"
@@ -3264,7 +3276,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"f582ee26ef1cb43062bd5fd96d0a1a8a2c48eee2",
+"01be5d448d91215604406d073ddec3416e1095a3",
 "2026-12-16"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3320,7 +3332,7 @@
 "2026-12-16"
 ],
 "venues/bush-theatre-london/": [
-"910b222c8222d80805a48a6e442f7040fa539ef9",
+"c405d472da61d10760da868efb05b2f754ceaa37",
 "2026-12-16"
 ],
 "venues/cambridge-theatre-london/": [

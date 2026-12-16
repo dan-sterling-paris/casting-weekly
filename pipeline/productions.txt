@@ -8,4 +8,3 @@
 # Added 2026-12-08 (weekday refill)
 # Added 2026-12-14 (weekday refill)
 # Added 2026-12-15 (weekday refill)
-Ripples, 2027 Bush Theatre London

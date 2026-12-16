@@ -2759,5 +2759,12 @@
   "final": "https://www.bushtheatre.co.uk/event/insane-asylum-seekers-2026/",
   "title": "Insane Asylum Seekers | By Laith Elzubaidi | Bush Theatre",
   "file": "3924b31691c01992.txt"
+ },
+ "https://www.bushtheatre.co.uk/event/ripples/": {
+  "status": 200,
+  "fetched_at": "2026-12-16T08:47:18Z",
+  "final": "https://www.bushtheatre.co.uk/event/ripples/",
+  "title": "Ripples | By Tafadzwa Muchenje and Rosaleen MacPherson | Bush Theatre",
+  "file": "b1156daa0bfb6ae0.txt"
  }
 }
