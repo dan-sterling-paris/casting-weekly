@@ -8968,5 +8968,65 @@
   "evidence": "Rosie MacPherson is a writer, director and activist.",
   "rule": "K",
   "lookup_file": "2026-12-16-3.json"
+ },
+ {
+  "person": "Jess Edwards",
+  "role": "Director",
+  "production": "War Face (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+  "evidence": "Georgie Dettmer’s War Face reunites the playwright with director Jess Edwards following their hit Royal Court production of Are You Watching?.",
+  "rule": "K",
+  "lookup_file": "2026-12-21-1.json"
+ },
+ {
+  "person": "Georgie Dettmer",
+  "role": "Writer",
+  "production": "War Face (Royal Court Theatre)",
+  "venue": "Royal Court Theatre, London",
+  "url": "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+  "evidence": "Georgie Dettmer’s War Face reunites the playwright with director Jess Edwards following their hit Royal Court production of Are You Watching?.",
+  "rule": "K",
+  "lookup_file": "2026-12-21-1.json"
+ },
+ {
+  "person": "Rob Kelly",
+  "role": "Casting director",
+  "production": "Shooters (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+  "evidence": "Casting is by Rob Kelly.",
+  "rule": "K",
+  "lookup_file": "2026-12-21-1.json"
+ },
+ {
+  "person": "Lileana Blain-Cruz",
+  "role": "Director",
+  "production": "Shooters (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+  "evidence": "The production will be directed by Lileana Blain-Cruz, whose credits include Lincoln in the Bardo and El Niño at the Metropolitan Opera, The Skin of Our Teeth at the Vivian Beaumont Theater on Broadway and Marys Seacole at Lincoln Center Theater.",
+  "rule": "K",
+  "lookup_file": "2026-12-21-1.json"
+ },
+ {
+  "person": "Tolu Yesufu",
+  "role": "Writer",
+  "production": "Shooters (Royal Exchange Theatre)",
+  "venue": "Royal Exchange Theatre, Manchester",
+  "url": "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+  "evidence": "Award-winning playwright Tolu Yesufu premieres the show in February",
+  "rule": "K",
+  "lookup_file": "2026-12-21-1.json"
+ },
+ {
+  "person": "Phelim McDermott",
+  "role": "Director",
+  "production": "Einstein on the Beach (Aviva Studios)",
+  "venue": "Aviva Studios, Manchester",
+  "url": "https://factoryinternational.org/whats-on/einstein-beach-eno/",
+  "evidence": "Experience the gravitational pull of this iconic opera in a new production directed by Improbable’s Phelim McDermott and created for the present moment",
+  "rule": "K",
+  "lookup_file": "2026-12-21-1.json"
  }
 ]

@@ -1,23 +1,23 @@
 {
 "": [
-"fc599e2803ea8e7269b10800a6cda0eb82e36bf6",
-"2026-12-16"
+"bd7a337791fc0171b2209a0d77600c2d4c0b1843",
+"2026-12-21"
 ],
 "about/": [
-"0826435e0a5599484edc3370e098ff4e699ee904",
-"2026-12-16"
+"2af8cff2d7e851e143c7802d94001704c60a00b5",
+"2026-12-21"
 ],
 "casting-directors/": [
-"b84d0365df19664d0278c7bbafa8a98d1a44558e",
-"2026-12-16"
+"28971454b4531f036b7f36c904736c384bf34a2b",
+"2026-12-21"
 ],
 "corrections/": [
-"b35c7f78ec1b70f60bf3ca1e2857ee88d6820347",
-"2026-12-16"
+"e08bcb3d3292d4cd4658dd613a4c1ac0fc14ab05",
+"2026-12-21"
 ],
 "people/": [
-"5bdfc84fb941583fb8bb70467865f2b8aa12826d",
-"2026-12-16"
+"65052ffa588ba457024e890a4aa377985883fecb",
+"2026-12-21"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -707,6 +707,10 @@
 "f2ae0b8f0ff879e6646ae5b2b518beadc84b0824",
 "2026-12-01"
 ],
+"people/georgie-dettmer/": [
+"6fbd171db4a770b8ee7a05be544bc863de637275",
+"2026-12-21"
+],
 "people/georgina-duncan/": [
 "00d693b1f99f34175e44f6dff673e12766f17d1c",
 "2026-12-14"
@@ -962,6 +966,10 @@
 "people/jerry-zaks/": [
 "e4a585c50ca2e776f58706c545a5a89b36c14adb",
 "2026-12-01"
+],
+"people/jess-edwards/": [
+"f6d649eac2edd31217b4ec8711c559afda33d9e7",
+"2026-12-21"
 ],
 "people/jessica-ronane-casting/": [
 "8301cd70c5fe9195a7fcc599030e921b61bdc044",
@@ -1270,6 +1278,10 @@
 "people/levi-holloway/": [
 "1aaa79c57d1f8b8ec6b8d304f97045e015399ac6",
 "2026-12-01"
+],
+"people/lileana-blain-cruz/": [
+"b63a7e52c9e1e12d0e3eb1ceca20d6d8001f8105",
+"2026-12-21"
 ],
 "people/lin-coghlan/": [
 "4a6030a666f03d2efdbd2459944b975a52e23c66",
@@ -1660,8 +1672,8 @@
 "2026-12-15"
 ],
 "people/phelim-mcdermott/": [
-"d4aaf70f257acc7df69eedbb4dfe47a286b24d3d",
-"2026-12-01"
+"625ad1040f1424b2e134ca36f06cce1015068f9f",
+"2026-12-21"
 ],
 "people/phil-porter/": [
 "8ff4bb43c9298860006e7342f8e4d5f82abb5ddf",
@@ -1784,8 +1796,8 @@
 "2026-12-16"
 ],
 "people/rob-kelly/": [
-"4e4dc47113abf746ba3d159d90c4babe3b35580b",
-"2026-12-01"
+"8b51f066c88c9b52ab7f6c45d51285df7365d1cc",
+"2026-12-21"
 ],
 "people/robert-goodale/": [
 "e5c407c5b99b83cdaa3163a5028e901b24e66a69",
@@ -2107,6 +2119,10 @@
 "49935ac934c1f09152a63a60884c3683e49c092a",
 "2026-12-01"
 ],
+"people/tolu-yesufu/": [
+"ff97a2e947012b9f7a2da5aca6fb289a263097e7",
+"2026-12-21"
+],
 "people/tom-fletcher/": [
 "74757519d83abeb2fdacba19f4332b95e37adb12",
 "2026-12-01"
@@ -2240,8 +2256,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"66cfddf4ce3063ae344e89b395a4f36c8f4ac238",
-"2026-12-16"
+"4b2e6daf9c5f9afd47813e67417908659a8a109a",
+"2026-12-21"
 ],
 "productions/a-christmas-carol-lowry/": [
 "9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
@@ -2506,6 +2522,10 @@
 "productions/driftweed-hampstead-theatre/": [
 "3d031fe3f7ce4cc71767f7e408ef102a5f419bdb",
 "2026-12-08"
+],
+"productions/einstein-on-the-beach-aviva-studios/": [
+"d3c507daab226c98789f84bcaa224701b91ea9e7",
+"2026-12-21"
 ],
 "productions/electra-persona-lyttelton-theatre/": [
 "7b50683ebaa78ea0b7db7096222b3055184cf006",
@@ -2948,8 +2968,8 @@
 "2026-12-16"
 ],
 "productions/robin-hood-and-the-merry-mandem-stratford-east/": [
-"2e4460a57b1dfd82619519d95e64f8434479e13d",
-"2026-12-01"
+"5ad57d42ba6222dd41f1cc7e80080910f36585ff",
+"2026-12-21"
 ],
 "productions/rockaby/": [
 "c95cb9089d081a13485c54a5ba7f680e06874201",
@@ -2978,6 +2998,10 @@
 "productions/sherlock-holmes-and-the-twelve-days-of-christmas-alexandra-palace-theatre/": [
 "ccaa732552e16806e35d63725aa7989be2dc3577",
 "2026-12-11"
+],
+"productions/shooters-royal-exchange-theatre/": [
+"8669708a3ff957913089b953030384701a2ffe08",
+"2026-12-21"
 ],
 "productions/sinatra-the-musical-aldwych-theatre/": [
 "9bbc2277062e87e5b551ac6b9b39e32960a9ea25",
@@ -3247,6 +3271,10 @@
 "7c7c52fa9fec118d2076045aaf16f9ba422cc158",
 "2026-12-01"
 ],
+"productions/war-face-royal-court-theatre/": [
+"e2f6015e87c7888e4d463c337e8881c66fc59bce",
+"2026-12-21"
+],
 "productions/we-have-always-lived-in-the-castle-lyric-hammersmith/": [
 "570115e9d8a92c002e5d0f72cf7366daac78949e",
 "2026-12-15"
@@ -3276,8 +3304,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"01be5d448d91215604406d073ddec3416e1095a3",
-"2026-12-16"
+"02025717a8c9e00bd8d8d6a07934163b013f6f34",
+"2026-12-21"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3314,6 +3342,10 @@
 "venues/arts-theatre-london/": [
 "c63954cdeb4ac85ea7332a752130afed64236bca",
 "2026-12-01"
+],
+"venues/aviva-studios-manchester/": [
+"1114ca1c4a7b9d7b21055c63c330e31f5793a1a9",
+"2026-12-21"
 ],
 "venues/barbican-theatre-london/": [
 "b4a0a6b605be241e3e5aa4e320c03ffc9acf4c24",
@@ -3572,12 +3604,12 @@
 "2026-12-01"
 ],
 "venues/royal-court-theatre-london/": [
-"5cfe7c5f9d7145ed8ac3f0b99918fa4576c11875",
-"2026-12-08"
+"2f3f28308fecb366d51ce2d2d51f2013089c6d96",
+"2026-12-21"
 ],
 "venues/royal-exchange-theatre-manchester/": [
-"7c78d175eab8c5e546876cc60926746ef438c90f",
-"2026-12-07"
+"3c417f24a3f55aa2e123818a061655c7cfefce9d",
+"2026-12-21"
 ],
 "venues/royal-lyceum-theatre-edinburgh/": [
 "23dbde936a2d34e50a9c0be17b7f44669eeba145",
