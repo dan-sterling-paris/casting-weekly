@@ -9028,5 +9028,65 @@
   "evidence": "Experience the gravitational pull of this iconic opera in a new production directed by Improbable’s Phelim McDermott and created for the present moment",
   "rule": "K",
   "lookup_file": "2026-12-21-1.json"
+ },
+ {
+  "person": "Tom Parry",
+  "role": "Director",
+  "production": "The Captain (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/adam-riches-to-return-to-park-theatre-in-the-captain-and-jimmy",
+  "evidence": "Both productions are written by Adam Riches and directed by Tom Parry.",
+  "rule": "K",
+  "lookup_file": "2026-12-21-2.json"
+ },
+ {
+  "person": "Adam Riches",
+  "role": "Writer",
+  "production": "The Captain (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/adam-riches-to-return-to-park-theatre-in-the-captain-and-jimmy",
+  "evidence": "Performer and writer Adam Riches will return to Park Theatre",
+  "rule": "K",
+  "lookup_file": "2026-12-21-2.json"
+ },
+ {
+  "person": "Seán Aydon",
+  "role": "Director",
+  "production": "Spitfire Girls (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.londontheatre.co.uk/show/48394-spitfire-girls",
+  "evidence": "Director: Seán Aydon",
+  "rule": "K",
+  "lookup_file": "2026-12-21-2.json"
+ },
+ {
+  "person": "Katherine Senior",
+  "role": "Writer",
+  "production": "Spitfire Girls (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.londontheatre.co.uk/show/48394-spitfire-girls",
+  "evidence": "Spitfire Girls was written by Katherine Senior.",
+  "rule": "K",
+  "lookup_file": "2026-12-21-2.json"
+ },
+ {
+  "person": "Max Harrison",
+  "role": "Director",
+  "production": "Mojo (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/",
+  "evidence": "Presented by Park Theatre and Lidless Theatre, the production is directed by Max Harrison and designed by Kit Hinchcliffe, with casting and further creative team to be announced.",
+  "rule": "K",
+  "lookup_file": "2026-12-21-2.json"
+ },
+ {
+  "person": "Jez Butterworth",
+  "role": "Writer",
+  "production": "Mojo (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/",
+  "evidence": "Highlights include new writing, alongside a revival of Jez Butterworth’s debut play Mojo.",
+  "rule": "K",
+  "lookup_file": "2026-12-21-2.json"
  }
 ]

@@ -269,3 +269,6 @@ Ripples, 2027 Bush Theatre London  →  2026-12-16-3.json
 War Face, 2027 Royal Court London  →  2026-12-21-1.json
 Shooters, 2027 Royal Exchange Manchester  →  2026-12-21-1.json
 Einstein on the Beach, 2027 Aviva Studios Manchester  →  2026-12-21-1.json
+The Captain, 2027 Park Theatre London  →  2026-12-21-2.json
+Spitfire Girls, 2027 Park Theatre London  →  2026-12-21-2.json
+Mojo, 2027 Park Theatre London  →  2026-12-21-2.json

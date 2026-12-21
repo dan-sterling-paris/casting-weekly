@@ -1,0 +1,65 @@
+[
+  {
+    "Production Name": "The Captain",
+    "Venue": "Park Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Tom Parry",
+    "Writer": "Adam Riches",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/theatre-news/news/adam-riches-to-return-to-park-theatre-in-the-captain-and-jimmy",
+        "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londontheatre.co.uk/theatre-news/news/adam-riches-to-return-to-park-theatre-in-the-captain-and-jimmy",
+        "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/theatre-news/news/adam-riches-to-return-to-park-theatre-in-the-captain-and-jimmy"
+      ]
+    }
+  },
+  {
+    "Production Name": "Spitfire Girls",
+    "Venue": "Park Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Seán Aydon",
+    "Writer": "Katherine Senior",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48394-spitfire-girls",
+        "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londontheatre.co.uk/show/48394-spitfire-girls",
+        "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/show/48394-spitfire-girls",
+        "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Mojo",
+    "Venue": "Park Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Max Harrison",
+    "Writer": "Jez Butterworth",
+    "Sources": {
+      "Venue": [
+        "https://officiallondontheatre.com/show/mojo-111477609/",
+        "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/"
+      ]
+    }
+  }
+]
