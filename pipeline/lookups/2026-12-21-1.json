@@ -1,0 +1,77 @@
+[
+  {
+    "Production Name": "War Face",
+    "Venue": "Royal Court Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Jess Edwards",
+    "Writer": "Georgie Dettmer",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://www.timeout.com/london/news/royal-court-theatre-announces-2027-programme-102826"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://www.londontheatre.co.uk/theatre-news/news/royal-court-theatre-announces-2027-season"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/royal-court-announces-2027-season-with-jessie-buckley-purpose-complicite-and-more_1736073/",
+        "https://www.londontheatre.co.uk/theatre-news/news/royal-court-theatre-announces-2027-season",
+        "https://www.timeout.com/london/news/royal-court-theatre-announces-2027-programme-102826"
+      ]
+    }
+  },
+  {
+    "Production Name": "Shooters",
+    "Venue": "Royal Exchange Theatre, Manchester",
+    "Casting Director": "Rob Kelly",
+    "Director": "Lileana Blain-Cruz",
+    "Writer": "Tolu Yesufu",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+        "https://www.royalexchange.co.uk/?p=39080"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+        "https://theatreweekly.com/alfred-enoch-to-star-in-world-premiere-of-shooters-at-royal-exchange-theatre/",
+        "https://www.royalexchange.co.uk/?p=39080"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+        "https://theatreweekly.com/alfred-enoch-to-star-in-world-premiere-of-shooters-at-royal-exchange-theatre/",
+        "https://www.royalexchange.co.uk/?p=39080"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+        "https://theatreweekly.com/alfred-enoch-to-star-in-world-premiere-of-shooters-at-royal-exchange-theatre/",
+        "https://www.royalexchange.co.uk/?p=39080"
+      ]
+    }
+  },
+  {
+    "Production Name": "Einstein on the Beach",
+    "Venue": "Aviva Studios, Manchester",
+    "Casting Director": "Unknown",
+    "Director": "Phelim McDermott",
+    "Writer": "Philip Glass; Robert Wilson",
+    "Sources": {
+      "Venue": [
+        "https://factoryinternational.org/whats-on/einstein-beach-eno/",
+        "https://www.eno.org/events/einstein-on-the-beach/",
+        "https://theatreweekly.com/eno-and-factory-international-unveil-cast-and-creative-team-for-immersive-new-production-of-einstein-on-the-beach/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://factoryinternational.org/whats-on/einstein-beach-eno/",
+        "https://www.eno.org/events/einstein-on-the-beach/",
+        "https://theatreweekly.com/eno-and-factory-international-unveil-cast-and-creative-team-for-immersive-new-production-of-einstein-on-the-beach/"
+      ],
+      "Writer": [
+        "https://www.eno.org/events/einstein-on-the-beach/",
+        "https://factoryinternational.org/whats-on/einstein-beach-eno/"
+      ]
+    }
+  }
+]

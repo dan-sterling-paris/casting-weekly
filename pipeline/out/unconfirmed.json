@@ -500,5 +500,25 @@
   "urls": [
    "https://www.whatsonstage.com/news/bristol-old-vic-announces-2027-season-including-new-musical-disco-dracula_1734560/"
   ]
+ },
+ {
+  "show": "Einstein on the Beach",
+  "role": "Writer",
+  "name": "Philip Glass",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.eno.org/events/einstein-on-the-beach/",
+   "https://factoryinternational.org/whats-on/einstein-beach-eno/"
+  ]
+ },
+ {
+  "show": "Einstein on the Beach",
+  "role": "Writer",
+  "name": "Robert Wilson",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.eno.org/events/einstein-on-the-beach/",
+   "https://factoryinternational.org/whats-on/einstein-beach-eno/"
+  ]
  }
 ]

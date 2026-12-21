@@ -9,9 +9,6 @@
 # Added 2026-12-14 (weekday refill)
 # Added 2026-12-15 (weekday refill)
 # Added 2026-12-21 (weekday refill)
-War Face, 2027 Royal Court London
-Shooters, 2027 Royal Exchange Manchester
-Einstein on the Beach, 2027 Aviva Studios Manchester
 The Captain, 2027 Park Theatre London
 Spitfire Girls, 2027 Park Theatre London
 Mojo, 2027 Park Theatre London

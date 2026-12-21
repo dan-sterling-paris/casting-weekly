@@ -2766,5 +2766,26 @@
   "final": "https://www.bushtheatre.co.uk/event/ripples/",
   "title": "Ripples | By Tafadzwa Muchenje and Rosaleen MacPherson | Bush Theatre",
   "file": "b1156daa0bfb6ae0.txt"
+ },
+ "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/": {
+  "status": 200,
+  "fetched_at": "2026-12-21T12:50:17Z",
+  "final": "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+  "title": "Alfred Enoch to play famed photographer Gordon Parks in new Royal Exchange show",
+  "file": "9fd1311b05213be0.txt"
+ },
+ "https://factoryinternational.org/whats-on/einstein-beach-eno/": {
+  "status": 200,
+  "fetched_at": "2026-12-21T12:50:20Z",
+  "final": "https://factoryinternational.org/whats-on/einstein-on-the-beach/",
+  "title": "Einstein on the Beach | Aviva Studios | Manchester – Factory International",
+  "file": "b902328386578b70.txt"
+ },
+ "https://www.eno.org/events/einstein-on-the-beach/": {
+  "status": 200,
+  "fetched_at": "2026-12-21T12:50:23Z",
+  "final": "https://www.eno.org/events/einstein-on-the-beach/",
+  "title": "Einstein on the Beach | Book Opera Tickets for 2027 | ENOarts-logo copy",
+  "file": "93807d551c98824e.txt"
  }
 }
