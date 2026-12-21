@@ -2787,5 +2787,33 @@
   "final": "https://www.eno.org/events/einstein-on-the-beach/",
   "title": "Einstein on the Beach | Book Opera Tickets for 2027 | ENOarts-logo copy",
   "file": "93807d551c98824e.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/adam-riches-to-return-to-park-theatre-in-the-captain-and-jimmy": {
+  "status": 200,
+  "fetched_at": "2026-12-21T16:47:41Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/adam-riches-to-return-to-park-theatre-in-the-captain-and-jimmy",
+  "title": "Adam Riches to return to Park Theatre in 'The Captain' and 'Jimmy' | London Theatre",
+  "file": "c169c1dfcdca709f.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48394-spitfire-girls": {
+  "status": 200,
+  "fetched_at": "2026-12-21T16:47:43Z",
+  "final": "https://www.londontheatre.co.uk/show/48394-spitfire-girls",
+  "title": "Spitfire Girls Tickets | Park Theatre | London Theatre",
+  "file": "94a866a065007653.txt"
+ },
+ "https://officiallondontheatre.com/show/mojo-111477609/": {
+  "status": 200,
+  "fetched_at": "2026-12-21T16:47:46Z",
+  "final": "https://officiallondontheatre.com/show/mojo-111477609/",
+  "title": "Mojo Tickets | Park Theatre | Comedy Tickets | Official London Theatre TicketsfacebooktwittertiktokyoutubeinstagramSearch LargeMailTicketLocationChevron DownAccess InfoTickCalendarClockGenre MaskAge InfoNoticePhone",
+  "file": "cad8bb621f6f8ed8.txt"
+ },
+ "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/": {
+  "status": 200,
+  "fetched_at": "2026-12-21T16:47:49Z",
+  "final": "https://www.whatsonstage.com/news/park-theatre-announces-2027-season-including-revival-of-jez-butterworths-mojo_1734317/",
+  "title": "Park Theatre announces 2027 season including revival of Jez Butterworth’s Mojo",
+  "file": "11000642722c01e8.txt"
  }
 }
