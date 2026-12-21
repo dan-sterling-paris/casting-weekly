@@ -272,3 +272,6 @@ Einstein on the Beach, 2027 Aviva Studios Manchester  →  2026-12-21-1.json
 The Captain, 2027 Park Theatre London  →  2026-12-21-2.json
 Spitfire Girls, 2027 Park Theatre London  →  2026-12-21-2.json
 Mojo, 2027 Park Theatre London  →  2026-12-21-2.json
+Birdcatcher, 2027 Park Theatre London  →  2026-12-21-3.json
+Let the Whale Die, 2027 Park Theatre London  →  2026-12-21-3.json
+The Wedding(s), 2027 Park Theatre London  →  2026-12-21-3.json

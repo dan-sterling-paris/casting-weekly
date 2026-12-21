@@ -9088,5 +9088,65 @@
   "evidence": "Highlights include new writing, alongside a revival of Jez Butterworth’s debut play Mojo.",
   "rule": "K",
   "lookup_file": "2026-12-21-2.json"
+ },
+ {
+  "person": "Emma Sylvesta",
+  "role": "Casting director",
+  "production": "Birdcatcher (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://parktheatre.co.uk/events/birdcatcher/",
+  "evidence": "Emma Sylvesta / Casting Director",
+  "rule": "K",
+  "lookup_file": "2026-12-21-3.json"
+ },
+ {
+  "person": "Elle While",
+  "role": "Director",
+  "production": "Birdcatcher (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://parktheatre.co.uk/events/birdcatcher/",
+  "evidence": "Elle While / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-21-3.json"
+ },
+ {
+  "person": "Laura Waldren",
+  "role": "Writer",
+  "production": "Birdcatcher (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://parktheatre.co.uk/events/birdcatcher/",
+  "evidence": "Laura Waldren / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-21-3.json"
+ },
+ {
+  "person": "Angharad Jones",
+  "role": "Director",
+  "production": "Let the Whale Die (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://parktheatre.co.uk/events/let-the-whale-die/",
+  "evidence": "By Meg Schadler, Directed by Angharad Jones",
+  "rule": "K",
+  "lookup_file": "2026-12-21-3.json"
+ },
+ {
+  "person": "Max",
+  "role": "Writer",
+  "production": "The Wedding(s) (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://parktheatre.co.uk/events/the-weddings/",
+  "evidence": "Max & Ivan / Writers and performers",
+  "rule": "K",
+  "lookup_file": "2026-12-21-3.json"
+ },
+ {
+  "person": "Ivan",
+  "role": "Writer",
+  "production": "The Wedding(s) (Park Theatre)",
+  "venue": "Park Theatre, London",
+  "url": "https://parktheatre.co.uk/events/the-weddings/",
+  "evidence": "Max & Ivan / Writers and performers",
+  "rule": "K",
+  "lookup_file": "2026-12-21-3.json"
  }
 ]

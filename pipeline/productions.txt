@@ -9,9 +9,6 @@
 # Added 2026-12-14 (weekday refill)
 # Added 2026-12-15 (weekday refill)
 # Added 2026-12-21 (weekday refill)
-Birdcatcher, 2027 Park Theatre London
-Let the Whale Die, 2027 Park Theatre London
-The Wedding(s), 2027 Park Theatre London
 The Gentleman of Wimbledon, 2027 Park Theatre London
 The Quiet Revolution of Laurent Clerc, 2027 Park Theatre London
 Dwelling, 2027 Arcola Theatre London
