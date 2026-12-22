@@ -278,3 +278,6 @@ The Wedding(s), 2027 Park Theatre London  →  2026-12-21-3.json
 The Gentleman of Wimbledon, 2027 Park Theatre London  →  2026-12-22-1.json
 The Quiet Revolution of Laurent Clerc, 2027 Park Theatre London  →  2026-12-22-1.json
 Dwelling, 2027 Arcola Theatre London  →  2026-12-22-1.json
+The Shadow World Musical, 2027 Arcola Theatre London  →  2026-12-22-2.json
+Lilith, 2027 Arcola Theatre London  →  2026-12-22-2.json
+32 Peak Street, 2027 Arcola Theatre London  →  2026-12-22-2.json

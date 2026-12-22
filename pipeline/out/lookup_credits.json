@@ -9208,5 +9208,75 @@
   "evidence": "Jack Flammiger / Writer",
   "rule": "K",
   "lookup_file": "2026-12-22-1.json"
+ },
+ {
+  "person": "Rosamunde Hutt",
+  "role": "Director",
+  "production": "The Shadow World Musical (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/shadow-world/",
+  "evidence": "Rosamunde Hutt / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-22-2.json"
+ },
+ {
+  "person": "Hassan Abdulrazzak",
+  "role": "Writer",
+  "production": "The Shadow World Musical (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/shadow-world/",
+  "evidence": "Hassan Abdulrazzak / Book",
+  "rule": "K",
+  "lookup_file": "2026-12-22-2.json"
+ },
+ {
+  "person": "KS Lewkowicz",
+  "role": "Composer",
+  "production": "The Shadow World Musical (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/shadow-world/",
+  "evidence": "KS Lewkowicz / Music and Lyrics",
+  "rule": "K",
+  "lookup_file": "2026-12-22-2.json"
+ },
+ {
+  "person": "Hannah Hauer-King",
+  "role": "Director",
+  "production": "Lilith (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/lilith/",
+  "evidence": "Hannah Hauer-King / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-22-2.json"
+ },
+ {
+  "person": "Reece Lyons",
+  "role": "Writer",
+  "production": "Lilith (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/lilith/",
+  "evidence": "Reece Lyons / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-22-2.json"
+ },
+ {
+  "person": "Gbolahan Obisesan",
+  "role": "Director",
+  "production": "32 Peak Street (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/32-peak-street/",
+  "evidence": "Gbolahan Obisesan / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-22-2.json"
+ },
+ {
+  "person": "Corey Bovell",
+  "role": "Writer",
+  "production": "32 Peak Street (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/32-peak-street/",
+  "evidence": "Praise for Corey Bovell’s Chicken Burger N Chips: / \"A fine, nostalgic play… sharp, witty writing\"",
+  "rule": "K",
+  "lookup_file": "2026-12-22-2.json"
  }
 ]

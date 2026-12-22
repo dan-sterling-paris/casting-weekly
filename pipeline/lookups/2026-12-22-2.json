@@ -1,0 +1,66 @@
+[
+  {
+    "Production Name": "The Shadow World Musical",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Rosamunde Hutt",
+    "Writer": "Book: Hassan Abdulrazzak; Music and lyrics: KS Lewkowicz",
+    "Sources": {
+      "Venue": [
+        "https://www.arcolatheatre.com/event/shadow-world/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/shadow-world/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/shadow-world/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Lilith",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Hannah Hauer-King",
+    "Writer": "Reece Lyons",
+    "Sources": {
+      "Venue": [
+        "https://www.arcolatheatre.com/event/lilith/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/lilith/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/lilith/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ]
+    }
+  },
+  {
+    "Production Name": "32 Peak Street",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Gbolahan Obisesan",
+    "Writer": "Corey Bovell",
+    "Sources": {
+      "Venue": [
+        "https://www.arcolatheatre.com/event/32-peak-street/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/32-peak-street/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/32-peak-street/"
+      ]
+    }
+  }
+]
