@@ -2843,5 +2843,26 @@
   "final": "https://parktheatre.co.uk/events/the-weddings/",
   "title": "The Wedding(s) - Park Theatre",
   "file": "4a6f6dd7dcd9bf74.txt"
+ },
+ "https://parktheatre.co.uk/events/the-gentleman-of-wimbledon/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T00:47:47Z",
+  "final": "https://parktheatre.co.uk/events/the-gentleman-of-wimbledon/",
+  "title": "The Gentleman of Wimbledon - Park Theatre",
+  "file": "e2191df69dd7fa39.txt"
+ },
+ "https://parktheatre.co.uk/events/the-quiet-revolution-of-laurent-clerc/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T00:47:49Z",
+  "final": "https://parktheatre.co.uk/events/the-quiet-revolution-of-laurent-clerc/",
+  "title": "The Quiet Revolution of Laurent Clerc - Park Theatre",
+  "file": "4b2601658f42db98.txt"
+ },
+ "https://www.arcolatheatre.com/event/dwelling/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T00:47:51Z",
+  "final": "https://www.arcolatheatre.com/event/dwelling/",
+  "title": "Dwelling - Arcola Theatre",
+  "file": "6e3b3b0745fc3714.txt"
  }
 }
