@@ -9278,5 +9278,65 @@
   "evidence": "Praise for Corey Bovell’s Chicken Burger N Chips: / \"A fine, nostalgic play… sharp, witty writing\"",
   "rule": "K",
   "lookup_file": "2026-12-22-2.json"
+ },
+ {
+  "person": "Victoria Gartner",
+  "role": "Director",
+  "production": "The Shape of the Wave (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/the-shape-of-the-wave/",
+  "evidence": "Victoria Gartner / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-22-3.json"
+ },
+ {
+  "person": "Simon Cotton",
+  "role": "Writer",
+  "production": "The Shape of the Wave (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/the-shape-of-the-wave/",
+  "evidence": "Simon Cotton / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-22-3.json"
+ },
+ {
+  "person": "Sarah Stacey",
+  "role": "Director",
+  "production": "The Cleaner (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/the-cleaner/",
+  "evidence": "Sarah Stacey / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-22-3.json"
+ },
+ {
+  "person": "Kate Reid",
+  "role": "Writer",
+  "production": "The Cleaner (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/the-cleaner/",
+  "evidence": "Kate Reid / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-22-3.json"
+ },
+ {
+  "person": "Fiona Dunn",
+  "role": "Director",
+  "production": "Sticky (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/sticky/",
+  "evidence": "Fiona Dunn / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-22-3.json"
+ },
+ {
+  "person": "Alice O'Hanlon",
+  "role": "Writer",
+  "production": "Sticky (Arcola Theatre)",
+  "venue": "Arcola Theatre, London",
+  "url": "https://www.arcolatheatre.com/event/sticky/",
+  "evidence": "Alice O’Hanlon / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-22-3.json"
  }
 ]

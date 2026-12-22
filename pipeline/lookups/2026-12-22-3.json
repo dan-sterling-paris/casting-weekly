@@ -1,0 +1,65 @@
+[
+  {
+    "Production Name": "The Shape of the Wave",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Victoria Gartner",
+    "Writer": "Simon Cotton",
+    "Sources": {
+      "Venue": [
+        "https://www.arcolatheatre.com/event/the-shape-of-the-wave/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/the-shape-of-the-wave/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/the-shape-of-the-wave/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Cleaner",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Sarah Stacey",
+    "Writer": "Kate Reid",
+    "Sources": {
+      "Venue": [
+        "https://www.arcolatheatre.com/event/the-cleaner/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/the-cleaner/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/the-cleaner/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Sticky",
+    "Venue": "Arcola Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Fiona Dunn",
+    "Writer": "Alice O'Hanlon",
+    "Sources": {
+      "Venue": [
+        "https://www.arcolatheatre.com/event/sticky/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.arcolatheatre.com/event/sticky/",
+        "https://www.whatsonstage.com/news/arcola-theatre-announces-2027-season_1738611/"
+      ],
+      "Writer": [
+        "https://www.arcolatheatre.com/event/sticky/"
+      ]
+    }
+  }
+]

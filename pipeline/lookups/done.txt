@@ -281,3 +281,6 @@ Dwelling, 2027 Arcola Theatre London  →  2026-12-22-1.json
 The Shadow World Musical, 2027 Arcola Theatre London  →  2026-12-22-2.json
 Lilith, 2027 Arcola Theatre London  →  2026-12-22-2.json
 32 Peak Street, 2027 Arcola Theatre London  →  2026-12-22-2.json
+The Shape of the Wave, 2027 Arcola Theatre London  →  2026-12-22-3.json
+The Cleaner, 2027 Arcola Theatre London  →  2026-12-22-3.json
+Sticky, 2027 Arcola Theatre London  →  2026-12-22-3.json
