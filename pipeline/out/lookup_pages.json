@@ -2864,5 +2864,26 @@
   "final": "https://www.arcolatheatre.com/event/dwelling/",
   "title": "Dwelling - Arcola Theatre",
   "file": "6e3b3b0745fc3714.txt"
+ },
+ "https://www.arcolatheatre.com/event/shadow-world/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T04:47:20Z",
+  "final": "https://www.arcolatheatre.com/event/shadow-world/",
+  "title": "Shadow World - Arcola Theatre",
+  "file": "c2e5059963179066.txt"
+ },
+ "https://www.arcolatheatre.com/event/lilith/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T04:47:22Z",
+  "final": "https://www.arcolatheatre.com/event/lilith/",
+  "title": "LILITH - Arcola Theatre",
+  "file": "52a4e107aff21f70.txt"
+ },
+ "https://www.arcolatheatre.com/event/32-peak-street/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T04:47:24Z",
+  "final": "https://www.arcolatheatre.com/event/32-peak-street/",
+  "title": "32 Peak Street - Arcola Theatre",
+  "file": "ac4280781a31f346.txt"
  }
 }
