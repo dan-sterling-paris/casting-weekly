@@ -2885,5 +2885,26 @@
   "final": "https://www.arcolatheatre.com/event/32-peak-street/",
   "title": "32 Peak Street - Arcola Theatre",
   "file": "ac4280781a31f346.txt"
+ },
+ "https://www.arcolatheatre.com/event/the-shape-of-the-wave/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T08:47:26Z",
+  "final": "https://www.arcolatheatre.com/event/the-shape-of-the-wave/",
+  "title": "The Shape of the Wave - Arcola Theatre",
+  "file": "f02455c014d01d0b.txt"
+ },
+ "https://www.arcolatheatre.com/event/the-cleaner/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T08:47:28Z",
+  "final": "https://www.arcolatheatre.com/event/the-cleaner/",
+  "title": "The Cleaner - Arcola Theatre",
+  "file": "9f29ba34a4f330d8.txt"
+ },
+ "https://www.arcolatheatre.com/event/sticky/": {
+  "status": 200,
+  "fetched_at": "2026-12-22T08:47:30Z",
+  "final": "https://www.arcolatheatre.com/event/sticky/",
+  "title": "Sticky - Arcola Theatre",
+  "file": "4ff819f0150ecf20.txt"
  }
 }
