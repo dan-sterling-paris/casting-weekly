@@ -2979,5 +2979,47 @@
   "final": "https://www.theatreroyal.org.uk/events/romantics-anonymous/",
   "title": "Romantics Anonymous — Theatre Royal BathRomantics Anonymous",
   "file": "bad77b4efadd6b38.txt"
+ },
+ "https://derbytheatre.co.uk/?p=62177": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:50:40Z",
+  "final": "https://derbytheatre.co.uk/event/the-importance-of-being-oscar/",
+  "title": "The Importance of Being Oscar - Derby Theatre",
+  "file": "fc0f2f38aadaede0.txt"
+ },
+ "https://www.theatreroyal.org.uk/events/the-importance-of-being-oscar/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:50:42Z",
+  "final": "https://www.theatreroyal.org.uk/events/the-importance-of-being-oscar/",
+  "title": "The Importance of Being Oscar — Theatre Royal BathThe Importance of Being Oscar",
+  "file": "0b5da7c0eb8b75ac.txt"
+ },
+ "https://www.readingrep.com/whats-on/tiobo/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:50:45Z",
+  "final": "https://www.readingrep.com/whats-on/tiobo/",
+  "title": "The Importance of Being Oscar - Reading Rep Theatre",
+  "file": "261566766afc4897.txt"
+ },
+ "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:50:47Z",
+  "final": "https://www.broadwayworld.com/westend/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924",
+  "title": "Barbican Reveals Spring/Summer 2027 Theatre & Dance Season",
+  "file": "5fb719363816c8d1.txt"
+ },
+ "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:50:50Z",
+  "final": "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season",
+  "title": "Barbican announces its 2027 spring/summer season - West End Theatre News and Reviews",
+  "file": "db4a4083f4051b7c.txt"
+ },
+ "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:50:53Z",
+  "final": "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+  "title": "Barbican announces its 2027 spring/summer season",
+  "file": "23f45be885369b83.txt"
  }
 }

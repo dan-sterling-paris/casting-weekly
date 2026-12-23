@@ -1,0 +1,69 @@
+[
+  {
+    "Production Name": "The Importance of Being Oscar",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Michael Fentiman",
+    "Writer": "Micheál Mac Liammóir",
+    "Sources": {
+      "Venue": [
+        "https://derbytheatre.co.uk/?p=62177",
+        "https://www.theatreroyal.org.uk/events/the-importance-of-being-oscar/",
+        "https://www.readingrep.com/whats-on/tiobo/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.readingrep.com/whats-on/tiobo/",
+        "https://derbytheatre.co.uk/?p=62177",
+        "https://www.theatreroyal.org.uk/events/the-importance-of-being-oscar/"
+      ],
+      "Writer": [
+        "https://www.readingrep.com/whats-on/tiobo/",
+        "https://derbytheatre.co.uk/?p=62177"
+      ]
+    }
+  },
+  {
+    "Production Name": "Saigon",
+    "Venue": "Barbican Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Caroline Guiela Nguyen",
+    "Writer": "Caroline Guiela Nguyen",
+    "Sources": {
+      "Venue": [
+        "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924",
+        "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season"
+      ],
+      "Writer": [
+        "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season"
+      ]
+    }
+  },
+  {
+    "Production Name": "Three Men on a Billboard",
+    "Venue": "The Pit, Barbican, London",
+    "Casting Director": "Unknown",
+    "Director": "Fleur Rooth; Flo O'Mahony",
+    "Writer": "ZooCo; Jackson Used",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+        "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924",
+        "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+        "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924"
+      ],
+      "Writer": [
+        "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924",
+        "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/"
+      ]
+    }
+  }
+]

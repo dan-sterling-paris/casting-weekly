@@ -293,3 +293,6 @@ Blithe Spirit, 2027 Theatre Royal Bath  →  2026-12-23-2.json
 Pygmalion, 2027 Theatre Royal Bath  →  2026-12-23-3.json
 One Man, Two Guvnors, 2027 Theatre Royal Bath  →  2026-12-23-3.json
 Romantics Anonymous, 2027 Theatre Royal Bath  →  2026-12-23-3.json
+The Importance of Being Oscar, 2027 Theatre Royal Bath  →  2026-12-23-4.json
+Saigon, 2027 Barbican London  →  2026-12-23-4.json
+Three Men on a Billboard, 2027 Barbican London  →  2026-12-23-4.json
