@@ -9338,5 +9338,65 @@
   "evidence": "Alice O’Hanlon / Writer",
   "rule": "K",
   "lookup_file": "2026-12-22-3.json"
+ },
+ {
+  "person": "Jatinder Chera",
+  "role": "Casting director",
+  "production": "Noises Off (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/noises-off-at-stratford-east-confirms-full-cast_1739463/",
+  "evidence": "Casting is by Jatinder Chera while the creative team also includes set and costume designer Polly Sullivan, lighting designer Simeon Miller, sound designer Dan Samson, movement director Chi-San Howard, fight,…",
+  "rule": "K",
+  "lookup_file": "2026-12-23-1.json"
+ },
+ {
+  "person": "Lisa Spirling",
+  "role": "Director",
+  "production": "Noises Off (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/noises-off-at-stratford-east-confirms-full-cast_1739463/",
+  "evidence": "The revival of Michael Frayn’s comedy will be directed by Stratford East’s artistic director Lisa Spirling and run at the theatre from 5 February to 13 March 2027.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-1.json"
+ },
+ {
+  "person": "Michael Frayn",
+  "role": "Writer",
+  "production": "Noises Off (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-noises-off-at-stratford-east",
+  "evidence": "Written by English playwright Michael Frayn in 1980, this brand-new production of Noises Off is directed by Stratford East Artistic Director Lisa Spirling (Bloodsport: After Helen of Troy).",
+  "rule": "K",
+  "lookup_file": "2026-12-23-1.json"
+ },
+ {
+  "person": "Jatinder Chera",
+  "role": "Casting director",
+  "production": "Talking in Tongues (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+  "evidence": "Jatinder Chera is casting the production, which marks 45 years since the comedy was first staged.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-1.json"
+ },
+ {
+  "person": "Jade Lewis",
+  "role": "Director",
+  "production": "Talking in Tongues (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+  "evidence": "Next, Stratford East associate artistic director Jade Lewis will direct the first revival of Winsome Pinnock’s Talking in Tongues since its premiere at the Royal Court in 1991.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-1.json"
+ },
+ {
+  "person": "Milli Bhatia",
+  "role": "Director",
+  "production": "The Fingerprint Bureau (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+  "evidence": "The season will also include the world premiere of The Fingerprint Bureau, a new play by Sonali Bhattacharyya, directed by Milli Bhatia.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-1.json"
  }
 ]

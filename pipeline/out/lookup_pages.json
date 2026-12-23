@@ -2906,5 +2906,29 @@
   "final": "https://www.arcolatheatre.com/event/sticky/",
   "title": "Sticky - Arcola Theatre",
   "file": "4ff819f0150ecf20.txt"
+ },
+ "https://www.whatsonstage.com/news/noises-off-at-stratford-east-confirms-full-cast_1739463/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T08:47:27Z",
+  "final": "https://www.whatsonstage.com/news/noises-off-at-stratford-east-confirms-full-cast_1739463/",
+  "title": "Noises Off at Stratford East confirms full cast",
+  "file": "8846e23c73a9d3aa.txt"
+ },
+ "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-noises-off-at-stratford-east": {
+  "status": 200,
+  "fetched_at": "2026-12-23T08:47:30Z",
+  "final": "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-noises-off-at-stratford-east",
+  "title": "Full cast announced for NOISES OFF at Stratford East - West End Theatre News and Reviews",
+  "file": "62df71df79df8302.txt"
+ },
+ "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T08:47:31Z",
+  "final": "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+  "title": "Stratford East unveils 2027 season with Noises Off, Winsome Pinnock and more",
+  "file": "906562e1ad7f2e12.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off": {
+  "status": "blocked by robots.txt"
  }
 }

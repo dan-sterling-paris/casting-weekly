@@ -1,0 +1,75 @@
+[
+  {
+    "Production Name": "Noises Off",
+    "Venue": "Stratford East, London",
+    "Casting Director": "Jatinder Chera",
+    "Director": "Lisa Spirling",
+    "Writer": "Michael Frayn",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/noises-off-at-stratford-east-confirms-full-cast_1739463/",
+        "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-noises-off-at-stratford-east"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/noises-off-at-stratford-east-confirms-full-cast_1739463/",
+        "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-noises-off-at-stratford-east",
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/noises-off-at-stratford-east-confirms-full-cast_1739463/",
+        "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-noises-off-at-stratford-east",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ],
+      "Writer": [
+        "https://www.londonboxoffice.co.uk/news/post/full-cast-announced-for-noises-off-at-stratford-east",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ]
+    }
+  },
+  {
+    "Production Name": "Talking in Tongues",
+    "Venue": "Stratford East, London",
+    "Casting Director": "Jatinder Chera",
+    "Director": "Jade Lewis",
+    "Writer": "Winsome Pinnock",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Fingerprint Bureau",
+    "Venue": "Stratford East, London",
+    "Casting Director": "Unknown",
+    "Director": "Milli Bhatia",
+    "Writer": "Sonali Bhattacharyya",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ]
+    }
+  }
+]
