@@ -2958,5 +2958,26 @@
   "final": "https://www.whatsonstage.com/news/blithe-spirit-to-be-revived-with-initial-cast-revealed_1722673/",
   "title": "Blithe Spirit to be revived with initial cast revealed",
   "file": "35777c5ca8f5340b.txt"
+ },
+ "https://www.theatreroyal.org.uk/events/pygmalion/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:49:08Z",
+  "final": "https://www.theatreroyal.org.uk/events/pygmalion/",
+  "title": "Pygmalion — Theatre Royal BathPygmalion",
+  "file": "11fef9090bebbed9.txt"
+ },
+ "https://www.theatreroyal.org.uk/events/one-man-two-guvnors/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:49:10Z",
+  "final": "https://www.theatreroyal.org.uk/events/one-man-two-guvnors/",
+  "title": "One Man, Two Guvnors — Theatre Royal BathOne Man, Two Guvnors",
+  "file": "8d6e36e4a2727d09.txt"
+ },
+ "https://www.theatreroyal.org.uk/events/romantics-anonymous/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:49:12Z",
+  "final": "https://www.theatreroyal.org.uk/events/romantics-anonymous/",
+  "title": "Romantics Anonymous — Theatre Royal BathRomantics Anonymous",
+  "file": "bad77b4efadd6b38.txt"
  }
 }

@@ -290,3 +290,6 @@ The Fingerprint Bureau, 2027 Theatre Royal Stratford East London  →  2026-12-2
 Jack and the Beanstalk, 2027 Theatre Royal Stratford East London  →  2026-12-23-2.json
 A German Life, 2027 Theatre Royal Bath  →  2026-12-23-2.json
 Blithe Spirit, 2027 Theatre Royal Bath  →  2026-12-23-2.json
+Pygmalion, 2027 Theatre Royal Bath  →  2026-12-23-3.json
+One Man, Two Guvnors, 2027 Theatre Royal Bath  →  2026-12-23-3.json
+Romantics Anonymous, 2027 Theatre Royal Bath  →  2026-12-23-3.json
