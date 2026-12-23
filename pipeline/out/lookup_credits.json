@@ -9398,5 +9398,85 @@
   "evidence": "The season will also include the world premiere of The Fingerprint Bureau, a new play by Sonali Bhattacharyya, directed by Milli Bhatia.",
   "rule": "K",
   "lookup_file": "2026-12-23-1.json"
+ },
+ {
+  "person": "Vikki Stone",
+  "role": "Director",
+  "production": "Jack and the Beanstalk (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+  "evidence": "Stratford East’s 2027 pantomime will be Jack and the Beanstalk, written and directed by Vikki Stone and Tonderai Munyevu.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-2.json"
+ },
+ {
+  "person": "Tonderai Munyevu",
+  "role": "Director",
+  "production": "Jack and the Beanstalk (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+  "evidence": "Stratford East’s 2027 pantomime will be Jack and the Beanstalk, written and directed by Vikki Stone and Tonderai Munyevu.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-2.json"
+ },
+ {
+  "person": "Vikki Stone",
+  "role": "Writer",
+  "production": "Jack and the Beanstalk (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+  "evidence": "Stratford East’s 2027 pantomime will be Jack and the Beanstalk, written and directed by Vikki Stone and Tonderai Munyevu.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-2.json"
+ },
+ {
+  "person": "Tonderai Munyevu",
+  "role": "Writer",
+  "production": "Jack and the Beanstalk (Stratford East)",
+  "venue": "Stratford East, London",
+  "url": "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+  "evidence": "Stratford East’s 2027 pantomime will be Jack and the Beanstalk, written and directed by Vikki Stone and Tonderai Munyevu.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-2.json"
+ },
+ {
+  "person": "Oscar Toeman",
+  "role": "Director",
+  "production": "A German Life (Theatre Royal Bath)",
+  "venue": "Theatre Royal Bath, Bath",
+  "url": "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/",
+  "evidence": "Callie Cooke will join the previously announced John Simm in David Harrower’s Blackbird, directed by Matthew Dunster and running from 4 February to 6 March 2027, followed by Patricia Hodge in Christopher Hampton’s A German Life, directed by Oscar Toeman, from 12 March to 10 April.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-2.json"
+ },
+ {
+  "person": "Christopher Hampton",
+  "role": "Writer",
+  "production": "A German Life (Theatre Royal Bath)",
+  "venue": "Theatre Royal Bath, Bath",
+  "url": "https://www.theatreroyal.org.uk/events/a-german-life/",
+  "evidence": "Patricia Hodge makes her Ustinov Studio debut in this extraordinary new play from award-winning playwright Christopher Hampton.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-2.json"
+ },
+ {
+  "person": "Lindsay Posner",
+  "role": "Director",
+  "production": "Blithe Spirit (Theatre Royal Bath)",
+  "venue": "Theatre Royal Bath, Bath",
+  "url": "https://www.whatsonstage.com/news/blithe-spirit-to-be-revived-with-initial-cast-revealed_1722673/",
+  "evidence": "Lindsay Posner will direct the piece, which will open in Bath from 13 to 22 May 2027, ahead of a national tour.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-2.json"
+ },
+ {
+  "person": "Noël Coward",
+  "role": "Writer",
+  "production": "Blithe Spirit (Theatre Royal Bath)",
+  "venue": "Theatre Royal Bath, Bath",
+  "url": "https://www.whatsonstage.com/news/blithe-spirit-to-be-revived-with-initial-cast-revealed_1722673/",
+  "evidence": "Blithe Spirit film starring Judi Dench: first trailer released for the new adaptation of Noël Coward's play",
+  "rule": "K",
+  "lookup_file": "2026-12-23-2.json"
  }
 ]

@@ -1,0 +1,68 @@
+[
+  {
+    "Production Name": "Jack and the Beanstalk",
+    "Venue": "Stratford East, London",
+    "Casting Director": "Unknown",
+    "Director": "Vikki Stone; Tonderai Munyevu",
+    "Writer": "Vikki Stone; Tonderai Munyevu",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
+        "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/"
+      ]
+    }
+  },
+  {
+    "Production Name": "A German Life",
+    "Venue": "Theatre Royal Bath, Bath",
+    "Casting Director": "Unknown",
+    "Director": "Oscar Toeman",
+    "Writer": "Christopher Hampton",
+    "Sources": {
+      "Venue": [
+        "https://www.theatreroyal.org.uk/events/a-german-life/",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ],
+      "Writer": [
+        "https://www.theatreroyal.org.uk/events/a-german-life/",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Blithe Spirit",
+    "Venue": "Theatre Royal Bath, Bath",
+    "Casting Director": "Unknown",
+    "Director": "Lindsay Posner",
+    "Writer": "Noël Coward",
+    "Sources": {
+      "Venue": [
+        "https://www.theatreroyal.org.uk/events/blithe-spirit/",
+        "https://www.whatsonstage.com/news/blithe-spirit-to-be-revived-with-initial-cast-revealed_1722673/",
+        "https://www.broadwayworld.com/article/Felicity-Kendal-to-Star-in-BLITHE-SPIRIT-at-Theatre-Royal-Bath-in-2027-20260527"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/blithe-spirit-to-be-revived-with-initial-cast-revealed_1722673/",
+        "https://www.broadwayworld.com/article/Felicity-Kendal-to-Star-in-BLITHE-SPIRIT-at-Theatre-Royal-Bath-in-2027-20260527",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ],
+      "Writer": [
+        "https://www.theatreroyal.org.uk/events/blithe-spirit/",
+        "https://www.whatsonstage.com/news/blithe-spirit-to-be-revived-with-initial-cast-revealed_1722673/",
+        "https://www.broadwayworld.com/article/Felicity-Kendal-to-Star-in-BLITHE-SPIRIT-at-Theatre-Royal-Bath-in-2027-20260527"
+      ]
+    }
+  }
+]

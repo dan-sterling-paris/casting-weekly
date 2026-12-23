@@ -1,10 +1,10 @@
 {
 "": [
-"9d2c850186baa43848fd49f176d5763edd4f5fff",
+"9a2b96b2bbb1b04407493c613809b6f618ce4ae0",
 "2026-12-23"
 ],
 "about/": [
-"408327aa95197fa167d84b31a24abdd639c5563b",
+"02c606ddea6908a2854882426ca5273f2602f108",
 "2026-12-23"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-23"
 ],
 "corrections/": [
-"b06f66f3d23de708ba4f33b6f37244de71ae45b8",
+"bd034bdbbdc49527017eab92bdd102fe04136d67",
 "2026-12-23"
 ],
 "people/": [
-"6a8b05b5b097c93d116455d56b382f7a3630bc94",
+"5ea25c3a729058e5cdfced5b28a122632f80f6ca",
 "2026-12-23"
 ],
 "people/aarian-mehrabani/": [
@@ -412,8 +412,8 @@
 "2026-12-01"
 ],
 "people/christopher-hampton/": [
-"e58787a4f6619ab929a4333e26054f5b77568b9a",
-"2026-12-07"
+"9f738a46e25bb5eed921a592077ac0dd2a9ee557",
+"2026-12-23"
 ],
 "people/christopher-nightingale/": [
 "28890361922955a0245a24abd75d3f2d1d20ec69",
@@ -1372,8 +1372,8 @@
 "2026-12-01"
 ],
 "people/lindsay-posner/": [
-"6fab92e8694c69e61b2fc2e9d578a071cbb8d1ce",
-"2026-12-07"
+"f48db3691361328bfefec95299583f941544b729",
+"2026-12-23"
 ],
 "people/lionel-bart/": [
 "c702b2da05a678c610cd573d08300b6bf8f1163e",
@@ -1700,8 +1700,8 @@
 "2026-12-01"
 ],
 "people/noel-coward/": [
-"43498dcb4b9c47d5e5e6d51caf2f965461a75bbf",
-"2026-12-14"
+"c04966bf8d5e4f6cb756060299b0d8bd3d4c52c3",
+"2026-12-23"
 ],
 "people/ola-ince/": [
 "efc50909d3e5adbf234a391cfc160fef71c4c781",
@@ -1724,8 +1724,8 @@
 "2026-12-12"
 ],
 "people/oscar-toeman/": [
-"56b8814af5e7c66074c11e9d5b11283973c1040a",
-"2026-12-01"
+"5fe80e460a5ada2fdcd5ee867bd9f5aefb157f1c",
+"2026-12-23"
 ],
 "people/patrick-barlow/": [
 "6edcf31875ea7913bcf49a57148066a37f08157d",
@@ -2275,6 +2275,10 @@
 "28427453fdda988124d21850c32f338ac4e19f77",
 "2026-12-08"
 ],
+"people/tonderai-munyevu/": [
+"a197231e72c3cdc5a60d8def249b3fdc78c1b602",
+"2026-12-23"
+],
 "people/torben-betts/": [
 "f7fcbe10938f3e0cdacfc97fb50aa270f610d9d9",
 "2026-12-01"
@@ -2314,6 +2318,10 @@
 "people/victoria-wood/": [
 "1d788a967e5042b5d1c22c5eb321092f3086774f",
 "2026-12-01"
+],
+"people/vikki-stone/": [
+"66ccedc3d9cd1bd2126b080d98925f2544c0c3ef",
+"2026-12-23"
 ],
 "people/walter-meierjohann/": [
 "e9a623cee7d2a530d1e1ea6e8c49a12225391817",
@@ -2384,7 +2392,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"67dff42b7b98f7278b76328260122277a1bf3a1a",
+"5db112c54f61b7324d7171931f086b8d6f321fd2",
 "2026-12-23"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -2406,6 +2414,10 @@
 "productions/a-doll-s-house-theatr-clwyd/": [
 "bd4bea8fb40dbb0373b326f5a00dfae3e0ce7c2f",
 "2026-12-14"
+],
+"productions/a-german-life-theatre-royal-bath/": [
+"c01e98b5bc45a51d964a9a11b89b0243b946d66c",
+"2026-12-23"
 ],
 "productions/a-homo-alone-2-yikes-we-did-it-again-the-other-palace-studio/": [
 "f7cef0666ddf538e40d38ee77c37dc0ac1c137a3",
@@ -2522,6 +2534,10 @@
 "productions/blackbird-theatre-royal-bath/": [
 "1989d439822de2fef849a00261105014fc1d15c6",
 "2026-12-15"
+],
+"productions/blithe-spirit-theatre-royal-bath/": [
+"312bcde9ce039680499d533f2822520443849f08",
+"2026-12-23"
 ],
 "productions/blood-brothers-uk-tour/": [
 "787d4665852355cceb3875b2321eb985e05cc173",
@@ -2788,8 +2804,12 @@
 "2026-12-08"
 ],
 "productions/jack-and-the-beanstalk-hackney-empire/": [
-"a755520958ac0c5ac432edd546f30d928b02aa57",
-"2026-12-01"
+"46b1b0ad6f9f2fab644a566997be94bd292d9a5d",
+"2026-12-23"
+],
+"productions/jack-and-the-beanstalk-stratford-east/": [
+"a4d871cf05bc88a03f647b6ca515894064ca11b5",
+"2026-12-23"
 ],
 "productions/jeeves-and-wooster-in-perfect-nonsense-uk-tour/": [
 "aefbf58f6cf4241421783d7e519145ed7e466278",
@@ -3504,7 +3524,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"aaf512339ad10286180b8c21a1789a1c31a542e9",
+"9a8079702715a92596e70a656a28068d92558d0e",
 "2026-12-23"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3860,7 +3880,7 @@
 "2026-12-01"
 ],
 "venues/stratford-east-london/": [
-"242d509a8566cee997bef5bd0fb0349a67c86128",
+"4404de99d8647be2d98acc9aa93fb61991855c3b",
 "2026-12-23"
 ],
 "venues/studio-theatre-curve-leicester/": [
@@ -3900,8 +3920,8 @@
 "2026-12-14"
 ],
 "venues/theatre-royal-bath-bath/": [
-"f76acc1fb3607e083585fb1f78c5d30b708bc72a",
-"2026-12-15"
+"30642753b727f983baf153136f43354a3db8fe3d",
+"2026-12-23"
 ],
 "venues/theatre-royal-drury-lane-london/": [
 "21fb601fb4ba14feaeb6a595764c1d2f15281896",
