@@ -1,0 +1,61 @@
+[
+  {
+    "Production Name": "Pygmalion",
+    "Venue": "Theatre Royal Bath, Bath",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "George Bernard Shaw",
+    "Sources": {
+      "Venue": [
+        "https://www.theatreroyal.org.uk/events/pygmalion/",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": [
+        "https://www.theatreroyal.org.uk/events/pygmalion/",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ]
+    }
+  },
+  {
+    "Production Name": "One Man, Two Guvnors",
+    "Venue": "Theatre Royal Bath, Bath",
+    "Casting Director": "Unknown",
+    "Director": "Lindsay Posner",
+    "Writer": "Richard Bean",
+    "Sources": {
+      "Venue": [
+        "https://www.theatreroyal.org.uk/events/one-man-two-guvnors/",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.theatreroyal.org.uk/events/one-man-two-guvnors/",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ],
+      "Writer": [
+        "https://www.theatreroyal.org.uk/events/one-man-two-guvnors/",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Romantics Anonymous",
+    "Venue": "Theatre Royal Bath, Bath",
+    "Casting Director": "Unknown",
+    "Director": "Emma Rice",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.theatreroyal.org.uk/events/romantics-anonymous/",
+        "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.theatreroyal.org.uk/events/romantics-anonymous/"
+      ],
+      "Writer": []
+    }
+  }
+]

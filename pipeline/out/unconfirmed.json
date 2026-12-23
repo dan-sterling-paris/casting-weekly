@@ -550,5 +550,25 @@
    "https://www.whatsonstage.com/news/stratford-east-unveils-2027-season-with-noises-off-winsome-pinnock-and-more_1736431/",
    "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off"
   ]
+ },
+ {
+  "show": "Pygmalion",
+  "role": "Writer",
+  "name": "George Bernard Shaw",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.theatreroyal.org.uk/events/pygmalion/",
+   "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+  ]
+ },
+ {
+  "show": "One Man, Two Guvnors",
+  "role": "Writer",
+  "name": "Richard Bean",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.theatreroyal.org.uk/events/one-man-two-guvnors/",
+   "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
+  ]
  }
 ]

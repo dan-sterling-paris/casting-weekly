@@ -9478,5 +9478,25 @@
   "evidence": "Blithe Spirit film starring Judi Dench: first trailer released for the new adaptation of Noël Coward's play",
   "rule": "K",
   "lookup_file": "2026-12-23-2.json"
+ },
+ {
+  "person": "Lindsay Posner",
+  "role": "Director",
+  "production": "One Man, Two Guvnors (Theatre Royal Bath)",
+  "venue": "Theatre Royal Bath, Bath",
+  "url": "https://www.theatreroyal.org.uk/events/one-man-two-guvnors/",
+  "evidence": "Lindsay Posner directs a cast including Esme Kennedy (Pauline Clench), Joel Montague (Francis), Nick Moran (Charlie Clench), Harry Morrison (Gareth), Molly Osborne (Rachel Crabbe), Miles Richardson (Harry Dangle), Jo Servi (Lloyd Boateng), and Jamie Wilkes (Alan Dangle).",
+  "rule": "K",
+  "lookup_file": "2026-12-23-3.json"
+ },
+ {
+  "person": "Emma Rice",
+  "role": "Director",
+  "production": "Romantics Anonymous (Theatre Royal Bath)",
+  "venue": "Theatre Royal Bath, Bath",
+  "url": "https://www.theatreroyal.org.uk/events/romantics-anonymous/",
+  "evidence": "Last seen in 2020, and directed by Emma Rice (Tristan & Yseult, Malory Towers) this long-awaited revival proves that falling in love is anything but a piece of cake.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-3.json"
  }
 ]
