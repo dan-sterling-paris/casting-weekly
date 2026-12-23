@@ -9498,5 +9498,85 @@
   "evidence": "Last seen in 2020, and directed by Emma Rice (Tristan & Yseult, Malory Towers) this long-awaited revival proves that falling in love is anything but a piece of cake.",
   "rule": "K",
   "lookup_file": "2026-12-23-3.json"
+ },
+ {
+  "person": "Michael Fentiman",
+  "role": "Director",
+  "production": "The Importance of Being Oscar",
+  "venue": "Venue not stated",
+  "url": "https://www.readingrep.com/whats-on/tiobo/",
+  "evidence": "Michael Fentiman / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-23-4.json"
+ },
+ {
+  "person": "Micheál Mac Liammóir",
+  "role": "Writer",
+  "production": "The Importance of Being Oscar",
+  "venue": "Venue not stated",
+  "url": "https://www.readingrep.com/whats-on/tiobo/",
+  "evidence": "Micheál Mac Liammóir / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-23-4.json"
+ },
+ {
+  "person": "Caroline Guiela Nguyen",
+  "role": "Director",
+  "production": "Saigon (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season",
+  "evidence": "French-Vietnamese writer and director Caroline Guiela Nguyen returns to the Barbican following the UK premiere of LaCrima in 2025 with the UK premiere of Saigon, which was first produced in 2017.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-4.json"
+ },
+ {
+  "person": "Caroline Guiela Nguyen",
+  "role": "Writer",
+  "production": "Saigon (Barbican Theatre)",
+  "venue": "Barbican Theatre, London",
+  "url": "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season",
+  "evidence": "French-Vietnamese writer and director Caroline Guiela Nguyen returns to the Barbican following the UK premiere of LaCrima in 2025 with the UK premiere of Saigon, which was first produced in 2017.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-4.json"
+ },
+ {
+  "person": "Fleur Rooth",
+  "role": "Director",
+  "production": "Three Men on a Billboard (The Pit)",
+  "venue": "The Pit, Barbican, London",
+  "url": "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+  "evidence": "Directed by ZooCo co-founders Fleur Rooth and Flo O’Mahony, the production explores the story alongside the directors’ own creative partnership.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-4.json"
+ },
+ {
+  "person": "Flo O'Mahony",
+  "role": "Director",
+  "production": "Three Men on a Billboard (The Pit)",
+  "venue": "The Pit, Barbican, London",
+  "url": "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+  "evidence": "Directed by ZooCo co-founders Fleur Rooth and Flo O’Mahony, the production explores the story alongside the directors’ own creative partnership.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-4.json"
+ },
+ {
+  "person": "ZooCo",
+  "role": "Writer",
+  "production": "Three Men on a Billboard (The Pit)",
+  "venue": "The Pit, Barbican, London",
+  "url": "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924",
+  "evidence": "Created by ZooCo and Jackson Used, this production tells the remarkable true story of three men who, in 1982, entered a radio competition to win a mobile home by living on a 30-foot billboard beside a motorway.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-4.json"
+ },
+ {
+  "person": "Jackson Used",
+  "role": "Writer",
+  "production": "Three Men on a Billboard (The Pit)",
+  "venue": "The Pit, Barbican, London",
+  "url": "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924",
+  "evidence": "Created by ZooCo and Jackson Used, this production tells the remarkable true story of three men who, in 1982, entered a radio competition to win a mobile home by living on a 30-foot billboard beside a motorway.",
+  "rule": "K",
+  "lookup_file": "2026-12-23-4.json"
  }
 ]
