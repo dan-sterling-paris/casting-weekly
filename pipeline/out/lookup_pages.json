@@ -2930,5 +2930,33 @@
  },
  "https://www.londontheatre.co.uk/theatre-news/news/stratford-east-announces-2027-season-including-noises-off": {
   "status": "blocked by robots.txt"
+ },
+ "https://www.theatreroyal.org.uk/events/a-german-life/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:47:44Z",
+  "final": "https://www.theatreroyal.org.uk/events/a-german-life/",
+  "title": "A German Life — Theatre Royal BathA German Life",
+  "file": "a91ce00909d203f8.txt"
+ },
+ "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:47:46Z",
+  "final": "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/",
+  "title": "Theatre Royal Bath unveils 2027 shows with One Man, Two Guvnors, Samuel West in Pygmalion and more",
+  "file": "989c5c29e72f74ce.txt"
+ },
+ "https://www.theatreroyal.org.uk/events/blithe-spirit/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:47:47Z",
+  "final": "https://www.theatreroyal.org.uk/events/blithe-spirit/",
+  "title": "Blithe Spirit — Theatre Royal BathBlithe Spirit",
+  "file": "f20d272fdb801727.txt"
+ },
+ "https://www.whatsonstage.com/news/blithe-spirit-to-be-revived-with-initial-cast-revealed_1722673/": {
+  "status": 200,
+  "fetched_at": "2026-12-23T20:47:49Z",
+  "final": "https://www.whatsonstage.com/news/blithe-spirit-to-be-revived-with-initial-cast-revealed_1722673/",
+  "title": "Blithe Spirit to be revived with initial cast revealed",
+  "file": "35777c5ca8f5340b.txt"
  }
 }
