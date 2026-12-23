@@ -1,23 +1,23 @@
 {
 "": [
-"6f0130557b7d642602251f0610a8fc6f83e1360a",
-"2026-12-22"
+"9d2c850186baa43848fd49f176d5763edd4f5fff",
+"2026-12-23"
 ],
 "about/": [
-"6e2f0c8340603be306f1bbdd5d6ba88596b35b3e",
-"2026-12-22"
+"408327aa95197fa167d84b31a24abdd639c5563b",
+"2026-12-23"
 ],
 "casting-directors/": [
-"741cdfb7b0682278917ba5ecaaa0d9bdde8ed4ec",
-"2026-12-21"
+"3ebf5955920e5f35aca710596b5645a4b237a5cc",
+"2026-12-23"
 ],
 "corrections/": [
-"57f394f90b2150242a3b31b4c21e676767ca9e31",
-"2026-12-22"
+"b06f66f3d23de708ba4f33b6f37244de71ae45b8",
+"2026-12-23"
 ],
 "people/": [
-"c7bf67e1e02679f95e3424f2e99187f23ebc50b0",
-"2026-12-22"
+"6a8b05b5b097c93d116455d56b382f7a3630bc94",
+"2026-12-23"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -900,8 +900,8 @@
 "2026-12-14"
 ],
 "people/jade-lewis/": [
-"c013f35ca7d6ee80499026668eae97f2315035a3",
-"2026-12-01"
+"5ad81f533bb665ff58bc55b718620664335ec387",
+"2026-12-23"
 ],
 "people/james-brining/": [
 "130e40f7c0270cee9d52ade8c9cd4be9fce3ed78",
@@ -942,6 +942,10 @@
 "people/jason-thinger/": [
 "0f784488813d3c9ebbe2e831c5071c1799ce7d97",
 "2026-12-01"
+],
+"people/jatinder-chera/": [
+"cf505fe33a61eaf6af3693a13808042daf20b445",
+"2026-12-23"
 ],
 "people/jay-miller/": [
 "dd2b1568bdb4366d8be48bff9d9bfe09431a3a13",
@@ -1379,6 +1383,10 @@
 "eae189d2061545e6d619fae3fd7baf31d762d967",
 "2026-12-01"
 ],
+"people/lisa-spirling/": [
+"313647c79a98e0b2f032de2858f0a59bc43fa148",
+"2026-12-23"
+],
 "people/liz-fraser/": [
 "608be945cdc8b4610d3aa16bb9b6cac88d061624",
 "2026-12-01"
@@ -1572,8 +1580,8 @@
 "2026-12-01"
 ],
 "people/michael-frayn/": [
-"111f3900505cb0f37ded0e5f109071d8633a5529",
-"2026-12-08"
+"4a23eecd47ca95fcdc9714c23a907fb5111b8259",
+"2026-12-23"
 ],
 "people/michael-greif/": [
 "662a81f964aa53388c7f1178ebd8e411f01a063f",
@@ -1586,6 +1594,10 @@
 "people/michael-mahler/": [
 "dd552dd533cbbdebda296fb963cdeb7fc17b79ef",
 "2026-12-01"
+],
+"people/milli-bhatia/": [
+"f47793974b9afb5b62923fd031505cde2db419ed",
+"2026-12-23"
 ],
 "people/miranda-cromwell/": [
 "a220e80bd0b7bb696239d91e0b0095f470a479bc",
@@ -2372,8 +2384,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"0543b34f531508b37e2e9660ea88496adb414c21",
-"2026-12-22"
+"67dff42b7b98f7278b76328260122277a1bf3a1a",
+"2026-12-23"
 ],
 "productions/32-peak-street-arcola-theatre/": [
 "1e9694e0f15207f3f3169c3f469f5758c219a7bc",
@@ -2983,6 +2995,10 @@
 "955b9bc2a7bd50d21f21068a3540aa050f7aeec5",
 "2026-12-07"
 ],
+"productions/noises-off-stratford-east/": [
+"bc300f2872c1b5cfe74a6fc57b1db0a289388f55",
+"2026-12-23"
+],
 "productions/oh-mary-trafalgar-theatre/": [
 "efcea800485c65644ee195d35800b4a2c3640590",
 "2026-12-01"
@@ -3195,6 +3211,10 @@
 "df087a14e5ef532a48a9c32f2a2ca6e0a4f0a8b4",
 "2026-12-01"
 ],
+"productions/talking-in-tongues-stratford-east/": [
+"ca18551e048f5e85daa153e61f61bc670d55b403",
+"2026-12-23"
+],
 "productions/talking-to-boys-royal-exchange-theatre/": [
 "c78d2a0dd1ef93fcb805cbb8165fe44f192a0c34",
 "2026-12-07"
@@ -3254,6 +3274,10 @@
 "productions/the-ferry-traverse-theatre/": [
 "144ba25ebe61e7c445a63817fd16d91446f271bc",
 "2026-12-01"
+],
+"productions/the-fingerprint-bureau-stratford-east/": [
+"da884243ae39de3da264d3de60c16c2c15fab416",
+"2026-12-23"
 ],
 "productions/the-first-blue-thing-royal-exchange-theatre/": [
 "e9817e2be760c2c880ebe9ddc8d48e3ab65e2366",
@@ -3480,8 +3504,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"d72bc2f9902831c0cd3d47a7983d311de61e5b5a",
-"2026-12-22"
+"aaf512339ad10286180b8c21a1789a1c31a542e9",
+"2026-12-23"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3836,8 +3860,8 @@
 "2026-12-01"
 ],
 "venues/stratford-east-london/": [
-"2181c795efeb0cee35b5b21fdcdd3ea44dfedce7",
-"2026-12-01"
+"242d509a8566cee997bef5bd0fb0349a67c86128",
+"2026-12-23"
 ],
 "venues/studio-theatre-curve-leicester/": [
 "4e05c157740cfab6e7fc6e302043bb56acb42ad4",
