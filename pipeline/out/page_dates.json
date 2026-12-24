@@ -1,10 +1,10 @@
 {
 "": [
-"879ee5135d579460ce77fc57eaf4f5c624c2f858",
+"6c9a1bf0dfd16a5740467ff531a4d90ca83a39e2",
 "2026-12-24"
 ],
 "about/": [
-"0abc817b6cffccb72173e2cc55e5f1f7933cf193",
+"8b9ca06760b1526cadc62167297bff333c39bb3a",
 "2026-12-24"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-24"
 ],
 "corrections/": [
-"0f16654a1bf2d92a4e44ce1f17702259461d8ccd",
+"6e807c9c92e5be450ff88a3342c62b01b7c68bde",
 "2026-12-24"
 ],
 "people/": [
-"00b6d615dc38a6d0c43165dc153c8849b4e37982",
+"711601b0ba3cc2ec25a5380d9a27357db3697e87",
 "2026-12-24"
 ],
 "people/aarian-mehrabani/": [
@@ -951,6 +951,10 @@
 "5ad81f533bb665ff58bc55b718620664335ec387",
 "2026-12-23"
 ],
+"people/jake-sleet/": [
+"9227c94b90228e748a82d71c3b43ac23022af7c3",
+"2026-12-24"
+],
 "people/james-brining/": [
 "130e40f7c0270cee9d52ade8c9cd4be9fce3ed78",
 "2026-12-01"
@@ -1243,6 +1247,10 @@
 "7898bbb8aca2bd65f89c75aa8e5f81767d6ee011",
 "2026-12-01"
 ],
+"people/jonnie-riordan/": [
+"fdc4c567ec4d426ce102ab71214b7d74f643849e",
+"2026-12-24"
+],
 "people/jordan-fein/": [
 "62a98695c07594bc92ee81340e8cb1daa31b8fda",
 "2026-12-01"
@@ -1460,8 +1468,8 @@
 "2026-12-01"
 ],
 "people/lotte-wakeham/": [
-"d25928eecd0f6421055422b98605bf01f1dbfdbd",
-"2026-12-01"
+"29fd05120cb500d2f892f2c2a7ea244aab4c77c7",
+"2026-12-24"
 ],
 "people/loveday-ingram/": [
 "f7f750cbeecbabf1f576b039f980fba1baee2088",
@@ -2027,6 +2035,10 @@
 "cec1557a7d212f6bfc0597492bb18bf866694f00",
 "2026-12-08"
 ],
+"people/ruaraidh-murray/": [
+"9eec03f91ff04369f8d75d75b5d18a3a3a487e89",
+"2026-12-24"
+],
 "people/ruby-gilmour/": [
 "9c5c27839920aed002f40f8e2c7da4bcd3150ede",
 "2026-12-01"
@@ -2484,7 +2496,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"e5c09e250dc094a8623a39ea5b06b62952afc62b",
+"6536478d0e642fe86ce6be1ddabae876bb183e0e",
 "2026-12-24"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -2675,6 +2687,10 @@
 "26398b7de94ff27bec8c72792f436296c7145623",
 "2026-12-01"
 ],
+"productions/chips-oran-mor/": [
+"f47d51913b18561dc80019c3e5475e6178b6aafa",
+"2026-12-24"
+],
 "productions/christmas-carol-goes-wrong-uk-tour/": [
 "2688ef3cf75504e5a9881c03530ffcd12e6cac75",
 "2026-12-01"
@@ -2777,6 +2793,10 @@
 ],
 "productions/educating-rita-octagon-theatre/": [
 "bb6a6f9113a8b749b3261e2c2dc7af5c9cd63d80",
+"2026-12-24"
+],
+"productions/egging-octagon-theatre/": [
+"aa6984b598802937f228e9a634f8414de5d7aba2",
 "2026-12-24"
 ],
 "productions/einstein-on-the-beach-aviva-studios/": [
@@ -3443,6 +3463,10 @@
 "e9817e2be760c2c880ebe9ddc8d48e3ab65e2366",
 "2026-12-07"
 ],
+"productions/the-forger-octagon-theatre/": [
+"ea24e0c880383f2564003d6b6d5ffa353be42dc1",
+"2026-12-24"
+],
 "productions/the-full-monty-uk-tour/": [
 "89588a40474a5d07a71397f0aa090c1020904ffd",
 "2026-12-24"
@@ -3688,7 +3712,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"f0e1b9db274feff335f69cdebd7f3bafb3283b2f",
+"4c5cd7a5103caf71b55f6fcbd433b477cf69665f",
 "2026-12-24"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3936,7 +3960,7 @@
 "2026-12-01"
 ],
 "venues/octagon-theatre-bolton-2/": [
-"e2d7800f39c016d21b29f03ada5320e0dcbb3985",
+"266c269579553e7299a8a30182de6511f9cf96b3",
 "2026-12-24"
 ],
 "venues/octagon-theatre-bolton-and-new-wolsey-theatre-ipswich/": [
@@ -3954,6 +3978,10 @@
 "venues/olivier-theatre-national-theatre-london/": [
 "e3ba3c44e8972fe74443810e2595a617b241c70c",
 "2026-12-07"
+],
+"venues/oran-mor-glasgow/": [
+"e8ec053a9ef5b35ab5af481a42d969e0c0acb4a6",
+"2026-12-24"
 ],
 "venues/orange-tree-theatre-richmond/": [
 "30aabd4599d77814b11090d23aad6c48f8cdfb62",

@@ -9798,5 +9798,45 @@
   "evidence": "Kimberley Sykes, who began her career as an assistant director at the Octagon, makes her main stage directing debut at the theatre with Willy Russell’s Educating Rita.",
   "rule": "K",
   "lookup_file": "2026-12-24-5.json"
+ },
+ {
+  "person": "Lotte Wakeham",
+  "role": "Director",
+  "production": "The Forger (Octagon Theatre)",
+  "venue": "Octagon Theatre, Bolton",
+  "url": "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/",
+  "evidence": "Artistic director Lotte Wakeham directs a new production of Andrew Lloyd Webber’s Sunset Boulevard, performed by a company of actor-musicians.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-6.json"
+ },
+ {
+  "person": "Jonnie Riordan",
+  "role": "Director",
+  "production": "Egging (Octagon Theatre)",
+  "venue": "Octagon Theatre, Bolton",
+  "url": "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/",
+  "evidence": "Directed by new creative associate Jonnie Riordan, the one-person comedy follows Haris on the day before his wedding as he attempts to avoid being egged.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-6.json"
+ },
+ {
+  "person": "Jake Sleet",
+  "role": "Director",
+  "production": "Chips (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/chips/",
+  "evidence": "Jake Sleet / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-24-6.json"
+ },
+ {
+  "person": "Ruaraidh Murray",
+  "role": "Writer",
+  "production": "Chips (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/chips/",
+  "evidence": "Creative Team / Ruaraidh Murray",
+  "rule": "K",
+  "lookup_file": "2026-12-24-6.json"
  }
 ]
