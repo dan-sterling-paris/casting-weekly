@@ -10,7 +10,4 @@
 # Added 2026-12-15 (weekday refill)
 # Added 2026-12-21 (weekday refill)
 # Added 2026-12-23 (weekday refill)
-Witness, 2027 Barbican London
-Romeo & Juliet, 2027 Barbican London
-Oliver!, 2027 UK Tour
 The Full Monty, 2027 UK Tour

@@ -3021,5 +3021,12 @@
   "final": "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
   "title": "Barbican announces its 2027 spring/summer season",
   "file": "23f45be885369b83.txt"
+ },
+ "https://www.whatsonstage.com/news/oliver-to-embark-on-new-tour-in-2027_1738655/": {
+  "status": 200,
+  "fetched_at": "2026-12-24T00:47:30Z",
+  "final": "https://www.whatsonstage.com/news/oliver-to-embark-on-new-tour-in-2027_1738655/",
+  "title": "Oliver! to embark on new tour in 2027",
+  "file": "068b1e0939805c59.txt"
  }
 }
