@@ -3042,5 +3042,12 @@
   "final": "https://www.bradford-theatres.co.uk/news/cast-announced-for-the-major-national-tour-of-simon-beaufoys-the-full-monty",
   "title": "Cast announced for the major national tour of Simon Beaufoy’s The Full Monty | Bradford Theatres",
   "file": "42b378da5c4ffd72.txt"
+ },
+ "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/": {
+  "status": 200,
+  "fetched_at": "2026-12-24T08:47:36Z",
+  "final": "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/",
+  "title": "Traverse Theatre announces spring 2027 season",
+  "file": "f1216853ca5c4e76.txt"
  }
 }

@@ -9638,5 +9638,65 @@
   "evidence": "Simon Beaufoy is an Academy Award–winning British screenwriter who won the Oscar for Best Adapted Screenplay for Slumdog Millionaire.",
   "rule": "K",
   "lookup_file": "2026-12-24-2.json"
+ },
+ {
+  "person": "Fraser Scott",
+  "role": "Director",
+  "production": "Snuff (Traverse Theatre)",
+  "venue": "Traverse Theatre, Edinburgh",
+  "url": "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/",
+  "evidence": "Davey Anderson’s Snuff returns more than 20 years after its debut in a new production by Outwith It, directed by Fraser Scott.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-3.json"
+ },
+ {
+  "person": "Johnny McKnight",
+  "role": "Director",
+  "production": "Stanley (Dundee Rep)",
+  "venue": "Dundee Rep, Dundee",
+  "url": "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/",
+  "evidence": "Written by Stanley Baxter’s biographer Brian Beacom and directed by Johnny McKnight, the play charts the entertainer’s career, from his early performances in Glasgow to his success as one of Britain’s best-known entertainers.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-3.json"
+ },
+ {
+  "person": "Brian Beacom",
+  "role": "Writer",
+  "production": "Stanley (Dundee Rep)",
+  "venue": "Dundee Rep, Dundee",
+  "url": "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/",
+  "evidence": "Written by Stanley Baxter’s biographer Brian Beacom and directed by Johnny McKnight, the play charts the entertainer’s career, from his early performances in Glasgow to his success as one of Britain’s best-known entertainers.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-3.json"
+ },
+ {
+  "person": "Sally Reid",
+  "role": "Director",
+  "production": "Huntly (Traverse Theatre)",
+  "venue": "Traverse Theatre, Edinburgh",
+  "url": "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/",
+  "evidence": "August sees the arrival of Huntly, co-created and written by Lesley Hart and Denise Mina, based on Mina’s novella Rizzio and directed by Sally Reid.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-3.json"
+ },
+ {
+  "person": "Lesley Hart",
+  "role": "Writer",
+  "production": "Huntly (Traverse Theatre)",
+  "venue": "Traverse Theatre, Edinburgh",
+  "url": "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/",
+  "evidence": "August sees the arrival of Huntly, co-created and written by Lesley Hart and Denise Mina, based on Mina’s novella Rizzio and directed by Sally Reid.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-3.json"
+ },
+ {
+  "person": "Denise Mina",
+  "role": "Writer",
+  "production": "Huntly (Traverse Theatre)",
+  "venue": "Traverse Theatre, Edinburgh",
+  "url": "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/",
+  "evidence": "August sees the arrival of Huntly, co-created and written by Lesley Hart and Denise Mina, based on Mina’s novella Rizzio and directed by Sally Reid.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-3.json"
  }
 ]
