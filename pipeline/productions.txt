@@ -11,9 +11,6 @@
 # Added 2026-12-21 (weekday refill)
 # Added 2026-12-23 (weekday refill)
 # Added 2026-12-24 (weekday refill)
-Snuff, 2027 Traverse Theatre Edinburgh
-Stanley, 2027 Dundee Rep
-Huntly, 2027 Traverse Theatre Edinburgh and Dundee Rep
 A Christmas Carol, 2027 Dundee Rep
 The Trick Is to Keep Breathing, 2027 National Theatre of Scotland tour
 When Our Time Comes, 2027 National Theatre of Scotland Citizens Theatre Glasgow

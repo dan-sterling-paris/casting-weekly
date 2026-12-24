@@ -1,10 +1,10 @@
 {
 "": [
-"7046b5f20d08b9935f644c0f09c0188336d7a2e7",
+"32788a1671054ac3a0e48f579cd6503b43a32149",
 "2026-12-24"
 ],
 "about/": [
-"5d0d8f5011a24a6e5cd0625ac1fbf1dc4d755992",
+"a0c6f1eedf59d17be4348c978dc370a388960464",
 "2026-12-24"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-24"
 ],
 "corrections/": [
-"8451a4600e9a3fd18bb755e95e03acfdbd3b709d",
+"9a779c36d06da0259f06b3260835a789e181ad93",
 "2026-12-24"
 ],
 "people/": [
-"2bc7fcbaa377d52e83f9e3d996d5d3b0dde7478e",
+"021cd013a720be05c30b8c258ebd35dfec6ffed0",
 "2026-12-24"
 ],
 "people/aarian-mehrabani/": [
@@ -295,6 +295,10 @@
 "a216ce0908df75e5fd4fb2219f64c74e5e15c4b8",
 "2026-12-01"
 ],
+"people/brian-beacom/": [
+"a69479f2c2a68663db1d1e8381504aff97517e1c",
+"2026-12-24"
+],
 "people/bryan-adams/": [
 "7e2f48aef8b801130af36e96ccf0f686fcf8832e",
 "2026-12-01"
@@ -551,6 +555,10 @@
 "358358a43da2b527873065cd532e680bac7b03ff",
 "2026-12-14"
 ],
+"people/denise-mina/": [
+"3c6b2977f7f6ca3b12809d358d0d8d64044cc303",
+"2026-12-24"
+],
 "people/denise-silvey/": [
 "3adc93a367663a249d84422e5c07e878641c5716",
 "2026-12-01"
@@ -722,6 +730,10 @@
 "people/frank-wildhorn/": [
 "40933abcf8a961b80038648680f0cb305470fc62",
 "2026-12-01"
+],
+"people/fraser-scott/": [
+"ce28619ce2d2e52ce18cfae5010fbd56edcb32f8",
+"2026-12-24"
 ],
 "people/fred-ebb/": [
 "23d5096392addfb91590dcaa4b0eb5b7664311ef",
@@ -1179,6 +1191,10 @@
 "90de090836210b12d8008ddba87c3a8852b8b1ff",
 "2026-12-12"
 ],
+"people/johnny-mcknight/": [
+"b26b4d89b34317f320d7b5dbbc2e306af8a58936",
+"2026-12-24"
+],
 "people/jon-fiber/": [
 "f5950d21c65eeaef6d7a472bd5537cc819a636bf",
 "2026-12-01"
@@ -1366,6 +1382,10 @@
 "people/leonard-bernstein/": [
 "e03bec96118e2660847859f8546cb64c96224872",
 "2026-12-07"
+],
+"people/lesley-hart/": [
+"d8425f959ba2d70e9a01139da9f22efdd310f6b1",
+"2026-12-24"
 ],
 "people/levi-holloway/": [
 "1aaa79c57d1f8b8ec6b8d304f97045e015399ac6",
@@ -2019,6 +2039,10 @@
 "f639402affde84aabd31b96c95b6651cfdf41353",
 "2026-12-01"
 ],
+"people/sally-reid/": [
+"fd5cdfd5fc6edd9ff5eaa76b09fd92374161fc5f",
+"2026-12-24"
+],
 "people/sam-jones/": [
 "c1c578645d61d6c9118d3cdb4f8139260e983856",
 "2026-12-01"
@@ -2432,7 +2456,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"0cfb8fe081dea09de96b842c801a79de111cc182",
+"54be9724746cc0c624bb2a8f4bfc90a096ee7e11",
 "2026-12-24"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -2822,6 +2846,10 @@
 "productions/how-the-grinch-stole-christmas-quarry-theatre/": [
 "8404d907977b2a71d5fa809eb12b23a67f333b0d",
 "2026-12-01"
+],
+"productions/huntly-traverse-theatre/": [
+"3a761787dccc18fa50205ca31a5b62b9edccb1de",
+"2026-12-24"
 ],
 "productions/in-pieces-the-other-palace/": [
 "6d35027c0bae2d5ca155cff10670870b6222bff7",
@@ -3267,6 +3295,10 @@
 "c8e3bc9c92314a7fc7a3434795d3bac6d6689007",
 "2026-12-01"
 ],
+"productions/snuff-traverse-theatre/": [
+"151aad67d5c22562294ab240b7d97452abf7c0e1",
+"2026-12-24"
+],
 "productions/speculations-marylebone-theatre/": [
 "1cf080de5fc9272eb7b3623566e034149d39c0dc",
 "2026-12-01"
@@ -3274,6 +3306,10 @@
 "productions/spitfire-girls-park-theatre/": [
 "1338cb530781ad90f16c4ab5f56e1dc9a5b5c210",
 "2026-12-21"
+],
+"productions/stanley-dundee-rep/": [
+"b877eb3a126fa1cedfd1c4a644c069d5dc9b9323",
+"2026-12-24"
 ],
 "productions/starlight-express/": [
 "c63ee55f2db882f7e543e1abc1348a2148358705",
@@ -3600,7 +3636,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"4cf069417cb3555b0f1e0f466a3ae9cd8102addb",
+"33e8e7dce8d88c7a38f944adc32643e52476de06",
 "2026-12-24"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3702,6 +3738,10 @@
 "venues/duke-of-york-s-theatre-london/": [
 "9b6aa05d2b2cf75dc3ddd88931b416a2f24ba9d6",
 "2026-12-01"
+],
+"venues/dundee-rep-dundee/": [
+"80ab63bb874bd221c3034aedb642e5990cb8042f",
+"2026-12-24"
 ],
 "venues/festival-theatre-chichester/": [
 "072058e3585c8b3c1b4db8479542128417013014",
@@ -4016,8 +4056,8 @@
 "2026-12-01"
 ],
 "venues/traverse-theatre-edinburgh/": [
-"221fb11b80fce764992972c85459365d80da7204",
-"2026-12-01"
+"909c64cceb40165ee86b1a642ea68d9b95ef5821",
+"2026-12-24"
 ],
 "venues/troubadour-canary-wharf-theatre-london/": [
 "f58bb3b135f4da7c388522232db23b73c9d321c3",

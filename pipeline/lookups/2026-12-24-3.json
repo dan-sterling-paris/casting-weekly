@@ -1,0 +1,59 @@
+[
+  {
+    "Production Name": "Snuff",
+    "Venue": "Traverse Theatre, Edinburgh",
+    "Casting Director": "Unknown",
+    "Director": "Fraser Scott",
+    "Writer": "Davey Anderson",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Stanley",
+    "Venue": "Dundee Rep, Dundee",
+    "Casting Director": "Unknown",
+    "Director": "Johnny McKnight",
+    "Writer": "Brian Beacom",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Huntly",
+    "Venue": "Traverse Theatre, Edinburgh",
+    "Casting Director": "Unknown",
+    "Director": "Sally Reid",
+    "Writer": "Lesley Hart; Denise Mina",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ]
+    }
+  }
+]
