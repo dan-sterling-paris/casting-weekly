@@ -3049,5 +3049,19 @@
   "final": "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/",
   "title": "Traverse Theatre announces spring 2027 season",
   "file": "f1216853ca5c4e76.txt"
+ },
+ "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/": {
+  "status": 200,
+  "fetched_at": "2026-12-24T12:47:29Z",
+  "final": "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+  "title": "National Theatre of Scotland unveils 2027 season",
+  "file": "51e68362366080d6.txt"
+ },
+ "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/": {
+  "status": 200,
+  "fetched_at": "2026-12-24T12:47:33Z",
+  "final": "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/",
+  "title": "Ten Years Without Walls: Jackie Wylie’s Radical Scottish Myth",
+  "file": "3b7deb36c54914b4.txt"
  }
 }
