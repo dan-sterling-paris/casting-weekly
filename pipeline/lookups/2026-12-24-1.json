@@ -1,0 +1,59 @@
+[
+  {
+    "Production Name": "Witness",
+    "Venue": "The Pit, Barbican, London",
+    "Casting Director": "Unknown",
+    "Director": "Suzann McLean",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+        "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+        "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season"
+      ],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Romeo & Juliet",
+    "Venue": "The Pit, Barbican, London",
+    "Casting Director": "Unknown",
+    "Director": "Jamie Hale",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+        "https://www.broadwayworld.com/article/Barbican-Reveals-SpringSummer-2027-Theatre-Dance-Season-20260924",
+        "https://www.londonboxoffice.co.uk/news/post/barbican-announces-2027-spring-summer-season"
+      ],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Oliver!",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Matthew Bourne",
+    "Writer": "Lionel Bart",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/oliver-to-embark-on-new-tour-in-2027_1738655/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/oliver-to-embark-on-new-tour-in-2027_1738655/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/oliver-to-embark-on-new-tour-in-2027_1738655/"
+      ]
+    }
+  }
+]

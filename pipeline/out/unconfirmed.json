@@ -570,5 +570,14 @@
    "https://www.theatreroyal.org.uk/events/one-man-two-guvnors/",
    "https://www.whatsonstage.com/news/theatre-royal-bath-unveils-2027-shows-with-one-man-two-guvnors-samuel-west-in-pygmalion-and-more_1737482/"
   ]
+ },
+ {
+  "show": "Oliver!",
+  "role": "Director",
+  "name": "Matthew Bourne",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/oliver-to-embark-on-new-tour-in-2027_1738655/"
+  ]
  }
 ]

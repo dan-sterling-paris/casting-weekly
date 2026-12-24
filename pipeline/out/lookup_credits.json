@@ -9578,5 +9578,35 @@
   "evidence": "Created by ZooCo and Jackson Used, this production tells the remarkable true story of three men who, in 1982, entered a radio competition to win a mobile home by living on a 30-foot billboard beside a motorway.",
   "rule": "K",
   "lookup_file": "2026-12-23-4.json"
+ },
+ {
+  "person": "Suzann McLean",
+  "role": "Director",
+  "production": "Witness (The Pit)",
+  "venue": "The Pit, Barbican, London",
+  "url": "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+  "evidence": "The Pit will also host Witness (4 to 6 March), created in collaboration with Theatre Peckham and Words of Colour and directed by Suzann McLean.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-1.json"
+ },
+ {
+  "person": "Jamie Hale",
+  "role": "Director",
+  "production": "Romeo & Juliet (The Pit)",
+  "venue": "The Pit, Barbican, London",
+  "url": "https://www.whatsonstage.com/news/barbican-announces-its-2027-spring-summer-season_1732582/",
+  "evidence": "CRIPtic Arts will present the world premiere of Romeo & Juliet (13 to 15 May), directed by artistic director Jamie Hale and starring Tatum Swithenbank and Steph Castelete.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-1.json"
+ },
+ {
+  "person": "Lionel Bart",
+  "role": "Writer",
+  "production": "Oliver!",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/oliver-to-embark-on-new-tour-in-2027_1738655/",
+  "evidence": "Lionel Bart’s musical, freely adapted from Charles Dickens’s novel, follows the orphan Oliver Twist, who escapes the workhouse and falls in with Fagin and his gang of pickpockets, led by the Artful Dodger.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-1.json"
  }
 ]
