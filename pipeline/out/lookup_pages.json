@@ -3063,5 +3063,19 @@
   "final": "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/",
   "title": "Ten Years Without Walls: Jackie Wylie’s Radical Scottish Myth",
   "file": "3b7deb36c54914b4.txt"
+ },
+ "https://www.whatsonstage.com/news/musical-about-donald-trumps-mother-and-freya-mavors-playwrighting-debut-in-a-play-a-pie-and-a-pint-2027-season_1739902/": {
+  "status": 200,
+  "fetched_at": "2026-12-24T20:47:26Z",
+  "final": "https://www.whatsonstage.com/news/musical-about-donald-trumps-mother-and-freya-mavors-playwrighting-debut-in-a-play-a-pie-and-a-pint-2027-season_1739902/",
+  "title": "Musical about Donald Trump’s mother and Freya Mavor’s playwrighting debut in A Play, A Pie and A Pint 2027 season",
+  "file": "558e3b612d557a16.txt"
+ },
+ "https://playpiepint.com/whats-on/event/chips/": {
+  "status": 200,
+  "fetched_at": "2026-12-24T20:47:28Z",
+  "final": "https://playpiepint.com/whats-on/event/chips/",
+  "title": "Chips - A Play, A Pie and A Pint",
+  "file": "0a0abd03b1f42e38.txt"
  }
 }

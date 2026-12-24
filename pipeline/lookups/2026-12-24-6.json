@@ -1,0 +1,61 @@
+[
+  {
+    "Production Name": "The Forger",
+    "Venue": "Octagon Theatre, Bolton",
+    "Casting Director": "Unknown",
+    "Director": "Lotte Wakeham",
+    "Writer": "Ben Weatherill",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Egging",
+    "Venue": "Octagon Theatre, Bolton",
+    "Casting Director": "Unknown",
+    "Director": "Jonnie Riordan",
+    "Writer": "Adam Kotwal",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Chips",
+    "Venue": "Òran Mór, Glasgow",
+    "Casting Director": "Unknown",
+    "Director": "Jake Sleet",
+    "Writer": "Ruaraidh Murray",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/musical-about-donald-trumps-mother-and-freya-mavors-playwrighting-debut-in-a-play-a-pie-and-a-pint-2027-season_1739902/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://playpiepint.com/whats-on/event/chips/",
+        "https://www.whatsonstage.com/news/musical-about-donald-trumps-mother-and-freya-mavors-playwrighting-debut-in-a-play-a-pie-and-a-pint-2027-season_1739902/"
+      ],
+      "Writer": [
+        "https://playpiepint.com/whats-on/event/chips/",
+        "https://www.whatsonstage.com/news/musical-about-donald-trumps-mother-and-freya-mavors-playwrighting-debut-in-a-play-a-pie-and-a-pint-2027-season_1739902/"
+      ]
+    }
+  }
+]

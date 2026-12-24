@@ -309,3 +309,6 @@ When Our Time Comes, 2027 National Theatre of Scotland Citizens Theatre Glasgow 
 She's Behind You, 2027 National Theatre of Scotland UK Tour  →  2026-12-24-5.json
 Romeo and Juliet, 2027 Octagon Bolton  →  2026-12-24-5.json
 Educating Rita, 2027 Octagon Bolton  →  2026-12-24-5.json
+The Forger, 2027 Octagon Bolton  →  2026-12-24-6.json
+Egging, 2027 Octagon Bolton  →  2026-12-24-6.json
+Chips, 2027 Oran Mor Glasgow (A Play, A Pie and A Pint)  →  2026-12-24-6.json
