@@ -9768,5 +9768,35 @@
   "evidence": "When Our Time Comes, a new thriller written and directed by Adura Onashile, will premiere in Edinburgh in August 2027, following previews at the Citizens Theatre in Glasgow in July.",
   "rule": "K",
   "lookup_file": "2026-12-24-4.json"
+ },
+ {
+  "person": "John Tiffany",
+  "role": "Director",
+  "production": "She's Behind You (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+  "evidence": "Written and performed by McKnight and directed by John Tiffany, the production explores his experiences of working in pantomime over more than 20 years.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-5.json"
+ },
+ {
+  "person": "Iqbal Khan",
+  "role": "Director",
+  "production": "Romeo and Juliet (Octagon Theatre)",
+  "venue": "Octagon Theatre, Bolton",
+  "url": "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/",
+  "evidence": "Iqbal Khan directs Romeo and Juliet, a co-production with Derby Theatre and Hull Truck Theatre.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-5.json"
+ },
+ {
+  "person": "Kimberley Sykes",
+  "role": "Director",
+  "production": "Educating Rita (Octagon Theatre)",
+  "venue": "Octagon Theatre, Bolton",
+  "url": "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/",
+  "evidence": "Kimberley Sykes, who began her career as an assistant director at the Octagon, makes her main stage directing debut at the theatre with Willy Russell’s Educating Rita.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-5.json"
  }
 ]

@@ -306,3 +306,6 @@ Huntly, 2027 Traverse Theatre Edinburgh and Dundee Rep  →  2026-12-24-3.json
 A Christmas Carol, 2027 Dundee Rep  →  2026-12-24-4.json
 The Trick Is to Keep Breathing, 2027 National Theatre of Scotland tour  →  2026-12-24-4.json
 When Our Time Comes, 2027 National Theatre of Scotland Citizens Theatre Glasgow  →  2026-12-24-4.json
+She's Behind You, 2027 National Theatre of Scotland UK Tour  →  2026-12-24-5.json
+Romeo and Juliet, 2027 Octagon Bolton  →  2026-12-24-5.json
+Educating Rita, 2027 Octagon Bolton  →  2026-12-24-5.json

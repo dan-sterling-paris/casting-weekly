@@ -588,5 +588,23 @@
   "urls": [
    "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
   ]
+ },
+ {
+  "show": "She's Behind You",
+  "role": "Writer",
+  "name": "Johnny McKnight",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/"
+  ]
+ },
+ {
+  "show": "Educating Rita",
+  "role": "Writer",
+  "name": "Willy Russell",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+  ]
  }
 ]
