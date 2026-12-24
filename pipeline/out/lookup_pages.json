@@ -3028,5 +3028,19 @@
   "final": "https://www.whatsonstage.com/news/oliver-to-embark-on-new-tour-in-2027_1738655/",
   "title": "Oliver! to embark on new tour in 2027",
   "file": "068b1e0939805c59.txt"
+ },
+ "https://www.whatsonstage.com/news/the-full-monty-reveals-initial-cast-for-30th-anniversary-tour_1723536/": {
+  "status": 200,
+  "fetched_at": "2026-12-24T04:47:21Z",
+  "final": "https://www.whatsonstage.com/news/the-full-monty-reveals-initial-cast-for-30th-anniversary-tour_1723536/",
+  "title": "The Full Monty reveals initial cast for 30th anniversary tour",
+  "file": "a6d8501f039a9322.txt"
+ },
+ "https://www.bradford-theatres.co.uk/news/cast-announced-for-the-major-national-tour-of-simon-beaufoys-the-full-monty": {
+  "status": 200,
+  "fetched_at": "2026-12-24T04:47:23Z",
+  "final": "https://www.bradford-theatres.co.uk/news/cast-announced-for-the-major-national-tour-of-simon-beaufoys-the-full-monty",
+  "title": "Cast announced for the major national tour of Simon Beaufoy’s The Full Monty | Bradford Theatres",
+  "file": "42b378da5c4ffd72.txt"
  }
 }

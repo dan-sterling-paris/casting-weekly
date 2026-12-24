@@ -9608,5 +9608,35 @@
   "evidence": "Lionel Bart’s musical, freely adapted from Charles Dickens’s novel, follows the orphan Oliver Twist, who escapes the workhouse and falls in with Fagin and his gang of pickpockets, led by the Artful Dodger.",
   "rule": "K",
   "lookup_file": "2026-12-24-1.json"
+ },
+ {
+  "person": "Marc Frankum",
+  "role": "Casting director",
+  "production": "The Full Monty (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/the-full-monty-reveals-initial-cast-for-30th-anniversary-tour_1723536/",
+  "evidence": "The casting director is Marc Frankum and the children’s casting director is Carolan Copley-Tucci.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-2.json"
+ },
+ {
+  "person": "Michael Gyngell",
+  "role": "Director",
+  "production": "The Full Monty (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/the-full-monty-reveals-initial-cast-for-30th-anniversary-tour_1723536/",
+  "evidence": "This production will be directed by Michael Gyngell, with choreography and intimacy direction by Ian West, the resident director is Rachel Heyburn, set and costume design is by Jasmine Swann, lighting design is by Andrew Exeter, and sound design is by Chris Whybrow.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-2.json"
+ },
+ {
+  "person": "Simon Beaufoy",
+  "role": "Writer",
+  "production": "The Full Monty (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.bradford-theatres.co.uk/news/cast-announced-for-the-major-national-tour-of-simon-beaufoys-the-full-monty",
+  "evidence": "Simon Beaufoy is an Academy Award–winning British screenwriter who won the Oscar for Best Adapted Screenplay for Slumdog Millionaire.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-2.json"
  }
 ]
