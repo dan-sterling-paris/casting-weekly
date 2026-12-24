@@ -1,0 +1,57 @@
+[
+  {
+    "Production Name": "She's Behind You",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "John Tiffany",
+    "Writer": "Johnny McKnight",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Romeo and Juliet",
+    "Venue": "Octagon Theatre, Bolton",
+    "Casting Director": "Unknown",
+    "Director": "Iqbal Khan",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Educating Rita",
+    "Venue": "Octagon Theatre, Bolton",
+    "Casting Director": "Unknown",
+    "Director": "Kimberley Sykes",
+    "Writer": "Willy Russell",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/bolton-octagon-announces-60th-anniversary-season-with-sunset-boulevard-educating-rita-and-more_1732868/"
+      ]
+    }
+  }
+]
