@@ -299,3 +299,4 @@ Three Men on a Billboard, 2027 Barbican London  →  2026-12-23-4.json
 Witness, 2027 Barbican London  →  2026-12-24-1.json
 Romeo & Juliet, 2027 Barbican London  →  2026-12-24-1.json
 Oliver!, 2027 UK Tour  →  2026-12-24-1.json
+The Full Monty, 2027 UK Tour  →  2026-12-24-2.json
