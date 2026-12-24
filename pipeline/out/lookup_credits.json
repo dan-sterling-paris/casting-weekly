@@ -9698,5 +9698,75 @@
   "evidence": "August sees the arrival of Huntly, co-created and written by Lesley Hart and Denise Mina, based on Mina’s novella Rizzio and directed by Sally Reid.",
   "rule": "K",
   "lookup_file": "2026-12-24-3.json"
+ },
+ {
+  "person": "Andrew Panton",
+  "role": "Director",
+  "production": "A Christmas Carol (Dundee Rep)",
+  "venue": "Dundee Rep, Dundee",
+  "url": "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/",
+  "evidence": "At Christmas, the venue will revive A Christmas Carol, its musical adaptation of Charles Dickens’ novel, created by Noisemaker, the writing and composing partnership of Scott Gilmour and Claire McKenzie (responsible for hit musical Ceilidh), and directed by Andrew Panton.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-4.json"
+ },
+ {
+  "person": "Scott Gilmour",
+  "role": "Writer",
+  "production": "A Christmas Carol (Dundee Rep)",
+  "venue": "Dundee Rep, Dundee",
+  "url": "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/",
+  "evidence": "At Christmas, the venue will revive A Christmas Carol, its musical adaptation of Charles Dickens’ novel, created by Noisemaker, the writing and composing partnership of Scott Gilmour and Claire McKenzie (responsible for hit musical Ceilidh), and directed by Andrew Panton.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-4.json"
+ },
+ {
+  "person": "Claire McKenzie",
+  "role": "Writer",
+  "production": "A Christmas Carol (Dundee Rep)",
+  "venue": "Dundee Rep, Dundee",
+  "url": "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/",
+  "evidence": "At Christmas, the venue will revive A Christmas Carol, its musical adaptation of Charles Dickens’ novel, created by Noisemaker, the writing and composing partnership of Scott Gilmour and Claire McKenzie (responsible for hit musical Ceilidh), and directed by Andrew Panton.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-4.json"
+ },
+ {
+  "person": "Caroline Hall",
+  "role": "Director",
+  "production": "The Trick Is to Keep Breathing",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+  "evidence": "The programme will include The Trick Is to Keep Breathing, adapted by Michael Boyd from Janice Galloway’s 1990 novel and directed by Caroline Hall.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-4.json"
+ },
+ {
+  "person": "Michael Boyd",
+  "role": "Writer",
+  "production": "The Trick Is to Keep Breathing",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+  "evidence": "The programme will include The Trick Is to Keep Breathing, adapted by Michael Boyd from Janice Galloway’s 1990 novel and directed by Caroline Hall.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-4.json"
+ },
+ {
+  "person": "Adura Onashile",
+  "role": "Director",
+  "production": "When Our Time Comes (Citizens Theatre)",
+  "venue": "Citizens Theatre, Glasgow",
+  "url": "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+  "evidence": "When Our Time Comes, a new thriller written and directed by Adura Onashile, will premiere in Edinburgh in August 2027, following previews at the Citizens Theatre in Glasgow in July.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-4.json"
+ },
+ {
+  "person": "Adura Onashile",
+  "role": "Writer",
+  "production": "When Our Time Comes (Citizens Theatre)",
+  "venue": "Citizens Theatre, Glasgow",
+  "url": "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+  "evidence": "When Our Time Comes, a new thriller written and directed by Adura Onashile, will premiere in Edinburgh in August 2027, following previews at the Citizens Theatre in Glasgow in July.",
+  "rule": "K",
+  "lookup_file": "2026-12-24-4.json"
  }
 ]

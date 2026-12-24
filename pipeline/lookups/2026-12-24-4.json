@@ -1,0 +1,65 @@
+[
+  {
+    "Production Name": "A Christmas Carol",
+    "Venue": "Dundee Rep, Dundee",
+    "Casting Director": "Unknown",
+    "Director": "Andrew Panton",
+    "Writer": "Scott Gilmour; Claire McKenzie",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/dundee-rep-and-scottish-dance-theatre-announce-2027-season-including-stanley-baxter-play_1737529/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Trick Is to Keep Breathing",
+    "Venue": "Scotland tour",
+    "Casting Director": "Unknown",
+    "Director": "Caroline Hall",
+    "Writer": "Adapted by Michael Boyd from the novel by Janice Galloway",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+        "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+        "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+        "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/"
+      ]
+    }
+  },
+  {
+    "Production Name": "When Our Time Comes",
+    "Venue": "Citizens Theatre, Glasgow",
+    "Casting Director": "Unknown",
+    "Director": "Adura Onashile",
+    "Writer": "Adura Onashile",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+        "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+        "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/national-theatre-of-scotland-unveils-2027-season_1737221/",
+        "https://theqr.co.uk/2026/11/24/ten-years-without-walls-jackie-wylies-radical-scottish-myth/"
+      ]
+    }
+  }
+]

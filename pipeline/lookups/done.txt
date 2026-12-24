@@ -303,3 +303,6 @@ The Full Monty, 2027 UK Tour  →  2026-12-24-2.json
 Snuff, 2027 Traverse Theatre Edinburgh  →  2026-12-24-3.json
 Stanley, 2027 Dundee Rep  →  2026-12-24-3.json
 Huntly, 2027 Traverse Theatre Edinburgh and Dundee Rep  →  2026-12-24-3.json
+A Christmas Carol, 2027 Dundee Rep  →  2026-12-24-4.json
+The Trick Is to Keep Breathing, 2027 National Theatre of Scotland tour  →  2026-12-24-4.json
+When Our Time Comes, 2027 National Theatre of Scotland Citizens Theatre Glasgow  →  2026-12-24-4.json

@@ -1,10 +1,10 @@
 {
 "": [
-"32788a1671054ac3a0e48f579cd6503b43a32149",
+"af4a6815c54ae0bd657495706d6533edc19ba919",
 "2026-12-24"
 ],
 "about/": [
-"a0c6f1eedf59d17be4348c978dc370a388960464",
+"0abc817b6cffccb72173e2cc55e5f1f7933cf193",
 "2026-12-24"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-24"
 ],
 "corrections/": [
-"9a779c36d06da0259f06b3260835a789e181ad93",
+"536188b409d037eddb683026e2df01ffe03817f4",
 "2026-12-24"
 ],
 "people/": [
-"021cd013a720be05c30b8c258ebd35dfec6ffed0",
+"96c48aebdf4e5b8b09983df85309e2a26eb7f3aa",
 "2026-12-24"
 ],
 "people/aarian-mehrabani/": [
@@ -46,6 +46,10 @@
 "people/adolph-green/": [
 "21dd4aedd8f0502d9528e67fbbf7d9c0f648de21",
 "2026-12-01"
+],
+"people/adura-onashile/": [
+"1acc487fc0441ff3605996bfbaaae2dd48a90cee",
+"2026-12-24"
 ],
 "people/alain-boublil/": [
 "430003304c34be576dfe1ec3ef199bee6304ed21",
@@ -138,6 +142,10 @@
 "people/andrew-lloyd-webber/": [
 "31f0779b83ac9ec39686f10a32cb84e1333d4a5e",
 "2026-12-01"
+],
+"people/andrew-panton/": [
+"55661bf85dbe3b94ce370abb1bb7e87faf05bfbc",
+"2026-12-24"
 ],
 "people/andrew-pollard/": [
 "72a8f9901913fce3ec3cdd3a51cec004659d792c",
@@ -331,6 +339,10 @@
 "359a2dd0181dd617abb6c753c2ac0759e02f2e0b",
 "2026-12-23"
 ],
+"people/caroline-hall/": [
+"b81e0a9cee4ed1851eb3bf7bdf8ca46fff1c3214",
+"2026-12-24"
+],
 "people/caroline-jay-ranger/": [
 "70936d93a04bc9a9b741f6efb200709afc97b688",
 "2026-12-01"
@@ -438,6 +450,10 @@
 "people/cindy-tolan/": [
 "6d647cce68bc5c44c01937a959881f47966d276f",
 "2026-12-01"
+],
+"people/claire-mckenzie/": [
+"326eec4cb4f76255ee7162553ca1a7f594b7c7a0",
+"2026-12-24"
 ],
 "people/claire-o-reilly/": [
 "bff687d666334edd7f1feb6cfb583e0242819a6f",
@@ -1611,6 +1627,10 @@
 "f09a41c2320093a64050b22ea47e34e47272478a",
 "2026-12-01"
 ],
+"people/michael-boyd/": [
+"455c93b4cc024e6b84b12f5643b096f6aeca78cf",
+"2026-12-24"
+],
 "people/michael-buffong/": [
 "e852adb2ab2ee35d9a48bc97a88283b9a158da77",
 "2026-12-07"
@@ -2107,6 +2127,10 @@
 "8ecab0b9c53e57dcab3ce7e49c41ce2cd0446a72",
 "2026-12-01"
 ],
+"people/scott-gilmour/": [
+"c357da48b68f31ce5fdaf1a12156bbc55543a485",
+"2026-12-24"
+],
 "people/scott-wittman/": [
 "8e1d01fd5e00bfeccef81f1be1f315109d6cfb6a",
 "2026-12-01"
@@ -2456,24 +2480,28 @@
 "2026-12-01"
 ],
 "productions/": [
-"54be9724746cc0c624bb2a8f4bfc90a096ee7e11",
+"de5d54e0f38fdbdc83d1ca00cd528a76fffeaf5b",
 "2026-12-24"
 ],
 "productions/32-peak-street-arcola-theatre/": [
 "1e9694e0f15207f3f3169c3f469f5758c219a7bc",
 "2026-12-22"
 ],
+"productions/a-christmas-carol-dundee-rep/": [
+"2ad991363bf99230476def259d8d7006400662cb",
+"2026-12-24"
+],
 "productions/a-christmas-carol-lowry/": [
-"9b0ccd5abac441e9de4b8459f3083a82df1fbfb4",
-"2026-12-01"
+"3181061aa816221814ebf6fb026748892f7bde64",
+"2026-12-24"
 ],
 "productions/a-christmas-carol-royal-lyceum-theatre/": [
-"71656698fa40ad2228f579ac453f6da9175a6400",
-"2026-12-01"
+"117685bb16f572e6d6357e1b64d1a4bdc67d6fa4",
+"2026-12-24"
 ],
 "productions/a-christmas-carol-the-old-vic/": [
-"b7f46e85859bf41ef4b95e1af15abcd5595841cb",
-"2026-12-01"
+"47a3f3a3038c927806009b59d6b50097f3fd4b3b",
+"2026-12-24"
 ],
 "productions/a-doll-s-house-theatr-clwyd/": [
 "bd4bea8fb40dbb0373b326f5a00dfae3e0ce7c2f",
@@ -3543,6 +3571,10 @@
 "82b7c49c8da30798cda2cde21ed4b9e7555b0304",
 "2026-12-01"
 ],
+"productions/the-trick-is-to-keep-breathing/": [
+"b7d58b115409fe84e2ff5c8d6593e6ee2f55d23b",
+"2026-12-24"
+],
 "productions/the-truth-theatre-royal-haymarket/": [
 "f70ffbe1febdcca6493b267cc1ae7deaf9a8272a",
 "2026-12-07"
@@ -3619,6 +3651,10 @@
 "8d8a78c218fceebec11764f1b1fbd4455b9f912e",
 "2026-12-11"
 ],
+"productions/when-our-time-comes-citizens-theatre/": [
+"8207641d23f2b181829812b065d425a68da4cb88",
+"2026-12-24"
+],
 "productions/who-s-afraid-of-virginia-woolf-sohoplace/": [
 "1ff57d9b6258113429e1c898d8729e416846f9da",
 "2026-12-01"
@@ -3636,7 +3672,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"33e8e7dce8d88c7a38f944adc32643e52476de06",
+"ad9a0d6aab8ffacc4ee347d575a5a704d760ecb3",
 "2026-12-24"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3704,8 +3740,8 @@
 "2026-12-01"
 ],
 "venues/citizens-theatre-glasgow/": [
-"8bcf2803a9d5e7823ed298be6732bda1694fa3fe",
-"2026-12-15"
+"5546116cda0a7f27f02d7c4e46fb3f2ca2efe5ea",
+"2026-12-24"
 ],
 "venues/criterion-theatre-london/": [
 "aca67ee97038ad28de6ebb751ddf774ac4f0b7e1",
@@ -3740,7 +3776,7 @@
 "2026-12-01"
 ],
 "venues/dundee-rep-dundee/": [
-"80ab63bb874bd221c3034aedb642e5990cb8042f",
+"7202553e890c5c1790c4bb050ee2e0c4936400d4",
 "2026-12-24"
 ],
 "venues/festival-theatre-chichester/": [
