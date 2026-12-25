@@ -3077,5 +3077,26 @@
   "final": "https://playpiepint.com/whats-on/event/chips/",
   "title": "Chips - A Play, A Pie and A Pint",
   "file": "0a0abd03b1f42e38.txt"
+ },
+ "https://playpiepint.com/whats-on/event/magnificat/": {
+  "status": 200,
+  "fetched_at": "2026-12-25T00:47:33Z",
+  "final": "https://playpiepint.com/whats-on/event/magnificat/",
+  "title": "Magnificat - A Play, A Pie and A Pint",
+  "file": "734e8aaeb88c98f2.txt"
+ },
+ "https://playpiepint.com/whats-on/event/something-not-yet/": {
+  "status": 200,
+  "fetched_at": "2026-12-25T00:47:35Z",
+  "final": "https://playpiepint.com/whats-on/event/something-not-yet/",
+  "title": "Something, Not Yet - A Play, A Pie and A Pint",
+  "file": "414d352445971d2a.txt"
+ },
+ "https://playpiepint.com/whats-on/event/fang/": {
+  "status": 200,
+  "fetched_at": "2026-12-25T00:47:37Z",
+  "final": "https://playpiepint.com/whats-on/event/fang/",
+  "title": "Fang - A Play, A Pie and A Pint",
+  "file": "b670d7e086403d56.txt"
  }
 }
