@@ -11,4 +11,3 @@
 # Added 2026-12-21 (weekday refill)
 # Added 2026-12-23 (weekday refill)
 # Added 2026-12-24 (weekday refill)
-Sellout, 2027 Oran Mor Glasgow (A Play, A Pie and A Pint)
