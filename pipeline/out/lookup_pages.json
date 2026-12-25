@@ -3119,5 +3119,12 @@
   "final": "https://playpiepint.com/whats-on/event/tide/",
   "title": "Tide - A Play, A Pie and A Pint",
   "file": "d07a2430a279ed5a.txt"
+ },
+ "https://playpiepint.com/whats-on/event/sellout/": {
+  "status": 200,
+  "fetched_at": "2026-12-25T08:47:17Z",
+  "final": "https://playpiepint.com/whats-on/event/sellout/",
+  "title": "Sellout - A Play, A Pie and A Pint",
+  "file": "c069fa32dbc415b7.txt"
  }
 }

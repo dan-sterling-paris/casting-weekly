@@ -9988,5 +9988,25 @@
   "evidence": "Creative Team / Nicola McCartney",
   "rule": "K",
   "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Shilpa T-Hyland",
+  "role": "Director",
+  "production": "Sellout (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/sellout/",
+  "evidence": "Shilpa T-Hyland / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-25-3.json"
+ },
+ {
+  "person": "Niall Moorjani",
+  "role": "Writer",
+  "production": "Sellout (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/sellout/",
+  "evidence": "Creative Team / Niall Moorjani",
+  "rule": "K",
+  "lookup_file": "2026-12-25-3.json"
  }
 ]
