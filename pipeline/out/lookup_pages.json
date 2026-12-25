@@ -3098,5 +3098,26 @@
   "final": "https://playpiepint.com/whats-on/event/fang/",
   "title": "Fang - A Play, A Pie and A Pint",
   "file": "b670d7e086403d56.txt"
+ },
+ "https://playpiepint.com/whats-on/event/mother-mary-a-trumped-up-tale/": {
+  "status": 200,
+  "fetched_at": "2026-12-25T04:47:23Z",
+  "final": "https://playpiepint.com/whats-on/event/mother-mary-a-trumped-up-tale/",
+  "title": "Mother Mary: A Trumped Up Tale - A Play, A Pie and A Pint",
+  "file": "64aae3446270c634.txt"
+ },
+ "https://playpiepint.com/whats-on/event/the-artist-wishes-to-distance-herself-from-past-statements/": {
+  "status": 200,
+  "fetched_at": "2026-12-25T04:47:25Z",
+  "final": "https://playpiepint.com/whats-on/event/the-artist-wishes-to-distance-herself-from-past-statements/",
+  "title": "The Artist Wishes to Distance Herself... - A Play, A Pie and A Pint",
+  "file": "da0efe90f43417fd.txt"
+ },
+ "https://playpiepint.com/whats-on/event/tide/": {
+  "status": 200,
+  "fetched_at": "2026-12-25T04:47:27Z",
+  "final": "https://playpiepint.com/whats-on/event/tide/",
+  "title": "Tide - A Play, A Pie and A Pint",
+  "file": "d07a2430a279ed5a.txt"
  }
 }
