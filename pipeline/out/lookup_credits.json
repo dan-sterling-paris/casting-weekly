@@ -9838,5 +9838,65 @@
   "evidence": "Creative Team / Ruaraidh Murray",
   "rule": "K",
   "lookup_file": "2026-12-24-6.json"
+ },
+ {
+  "person": "Chris Stuart Wilson",
+  "role": "Director",
+  "production": "Magnificat (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/magnificat/",
+  "evidence": "Chris Stuart Wilson / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-25-1.json"
+ },
+ {
+  "person": "Samuel Macdonald",
+  "role": "Writer",
+  "production": "Magnificat (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/magnificat/",
+  "evidence": "Creative Team / Samuel Macdonald",
+  "rule": "K",
+  "lookup_file": "2026-12-25-1.json"
+ },
+ {
+  "person": "Emily Aboud",
+  "role": "Director",
+  "production": "Something, Not Yet (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/something-not-yet/",
+  "evidence": "Emily Aboud / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-25-1.json"
+ },
+ {
+  "person": "Freya Mavor",
+  "role": "Writer",
+  "production": "Something, Not Yet (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/something-not-yet/",
+  "evidence": "Creative Team / Freya Mavor",
+  "rule": "K",
+  "lookup_file": "2026-12-25-1.json"
+ },
+ {
+  "person": "Fraser Scott",
+  "role": "Director",
+  "production": "Fang (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/fang/",
+  "evidence": "Fraser Scott / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-25-1.json"
+ },
+ {
+  "person": "Uma Nada-Rajah",
+  "role": "Writer",
+  "production": "Fang (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/fang/",
+  "evidence": "Creative Team / Uma Nada-Rajah",
+  "rule": "K",
+  "lookup_file": "2026-12-25-1.json"
  }
 ]

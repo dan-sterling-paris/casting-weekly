@@ -1,23 +1,23 @@
 {
 "": [
-"6c9a1bf0dfd16a5740467ff531a4d90ca83a39e2",
-"2026-12-24"
+"91134f4a4e7e0d6f26a6cf023a990965aed70b0d",
+"2026-12-25"
 ],
 "about/": [
-"8b9ca06760b1526cadc62167297bff333c39bb3a",
-"2026-12-24"
+"ea32364a625bbc9ce10d15c0bf72caa2510e3f50",
+"2026-12-25"
 ],
 "casting-directors/": [
 "adc9a4946e2dffec4f114cb04fe2bde81da018b8",
 "2026-12-24"
 ],
 "corrections/": [
-"6e807c9c92e5be450ff88a3342c62b01b7c68bde",
-"2026-12-24"
+"458694590228c1990e9ce9a7011abb5a3e16cf63",
+"2026-12-25"
 ],
 "people/": [
-"711601b0ba3cc2ec25a5380d9a27357db3697e87",
-"2026-12-24"
+"58d1d4902ed1a944f043571414d7de0ea5d766d2",
+"2026-12-25"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -427,6 +427,10 @@
 "7e96c8637ff318855a791f1c94ed15a0adb71f9b",
 "2026-12-15"
 ],
+"people/chris-stuart-wilson/": [
+"ea7a25c90cd406bca3f35596765d1c50f660505d",
+"2026-12-25"
+],
 "people/christine-jones/": [
 "89137701c0d77c24f24429c085e8ba63c477c2f5",
 "2026-12-01"
@@ -651,6 +655,10 @@
 "19619896328fe56ab71b828da18372aaede0f4ed",
 "2026-12-01"
 ],
+"people/emily-aboud/": [
+"438da6a48f9ab8b0d3431fa57baa669b7c0ece5a",
+"2026-12-25"
+],
 "people/emily-burns/": [
 "34f5c99a7e4728036318131600965928975b0daf",
 "2026-12-03"
@@ -748,8 +756,8 @@
 "2026-12-01"
 ],
 "people/fraser-scott/": [
-"ce28619ce2d2e52ce18cfae5010fbd56edcb32f8",
-"2026-12-24"
+"5d765b563bc7a4969fb16035e1848736c5b6beac",
+"2026-12-25"
 ],
 "people/fred-ebb/": [
 "23d5096392addfb91590dcaa4b0eb5b7664311ef",
@@ -758,6 +766,10 @@
 "people/frederick-loewe/": [
 "b5a0911c113ec3a1d4228375139a97ead426862c",
 "2026-12-01"
+],
+"people/freya-mavor/": [
+"4f526b7aa545ef887d2b1c935dff7e0a48413c50",
+"2026-12-25"
 ],
 "people/garry-marshall/": [
 "8eb1efe4b89891c22bd73d9fba81e92844b598d9",
@@ -2111,6 +2123,10 @@
 "864ec267ddc3e562820462581aee147746b54e6a",
 "2026-12-11"
 ],
+"people/samuel-macdonald/": [
+"dce195c1bad89fbdaac293b9c30c161e65e38949",
+"2026-12-25"
+],
 "people/sarah-frankcom/": [
 "6f46f1e2f45568168981a9f0a12a238a805014a9",
 "2026-12-15"
@@ -2399,6 +2415,10 @@
 "1b466ebca826cc14e15f2911eaf4891546997f37",
 "2026-12-08"
 ],
+"people/uma-nada-rajah/": [
+"a25a7db5dfb18675170d5c861af43a1ac22dc4cd",
+"2026-12-25"
+],
 "people/ursula-rani-sarma/": [
 "5ac581b195292c66514810c6b14efcfc7b2500b7",
 "2026-12-11"
@@ -2496,8 +2516,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"6536478d0e642fe86ce6be1ddabae876bb183e0e",
-"2026-12-24"
+"99cc4f993854e73f481804cb46aef6ce3147b17e",
+"2026-12-25"
 ],
 "productions/32-peak-street-arcola-theatre/": [
 "1e9694e0f15207f3f3169c3f469f5758c219a7bc",
@@ -2823,6 +2843,10 @@
 "eb19cd44e5d9e5cdef40f9f437e712dfbaa8edee",
 "2026-12-07"
 ],
+"productions/fang-oran-mor/": [
+"929ba4127855440ae1ef9e084a58977962abfed3",
+"2026-12-25"
+],
 "productions/fly-you-fools-southwark-playhouse-borough/": [
 "8dc73d0e1cc8c67c995ba7e1d5870d0173c23013",
 "2026-12-01"
@@ -3026,6 +3050,10 @@
 "productions/magic-mike-live-hippodrome-casino/": [
 "1a40f278beda661cc1f4f0bbf54ca981cf453752",
 "2026-12-01"
+],
+"productions/magnificat-oran-mor/": [
+"6f5716bd5ad51612358f55d758518a444206bf07",
+"2026-12-25"
 ],
 "productions/major-olivier-theatre/": [
 "5f884c3ef9a16fb1a04ff853f5c7a0a0b960ad81",
@@ -3362,6 +3390,10 @@
 "productions/snuff-traverse-theatre/": [
 "151aad67d5c22562294ab240b7d97452abf7c0e1",
 "2026-12-24"
+],
+"productions/something-not-yet-oran-mor/": [
+"03a3a51b45e83d3a42810281671850ca2bf18352",
+"2026-12-25"
 ],
 "productions/speculations-marylebone-theatre/": [
 "1cf080de5fc9272eb7b3623566e034149d39c0dc",
@@ -3712,8 +3744,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"4c5cd7a5103caf71b55f6fcbd433b477cf69665f",
-"2026-12-24"
+"1fce0df7d39230cd78e9083b223a1f492ce2d5e4",
+"2026-12-25"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3980,8 +4012,8 @@
 "2026-12-07"
 ],
 "venues/oran-mor-glasgow/": [
-"e8ec053a9ef5b35ab5af481a42d969e0c0acb4a6",
-"2026-12-24"
+"cdc2a8b90f63d9138dbf32a90b7c3180a3c73b0d",
+"2026-12-25"
 ],
 "venues/orange-tree-theatre-richmond/": [
 "30aabd4599d77814b11090d23aad6c48f8cdfb62",
