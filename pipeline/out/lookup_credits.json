@@ -9898,5 +9898,95 @@
   "evidence": "Creative Team / Uma Nada-Rajah",
   "rule": "K",
   "lookup_file": "2026-12-25-1.json"
+ },
+ {
+  "person": "Catriona MacLeod",
+  "role": "Director",
+  "production": "Mother Mary: A Trumped Up Tale (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/mother-mary-a-trumped-up-tale/",
+  "evidence": "Catriona MacLeod / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Gus Gowland",
+  "role": "Writer",
+  "production": "Mother Mary: A Trumped Up Tale (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/mother-mary-a-trumped-up-tale/",
+  "evidence": "Creative Team / Gus Gowland",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Gus Gowland",
+  "role": "Composer",
+  "production": "Mother Mary: A Trumped Up Tale (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/mother-mary-a-trumped-up-tale/",
+  "evidence": "Book, music and lyrics by Gus Gowland",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Gus Gowland",
+  "role": "Lyricist",
+  "production": "Mother Mary: A Trumped Up Tale (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/mother-mary-a-trumped-up-tale/",
+  "evidence": "Book, music and lyrics by Gus Gowland",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Jim Manganello",
+  "role": "Director",
+  "production": "The Artist Wishes to Distance Herself from Past Statements (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/the-artist-wishes-to-distance-herself-from-past-statements/",
+  "evidence": "Jim Manganello / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Kieran Hurley",
+  "role": "Writer",
+  "production": "The Artist Wishes to Distance Herself from Past Statements (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/the-artist-wishes-to-distance-herself-from-past-statements/",
+  "evidence": "Creative Team / Kieran Hurley",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Julia Taudevin",
+  "role": "Writer",
+  "production": "The Artist Wishes to Distance Herself from Past Statements (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/the-artist-wishes-to-distance-herself-from-past-statements/",
+  "evidence": "Julia Taudevin / Writer",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Laila Noble",
+  "role": "Director",
+  "production": "Tide (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/tide/",
+  "evidence": "Laila Noble / Director",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
+ },
+ {
+  "person": "Nicola McCartney",
+  "role": "Writer",
+  "production": "Tide (Òran Mór)",
+  "venue": "Òran Mór, Glasgow",
+  "url": "https://playpiepint.com/whats-on/event/tide/",
+  "evidence": "Creative Team / Nicola McCartney",
+  "rule": "K",
+  "lookup_file": "2026-12-25-2.json"
  }
 ]
