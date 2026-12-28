@@ -12,9 +12,6 @@
 # Added 2026-12-23 (weekday refill)
 # Added 2026-12-24 (weekday refill)
 # Added 2026-12-28 (weekday refill)
-Slim Club! The Musical, 2027 Hull Truck Theatre
-The Seagull, 2027 Sam Wanamaker Playhouse London
-King John, 2027 Sam Wanamaker Playhouse London
 Born With Teeth, 2027 RSC Stratford-upon-Avon
 The Great Indaba, 2027 National Theatre Olivier London
 Suddenly Last Summer, 2027 National Theatre London

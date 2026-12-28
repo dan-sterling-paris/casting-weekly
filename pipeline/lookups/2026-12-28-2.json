@@ -1,0 +1,67 @@
+[
+  {
+    "Production Name": "The Seagull",
+    "Venue": "Sam Wanamaker Playhouse, London",
+    "Casting Director": "Becky Paris",
+    "Director": "Caroline Steinbeis",
+    "Writer": "Translated by Rory Mullarkey",
+    "Sources": {
+      "Venue": [
+        "https://www.shakespearesglobe.com/whats-on/the-seagull/",
+        "https://www.whatsonstage.com/news/shakespeares-globe-confirms-company-for-the-seagull_1738752/"
+      ],
+      "Casting Director": [
+        "https://www.shakespearesglobe.com/whats-on/the-seagull/",
+        "https://www.whatsonstage.com/news/shakespeares-globe-confirms-company-for-the-seagull_1738752/"
+      ],
+      "Director": [
+        "https://www.shakespearesglobe.com/whats-on/the-seagull/",
+        "https://www.whatsonstage.com/news/shakespeares-globe-confirms-company-for-the-seagull_1738752/"
+      ],
+      "Writer": [
+        "https://www.shakespearesglobe.com/whats-on/the-seagull/",
+        "https://www.whatsonstage.com/news/shakespeares-globe-confirms-company-for-the-seagull_1738752/"
+      ]
+    }
+  },
+  {
+    "Production Name": "King John",
+    "Venue": "Sam Wanamaker Playhouse, London",
+    "Casting Director": "Unknown",
+    "Director": "Jaz Woodcock-Stewart",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.shakespearesglobe.com/whats-on/king-john/",
+        "https://www.londontheatre.co.uk/theatre-news/news/shakespeares-globe-announces-2026-27-winter-season"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.shakespearesglobe.com/whats-on/king-john/",
+        "https://www.londontheatre.co.uk/theatre-news/news/shakespeares-globe-announces-2026-27-winter-season"
+      ],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Slim Club! The Musical",
+    "Venue": "Hull Truck Theatre, Hull",
+    "Casting Director": "Unknown",
+    "Director": "Tom Saunders",
+    "Writer": "Maureen Lennon",
+    "Sources": {
+      "Venue": [
+        "https://www.hulltruck.co.uk/whats-on/musicals/slim-club-the-musical/",
+        "https://www.whatsonstage.com/news/hull-truck-theatre-announces-2027-season-of-new-writing_1737123/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.hulltruck.co.uk/whats-on/musicals/slim-club-the-musical/",
+        "https://www.whatsonstage.com/news/hull-truck-theatre-announces-2027-season-of-new-writing_1737123/"
+      ],
+      "Writer": [
+        "https://www.hulltruck.co.uk/whats-on/musicals/slim-club-the-musical/"
+      ]
+    }
+  }
+]

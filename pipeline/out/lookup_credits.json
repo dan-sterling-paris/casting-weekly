@@ -10078,5 +10078,55 @@
   "evidence": "Written by Lydia Marchant",
   "rule": "K",
   "lookup_file": "2026-12-28-1.json"
+ },
+ {
+  "person": "Becky Paris",
+  "role": "Casting director",
+  "production": "The Seagull (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/the-seagull/",
+  "evidence": "Casting Director / Becky Paris CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-28-2.json"
+ },
+ {
+  "person": "Caroline Steinbeis",
+  "role": "Director",
+  "production": "The Seagull (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/the-seagull/",
+  "evidence": "Director / Caroline Steinbeis",
+  "rule": "K",
+  "lookup_file": "2026-12-28-2.json"
+ },
+ {
+  "person": "Jaz Woodcock-Stewart",
+  "role": "Director",
+  "production": "King John (Sam Wanamaker Playhouse)",
+  "venue": "Sam Wanamaker Playhouse, London",
+  "url": "https://www.shakespearesglobe.com/whats-on/king-john/",
+  "evidence": "Director / Jaz Woodcock-Stewart",
+  "rule": "K",
+  "lookup_file": "2026-12-28-2.json"
+ },
+ {
+  "person": "Tom Saunders",
+  "role": "Director",
+  "production": "Slim Club! The Musical (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/musicals/slim-club-the-musical/",
+  "evidence": "Directed by Tom Saunders",
+  "rule": "K",
+  "lookup_file": "2026-12-28-2.json"
+ },
+ {
+  "person": "Maureen Lennon",
+  "role": "Writer",
+  "production": "Slim Club! The Musical (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/musicals/slim-club-the-musical/",
+  "evidence": "Written by Maureen Lennon",
+  "rule": "K",
+  "lookup_file": "2026-12-28-2.json"
  }
 ]

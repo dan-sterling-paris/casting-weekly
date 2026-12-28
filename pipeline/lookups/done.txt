@@ -322,3 +322,6 @@ Sellout, 2027 Oran Mor Glasgow (A Play, A Pie and A Pint)  →  2026-12-25-3.jso
 Spiders, 2027 Hull Truck Theatre  →  2026-12-28-1.json
 Breaking Mum, 2027 Hull Truck Theatre  →  2026-12-28-1.json
 No Balls, 2027 Hull Truck Theatre  →  2026-12-28-1.json
+Slim Club! The Musical, 2027 Hull Truck Theatre  →  2026-12-28-2.json
+The Seagull, 2027 Sam Wanamaker Playhouse London  →  2026-12-28-2.json
+King John, 2027 Sam Wanamaker Playhouse London  →  2026-12-28-2.json
