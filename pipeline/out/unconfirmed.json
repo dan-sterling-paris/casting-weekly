@@ -644,5 +644,25 @@
    "https://www.rsc.org.uk/born-with-teeth",
    "https://www.whatsonstage.com/news/olly-alexander-and-stuart-thompson-to-star-in-born-with-teeth-return_1739582/"
   ]
+ },
+ {
+  "show": "Plenty",
+  "role": "Writer",
+  "name": "David Hare",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/emilia-clarke-to-make-national-theatre-debut-in-plenty_1731322/",
+   "https://www.londontheatre.co.uk/show/48020-plenty"
+  ]
+ },
+ {
+  "show": "Rosencrantz and Guildenstern Are Dead",
+  "role": "Writer",
+  "name": "Tom Stoppard",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/rosencrantz-and-guildenstern-to-be-revived-at-the-national-theatre-with-cast-revealed_1731301/",
+   "https://www.londontheatre.co.uk/show/48018-rosencrantz-and-guildenstern-are-dead"
+  ]
  }
 ]

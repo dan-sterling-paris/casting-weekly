@@ -1,0 +1,67 @@
+[
+  {
+    "Production Name": "The Adeyemis – A Family Saga",
+    "Venue": "Dorfman Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Lucian Msamati",
+    "Writer": "Oladipo Agboluaje",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/lucian-msamati-to-direct-uzo-aduba-in-the-adeyemis-a-family-saga-at-the-national-theatre_1731308/",
+        "https://www.londontheatre.co.uk/show/48023-the-adeymis-a-family-saga"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/lucian-msamati-to-direct-uzo-aduba-in-the-adeyemis-a-family-saga-at-the-national-theatre_1731308/",
+        "https://www.londontheatre.co.uk/show/48023-the-adeymis-a-family-saga"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/lucian-msamati-to-direct-uzo-aduba-in-the-adeyemis-a-family-saga-at-the-national-theatre_1731308/",
+        "https://www.londontheatre.co.uk/show/48023-the-adeymis-a-family-saga"
+      ]
+    }
+  },
+  {
+    "Production Name": "Plenty",
+    "Venue": "Lyttelton Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Richard Eyre",
+    "Writer": "David Hare",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/show/48020-plenty"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/emilia-clarke-to-make-national-theatre-debut-in-plenty_1731322/",
+        "https://www.londontheatre.co.uk/show/48020-plenty"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/emilia-clarke-to-make-national-theatre-debut-in-plenty_1731322/",
+        "https://www.londontheatre.co.uk/show/48020-plenty"
+      ]
+    }
+  },
+  {
+    "Production Name": "Rosencrantz and Guildenstern Are Dead",
+    "Venue": "Lyttelton Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Robert Hastie",
+    "Writer": "Tom Stoppard",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/rosencrantz-and-guildenstern-to-be-revived-at-the-national-theatre-with-cast-revealed_1731301/",
+        "https://www.londontheatre.co.uk/show/48018-rosencrantz-and-guildenstern-are-dead"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/rosencrantz-and-guildenstern-to-be-revived-at-the-national-theatre-with-cast-revealed_1731301/",
+        "https://www.londontheatre.co.uk/show/48018-rosencrantz-and-guildenstern-are-dead"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/rosencrantz-and-guildenstern-to-be-revived-at-the-national-theatre-with-cast-revealed_1731301/",
+        "https://www.londontheatre.co.uk/show/48018-rosencrantz-and-guildenstern-are-dead"
+      ]
+    }
+  }
+]
