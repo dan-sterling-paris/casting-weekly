@@ -1,22 +1,22 @@
 {
 "": [
-"a8cda8f7d95d67d8b348731fe17183a1a2296ef4",
+"f07632b10963629a858d796fc9d4d1849f337808",
 "2026-12-28"
 ],
 "about/": [
-"00568892e392148a87d2bfbc3590fb3ee2486576",
+"651c826b829320568eb00b740b4062dece34d014",
 "2026-12-28"
 ],
 "casting-directors/": [
-"7387596b616c86bbf5a98b57994e6835fee0f1f4",
+"8f48ea3bf49d997c97beeddd00111d8dfc38b28e",
 "2026-12-28"
 ],
 "corrections/": [
-"1f789f982427140f51262bf5dbc13898204f2058",
+"c4e262fa4d3f16ca842696f5a43776d0b4ee4ba6",
 "2026-12-28"
 ],
 "people/": [
-"65511604569bb5132195288da2d74a4a525f7648",
+"996837ce43be30f996f9eb368cff62d19d204daf",
 "2026-12-28"
 ],
 "people/aarian-mehrabani/": [
@@ -72,8 +72,8 @@
 "2026-12-01"
 ],
 "people/alastair-coomer/": [
-"5268cf248de206eb4c4a56b4d4ff1cb5408888c9",
-"2026-12-01"
+"d183f2b25d8a4f5d2c08f370affdbdcfad7f93cd",
+"2026-12-28"
 ],
 "people/alena-henke/": [
 "5ebd6368c80cd42a1fba805ca3f4d545d1178d5b",
@@ -396,8 +396,8 @@
 "2026-12-14"
 ],
 "people/charlotte-sutton/": [
-"f67da6b336d70c60c8e5196638a2dc00b60bacf5",
-"2026-12-11"
+"a651c138f09f007ed9f68d2d625b4d46ef3a818a",
+"2026-12-28"
 ],
 "people/chelsea-walker/": [
 "4cafc48b7af5865645aa16402a626ce2d50ea8ce",
@@ -530,6 +530,10 @@
 "people/daniel-clarkson/": [
 "4a5d5cc6815131eed6ae36045325e353abba33eb",
 "2026-12-01"
+],
+"people/daniel-evans/": [
+"bd29c971026d75e0317b906f160b945d1b68efe0",
+"2026-12-28"
 ],
 "people/danya-taymor/": [
 "8bc4c4c25a1057cf69ade1a3baea9bffa80269be",
@@ -920,8 +924,8 @@
 "2026-12-07"
 ],
 "people/indhu-rubasingham/": [
-"fcf994e3114f07afd259197ad1751397c665cc8d",
-"2026-12-01"
+"27008487a7404c2525d94ff610b0a17d4f706c21",
+"2026-12-28"
 ],
 "people/indiana-lown-collins/": [
 "9b81ac3c1a55db8b0698164d87bf27e57492b487",
@@ -1636,8 +1640,8 @@
 "2026-12-15"
 ],
 "people/martin-poile/": [
-"c71254814a9b2a2dee96291d626717eae986c58e",
-"2026-12-01"
+"394d7bbfc0afe03d4977438a83f2d1d82d2ac3a1",
+"2026-12-28"
 ],
 "people/matilda-james/": [
 "b2fb118c507c36722aae0bb90dacfce03c45a394",
@@ -1719,6 +1723,10 @@
 "4a23eecd47ca95fcdc9714c23a907fb5111b8259",
 "2026-12-23"
 ],
+"people/michael-grandage/": [
+"51740b0f33854a0829c9586ad884e2ac2bbf9732",
+"2026-12-28"
+],
 "people/michael-greif/": [
 "662a81f964aa53388c7f1178ebd8e411f01a063f",
 "2026-12-01"
@@ -1750,6 +1758,10 @@
 "people/mitch-donaldson/": [
 "25fcb45bf09fc52c0e54cb38feb74157ea421323",
 "2026-12-01"
+],
+"people/moira-buffini/": [
+"52c7bb490133e660a92bf815c90f77360e63861d",
+"2026-12-28"
 ],
 "people/monique-touko/": [
 "49fc1ad3c864283ad58768adcefff6dc2fabec7a",
@@ -2363,6 +2375,10 @@
 "f68a80fede74408dee608caf3a1714c738afa5a8",
 "2026-12-01"
 ],
+"people/tennessee-williams/": [
+"018e5838284a72623dfb10df3c79097679dcba46",
+"2026-12-28"
+],
 "people/terence-rattigan/": [
 "c5dc5e4b6e7784cad754469bdc4b72f5904a934a",
 "2026-12-01"
@@ -2584,7 +2600,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"17d943a063a9f25c5983e7451a888ffe62c11528",
+"2d9e138c0c0e1433a059b7a78c74a68c0f220462",
 "2026-12-28"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -2738,6 +2754,10 @@
 "productions/blood-brothers-uk-tour/": [
 "787d4665852355cceb3875b2321eb985e05cc173",
 "2026-12-01"
+],
+"productions/born-with-teeth-swan-theatre/": [
+"4313ebfde8568f65ea231a0a0834768c074b2c79",
+"2026-12-28"
 ],
 "productions/breaking-mum-hull-truck-theatre/": [
 "bd19c06aadfcbbba52de2820432a5be08d5ebd8f",
@@ -2896,8 +2916,8 @@
 "2026-12-21"
 ],
 "productions/electra-persona-lyttelton-theatre/": [
-"7b50683ebaa78ea0b7db7096222b3055184cf006",
-"2026-12-01"
+"d146ab055201413778a4928633b1d398b985994e",
+"2026-12-28"
 ],
 "productions/eurotrash-young-vic/": [
 "654d7b05ca2b2eaa28c1c8e9ca2b9cf767aabf4c",
@@ -2968,8 +2988,8 @@
 "2026-12-01"
 ],
 "productions/hamlet-hail-to-the-thief-barbican-theatre/": [
-"50e78290453354010816f05f3dcef1ac9a70f881",
-"2026-12-11"
+"5fd0064752380a3b700965d43fb10dec19b86cec",
+"2026-12-28"
 ],
 "productions/harry-potter-and-the-cursed-child-palace-theatre/": [
 "7ea7319dd8cff31ae001f5399193f209738986bf",
@@ -3160,8 +3180,8 @@
 "2026-12-15"
 ],
 "productions/middlemarch-swan-theatre/": [
-"9dfce286d791c4ba1523420e7da723ba546199b3",
-"2026-12-11"
+"77cef51bff046105a205cfce8487c67a21c73861",
+"2026-12-28"
 ],
 "productions/million-dollar-quartet-the-arts-at-marble-arch/": [
 "cc13c0fa9f6c7990634c76303637696f81fde8c8",
@@ -3204,8 +3224,8 @@
 "2026-12-07"
 ],
 "productions/mrs-dalloway-swan-theatre/": [
-"755418c1178886edab234078b97396d7054b0c6d",
-"2026-12-11"
+"5a917fad2614fae7d6912c215cdb93688ea36d88",
+"2026-12-28"
 ],
 "productions/mrs-doubtfire/": [
 "a84eb7e3613b0001c5866b77e3cf27ae8e9c46d0",
@@ -3515,6 +3535,10 @@
 "91eceda175f6ca755b154920bc3aa1b35afdb556",
 "2026-12-01"
 ],
+"productions/suddenly-last-summer-olivier-theatre/": [
+"8700102b975b470eb91b3811bfb6b9fcd8cdec40",
+"2026-12-28"
+],
 "productions/sunset-boulevard-octagon-theatre-bolton/": [
 "df087a14e5ef532a48a9c32f2a2ca6e0a4f0a8b4",
 "2026-12-01"
@@ -3607,6 +3631,10 @@
 "501f961c8f1f8025f32c00afcd837dd7db9c6257",
 "2026-12-22"
 ],
+"productions/the-great-indaba-olivier-theatre/": [
+"75d12dabf954e47935cce36d031422b096b4a717",
+"2026-12-28"
+],
 "productions/the-greatest-showman-theatre-royal-drury-lane/": [
 "1bfda4c9801d25a545f84dc621c884fb7ec3efd4",
 "2026-12-07"
@@ -3636,8 +3664,8 @@
 "2026-12-08"
 ],
 "productions/the-jungle-book-olivier-theatre/": [
-"c191c7e802a725cd893ad8f34a59e9eaa45b26f5",
-"2026-12-12"
+"e89e0309c0dd1805f8eae35da00d76d2d3eea1da",
+"2026-12-28"
 ],
 "productions/the-king-s-ransom-donmar-warehouse/": [
 "756845591db8ccf5ca3a93d49eb03f799e7f4b55",
@@ -3700,8 +3728,8 @@
 "2026-12-03"
 ],
 "productions/the-rise-and-fall-of-little-voice-uk-tour/": [
-"d5ee91ae6455e88d19d69dc3a9005ec2024a6d50",
-"2026-12-01"
+"8b1b538f20456e142a4fe2bcf4d2d7bcc438b3e1",
+"2026-12-28"
 ],
 "productions/the-seagull-sam-wanamaker-playhouse/": [
 "d696fe32b521243d922f73205be783ca9e250d5d",
@@ -3852,7 +3880,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"5bdbade314000888054d84be17a1bcce83ff89bf",
+"9e0fc3fbb98520b26abecd735ed13f3b40b488e9",
 "2026-12-28"
 ],
 "venues/adelphi-theatre-london/": [
@@ -4120,8 +4148,8 @@
 "2026-12-12"
 ],
 "venues/olivier-theatre-national-theatre-london/": [
-"e3ba3c44e8972fe74443810e2595a617b241c70c",
-"2026-12-07"
+"3a2a8a5155ff8cf39785402e78062f701294448f",
+"2026-12-28"
 ],
 "venues/oran-mor-glasgow/": [
 "bfd20bc87d6d51367dae9391f622112f08cf9bda",
@@ -4228,8 +4256,8 @@
 "2026-12-01"
 ],
 "venues/swan-theatre-stratford-upon-avon/": [
-"fab454ecdff1b2459d2b5af5868eb4b04f2de2c6",
-"2026-12-11"
+"0783238121c77e51e3e298ecb056c5ccec9aae19",
+"2026-12-28"
 ],
 "venues/the-arts-at-marble-arch-london/": [
 "eb953f3b3c9c2ec97ed8f83e29f05918c7ffa121",

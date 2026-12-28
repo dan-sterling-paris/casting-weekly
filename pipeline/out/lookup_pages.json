@@ -3175,5 +3175,54 @@
   "final": "https://www.hulltruck.co.uk/whats-on/musicals/slim-club/",
   "title": "Slimclub! The Musical | HullTruckTheatre",
   "file": "bc3ac8718da42b54.txt"
+ },
+ "https://www.rsc.org.uk/born-with-teeth": {
+  "status": 200,
+  "fetched_at": "2026-12-28T16:47:44Z",
+  "final": "https://www.rsc.org.uk/born-with-teeth",
+  "title": "Born With Teeth | About the Play | Royal Shakespeare Company",
+  "file": "5391c37f4f498e07.txt"
+ },
+ "https://www.rsc.org.uk/born-with-teeth/cast-and-creatives": {
+  "status": 200,
+  "fetched_at": "2026-12-28T16:47:46Z",
+  "final": "https://www.rsc.org.uk/born-with-teeth/cast-and-creatives",
+  "title": "Cast and Creatives | Born With Teeth | Royal Shakespeare Company",
+  "file": "eda9b994115cf3dc.txt"
+ },
+ "https://www.whatsonstage.com/news/olly-alexander-and-stuart-thompson-to-star-in-born-with-teeth-return_1739582/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T16:47:49Z",
+  "final": "https://www.whatsonstage.com/news/olly-alexander-and-stuart-thompson-to-star-in-born-with-teeth-return_1739582/",
+  "title": "Olly Alexander and Stuart Thompson to star in Born with Teeth return",
+  "file": "09ed9b50a95843ad.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/the-great-indaba-to-have-world-premiere-at-the-national-theatre": {
+  "status": 200,
+  "fetched_at": "2026-12-28T16:47:52Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/the-great-indaba-to-have-world-premiere-at-the-national-theatre",
+  "title": "'The Great Indaba' to have world premiere at the National Theatre | London Theatre",
+  "file": "efc75809d2a9814b.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48019-the-great-indaba": {
+  "status": 200,
+  "fetched_at": "2026-12-28T16:47:54Z",
+  "final": "https://www.londontheatre.co.uk/show/48019-the-great-indaba",
+  "title": "The Great Indaba Tickets | Olivier Theatre | London Theatre",
+  "file": "8c5ff514231772d0.txt"
+ },
+ "https://www.whatsonstage.com/news/national-theatre-completes-suddenly-last-summer-cast-with-first-look-at-harriet-walter-and-emma-corrin_1740396/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T16:47:54Z",
+  "final": "https://www.whatsonstage.com/news/national-theatre-completes-suddenly-last-summer-cast-with-first-look-at-harriet-walter-and-emma-corrin_1740396/",
+  "title": "National Theatre completes Suddenly Last Summer cast – with first look at Harriet Walter and Emma Corrin",
+  "file": "72c9467427de6686.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-suddenly-last-summer-at-the-national-theatre": {
+  "status": 200,
+  "fetched_at": "2026-12-28T16:47:56Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-suddenly-last-summer-at-the-national-theatre",
+  "title": "Full casting announced for 'Suddenly Last Summer' at the National Theatre | London Theatre",
+  "file": "5d13818a354a0726.txt"
  }
 }

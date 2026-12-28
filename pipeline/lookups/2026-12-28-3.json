@@ -1,0 +1,73 @@
+[
+  {
+    "Production Name": "Born With Teeth",
+    "Venue": "Swan Theatre, Stratford-upon-Avon",
+    "Casting Director": "Charlotte Sutton",
+    "Director": "Daniel Evans",
+    "Writer": "Liz Duffy Adams",
+    "Sources": {
+      "Venue": [
+        "https://www.rsc.org.uk/born-with-teeth",
+        "https://www.whatsonstage.com/news/olly-alexander-and-stuart-thompson-to-star-in-born-with-teeth-return_1739582/"
+      ],
+      "Casting Director": [
+        "https://www.rsc.org.uk/born-with-teeth/cast-and-creatives",
+        "https://www.whatsonstage.com/news/olly-alexander-and-stuart-thompson-to-star-in-born-with-teeth-return_1739582/"
+      ],
+      "Director": [
+        "https://www.rsc.org.uk/born-with-teeth/cast-and-creatives",
+        "https://www.rsc.org.uk/born-with-teeth"
+      ],
+      "Writer": [
+        "https://www.rsc.org.uk/born-with-teeth",
+        "https://www.whatsonstage.com/news/olly-alexander-and-stuart-thompson-to-star-in-born-with-teeth-return_1739582/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Great Indaba",
+    "Venue": "Olivier Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Indhu Rubasingham",
+    "Writer": "Moira Buffini",
+    "Sources": {
+      "Venue": [
+        "https://www.londontheatre.co.uk/theatre-news/news/the-great-indaba-to-have-world-premiere-at-the-national-theatre",
+        "https://www.londontheatre.co.uk/show/48019-the-great-indaba"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.londontheatre.co.uk/theatre-news/news/the-great-indaba-to-have-world-premiere-at-the-national-theatre",
+        "https://www.londontheatre.co.uk/show/48019-the-great-indaba"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/show/48019-the-great-indaba",
+        "https://www.londontheatre.co.uk/theatre-news/news/the-great-indaba-to-have-world-premiere-at-the-national-theatre"
+      ]
+    }
+  },
+  {
+    "Production Name": "Suddenly Last Summer",
+    "Venue": "Olivier Theatre, National Theatre, London",
+    "Casting Director": "Alastair Coomer; Martin Poile",
+    "Director": "Michael Grandage",
+    "Writer": "Tennessee Williams",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/national-theatre-completes-suddenly-last-summer-cast-with-first-look-at-harriet-walter-and-emma-corrin_1740396/",
+        "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-suddenly-last-summer-at-the-national-theatre"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/national-theatre-completes-suddenly-last-summer-cast-with-first-look-at-harriet-walter-and-emma-corrin_1740396/"
+      ],
+      "Director": [
+        "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-suddenly-last-summer-at-the-national-theatre",
+        "https://www.whatsonstage.com/news/national-theatre-completes-suddenly-last-summer-cast-with-first-look-at-harriet-walter-and-emma-corrin_1740396/"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-suddenly-last-summer-at-the-national-theatre",
+        "https://www.whatsonstage.com/news/national-theatre-completes-suddenly-last-summer-cast-with-first-look-at-harriet-walter-and-emma-corrin_1740396/"
+      ]
+    }
+  }
+]
