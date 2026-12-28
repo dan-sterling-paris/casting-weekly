@@ -319,3 +319,6 @@ Mother Mary: A Trumped Up Tale, 2027 Oran Mor Glasgow (A Play, A Pie and A Pint)
 The Artist Wishes to Distance Herself from Past Statements, 2027 Oran Mor Glasgow (A Play, A Pie and A Pint)  →  2026-12-25-2.json
 Tide, 2027 Oran Mor Glasgow (A Play, A Pie and A Pint)  →  2026-12-25-2.json
 Sellout, 2027 Oran Mor Glasgow (A Play, A Pie and A Pint)  →  2026-12-25-3.json
+Spiders, 2027 Hull Truck Theatre  →  2026-12-28-1.json
+Breaking Mum, 2027 Hull Truck Theatre  →  2026-12-28-1.json
+No Balls, 2027 Hull Truck Theatre  →  2026-12-28-1.json

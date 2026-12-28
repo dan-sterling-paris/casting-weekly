@@ -3126,5 +3126,26 @@
   "final": "https://playpiepint.com/whats-on/event/sellout/",
   "title": "Sellout - A Play, A Pie and A Pint",
   "file": "c069fa32dbc415b7.txt"
+ },
+ "https://www.hulltruck.co.uk/whats-on/drama/spiders/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T08:47:19Z",
+  "final": "https://www.hulltruck.co.uk/whats-on/drama/spiders/",
+  "title": "Spiders | HullTruckTheatre",
+  "file": "3b364d8629cf14a2.txt"
+ },
+ "https://www.hulltruck.co.uk/whats-on/drama/breaking-mum/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T08:47:21Z",
+  "final": "https://www.hulltruck.co.uk/whats-on/drama/breaking-mum/",
+  "title": "Breaking Mum | HullTruckTheatre",
+  "file": "1597e40656501d6b.txt"
+ },
+ "https://www.hulltruck.co.uk/whats-on/drama/no-balls/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T08:47:24Z",
+  "final": "https://www.hulltruck.co.uk/whats-on/drama/no-balls/",
+  "title": "No Balls | HullTruckTheatre",
+  "file": "f2d7a196155470a8.txt"
  }
 }

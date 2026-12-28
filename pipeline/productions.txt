@@ -12,9 +12,6 @@
 # Added 2026-12-23 (weekday refill)
 # Added 2026-12-24 (weekday refill)
 # Added 2026-12-28 (weekday refill)
-Spiders, 2027 Hull Truck Theatre
-Breaking Mum, 2027 Hull Truck Theatre
-No Balls, 2027 Hull Truck Theatre
 Slim Club! The Musical, 2027 Hull Truck Theatre
 The Seagull, 2027 Sam Wanamaker Playhouse London
 King John, 2027 Sam Wanamaker Playhouse London

@@ -1,23 +1,23 @@
 {
 "": [
-"5153ab14d7227f26acfce0acfc4f60e8aefd9546",
-"2026-12-25"
+"f87392fad68a44081aedd6d479de32bab62a4ae4",
+"2026-12-28"
 ],
 "about/": [
-"3986a9aabb7c153664e627df7fc62402fecb3f03",
-"2026-12-25"
+"8da7a4d44d8b89543ab18a4439cda188a8f4aca1",
+"2026-12-28"
 ],
 "casting-directors/": [
 "adc9a4946e2dffec4f114cb04fe2bde81da018b8",
 "2026-12-24"
 ],
 "corrections/": [
-"7dd645897b212ba564c47878831ccedae1608161",
-"2026-12-25"
+"22d9bf54353c344302c68eaedb172ad00769bc2b",
+"2026-12-28"
 ],
 "people/": [
-"a85281ab9f50294173cda1fe996738381e279a3b",
-"2026-12-25"
+"57d8c808ecbbbf533c355aa82b1056f619395ca6",
+"2026-12-28"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -575,6 +575,10 @@
 "59c39f56874d23fef558286ff372951ac380ba7a",
 "2026-12-01"
 ],
+"people/deborah-pugh/": [
+"0f87412214d9246449399f95e6309b8d613edc1f",
+"2026-12-28"
+],
 "people/dena-davis/": [
 "358358a43da2b527873065cd532e680bac7b03ff",
 "2026-12-14"
@@ -838,6 +842,10 @@
 "people/hannah-miller/": [
 "ee721577ef19e7f64203ba363d133a0d8dfcb649",
 "2026-12-01"
+],
+"people/hannah-scorer/": [
+"259d943d8ba3039448b315f617820fcdcd3990de",
+"2026-12-28"
 ],
 "people/hannah-stone/": [
 "fef92fb597b5d4a945aced5fb1b3feb1cd843179",
@@ -1543,6 +1551,10 @@
 "8ac9576e133a01329c5ac27052f352c82fd7341e",
 "2026-12-01"
 ],
+"people/lydia-marchant/": [
+"0686eb498409d3e4811a424e78a2c7ebb9c24adf",
+"2026-12-28"
+],
 "people/lynn-ahrens/": [
 "29c3a7b49a8c1a85d58786b78d9fc296e84ecb63",
 "2026-12-01"
@@ -1571,6 +1583,10 @@
 "156bdc83f28f9c66e52b22f0975d84dee8041d3f",
 "2026-12-07"
 ],
+"people/mark-babych/": [
+"bfd47614fefda59f45b44fa2ad22d934ef5895a6",
+"2026-12-28"
+],
 "people/mark-bell/": [
 "2214a0ac4e57441d2d011265ecbe09f716907bf0",
 "2026-12-01"
@@ -1598,6 +1614,10 @@
 "people/martha-geelan/": [
 "de0637abe0bf8eeb30ae1a171c8b0fcc047a5c4a",
 "2026-12-01"
+],
+"people/martha-godber/": [
+"90e216e382f7befe8bac19ad2b13f80f8294b8fe",
+"2026-12-28"
 ],
 "people/martin-charnin/": [
 "88e4d783a2ae4b78c8d25d885fcea84388b42142",
@@ -2415,6 +2435,10 @@
 "ad15a9b7a67533935779bdd221d3d034c7d3cd0c",
 "2026-12-01"
 ],
+"people/tom-saunders/": [
+"781f8471f313b836d889275ae413c24c50b2f6d1",
+"2026-12-28"
+],
 "people/tom-stoppard/": [
 "8a9f5dfa0a954fb01822c09693f99412818ad2a7",
 "2026-12-01"
@@ -2548,8 +2572,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"021b3b924c9c1f98ed6f02b123fdae54070c30af",
-"2026-12-25"
+"a24e24689327e2cb2b8a8ff72c8234fb6ebc9350",
+"2026-12-28"
 ],
 "productions/32-peak-street-arcola-theatre/": [
 "1e9694e0f15207f3f3169c3f469f5758c219a7bc",
@@ -2702,6 +2726,10 @@
 "productions/blood-brothers-uk-tour/": [
 "787d4665852355cceb3875b2321eb985e05cc173",
 "2026-12-01"
+],
+"productions/breaking-mum-hull-truck-theatre/": [
+"bd19c06aadfcbbba52de2820432a5be08d5ebd8f",
+"2026-12-28"
 ],
 "productions/brock-s-mill-lyric-hammersmith/": [
 "fa54dfe38b842347759fd26c5779ce4c231f8487",
@@ -3199,6 +3227,10 @@
 "74fc739b51a9d69bd0ad0cf22269088d15121626",
 "2026-12-01"
 ],
+"productions/no-balls-hull-truck-theatre/": [
+"976aad34a7f58e5e4905cd6a51d5cedd93c01644",
+"2026-12-28"
+],
 "productions/no-man-s-land-donmar-warehouse/": [
 "955b9bc2a7bd50d21f21068a3540aa050f7aeec5",
 "2026-12-07"
@@ -3438,6 +3470,10 @@
 "productions/speculations-marylebone-theatre/": [
 "1cf080de5fc9272eb7b3623566e034149d39c0dc",
 "2026-12-01"
+],
+"productions/spiders-hull-truck-theatre/": [
+"d07b235f00c0547b48f311e4b19be12379321423",
+"2026-12-28"
 ],
 "productions/spitfire-girls-park-theatre/": [
 "1338cb530781ad90f16c4ab5f56e1dc9a5b5c210",
@@ -3792,8 +3828,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"26e1970e2b4707f429933bcecbb9c7f9b8530065",
-"2026-12-25"
+"27aeeab4d153d18dccb509ffa3541f4e8b460d4e",
+"2026-12-28"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -3950,6 +3986,10 @@
 "venues/his-majesty-s-theatre-london/": [
 "05d09246fd431fb478d1bf321be557c1315e8983",
 "2026-12-01"
+],
+"venues/hull-truck-theatre-hull/": [
+"bc3ba2b4a64fc456dd41de08b68d738f26fe893a",
+"2026-12-28"
 ],
 "venues/judi-dench-theatre-london/": [
 "07cdfa1ed5d130b52e11d36bc2a62f3d5bccee37",
