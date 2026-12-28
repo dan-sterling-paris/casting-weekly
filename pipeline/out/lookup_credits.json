@@ -10128,5 +10128,85 @@
   "evidence": "Written by Maureen Lennon",
   "rule": "K",
   "lookup_file": "2026-12-28-2.json"
+ },
+ {
+  "person": "Charlotte Sutton",
+  "role": "Casting director",
+  "production": "Born With Teeth (Swan Theatre)",
+  "venue": "Swan Theatre, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/born-with-teeth/cast-and-creatives",
+  "evidence": "Casting Director / Charlotte Sutton CDG",
+  "rule": "K",
+  "lookup_file": "2026-12-28-3.json"
+ },
+ {
+  "person": "Daniel Evans",
+  "role": "Director",
+  "production": "Born With Teeth (Swan Theatre)",
+  "venue": "Swan Theatre, Stratford-upon-Avon",
+  "url": "https://www.rsc.org.uk/born-with-teeth/cast-and-creatives",
+  "evidence": "Director / Daniel Evans",
+  "rule": "K",
+  "lookup_file": "2026-12-28-3.json"
+ },
+ {
+  "person": "Indhu Rubasingham",
+  "role": "Director",
+  "production": "The Great Indaba (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/the-great-indaba-to-have-world-premiere-at-the-national-theatre",
+  "evidence": "National Theatre Artistic Director Indhu Rubasingham will direct Buffini's drama about the true story behind a meeting in South Africa that helped to build the 1998 Good Friday Agreement.",
+  "rule": "K",
+  "lookup_file": "2026-12-28-3.json"
+ },
+ {
+  "person": "Moira Buffini",
+  "role": "Writer",
+  "production": "The Great Indaba (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/show/48019-the-great-indaba",
+  "evidence": "National Theatre Director Indhu Rubasingham (The Jungle Book) will direct The Great Indaba by Moira Buffini (Handbagged), dramatising how the 1998 Good Friday Agreement took a big step forward at an extraordinary meeting in South Africa.",
+  "rule": "K",
+  "lookup_file": "2026-12-28-3.json"
+ },
+ {
+  "person": "Alastair Coomer",
+  "role": "Casting director",
+  "production": "Suddenly Last Summer (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/national-theatre-completes-suddenly-last-summer-cast-with-first-look-at-harriet-walter-and-emma-corrin_1740396/",
+  "evidence": "Casting is by Alastair Coomer and Martin Poile.",
+  "rule": "K",
+  "lookup_file": "2026-12-28-3.json"
+ },
+ {
+  "person": "Martin Poile",
+  "role": "Casting director",
+  "production": "Suddenly Last Summer (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/national-theatre-completes-suddenly-last-summer-cast-with-first-look-at-harriet-walter-and-emma-corrin_1740396/",
+  "evidence": "Casting is by Alastair Coomer and Martin Poile.",
+  "rule": "K",
+  "lookup_file": "2026-12-28-3.json"
+ },
+ {
+  "person": "Michael Grandage",
+  "role": "Director",
+  "production": "Suddenly Last Summer (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-suddenly-last-summer-at-the-national-theatre",
+  "evidence": "Directed by Michael Grandage, this haunting tale of family, trauma and competing truths follows Violet Venable as she protects the reputation of her late son Sebastian at all costs.",
+  "rule": "K",
+  "lookup_file": "2026-12-28-3.json"
+ },
+ {
+  "person": "Tennessee Williams",
+  "role": "Writer",
+  "production": "Suddenly Last Summer (Olivier Theatre)",
+  "venue": "Olivier Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-suddenly-last-summer-at-the-national-theatre",
+  "evidence": "Suddenly Last Summer was written by Tennessee Williams.",
+  "rule": "K",
+  "lookup_file": "2026-12-28-3.json"
  }
 ]
