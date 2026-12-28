@@ -1,22 +1,22 @@
 {
 "": [
-"f87392fad68a44081aedd6d479de32bab62a4ae4",
+"a8cda8f7d95d67d8b348731fe17183a1a2296ef4",
 "2026-12-28"
 ],
 "about/": [
-"8da7a4d44d8b89543ab18a4439cda188a8f4aca1",
+"00568892e392148a87d2bfbc3590fb3ee2486576",
 "2026-12-28"
 ],
 "casting-directors/": [
-"adc9a4946e2dffec4f114cb04fe2bde81da018b8",
-"2026-12-24"
+"7387596b616c86bbf5a98b57994e6835fee0f1f4",
+"2026-12-28"
 ],
 "corrections/": [
-"22d9bf54353c344302c68eaedb172ad00769bc2b",
+"1f789f982427140f51262bf5dbc13898204f2058",
 "2026-12-28"
 ],
 "people/": [
-"57d8c808ecbbbf533c355aa82b1056f619395ca6",
+"65511604569bb5132195288da2d74a4a525f7648",
 "2026-12-28"
 ],
 "people/aarian-mehrabani/": [
@@ -224,8 +224,8 @@
 "2026-12-01"
 ],
 "people/becky-paris/": [
-"6ebe1542c71b47f4655f874faf93aa50f9e677c1",
-"2026-12-01"
+"fc57d12d23b5b991a1fd98aa63e1dd77b3fa7297",
+"2026-12-28"
 ],
 "people/bekah-brunstetter/": [
 "e4085ea5de835d72036dc9982575db6a06f9417d",
@@ -346,6 +346,10 @@
 "people/caroline-jay-ranger/": [
 "70936d93a04bc9a9b741f6efb200709afc97b688",
 "2026-12-01"
+],
+"people/caroline-steinbeis/": [
+"6581da0edff624ce9f9ca188569a0ee6c73bc463",
+"2026-12-28"
 ],
 "people/caroline-wilkes/": [
 "44f4ef883db542bd0902dd80b9df6ef3634ecc04",
@@ -1035,6 +1039,10 @@
 "dd2b1568bdb4366d8be48bff9d9bfe09431a3a13",
 "2026-12-01"
 ],
+"people/jaz-woodcock-stewart/": [
+"c03862096f0e7d35c7a133d18782eaec0cb74dc7",
+"2026-12-28"
+],
 "people/jc-clementz/": [
 "cba974d23544deeac61e38e64aadd8e7fe74ff7c",
 "2026-12-08"
@@ -1674,6 +1682,10 @@
 "people/matthew-warchus/": [
 "8d795426167edd14ead58ea76d852efdfc18c66c",
 "2026-12-01"
+],
+"people/maureen-lennon/": [
+"afb93f255ced5072f9712383e1281888d6c0b231",
+"2026-12-28"
 ],
 "people/max-harrison/": [
 "1b9a308041f74a53b676204fd6b2cfd7f09d194a",
@@ -2436,7 +2448,7 @@
 "2026-12-01"
 ],
 "people/tom-saunders/": [
-"781f8471f313b836d889275ae413c24c50b2f6d1",
+"f5b9019eb7d68d071cf3c2377d7754abf3fe6fdd",
 "2026-12-28"
 ],
 "people/tom-stoppard/": [
@@ -2572,7 +2584,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"a24e24689327e2cb2b8a8ff72c8234fb6ebc9350",
+"17d943a063a9f25c5983e7451a888ffe62c11528",
 "2026-12-28"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -3044,8 +3056,8 @@
 "2026-12-12"
 ],
 "productions/julius-caesar-sam-wanamaker-playhouse/": [
-"b267298a7387c1068f2ca4cf09dcc9e3f0503e9b",
-"2026-12-01"
+"2f638d78a4fbbc5e538bb062580c2dd100c02485",
+"2026-12-28"
 ],
 "productions/jumpers-hampstead-theatre/": [
 "4aff0f08151a9942749827f63ae97dc87461c270",
@@ -3054,6 +3066,10 @@
 "productions/just-for-one-day-the-live-aid-musical-uk-and-ireland-tour/": [
 "a9bb790288295294a1cc8e9387efbf8932bccc25",
 "2026-12-01"
+],
+"productions/king-john-sam-wanamaker-playhouse/": [
+"27a2439a363c88c97768822fd6170f17760785bc",
+"2026-12-28"
 ],
 "productions/king-lear-orange-tree-theatre/": [
 "c0aeb237ddabb91449aa62a234c93caba5ec0c93",
@@ -3296,8 +3312,8 @@
 "2026-12-11"
 ],
 "productions/pinocchio-globe-theatre/": [
-"d36c3d9be4f6ac6031b0258af20603cd2d5f6523",
-"2026-12-01"
+"d43bb7b406469709b9d8b920ee9fee85d806bfa8",
+"2026-12-28"
 ],
 "productions/pinocchio-watermill-theatre/": [
 "16a363e6beaa56f7fc6287dbf0c4483784ffdf10",
@@ -3392,8 +3408,8 @@
 "2026-12-24"
 ],
 "productions/romeo-and-juliet/": [
-"2195a18beedb73ba84136e0508a991cf86705970",
-"2026-12-24"
+"efc911c2211117daec940cc65247b4acfe2ed4b9",
+"2026-12-28"
 ],
 "productions/room-on-the-broom-live-on-stage-lyric-theatre/": [
 "8d03a114774f22c767b7ef2d17a09a51c587a36b",
@@ -3459,6 +3475,10 @@
 "c8e3bc9c92314a7fc7a3434795d3bac6d6689007",
 "2026-12-01"
 ],
+"productions/slim-club-the-musical-hull-truck-theatre/": [
+"6ed486f77b7e9aa32841ea5631ac02104ac0dbc7",
+"2026-12-28"
+],
 "productions/snuff-traverse-theatre/": [
 "151aad67d5c22562294ab240b7d97452abf7c0e1",
 "2026-12-24"
@@ -3516,8 +3536,8 @@
 "2026-12-08"
 ],
 "productions/the-animals-come-to-the-table-sam-wanamaker-playhouse/": [
-"cb33945c732ee5a2754badafefc1ce3b4f7df7cd",
-"2026-12-01"
+"2064c6e65e7bed7a38f950bb924d71c38f29eb17",
+"2026-12-28"
 ],
 "productions/the-apology-royal-court-theatre/": [
 "c2f0f954aed6840cddcbb09b9f1b6ed23c03fc36",
@@ -3683,6 +3703,10 @@
 "d5ee91ae6455e88d19d69dc3a9005ec2024a6d50",
 "2026-12-01"
 ],
+"productions/the-seagull-sam-wanamaker-playhouse/": [
+"d696fe32b521243d922f73205be783ca9e250d5d",
+"2026-12-28"
+],
 "productions/the-secret-garden-leeds-playhouse/": [
 "00fc5c885e35aad5e5f7be7a5202110f96a81258",
 "2026-12-08"
@@ -3828,7 +3852,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"27aeeab4d153d18dccb509ffa3541f4e8b460d4e",
+"5bdbade314000888054d84be17a1bcce83ff89bf",
 "2026-12-28"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3988,7 +4012,7 @@
 "2026-12-01"
 ],
 "venues/hull-truck-theatre-hull/": [
-"bc3ba2b4a64fc456dd41de08b68d738f26fe893a",
+"706f773bc67555af97034a879702467310a4071c",
 "2026-12-28"
 ],
 "venues/judi-dench-theatre-london/": [
@@ -4156,8 +4180,8 @@
 "2026-12-01"
 ],
 "venues/sam-wanamaker-playhouse-london/": [
-"e8202f05ac1a601a388b755682fb6c91202b3682",
-"2026-12-01"
+"13bbfa1e9eb93c2a993fc6a1098162f3b824ba02",
+"2026-12-28"
 ],
 "venues/savoy-theatre-london/": [
 "e971f66b1dcdfacc7ad1c85525d2f19a50ebf119",

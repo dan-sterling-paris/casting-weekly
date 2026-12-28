@@ -3147,5 +3147,33 @@
   "final": "https://www.hulltruck.co.uk/whats-on/drama/no-balls/",
   "title": "No Balls | HullTruckTheatre",
   "file": "f2d7a196155470a8.txt"
+ },
+ "https://www.shakespearesglobe.com/whats-on/the-seagull/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T12:47:41Z",
+  "final": "https://www.shakespearesglobe.com/whats-on/the-seagull/",
+  "title": "The Seagull | What's On | Shakespeare's Globe",
+  "file": "66d9ba917351c937.txt"
+ },
+ "https://www.whatsonstage.com/news/shakespeares-globe-confirms-company-for-the-seagull_1738752/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T12:47:45Z",
+  "final": "https://www.whatsonstage.com/news/shakespeares-globe-confirms-company-for-the-seagull_1738752/",
+  "title": "Shakespeare’s Globe confirms company for The Seagull",
+  "file": "ba34cb34ead45a71.txt"
+ },
+ "https://www.shakespearesglobe.com/whats-on/king-john/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T12:47:45Z",
+  "final": "https://www.shakespearesglobe.com/whats-on/king-john/",
+  "title": "King John | What's On | Shakespeare’s Globe",
+  "file": "2d3e341bd37ba1da.txt"
+ },
+ "https://www.hulltruck.co.uk/whats-on/musicals/slim-club-the-musical/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T12:47:48Z",
+  "final": "https://www.hulltruck.co.uk/whats-on/musicals/slim-club/",
+  "title": "Slimclub! The Musical | HullTruckTheatre",
+  "file": "bc3ac8718da42b54.txt"
  }
 }
