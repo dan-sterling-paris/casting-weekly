@@ -10008,5 +10008,75 @@
   "evidence": "Creative Team / Niall Moorjani",
   "rule": "K",
   "lookup_file": "2026-12-25-3.json"
+ },
+ {
+  "person": "Tom Saunders",
+  "role": "Director",
+  "production": "Spiders (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/drama/spiders/",
+  "evidence": "Directed by Tom Saunders",
+  "rule": "K",
+  "lookup_file": "2026-12-28-1.json"
+ },
+ {
+  "person": "Martha Godber",
+  "role": "Writer",
+  "production": "Spiders (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/drama/spiders/",
+  "evidence": "Written by Martha Godber",
+  "rule": "K",
+  "lookup_file": "2026-12-28-1.json"
+ },
+ {
+  "person": "Mark Babych",
+  "role": "Director",
+  "production": "Breaking Mum (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/drama/breaking-mum/",
+  "evidence": "Directed by Mark Babych",
+  "rule": "K",
+  "lookup_file": "2026-12-28-1.json"
+ },
+ {
+  "person": "Hannah Scorer",
+  "role": "Writer",
+  "production": "Breaking Mum (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/drama/breaking-mum/",
+  "evidence": "Written by Hannah Scorer",
+  "rule": "K",
+  "lookup_file": "2026-12-28-1.json"
+ },
+ {
+  "person": "Mark Babych",
+  "role": "Director",
+  "production": "No Balls (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/drama/no-balls/",
+  "evidence": "Directed by Mark Babych and Deborah Pugh",
+  "rule": "K",
+  "lookup_file": "2026-12-28-1.json"
+ },
+ {
+  "person": "Deborah Pugh",
+  "role": "Director",
+  "production": "No Balls (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/drama/no-balls/",
+  "evidence": "Directed by Mark Babych and Deborah Pugh",
+  "rule": "K",
+  "lookup_file": "2026-12-28-1.json"
+ },
+ {
+  "person": "Lydia Marchant",
+  "role": "Writer",
+  "production": "No Balls (Hull Truck Theatre)",
+  "venue": "Hull Truck Theatre, Hull",
+  "url": "https://www.hulltruck.co.uk/whats-on/drama/no-balls/",
+  "evidence": "Written by Lydia Marchant",
+  "rule": "K",
+  "lookup_file": "2026-12-28-1.json"
  }
 ]
