@@ -10208,5 +10208,45 @@
   "evidence": "Suddenly Last Summer was written by Tennessee Williams.",
   "rule": "K",
   "lookup_file": "2026-12-28-3.json"
+ },
+ {
+  "person": "Lucian Msamati",
+  "role": "Director",
+  "production": "The Adeyemis – A Family Saga (Dorfman Theatre)",
+  "venue": "Dorfman Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/lucian-msamati-to-direct-uzo-aduba-in-the-adeyemis-a-family-saga-at-the-national-theatre_1731308/",
+  "evidence": "Lucian Msamati to direct Uzo Aduba in The Adeyemis – A Family Saga at the National Theatre",
+  "rule": "K",
+  "lookup_file": "2026-12-28-4.json"
+ },
+ {
+  "person": "Oladipo Agboluaje",
+  "role": "Writer",
+  "production": "The Adeyemis – A Family Saga (Dorfman Theatre)",
+  "venue": "Dorfman Theatre, National Theatre, London",
+  "url": "https://www.londontheatre.co.uk/show/48023-the-adeymis-a-family-saga",
+  "evidence": "Winter 2027 Later in the year, British Nigerian writer Oladipo Agboluaje’s (New Nigerians) new political family drama The Adeyemis – A Family Saga will have its world premiere in the Dorfman theatre, with Lucian Msamati (Amadeus) making his National Th…",
+  "rule": "K",
+  "lookup_file": "2026-12-28-4.json"
+ },
+ {
+  "person": "Richard Eyre",
+  "role": "Director",
+  "production": "Plenty (Lyttelton Theatre)",
+  "venue": "Lyttelton Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/emilia-clarke-to-make-national-theatre-debut-in-plenty_1731322/",
+  "evidence": "Former National Theatre director Richard Eyre will return to the venue to helm a new production of David Hare’s play Plenty.",
+  "rule": "K",
+  "lookup_file": "2026-12-28-4.json"
+ },
+ {
+  "person": "Robert Hastie",
+  "role": "Director",
+  "production": "Rosencrantz and Guildenstern Are Dead (Lyttelton Theatre)",
+  "venue": "Lyttelton Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/rosencrantz-and-guildenstern-to-be-revived-at-the-national-theatre-with-cast-revealed_1731301/",
+  "evidence": "National Theatre deputy artistic director Robert Hastie will direct a revival of Rosencrantz and Guildenstern Are Dead.",
+  "rule": "K",
+  "lookup_file": "2026-12-28-4.json"
  }
 ]

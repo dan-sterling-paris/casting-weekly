@@ -1,10 +1,10 @@
 {
 "": [
-"f07632b10963629a858d796fc9d4d1849f337808",
+"1b91877a416f57560ad4000188db298682ab1755",
 "2026-12-28"
 ],
 "about/": [
-"651c826b829320568eb00b740b4062dece34d014",
+"70ecc676d54c5c3b1e65b40eefb841b464075be1",
 "2026-12-28"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-28"
 ],
 "corrections/": [
-"c4e262fa4d3f16ca842696f5a43776d0b4ee4ba6",
+"7f303f6ba40be7996a9b7a3ffce83209deaf9fc4",
 "2026-12-28"
 ],
 "people/": [
-"996837ce43be30f996f9eb368cff62d19d204daf",
+"89dda93988bc719ecc5ba22c97ab7f754eebeee0",
 "2026-12-28"
 ],
 "people/aarian-mehrabani/": [
@@ -1527,6 +1527,10 @@
 "f7f750cbeecbabf1f576b039f980fba1baee2088",
 "2026-12-01"
 ],
+"people/lucian-msamati/": [
+"ea07577e80a1adf4bf23af759f1b27888197f079",
+"2026-12-28"
+],
 "people/lucie-lovatt/": [
 "86241bf14855eb681e124bcd1e0e2f31fc60328e",
 "2026-12-14"
@@ -1871,6 +1875,10 @@
 "efc50909d3e5adbf234a391cfc160fef71c4c781",
 "2026-12-08"
 ],
+"people/oladipo-agboluaje/": [
+"9a77c75c892bf0073290337ceed4491a52eab865",
+"2026-12-28"
+],
 "people/oliver-lehne/": [
 "f841ad325af20989ca1b1730a33b0553e56d5046",
 "2026-12-22"
@@ -2031,6 +2039,10 @@
 "99fd2388a9a01d6235291a29299eb6ff4fe39128",
 "2026-12-15"
 ],
+"people/richard-eyre/": [
+"80d3a199138561b7c70d69eabfc491de7ef5af84",
+"2026-12-28"
+],
 "people/richard-hurst/": [
 "123f17a0b4afdfe53c96197da62f7df32092b135",
 "2026-12-01"
@@ -2072,8 +2084,8 @@
 "2026-12-01"
 ],
 "people/robert-hastie/": [
-"5fd1edf4378800030fbb5c8bcf0fe28fd648ad3d",
-"2026-12-01"
+"f66011524289d4c772e44a5ea89ef05d635d32b7",
+"2026-12-28"
 ],
 "people/robert-hyman/": [
 "61adc0b6c7bdfb267c71db4b49cf58f048058e06",
@@ -2600,7 +2612,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"2d9e138c0c0e1433a059b7a78c74a68c0f220462",
+"90d411250abacc26bf452b262a250e3f179bb0aa",
 "2026-12-28"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -3343,6 +3355,10 @@
 "a4d9ecf4768e5874fdf4970f3c98e9f7cdede46d",
 "2026-12-15"
 ],
+"productions/plenty-lyttelton-theatre/": [
+"c7054f56b7e318f5ce0f6dd67dbaefe1ebf6ad81",
+"2026-12-28"
+],
 "productions/police-cops-the-musical-battersea-arts-centre/": [
 "72d233eec19aebb95dc0c146c613c10fb9fc9b68",
 "2026-12-01"
@@ -3434,6 +3450,10 @@
 "productions/room-on-the-broom-live-on-stage-lyric-theatre/": [
 "8d03a114774f22c767b7ef2d17a09a51c587a36b",
 "2026-12-01"
+],
+"productions/rosencrantz-and-guildenstern-are-dead-lyttelton-theatre/": [
+"3927a66ef7b5fe0cfdd0d8ee543c7b8d5588cf0b",
+"2026-12-28"
 ],
 "productions/saigon-barbican-theatre/": [
 "3dc88284ed5275fcb4a2784cc09970739337cd6d",
@@ -3554,6 +3574,10 @@
 "productions/the-39-steps-new-vic-theatre/": [
 "d5dd8d35c4bc9cfae077110718174136b8a4dc4e",
 "2026-12-01"
+],
+"productions/the-adeyemis-a-family-saga-dorfman-theatre/": [
+"ea582d3196f148b8091517f54298236d27955a12",
+"2026-12-28"
 ],
 "productions/the-afronauts/": [
 "15e7b02e794f4130dd822704f43c6d8a0225bfea",
@@ -3880,7 +3904,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"9e0fc3fbb98520b26abecd735ed13f3b40b488e9",
+"698a67be6c808c73a8cff50d8d19e76f3dd709ff",
 "2026-12-28"
 ],
 "venues/adelphi-theatre-london/": [
@@ -3972,8 +3996,8 @@
 "2026-12-07"
 ],
 "venues/dorfman-theatre-national-theatre-london/": [
-"b959a730423d9484020af4dae6da84149b972a5f",
-"2026-12-07"
+"3d4c434666bca508cdae4dc72e86b9caffd285df",
+"2026-12-28"
 ],
 "venues/duchess-theatre-london/": [
 "d023021e61162ac8c8bd87200eb3b24738c04a98",
@@ -4092,8 +4116,8 @@
 "2026-12-01"
 ],
 "venues/lyttelton-theatre-national-theatre-london/": [
-"e5a4ba4889ca6aa138c91156b965722db8897d41",
-"2026-12-01"
+"a6777066274f67f025cc4f459cd7d344e4056bb8",
+"2026-12-28"
 ],
 "venues/marlowe-theatre-canterbury/": [
 "e305dbc5f1ddb7abd1d068a2724405c123ac32a6",

@@ -3224,5 +3224,47 @@
   "final": "https://www.londontheatre.co.uk/theatre-news/news/full-casting-announced-for-suddenly-last-summer-at-the-national-theatre",
   "title": "Full casting announced for 'Suddenly Last Summer' at the National Theatre | London Theatre",
   "file": "5d13818a354a0726.txt"
+ },
+ "https://www.whatsonstage.com/news/lucian-msamati-to-direct-uzo-aduba-in-the-adeyemis-a-family-saga-at-the-national-theatre_1731308/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T20:47:58Z",
+  "final": "https://www.whatsonstage.com/news/lucian-msamati-to-direct-uzo-aduba-in-the-adeyemis-a-family-saga-at-the-national-theatre_1731308/",
+  "title": "Lucian Msamati to direct Uzo Aduba in The Adeyemis – A Family Saga at the National Theatre",
+  "file": "4aa0667cc81fa3aa.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48023-the-adeymis-a-family-saga": {
+  "status": 200,
+  "fetched_at": "2026-12-28T20:48:01Z",
+  "final": "https://www.londontheatre.co.uk/show/48023-the-adeymis-a-family-saga",
+  "title": "The Adeymis - A Family Saga Tickets | Dorfman Theatre | London Theatre",
+  "file": "47a41540ad46cea2.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48020-plenty": {
+  "status": 200,
+  "fetched_at": "2026-12-28T20:48:03Z",
+  "final": "https://www.londontheatre.co.uk/show/48020-plenty",
+  "title": "Plenty Tickets | Lyttelton Theatre | London Theatre",
+  "file": "ac7a8c0ab7a39a1b.txt"
+ },
+ "https://www.whatsonstage.com/news/emilia-clarke-to-make-national-theatre-debut-in-plenty_1731322/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T20:48:04Z",
+  "final": "https://www.whatsonstage.com/news/emilia-clarke-to-make-national-theatre-debut-in-plenty_1731322/",
+  "title": "Emilia Clarke to make National Theatre debut in Plenty",
+  "file": "81b648786550a515.txt"
+ },
+ "https://www.whatsonstage.com/news/rosencrantz-and-guildenstern-to-be-revived-at-the-national-theatre-with-cast-revealed_1731301/": {
+  "status": 200,
+  "fetched_at": "2026-12-28T20:48:06Z",
+  "final": "https://www.whatsonstage.com/news/rosencrantz-and-guildenstern-to-be-revived-at-the-national-theatre-with-cast-revealed_1731301/",
+  "title": "Rosencrantz and Guildenstern to be revived at the National Theatre, with cast revealed",
+  "file": "fe57d3d0e082b8f3.txt"
+ },
+ "https://www.londontheatre.co.uk/show/48018-rosencrantz-and-guildenstern-are-dead": {
+  "status": 200,
+  "fetched_at": "2026-12-28T20:48:07Z",
+  "final": "https://www.londontheatre.co.uk/show/48018-rosencrantz-and-guildenstern-are-dead",
+  "title": "Rosencrantz and Guildenstern Are Dead Tickets | Lyttelton Theatre | London Theatre",
+  "file": "4c7f38876b721dee.txt"
  }
 }
