@@ -1,0 +1,57 @@
+[
+  {
+    "Production Name": "Way Upstream",
+    "Venue": "Watermill Theatre, Newbury",
+    "Casting Director": "Unknown",
+    "Director": "Katie Posner",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Carousel",
+    "Venue": "Watermill Theatre, Newbury",
+    "Casting Director": "Unknown",
+    "Director": "Paul Hart",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/actor-musician-carousel-revival-set-for-next-summer_1735431/",
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/actor-musician-carousel-revival-set-for-next-summer_1735431/",
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Enigma",
+    "Venue": "Watermill Theatre, Newbury",
+    "Casting Director": "Unknown",
+    "Director": "Paul Hart",
+    "Writer": "Mike Poulton",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ]
+    }
+  }
+]

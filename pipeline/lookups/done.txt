@@ -343,3 +343,6 @@ Treasure Island(ish), 2027 Sherman Theatre Cardiff  →  2026-12-29-3.json
 Billy Goats Gruff/Y Tri Bwch Gafr, 2027 Sherman Theatre Cardiff  →  2026-12-29-4.json
 The Wipers Times, 2027 Watermill Theatre Newbury  →  2026-12-29-4.json
 Jerusalem, 2027 Watermill Theatre Newbury  →  2026-12-29-4.json
+Way Upstream, 2027 Watermill Theatre Newbury  →  2026-12-29-5.json
+Carousel, 2027 Watermill Theatre Newbury  →  2026-12-29-5.json
+Enigma, 2027 Watermill Theatre Newbury  →  2026-12-29-5.json
