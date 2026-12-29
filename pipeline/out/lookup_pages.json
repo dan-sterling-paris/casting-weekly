@@ -3308,5 +3308,26 @@
   "final": "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/",
   "title": "THE CELEBRATED NATIONAL THEATRE PRODUCTION OF BALLET SHOES TO EMBARK ON A MAJOR UK TOUR BEGINNING  AUGUST 2027 | Norwich Theatre",
   "file": "8d5523ee3ba29b48.txt"
+ },
+ "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-west-end-cast-announced_1740241/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T08:48:01Z",
+  "final": "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-west-end-cast-announced_1740241/",
+  "title": "Jordan Luke Gage’s Redcliffe: West End cast announced",
+  "file": "18dc1f1453925322.txt"
+ },
+ "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T08:48:04Z",
+  "final": "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/",
+  "title": "Sherman Theatre announces 2027 season",
+  "file": "99e5c7b07c1f1a4f.txt"
+ },
+ "https://www.shermantheatre.co.uk/sherman-theatres-new-artistic-director-to-direct-co-production-with-royal-court-theatre/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T08:48:07Z",
+  "final": "https://www.shermantheatre.co.uk/sherman-theatres-new-artistic-director-to-direct-co-production-with-royal-court-theatre/",
+  "title": "SHERMAN THEATRE’S NEW ARTISTIC DIRECTOR TO DIRECT CO-PRODUCTION WITH ROYAL COURT THEATRE | Sherman Theatre",
+  "file": "2170ee78339fc992.txt"
  }
 }

@@ -1,0 +1,61 @@
+[
+  {
+    "Production Name": "Redcliffe",
+    "Venue": "Criterion Theatre, London",
+    "Casting Director": "Will Burton",
+    "Director": "Paul Foster",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-west-end-cast-announced_1740241/",
+        "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-to-transfer-to-the-west-end_1736417/"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-west-end-cast-announced_1740241/",
+        "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-to-transfer-to-the-west-end_1736417/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-west-end-cast-announced_1740241/",
+        "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-to-transfer-to-the-west-end_1736417/"
+      ],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Monument",
+    "Venue": "Sherman Theatre, Cardiff",
+    "Casting Director": "Unknown",
+    "Director": "Francesca Goodridge",
+    "Writer": "Rhys Warrington",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/",
+        "https://www.shermantheatre.co.uk/sherman-theatres-new-artistic-director-to-direct-co-production-with-royal-court-theatre/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Treasure Island(ish)",
+    "Venue": "Sherman Theatre, Cardiff",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Hannah McPake",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": [
+        "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/"
+      ]
+    }
+  }
+]
