@@ -1,0 +1,53 @@
+[
+  {
+    "Production Name": "Beauty and the Beast",
+    "Venue": "Watermill Theatre, Newbury",
+    "Casting Director": "Unknown",
+    "Director": "Indiana Lown-Collins",
+    "Writer": "Tatty Hennessy",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Confessions of a Shinagawa Monkey",
+    "Venue": "Traverse Theatre, Edinburgh",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "The Life and Times of Paddy Armstrong",
+    "Venue": "Traverse Theatre, Edinburgh",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Mary-Elaine Tynan; Don Wycherley; Niamh Gleeson",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": [
+        "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
+      ]
+    }
+  }
+]

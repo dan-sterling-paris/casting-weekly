@@ -346,3 +346,6 @@ Jerusalem, 2027 Watermill Theatre Newbury  →  2026-12-29-4.json
 Way Upstream, 2027 Watermill Theatre Newbury  →  2026-12-29-5.json
 Carousel, 2027 Watermill Theatre Newbury  →  2026-12-29-5.json
 Enigma, 2027 Watermill Theatre Newbury  →  2026-12-29-5.json
+Beauty and the Beast, 2027 Watermill Theatre Newbury  →  2026-12-29-6.json
+Confessions of a Shinagawa Monkey, 2027 Traverse Theatre Edinburgh  →  2026-12-29-6.json
+The Life and Times of Paddy Armstrong, 2027 Traverse Theatre Edinburgh  →  2026-12-29-6.json

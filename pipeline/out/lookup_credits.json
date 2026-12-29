@@ -10438,5 +10438,55 @@
   "evidence": "The autumn programme includes the world premiere of Enigma, a new stage adaptation of Robert Harris’ bestselling novel by Mike Poulton.",
   "rule": "K",
   "lookup_file": "2026-12-29-5.json"
+ },
+ {
+  "person": "Indiana Lown-Collins",
+  "role": "Director",
+  "production": "Beauty and the Beast (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/",
+  "evidence": "The anniversary year concludes with a new adaptation of Michael Morpurgo’s Beauty and the Beast, adapted by Tatty Hennessy and directed by Indiana Lown-Collins.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-6.json"
+ },
+ {
+  "person": "Tatty Hennessy",
+  "role": "Writer",
+  "production": "Beauty and the Beast (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/",
+  "evidence": "The anniversary year concludes with a new adaptation of Michael Morpurgo’s Beauty and the Beast, adapted by Tatty Hennessy and directed by Indiana Lown-Collins.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-6.json"
+ },
+ {
+  "person": "Mary-Elaine Tynan",
+  "role": "Writer",
+  "production": "The Life and Times of Paddy Armstrong (Traverse Theatre)",
+  "venue": "Traverse Theatre, Edinburgh",
+  "url": "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/",
+  "evidence": "It is produced by Wooden Bridge Productions, written by Mary-Elaine Tynan, Don Wycherley and Niamh Gleeson, and runs in Traverse 1 on 21 and 22 May.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-6.json"
+ },
+ {
+  "person": "Don Wycherley",
+  "role": "Writer",
+  "production": "The Life and Times of Paddy Armstrong (Traverse Theatre)",
+  "venue": "Traverse Theatre, Edinburgh",
+  "url": "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/",
+  "evidence": "It is produced by Wooden Bridge Productions, written by Mary-Elaine Tynan, Don Wycherley and Niamh Gleeson, and runs in Traverse 1 on 21 and 22 May.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-6.json"
+ },
+ {
+  "person": "Niamh Gleeson",
+  "role": "Writer",
+  "production": "The Life and Times of Paddy Armstrong (Traverse Theatre)",
+  "venue": "Traverse Theatre, Edinburgh",
+  "url": "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/",
+  "evidence": "It is produced by Wooden Bridge Productions, written by Mary-Elaine Tynan, Don Wycherley and Niamh Gleeson, and runs in Traverse 1 on 21 and 22 May.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-6.json"
  }
 ]
