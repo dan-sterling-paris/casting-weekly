@@ -10368,5 +10368,35 @@
   "evidence": "Monument is a brand new play by Welsh writer and actor Rhys Warrington, here making both his Sherman Theatre and Royal Court debut.",
   "rule": "K",
   "lookup_file": "2026-12-29-3.json"
+ },
+ {
+  "person": "Caroline Leslie",
+  "role": "Director",
+  "production": "The Wipers Times (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/cast-confirmed-for-the-wipers-times-at-the-watermill-theatre_1740387/",
+  "evidence": "Caroline Leslie directs, saying: “I’m thrilled to be returning to the Watermill with a revival of The Wipers Times at a very apt moment for this play that so beautifully honours the human spirit in the face of turbulence and crisis.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-4.json"
+ },
+ {
+  "person": "Paul Hart",
+  "role": "Director",
+  "production": "Jerusalem (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/jerusalem-to-be-revived-at-the-watermill_1735437/",
+  "evidence": "The new staging, presented in association with Fiery Angel, will be co-directed by Paul Hart and Georgie Staight, and is based on Lisa Blair’s 2018 production at the theatre.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-4.json"
+ },
+ {
+  "person": "Georgie Staight",
+  "role": "Director",
+  "production": "Jerusalem (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/jerusalem-to-be-revived-at-the-watermill_1735437/",
+  "evidence": "The new staging, presented in association with Fiery Angel, will be co-directed by Paul Hart and Georgie Staight, and is based on Lisa Blair’s 2018 production at the theatre.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-4.json"
  }
 ]

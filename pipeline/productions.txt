@@ -13,9 +13,6 @@
 # Added 2026-12-24 (weekday refill)
 # Added 2026-12-28 (weekday refill)
 # Added 2026-12-29 (weekday refill)
-Billy Goats Gruff/Y Tri Bwch Gafr, 2027 Sherman Theatre Cardiff
-The Wipers Times, 2027 Watermill Theatre Newbury
-Jerusalem, 2027 Watermill Theatre Newbury
 Way Upstream, 2027 Watermill Theatre Newbury
 Carousel, 2027 Watermill Theatre Newbury
 Enigma, 2027 Watermill Theatre Newbury

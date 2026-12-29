@@ -3329,5 +3329,19 @@
   "final": "https://www.shermantheatre.co.uk/sherman-theatres-new-artistic-director-to-direct-co-production-with-royal-court-theatre/",
   "title": "SHERMAN THEATRE’S NEW ARTISTIC DIRECTOR TO DIRECT CO-PRODUCTION WITH ROYAL COURT THEATRE | Sherman Theatre",
   "file": "2170ee78339fc992.txt"
+ },
+ "https://www.whatsonstage.com/news/cast-confirmed-for-the-wipers-times-at-the-watermill-theatre_1740387/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T12:47:40Z",
+  "final": "https://www.whatsonstage.com/news/cast-confirmed-for-the-wipers-times-at-the-watermill-theatre_1740387/",
+  "title": "Cast confirmed for The Wipers Times at the Watermill Theatre",
+  "file": "4cb4e1e6719e7f4d.txt"
+ },
+ "https://www.whatsonstage.com/news/jerusalem-to-be-revived-at-the-watermill_1735437/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T12:47:42Z",
+  "final": "https://www.whatsonstage.com/news/jerusalem-to-be-revived-at-the-watermill_1735437/",
+  "title": "Jerusalem to be revived at the Watermill",
+  "file": "146bf3331a9143cb.txt"
  }
 }
