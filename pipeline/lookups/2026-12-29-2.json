@@ -1,0 +1,65 @@
+[
+  {
+    "Production Name": "Ballet Shoes",
+    "Venue": "UK tour",
+    "Casting Director": "Bryony Jarvis-Taylor",
+    "Director": "Katy Rudd",
+    "Writer": "Adapted by Kendall Feaver from the novel by Noel Streatfeild",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/national-theatres-ballet-shoes-to-embark-on-tour-with-anton-du-beke_1731264/",
+        "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/"
+      ],
+      "Casting Director": [
+        "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/",
+        "https://www.whatsonstage.com/news/national-theatres-ballet-shoes-to-embark-on-tour-with-anton-du-beke_1731264/"
+      ],
+      "Director": [
+        "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/",
+        "https://www.whatsonstage.com/news/national-theatres-ballet-shoes-to-embark-on-tour-with-anton-du-beke_1731264/"
+      ],
+      "Writer": [
+        "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/",
+        "https://www.whatsonstage.com/news/national-theatres-ballet-shoes-to-embark-on-tour-with-anton-du-beke_1731264/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Folk",
+    "Venue": "New Vic Theatre, Newcastle-under-Lyme",
+    "Casting Director": "Unknown",
+    "Director": "Polly Wain",
+    "Writer": "Nell Leyshon",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/new-vic-theatre-unveils-2027-spring-season_1736395/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/new-vic-theatre-unveils-2027-spring-season_1736395/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/new-vic-theatre-unveils-2027-spring-season_1736395/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Unfriend",
+    "Venue": "New Vic Theatre, Newcastle-under-Lyme",
+    "Casting Director": "Unknown",
+    "Director": "John Young",
+    "Writer": "Steven Moffat",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/new-vic-theatre-unveils-2027-spring-season_1736395/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/new-vic-theatre-unveils-2027-spring-season_1736395/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/new-vic-theatre-unveils-2027-spring-season_1736395/"
+      ]
+    }
+  }
+]

@@ -334,3 +334,6 @@ Rosencrantz and Guildenstern Are Dead, 2027 National Theatre London  →  2026-1
 A Whistle in the Dark, 2027 National Theatre Lyttelton London  →  2026-12-29-1.json
 Death of a Salesman, 2027 National Theatre Lyttelton London  →  2026-12-29-1.json
 Ghostlight, 2027 Punchdrunk and National Theatre London  →  2026-12-29-1.json
+Ballet Shoes, 2027 UK Tour  →  2026-12-29-2.json
+Folk, 2027 New Vic Theatre Newcastle-under-Lyme  →  2026-12-29-2.json
+The Unfriend, 2027 New Vic Theatre Newcastle-under-Lyme  →  2026-12-29-2.json
