@@ -10398,5 +10398,45 @@
   "evidence": "The new staging, presented in association with Fiery Angel, will be co-directed by Paul Hart and Georgie Staight, and is based on Lisa Blair’s 2018 production at the theatre.",
   "rule": "K",
   "lookup_file": "2026-12-29-4.json"
+ },
+ {
+  "person": "Katie Posner",
+  "role": "Director",
+  "production": "Way Upstream (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/",
+  "evidence": "Alan Ayckbourn’s Way Upstream will be staged outdoors on and around the water at the Watermill, with Katie Posner directing.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-5.json"
+ },
+ {
+  "person": "Paul Hart",
+  "role": "Director",
+  "production": "Carousel (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/actor-musician-carousel-revival-set-for-next-summer_1735431/",
+  "evidence": "Directed by artistic director Paul Hart, the production will reimagine the musical with the staging taking place across the theatre and its grounds.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-5.json"
+ },
+ {
+  "person": "Paul Hart",
+  "role": "Director",
+  "production": "Enigma (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/",
+  "evidence": "Based on Lisa Blair’s 2018 production, the new staging will be co-directed by artistic director Paul Hart and Georgie Staight.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-5.json"
+ },
+ {
+  "person": "Mike Poulton",
+  "role": "Writer",
+  "production": "Enigma (Watermill Theatre)",
+  "venue": "Watermill Theatre, Newbury",
+  "url": "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/",
+  "evidence": "The autumn programme includes the world premiere of Enigma, a new stage adaptation of Robert Harris’ bestselling novel by Mike Poulton.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-5.json"
  }
 ]

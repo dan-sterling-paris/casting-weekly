@@ -3343,5 +3343,19 @@
   "final": "https://www.whatsonstage.com/news/jerusalem-to-be-revived-at-the-watermill_1735437/",
   "title": "Jerusalem to be revived at the Watermill",
   "file": "146bf3331a9143cb.txt"
+ },
+ "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T16:47:29Z",
+  "final": "https://www.whatsonstage.com/news/watermill-theatre-announces-60th-anniversary-season-including-jerusalem-carousel-and-more_1735447/",
+  "title": "Watermill Theatre announces 60th anniversary season including Jerusalem, Carousel and more",
+  "file": "d84b0fcfceec74fc.txt"
+ },
+ "https://www.whatsonstage.com/news/actor-musician-carousel-revival-set-for-next-summer_1735431/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T16:47:31Z",
+  "final": "https://www.whatsonstage.com/news/actor-musician-carousel-revival-set-for-next-summer_1735431/",
+  "title": "Actor-musician Carousel revival set for next summer",
+  "file": "4fda3cf3944d0cc0.txt"
  }
 }
