@@ -10328,5 +10328,45 @@
   "evidence": "The season concludes with the first revival of Steven Moffat’s The Unfriend, directed by John Young and running from 19 June to 10 July.",
   "rule": "K",
   "lookup_file": "2026-12-29-2.json"
+ },
+ {
+  "person": "Will Burton",
+  "role": "Casting director",
+  "production": "Redcliffe (Criterion Theatre)",
+  "venue": "Criterion Theatre, London",
+  "url": "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-west-end-cast-announced_1740241/",
+  "evidence": "…ty Richardson, associate musical supervision and orchestrations by Ben Tomalin, additional orchestrations by Ben Ferguson, associate lighting design by Matt Hockley and casting by Will Burton.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-3.json"
+ },
+ {
+  "person": "Paul Foster",
+  "role": "Director",
+  "production": "Redcliffe (Criterion Theatre)",
+  "venue": "Criterion Theatre, London",
+  "url": "https://www.whatsonstage.com/news/jordan-luke-gages-redcliffe-west-end-cast-announced_1740241/",
+  "evidence": "The production is directed by Paul Foster, with choreography by Emma Woods, set and lighting design by Andrew Exeter, costume design by Martin Hanly, musical supervision by Katy Richardson, associate musical supervision a…",
+  "rule": "K",
+  "lookup_file": "2026-12-29-3.json"
+ },
+ {
+  "person": "Francesca Goodridge",
+  "role": "Director",
+  "production": "Monument (Sherman Theatre)",
+  "venue": "Sherman Theatre, Cardiff",
+  "url": "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/",
+  "evidence": "Sherman Theatre has announced its 2027 season, marking Francesca Goodridge’s first programme as artistic director.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-3.json"
+ },
+ {
+  "person": "Rhys Warrington",
+  "role": "Writer",
+  "production": "Monument (Sherman Theatre)",
+  "venue": "Sherman Theatre, Cardiff",
+  "url": "https://www.shermantheatre.co.uk/sherman-theatres-new-artistic-director-to-direct-co-production-with-royal-court-theatre/",
+  "evidence": "Monument is a brand new play by Welsh writer and actor Rhys Warrington, here making both his Sherman Theatre and Royal Court debut.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-3.json"
  }
 ]

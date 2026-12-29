@@ -337,3 +337,6 @@ Ghostlight, 2027 Punchdrunk and National Theatre London  →  2026-12-29-1.json
 Ballet Shoes, 2027 UK Tour  →  2026-12-29-2.json
 Folk, 2027 New Vic Theatre Newcastle-under-Lyme  →  2026-12-29-2.json
 The Unfriend, 2027 New Vic Theatre Newcastle-under-Lyme  →  2026-12-29-2.json
+Redcliffe, 2027 Criterion Theatre London  →  2026-12-29-3.json
+Monument, 2027 Sherman Theatre Cardiff  →  2026-12-29-3.json
+Treasure Island(ish), 2027 Sherman Theatre Cardiff  →  2026-12-29-3.json

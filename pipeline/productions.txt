@@ -13,9 +13,6 @@
 # Added 2026-12-24 (weekday refill)
 # Added 2026-12-28 (weekday refill)
 # Added 2026-12-29 (weekday refill)
-Redcliffe, 2027 Criterion Theatre London
-Monument, 2027 Sherman Theatre Cardiff
-Treasure Island(ish), 2027 Sherman Theatre Cardiff
 Billy Goats Gruff/Y Tri Bwch Gafr, 2027 Sherman Theatre Cardiff
 The Wipers Times, 2027 Watermill Theatre Newbury
 Jerusalem, 2027 Watermill Theatre Newbury
