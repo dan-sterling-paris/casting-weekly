@@ -664,5 +664,26 @@
    "https://www.whatsonstage.com/news/rosencrantz-and-guildenstern-to-be-revived-at-the-national-theatre-with-cast-revealed_1731301/",
    "https://www.londontheatre.co.uk/show/48018-rosencrantz-and-guildenstern-are-dead"
   ]
+ },
+ {
+  "show": "A Whistle in the Dark",
+  "role": "Writer",
+  "name": "Tom Murphy",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre",
+   "https://www.londontheatre.co.uk/show/44288-death-of-a-salesman",
+   "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/"
+  ]
+ },
+ {
+  "show": "Death of a Salesman",
+  "role": "Writer",
+  "name": "Arthur Miller",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+   "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre"
+  ]
  }
 ]

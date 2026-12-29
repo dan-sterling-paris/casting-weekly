@@ -3266,5 +3266,33 @@
   "final": "https://www.londontheatre.co.uk/show/48018-rosencrantz-and-guildenstern-are-dead",
   "title": "Rosencrantz and Guildenstern Are Dead Tickets | Lyttelton Theatre | London Theatre",
   "file": "4c7f38876b721dee.txt"
+ },
+ "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T00:47:28Z",
+  "final": "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+  "title": "Cast including Tracy Letts, Monica Dolan and Ciarán Hinds to join Paul Mescal in National Theatre’s repertory shows",
+  "file": "edaa9a66648edf4d.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre": {
+  "status": 200,
+  "fetched_at": "2026-12-29T00:47:30Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre",
+  "title": "Further casting announced for 'Death of a Salesman' and 'A Whistle in the Dark' at the National Theatre | London Theatre",
+  "file": "bd762de38ab54bee.txt"
+ },
+ "https://www.londontheatre.co.uk/show/44288-death-of-a-salesman": {
+  "status": 200,
+  "fetched_at": "2026-12-29T00:47:32Z",
+  "final": "https://www.londontheatre.co.uk/show/44288-death-of-a-salesman",
+  "title": "Death of a Salesman Tickets | Lyttelton Theatre | London Theatre",
+  "file": "cbed14f6c30e941f.txt"
+ },
+ "https://www.whatsonstage.com/news/punchdrunk-to-stage-new-immersive-show-at-the-national-theatre_1731295/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T00:47:33Z",
+  "final": "https://www.whatsonstage.com/news/punchdrunk-to-stage-new-immersive-show-at-the-national-theatre_1731295/",
+  "title": "Punchdrunk to stage new immersive show at the National Theatre",
+  "file": "c451613b8637be2f.txt"
  }
 }

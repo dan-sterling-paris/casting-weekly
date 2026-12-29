@@ -331,3 +331,6 @@ Suddenly Last Summer, 2027 National Theatre London  →  2026-12-28-3.json
 The Adeyemis – A Family Saga, 2027 National Theatre Dorfman London  →  2026-12-28-4.json
 Plenty, 2027 National Theatre Lyttelton London  →  2026-12-28-4.json
 Rosencrantz and Guildenstern Are Dead, 2027 National Theatre London  →  2026-12-28-4.json
+A Whistle in the Dark, 2027 National Theatre Lyttelton London  →  2026-12-29-1.json
+Death of a Salesman, 2027 National Theatre Lyttelton London  →  2026-12-29-1.json
+Ghostlight, 2027 Punchdrunk and National Theatre London  →  2026-12-29-1.json

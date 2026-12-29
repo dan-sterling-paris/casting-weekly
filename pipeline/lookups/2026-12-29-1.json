@@ -1,0 +1,68 @@
+[
+  {
+    "Production Name": "A Whistle in the Dark",
+    "Venue": "Lyttelton Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Caitríona McLaughlin",
+    "Writer": "Tom Murphy",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+        "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre",
+        "https://www.londontheatre.co.uk/show/44288-death-of-a-salesman"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+        "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre",
+        "https://www.londontheatre.co.uk/show/44288-death-of-a-salesman",
+        "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Death of a Salesman",
+    "Venue": "Lyttelton Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Rebecca Frecknall",
+    "Writer": "Arthur Miller",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+        "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre",
+        "https://www.londontheatre.co.uk/show/44288-death-of-a-salesman"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+        "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre",
+        "https://www.londontheatre.co.uk/show/44288-death-of-a-salesman"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+        "https://www.londontheatre.co.uk/theatre-news/news/further-casting-announced-for-death-of-a-salesman-and-a-whistle-in-the-dark-at-the-national-theatre"
+      ]
+    }
+  },
+  {
+    "Production Name": "Ghostlight",
+    "Venue": "Dorfman Theatre, National Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Felix Barrett",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/punchdrunk-to-stage-new-immersive-show-at-the-national-theatre_1731295/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/punchdrunk-to-stage-new-immersive-show-at-the-national-theatre_1731295/",
+        "https://www.londontheatre.co.uk/show/48022-ghostlight"
+      ],
+      "Writer": []
+    }
+  }
+]

@@ -10248,5 +10248,35 @@
   "evidence": "National Theatre deputy artistic director Robert Hastie will direct a revival of Rosencrantz and Guildenstern Are Dead.",
   "rule": "K",
   "lookup_file": "2026-12-28-4.json"
+ },
+ {
+  "person": "Caitríona McLaughlin",
+  "role": "Director",
+  "production": "A Whistle in the Dark (Lyttelton Theatre)",
+  "venue": "Lyttelton Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+  "evidence": "A Whistle in the Dark will be directed by Caitríona McLaughlin with music composed by Renell Shaw, presented as a co-production between the National Theatre and Ireland’s Abbey Theatre.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-1.json"
+ },
+ {
+  "person": "Rebecca Frecknall",
+  "role": "Director",
+  "production": "Death of a Salesman (Lyttelton Theatre)",
+  "venue": "Lyttelton Theatre, National Theatre, London",
+  "url": "https://www.whatsonstage.com/news/cast-including-tracy-letts-monica-dolan-and-ciaran-hinds-to-join-paul-mescal-in-national-theatres-repertory-shows_1731271/",
+  "evidence": "Death of a Salesman will be directed by Rebecca Frecknall, featuring Tracy Letts in his UK stage acting debut as Willy Loman alongside Monica Dolan as Linda Loman.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-1.json"
+ },
+ {
+  "person": "Felix Barrett",
+  "role": "Director",
+  "production": "Ghostlight",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/punchdrunk-to-stage-new-immersive-show-at-the-national-theatre_1731295/",
+  "evidence": "The production is conceived and directed by Felix Barrett (who recently directed the widely praised Paranormal Activity), with curation by writer Lucy Kirkwood (The Children).",
+  "rule": "K",
+  "lookup_file": "2026-12-29-1.json"
  }
 ]
