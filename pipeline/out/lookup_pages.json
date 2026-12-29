@@ -3294,5 +3294,19 @@
   "final": "https://www.whatsonstage.com/news/punchdrunk-to-stage-new-immersive-show-at-the-national-theatre_1731295/",
   "title": "Punchdrunk to stage new immersive show at the National Theatre",
   "file": "c451613b8637be2f.txt"
+ },
+ "https://www.whatsonstage.com/news/national-theatres-ballet-shoes-to-embark-on-tour-with-anton-du-beke_1731264/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T04:47:47Z",
+  "final": "https://www.whatsonstage.com/news/national-theatres-ballet-shoes-to-embark-on-tour-with-anton-du-beke_1731264/",
+  "title": "National Theatre’s Ballet Shoes to embark on tour with Anton Du Beke",
+  "file": "7be7a218680bfa5b.txt"
+ },
+ "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/": {
+  "status": 200,
+  "fetched_at": "2026-12-29T04:47:50Z",
+  "final": "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/",
+  "title": "THE CELEBRATED NATIONAL THEATRE PRODUCTION OF BALLET SHOES TO EMBARK ON A MAJOR UK TOUR BEGINNING  AUGUST 2027 | Norwich Theatre",
+  "file": "8d5523ee3ba29b48.txt"
  }
 }

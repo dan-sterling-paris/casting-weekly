@@ -10278,5 +10278,55 @@
   "evidence": "The production is conceived and directed by Felix Barrett (who recently directed the widely praised Paranormal Activity), with curation by writer Lucy Kirkwood (The Children).",
   "rule": "K",
   "lookup_file": "2026-12-29-1.json"
+ },
+ {
+  "person": "Bryony Jarvis-Taylor",
+  "role": "Casting director",
+  "production": "Ballet Shoes (UK tour)",
+  "venue": "UK tour",
+  "url": "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/",
+  "evidence": "… Gavin Sutherland, lighting designer Paule Constable, sound designer Ian Dickinson for Autograph, video designer Ash J Woodward, illusions Chris Fisher and the casting director is Bryony Jarvis-Taylor CDG.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-2.json"
+ },
+ {
+  "person": "Katy Rudd",
+  "role": "Director",
+  "production": "Ballet Shoes (UK tour)",
+  "venue": "UK tour",
+  "url": "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/",
+  "evidence": "The National Theatre’s acclaimed production of Ballet Shoes by Noel Streatfeild, adapted for the stage by Kendall Feaver and directed by Katy Rudd will begin a major tour of the UK in August 2027 touring through to 2028.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-2.json"
+ },
+ {
+  "person": "Kendall Feaver",
+  "role": "Writer",
+  "production": "Ballet Shoes (UK tour)",
+  "venue": "UK tour",
+  "url": "https://norwichtheatre.org/the-celebrated-national-theatre-production-of-ballet-shoes-to-embark-on-a-major-uk-tour-beginning-august-2027/",
+  "evidence": "The National Theatre’s acclaimed production of Ballet Shoes by Noel Streatfeild, adapted for the stage by Kendall Feaver and directed by Katy Rudd will begin a major tour of the UK in August 2027 touring through to 2028.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-2.json"
+ },
+ {
+  "person": "Polly Wain",
+  "role": "Director",
+  "production": "Folk (New Vic Theatre)",
+  "venue": "New Vic Theatre, Newcastle-under-Lyme",
+  "url": "https://www.whatsonstage.com/news/new-vic-theatre-unveils-2027-spring-season_1736395/",
+  "evidence": "Running from 7 to 29 May, Nell Leyshon’s Folk will be directed by Polly Wain.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-2.json"
+ },
+ {
+  "person": "John Young",
+  "role": "Director",
+  "production": "The Unfriend (New Vic Theatre)",
+  "venue": "New Vic Theatre, Newcastle-under-Lyme",
+  "url": "https://www.whatsonstage.com/news/new-vic-theatre-unveils-2027-spring-season_1736395/",
+  "evidence": "The season concludes with the first revival of Steven Moffat’s The Unfriend, directed by John Young and running from 19 June to 10 July.",
+  "rule": "K",
+  "lookup_file": "2026-12-29-2.json"
  }
 ]
