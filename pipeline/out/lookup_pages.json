@@ -3357,5 +3357,26 @@
   "final": "https://www.whatsonstage.com/news/actor-musician-carousel-revival-set-for-next-summer_1735431/",
   "title": "Actor-musician Carousel revival set for next summer",
   "file": "4fda3cf3944d0cc0.txt"
+ },
+ "https://www.whatsonstage.com/news/lewis-cope-and-jonny-labey-set-for-strangers-on-a-train-tour_1736876/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T00:47:50Z",
+  "final": "https://www.whatsonstage.com/news/lewis-cope-and-jonny-labey-set-for-strangers-on-a-train-tour_1736876/",
+  "title": "Lewis Cope and Jonny Labey set for Strangers on a Train tour",
+  "file": "ecd869d6a6d1047a.txt"
+ },
+ "https://www.whatsonstage.com/news/strangers-on-a-train-to-return-for-new-tour_1730579/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T00:47:52Z",
+  "final": "https://www.whatsonstage.com/news/strangers-on-a-train-to-return-for-new-tour_1730579/",
+  "title": "Strangers on a Train to return for new tour",
+  "file": "37839d72635cf59c.txt"
+ },
+ "https://www.westendbestfriend.co.uk/news/bill-kenwright-ltd-2027-national-tour-strangers-on-a-train": {
+  "status": 200,
+  "fetched_at": "2026-12-30T00:47:55Z",
+  "final": "https://www.westendbestfriend.co.uk/news/bill-kenwright-ltd-2027-national-tour-strangers-on-a-train",
+  "title": "Bill Kenwright Ltd announce 2027 national tour of STRANGERS ON A TRAIN | West End Best Friend",
+  "file": "e57bec3093eb0e97.txt"
  }
 }
