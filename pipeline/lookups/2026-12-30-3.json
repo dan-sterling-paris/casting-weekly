@@ -1,0 +1,67 @@
+[
+  {
+    "Production Name": "Jaja's African Hair Braiding",
+    "Venue": "Lyric Hammersmith, London",
+    "Casting Director": "Unknown",
+    "Director": "Monique Touko",
+    "Writer": "Jocelyn Bioh",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/jajas-african-hair-braiding-to-return-to-london_1733883/",
+        "https://www.londontheatre.co.uk/theatre-news/news/jajas-african-hair-braiding-to-return-to-the-lyric-hammersmith-theatre"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/jajas-african-hair-braiding-to-return-to-london_1733883/",
+        "https://www.londontheatre.co.uk/theatre-news/news/jajas-african-hair-braiding-to-return-to-the-lyric-hammersmith-theatre"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/jajas-african-hair-braiding-to-return-to-london_1733883/",
+        "https://www.londontheatre.co.uk/theatre-news/news/jajas-african-hair-braiding-to-return-to-the-lyric-hammersmith-theatre"
+      ]
+    }
+  },
+  {
+    "Production Name": "La Distance",
+    "Venue": "Young Vic, London",
+    "Casting Director": "Unknown",
+    "Director": "Tiago Rodrigues",
+    "Writer": "Tiago Rodrigues",
+    "Sources": {
+      "Venue": [
+        "https://www.timeout.com/london/theatre/la-distance",
+        "https://www.londontheatre.co.uk/show/46825-la-distance"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.timeout.com/london/theatre/la-distance",
+        "https://www.londontheatre.co.uk/show/46825-la-distance"
+      ],
+      "Writer": [
+        "https://www.timeout.com/london/theatre/la-distance",
+        "https://www.londontheatre.co.uk/show/46825-la-distance"
+      ]
+    }
+  },
+  {
+    "Production Name": "dissent",
+    "Venue": "Young Vic, London",
+    "Casting Director": "Unknown",
+    "Director": "debbie tucker green",
+    "Writer": "debbie tucker green",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/lashana-lynch-to-lead-world-premiere-of-dissent-by-debbie-tucker-green_1733810/",
+        "https://www.londontheatre.co.uk/show/48221-dissent",
+        "https://www.timeout.com/london/theatre/dissent"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/lashana-lynch-to-lead-world-premiere-of-dissent-by-debbie-tucker-green_1733810/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/lashana-lynch-to-lead-world-premiere-of-dissent-by-debbie-tucker-green_1733810/"
+      ]
+    }
+  }
+]

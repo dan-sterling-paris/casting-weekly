@@ -354,3 +354,6 @@ Lay of the Land, 2027 Traverse Theatre Edinburgh  →  2026-12-30-1.json
 Strangers on a Train, 2027 Liverpool Playhouse  →  2026-12-30-1.json
 Remember Romeo, 2027 Liverpool Playhouse  →  2026-12-30-2.json
 Midsomer Murders: The Killings at Badger's Drift, 2027 Liverpool Playhouse  →  2026-12-30-2.json
+Jaja's African Hair Braiding, 2027 Lyric Hammersmith London  →  2026-12-30-3.json
+La Distance, 2027 Young Vic London  →  2026-12-30-3.json
+dissent, 2027 Young Vic London  →  2026-12-30-3.json
