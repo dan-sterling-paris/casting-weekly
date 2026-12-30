@@ -1,10 +1,10 @@
 {
 "": [
-"0c2a19b6c294e4616485e7b755b0a631fe16cb09",
+"66b5b38dccc4190026c82fdd6218f0debc86706a",
 "2026-12-30"
 ],
 "about/": [
-"d451fdf8e6a822a8ad8e51b833cbf769746a853a",
+"4e482ef714700c0a9820df911fd9404cd4e3e3b6",
 "2026-12-30"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-30"
 ],
 "corrections/": [
-"3efd8d90aa910637312e02bf49be1e59f4b92a1f",
+"69e1334421e293ba21e16d248eef2f5458c520d6",
 "2026-12-30"
 ],
 "people/": [
-"7d75f09b4136b3f014f7f50881064cf6bd1aab3e",
+"01b6d47abae5f25e305ea2ce9fee1e3249944c0e",
 "2026-12-30"
 ],
 "people/aarian-mehrabani/": [
@@ -586,6 +586,10 @@
 "people/debbie-o-brien/": [
 "06282f53d5d8b8f38b27f4a0ac992ca4887c526c",
 "2026-12-01"
+],
+"people/debbie-tucker-green/": [
+"182252e891deb2d1621e57b35ed0d0408d758bd7",
+"2026-12-30"
 ],
 "people/deborah-mcandrew/": [
 "59c39f56874d23fef558286ff372951ac380ba7a",
@@ -1194,6 +1198,10 @@
 "people/joanna-murray-smith/": [
 "7f9362bed99005860db144041e3dd0cb8d6621eb",
 "2026-12-14"
+],
+"people/jocelyn-bioh/": [
+"acebbe9cc2974443d3279710fa2f49d6f2d9eca4",
+"2026-12-30"
 ],
 "people/jodie-prenger/": [
 "219d18c24c5e544af0a8dbf61189ae8823dd3914",
@@ -1808,8 +1816,8 @@
 "2026-12-28"
 ],
 "people/monique-touko/": [
-"49fc1ad3c864283ad58768adcefff6dc2fabec7a",
-"2026-12-01"
+"160e1349c279f7ec51ec321051ae06ecaa7a4243",
+"2026-12-30"
 ],
 "people/morgan-reilly/": [
 "c209e158681063eb2dc3ddaea90db6177e335d87",
@@ -2471,6 +2479,10 @@
 "3662873cf334e73e47b0b79698496ab48ce6389f",
 "2026-12-01"
 ],
+"people/tiago-rodrigues/": [
+"8586b46f83e329e58911ea9492b67a5c3334b861",
+"2026-12-30"
+],
 "people/tim-federle/": [
 "b99eb144261e7728e1e8d1c49c8818714e431315",
 "2026-12-01"
@@ -2676,7 +2688,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"31b9c42156980150521a481fe614b467c1ec20f4",
+"4880d0c055ecbb1e6c37361618fdd46740074d34",
 "2026-12-30"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -2983,6 +2995,10 @@
 "c9414deded5ae75726c8f2b731d7973b7a1dfd7c",
 "2026-12-16"
 ],
+"productions/dissent-young-vic/": [
+"57e33f4794d834b3e8c3337f1fa5fed0d8cbd1f9",
+"2026-12-30"
+],
 "productions/dog-man-the-musical-uk-tour/": [
 "dc1fad22bf54d5b6c7b322d8e095bebc50c1cadd",
 "2026-12-01"
@@ -3159,6 +3175,10 @@
 "a4d871cf05bc88a03f647b6ca515894064ca11b5",
 "2026-12-23"
 ],
+"productions/jaja-s-african-hair-braiding-lyric-hammersmith/": [
+"135c03e668b542c4210cc722e970543b614a2f52",
+"2026-12-30"
+],
 "productions/jeeves-and-wooster-in-perfect-nonsense-uk-tour/": [
 "aefbf58f6cf4241421783d7e519145ed7e466278",
 "2026-12-01"
@@ -3210,6 +3230,10 @@
 "productions/kohlhaas-old-vic/": [
 "16f3544628c825ff05478dd8233e279c9a7ced9d",
 "2026-12-12"
+],
+"productions/la-distance-young-vic/": [
+"1e6b0ae81d84a9420b864d73b8be2d7c07224adf",
+"2026-12-30"
 ],
 "productions/lear-the-yard-theatre/": [
 "c1a317640b0a73a9540689999d928de8f045fb60",
@@ -4036,7 +4060,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"657074a4446ccaa5db2ebc5de5addb5875b34673",
+"e5c7b50aceb585631503e3a86b9d4a85e45e4ba2",
 "2026-12-30"
 ],
 "venues/adelphi-theatre-london/": [
@@ -4240,8 +4264,8 @@
 "2026-12-01"
 ],
 "venues/lyric-hammersmith-london/": [
-"69479cd50550159c794cbed63fb90724178c6577",
-"2026-12-15"
+"903b3e9b9ede7599ec535b81d762f1bd0cce1d1e",
+"2026-12-30"
 ],
 "venues/lyric-theatre-london/": [
 "86061537dece077214dcc4d0a53e06be9aa7a63d",
@@ -4504,7 +4528,7 @@
 "2026-12-15"
 ],
 "venues/young-vic-london/": [
-"0527ee834531d566c083c77d1389a1d7d0f4a0b3",
-"2026-12-11"
+"4aea83a3a481979cf79c6c0b382e34eff9950beb",
+"2026-12-30"
 ]
 }

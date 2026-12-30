@@ -3406,5 +3406,33 @@
   "final": "https://www.bradford-theatres.co.uk/news/following-the-huge-success-of-the-theatrical-world-premiere-of-midsomer-murders-the-killings",
   "title": "Following the huge success of the theatrical world premiere of Midsomer Murders: The Killings at Badger’s Drift, Daniel Casey will return to the role of Inspector Tom Barnaby. | Bradford Theatres",
   "file": "9502d0c176a3d237.txt"
+ },
+ "https://www.whatsonstage.com/news/jajas-african-hair-braiding-to-return-to-london_1733883/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T08:47:45Z",
+  "final": "https://www.whatsonstage.com/news/jajas-african-hair-braiding-to-return-to-london_1733883/",
+  "title": "Jaja’s African Hair Braiding to return to London",
+  "file": "9de7d304b0283ffc.txt"
+ },
+ "https://www.timeout.com/london/theatre/la-distance": {
+  "status": 200,
+  "fetched_at": "2026-12-30T08:47:48Z",
+  "final": "https://www.timeout.com/london/theatre/la-distance",
+  "title": "La Distance, Young Vic: A father and daughter are separated by the vastness of space in Tiego Rodrigues’ acclaimed drama",
+  "file": "99224d16a69b7a75.txt"
+ },
+ "https://www.londontheatre.co.uk/show/46825-la-distance": {
+  "status": 200,
+  "fetched_at": "2026-12-30T08:47:51Z",
+  "final": "https://www.londontheatre.co.uk/show/46825-la-distance",
+  "title": "La Distance Tickets | Young Vic (Main House) | London Theatre",
+  "file": "f263a99d8088cd4a.txt"
+ },
+ "https://www.whatsonstage.com/news/lashana-lynch-to-lead-world-premiere-of-dissent-by-debbie-tucker-green_1733810/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T08:47:51Z",
+  "final": "https://www.whatsonstage.com/news/lashana-lynch-to-lead-world-premiere-of-dissent-by-debbie-tucker-green_1733810/",
+  "title": "Lashana Lynch to lead world premiere of dissent by debbie tucker green",
+  "file": "09a0b1305e7ccccb.txt"
  }
 }

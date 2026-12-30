@@ -10528,5 +10528,65 @@
   "evidence": "Daniel Casey returns as Inspector Tom Barnaby in Guy Unsworth's record-breaking stage adaptation.",
   "rule": "K",
   "lookup_file": "2026-12-30-2.json"
+ },
+ {
+  "person": "Monique Touko",
+  "role": "Director",
+  "production": "Jaja's African Hair Braiding (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.whatsonstage.com/news/jajas-african-hair-braiding-to-return-to-london_1733883/",
+  "evidence": "We caught up with writer Jocelyn Bioh and director Monique Touko",
+  "rule": "K",
+  "lookup_file": "2026-12-30-3.json"
+ },
+ {
+  "person": "Jocelyn Bioh",
+  "role": "Writer",
+  "production": "Jaja's African Hair Braiding (Lyric Hammersmith)",
+  "venue": "Lyric Hammersmith, London",
+  "url": "https://www.whatsonstage.com/news/jajas-african-hair-braiding-to-return-to-london_1733883/",
+  "evidence": "We caught up with writer Jocelyn Bioh and director Monique Touko",
+  "rule": "K",
+  "lookup_file": "2026-12-30-3.json"
+ },
+ {
+  "person": "Tiago Rodrigues",
+  "role": "Director",
+  "production": "La Distance (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.londontheatre.co.uk/show/46825-la-distance",
+  "evidence": "Director: Tiago Rodrigues",
+  "rule": "K",
+  "lookup_file": "2026-12-30-3.json"
+ },
+ {
+  "person": "Tiago Rodrigues",
+  "role": "Writer",
+  "production": "La Distance (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.londontheatre.co.uk/show/46825-la-distance",
+  "evidence": "La Distance was written by Tiago Rodrigues.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-3.json"
+ },
+ {
+  "person": "debbie tucker green",
+  "role": "Director",
+  "production": "dissent (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/lashana-lynch-to-lead-world-premiere-of-dissent-by-debbie-tucker-green_1733810/",
+  "evidence": "Written and directed by Olivier Award and BAFTA winner debbie tucker green, the show is said to explore “humanity’s capacity for monstrous behaviour”, according to press materials.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-3.json"
+ },
+ {
+  "person": "debbie tucker green",
+  "role": "Writer",
+  "production": "dissent (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/lashana-lynch-to-lead-world-premiere-of-dissent-by-debbie-tucker-green_1733810/",
+  "evidence": "Written and directed by Olivier Award and BAFTA winner debbie tucker green, the show is said to explore “humanity’s capacity for monstrous behaviour”, according to press materials.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-3.json"
  }
 ]
