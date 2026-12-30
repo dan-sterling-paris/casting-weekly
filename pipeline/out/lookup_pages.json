@@ -3434,5 +3434,40 @@
   "final": "https://www.whatsonstage.com/news/lashana-lynch-to-lead-world-premiere-of-dissent-by-debbie-tucker-green_1733810/",
   "title": "Lashana Lynch to lead world premiere of dissent by debbie tucker green",
   "file": "09a0b1305e7ccccb.txt"
+ },
+ "https://www.whatsonstage.com/news/young-vic-announces-casting-for-august-wilsons-gem-of-the-ocean_1739230/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T12:47:50Z",
+  "final": "https://www.whatsonstage.com/news/young-vic-announces-casting-for-august-wilsons-gem-of-the-ocean_1739230/",
+  "title": "Young Vic announces casting for August Wilson’s Gem of the Ocean",
+  "file": "d30adaddef723a65.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/casting-announced-for-young-vics-gem-of-the-ocean": {
+  "status": 200,
+  "fetched_at": "2026-12-30T12:47:52Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/casting-announced-for-young-vics-gem-of-the-ocean",
+  "title": "Casting announced for Young Vic's 'Gem of the Ocean' | London Theatre",
+  "file": "645ea72da452eff3.txt"
+ },
+ "https://www.whatsonstage.com/news/cast-for-one-man-two-guvnors-revival-announced_1739332/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T12:47:53Z",
+  "final": "https://www.whatsonstage.com/news/cast-for-one-man-two-guvnors-revival-announced_1739332/",
+  "title": "Cast for One Man, Two Guvnors revival announced",
+  "file": "b73b564d2d2c553d.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/casting-revealed-for-one-man-two-guvnors-at-the-menier-chocolate-factory": {
+  "status": 200,
+  "fetched_at": "2026-12-30T12:47:54Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/casting-revealed-for-one-man-two-guvnors-at-the-menier-chocolate-factory",
+  "title": "Casting revealed for 'One Man, Two Guvnors' at the Menier Chocolate Factory | London Theatre",
+  "file": "bc289f3316b16000.txt"
+ },
+ "https://www.broadwayworld.com/article/Tickets-on-Sale-For-ITS-A-SIN-Live-UK-Tour-20260601": {
+  "status": 200,
+  "fetched_at": "2026-12-30T12:47:56Z",
+  "final": "https://www.broadwayworld.com/uk-regional/article/Tickets-on-Sale-For-ITS-A-SIN-Live-UK-Tour-20260601",
+  "title": "Tickets on Sale For IT'S A SIN Live UK Tour | BroadwayWorld",
+  "file": "7c569938b274bbd4.txt"
  }
 }

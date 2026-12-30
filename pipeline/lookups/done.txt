@@ -357,3 +357,6 @@ Midsomer Murders: The Killings at Badger's Drift, 2027 Liverpool Playhouse  → 
 Jaja's African Hair Braiding, 2027 Lyric Hammersmith London  →  2026-12-30-3.json
 La Distance, 2027 Young Vic London  →  2026-12-30-3.json
 dissent, 2027 Young Vic London  →  2026-12-30-3.json
+Gem of the Ocean, 2027 Young Vic London  →  2026-12-30-4.json
+One Man, Two Guvnors, 2027 Menier Chocolate Factory London  →  2026-12-30-4.json
+It's a Sin, 2027 UK Tour  →  2026-12-30-4.json
