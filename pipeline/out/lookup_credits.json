@@ -10498,5 +10498,35 @@
   "evidence": "Based on Patricia Highsmith’s novel, which was also adapted into Alfred Hitchcock’s 1951 film, the production will be directed by Roxana Silbert.",
   "rule": "K",
   "lookup_file": "2026-12-30-1.json"
+ },
+ {
+  "person": "Ginny Schiller",
+  "role": "Casting director",
+  "production": "Midsomer Murders: The Killings at Badger's Drift (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.broadwayworld.com/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602",
+  "evidence": "Midsomer Murders: The Killings at Badger's Drift is adapted and directed by Guy Unsworth, with design by David Woodhead, lighting design by Matt Haskins, sound design by Ella Wahlström, music by Max Pappenheim and casting by Ginny Schiller CDG.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-2.json"
+ },
+ {
+  "person": "Guy Unsworth",
+  "role": "Director",
+  "production": "Midsomer Murders: The Killings at Badger's Drift (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.broadwayworld.com/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602",
+  "evidence": "Midsomer Murders: The Killings at Badger's Drift is adapted and directed by Guy Unsworth, with design by David Woodhead, lighting design by Matt Haskins, sound design by Ella Wahlström, music by Max Pappenheim and casting by Ginny Schiller CDG.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-2.json"
+ },
+ {
+  "person": "Guy Unsworth",
+  "role": "Writer",
+  "production": "Midsomer Murders: The Killings at Badger's Drift (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.broadwayworld.com/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602",
+  "evidence": "Daniel Casey returns as Inspector Tom Barnaby in Guy Unsworth's record-breaking stage adaptation.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-2.json"
  }
 ]

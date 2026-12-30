@@ -3378,5 +3378,33 @@
   "final": "https://www.westendbestfriend.co.uk/news/bill-kenwright-ltd-2027-national-tour-strangers-on-a-train",
   "title": "Bill Kenwright Ltd announce 2027 national tour of STRANGERS ON A TRAIN | West End Best Friend",
   "file": "e57bec3093eb0e97.txt"
+ },
+ "https://www.broadwayworld.com/uk-regional/article/REMEMBER-ROMEO-by-Imitating-the-Dog-Will-Embark-on-UK-Tour-20260610": {
+  "status": 200,
+  "fetched_at": "2026-12-30T04:47:26Z",
+  "final": "https://www.broadwayworld.com/uk-regional/article/REMEMBER-ROMEO-by-Imitating-the-Dog-Will-Embark-on-UK-Tour-20260610",
+  "title": "REMEMBER ROMEO by Imitating the Dog Will Embark on UK Tour",
+  "file": "e15b41e676eb3acd.txt"
+ },
+ "https://www.broadwayworld.com/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602": {
+  "status": 200,
+  "fetched_at": "2026-12-30T04:47:28Z",
+  "final": "https://www.broadwayworld.com/westend/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602",
+  "title": "MIDSOMER MURDERS: THE KILLINGS AT BADGER'S DRIFT to Launch 2027 UK & Ireland Tour",
+  "file": "039a4ce803a20152.txt"
+ },
+ "https://www.westendbestfriend.co.uk/news/new-2027-tour-midsomer-murders-the-killings-at-badgers-drift": {
+  "status": 200,
+  "fetched_at": "2026-12-30T04:47:30Z",
+  "final": "https://www.westendbestfriend.co.uk/news/new-2027-tour-midsomer-murders-the-killings-at-badgers-drift",
+  "title": "New 2027 tour of MIDSOMER MURDERS: THE KILLINGS AT BADGER'S DRIFT announced | West End Best Friend",
+  "file": "82e06348eb987bcb.txt"
+ },
+ "https://www.bradford-theatres.co.uk/news/following-the-huge-success-of-the-theatrical-world-premiere-of-midsomer-murders-the-killings": {
+  "status": 200,
+  "fetched_at": "2026-12-30T04:47:32Z",
+  "final": "https://www.bradford-theatres.co.uk/news/following-the-huge-success-of-the-theatrical-world-premiere-of-midsomer-murders-the-killings",
+  "title": "Following the huge success of the theatrical world premiere of Midsomer Murders: The Killings at Badger’s Drift, Daniel Casey will return to the role of Inspector Tom Barnaby. | Bradford Theatres",
+  "file": "9502d0c176a3d237.txt"
  }
 }

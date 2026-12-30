@@ -1,0 +1,46 @@
+[
+  {
+    "Production Name": "Remember Romeo",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.broadwayworld.com/uk-regional/article/REMEMBER-ROMEO-by-Imitating-the-Dog-Will-Embark-on-UK-Tour-20260610"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Midsomer Murders: The Killings at Badger's Drift",
+    "Venue": "UK tour",
+    "Casting Director": "Ginny Schiller",
+    "Director": "Guy Unsworth",
+    "Writer": "Guy Unsworth",
+    "Sources": {
+      "Venue": [
+        "https://www.broadwayworld.com/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602",
+        "https://www.westendbestfriend.co.uk/news/new-2027-tour-midsomer-murders-the-killings-at-badgers-drift",
+        "https://www.bradford-theatres.co.uk/news/following-the-huge-success-of-the-theatrical-world-premiere-of-midsomer-murders-the-killings"
+      ],
+      "Casting Director": [
+        "https://www.broadwayworld.com/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602",
+        "https://www.westendbestfriend.co.uk/news/new-2027-tour-midsomer-murders-the-killings-at-badgers-drift",
+        "https://www.bradford-theatres.co.uk/news/following-the-huge-success-of-the-theatrical-world-premiere-of-midsomer-murders-the-killings"
+      ],
+      "Director": [
+        "https://www.broadwayworld.com/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602",
+        "https://www.westendbestfriend.co.uk/news/new-2027-tour-midsomer-murders-the-killings-at-badgers-drift",
+        "https://www.bradford-theatres.co.uk/news/following-the-huge-success-of-the-theatrical-world-premiere-of-midsomer-murders-the-killings"
+      ],
+      "Writer": [
+        "https://www.broadwayworld.com/article/MIDSOMER-MURDERS-THE-KILLINGS-AT-BADGERS-DRIFT-to-Launch-2027-UK-Ireland-Tour-20260602",
+        "https://www.westendbestfriend.co.uk/news/new-2027-tour-midsomer-murders-the-killings-at-badgers-drift",
+        "https://www.bradford-theatres.co.uk/news/following-the-huge-success-of-the-theatrical-world-premiere-of-midsomer-murders-the-killings"
+      ]
+    }
+  }
+]
