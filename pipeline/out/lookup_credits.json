@@ -10678,5 +10678,95 @@
   "evidence": "Exclusive: The Yard Theatre will present its first musical with a new production of Stephen Sondheim and George Furth’s Company, directed by the venue’s founder and artistic director Jay Miller.",
   "rule": "K",
   "lookup_file": "2026-12-30-5.json"
+ },
+ {
+  "person": "Lucy Jenkins",
+  "role": "Casting director",
+  "production": "The Comedy About Spies (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/",
+  "evidence": "The creative team includes set designer David Farley, costume designer Deborah Andrews, movement director Shelley Maxwell, lighting designer Johanna Town, sound designer and composer Jon Fiber for Jollygoodtunes, and casting directors Lucy Jenkins and Sooki McShane for Jenkins McShane Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Sooki McShane",
+  "role": "Casting director",
+  "production": "The Comedy About Spies (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/",
+  "evidence": "The creative team includes set designer David Farley, costume designer Deborah Andrews, movement director Shelley Maxwell, lighting designer Johanna Town, sound designer and composer Jon Fiber for Jollygoodtunes, and casting directors Lucy Jenkins and Sooki McShane for Jenkins McShane Casting.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Matt DiCarlo",
+  "role": "Director",
+  "production": "The Comedy About Spies (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/",
+  "evidence": "The Mischief production, written by Henry Lewis and Henry Shields and directed by Matt DiCarlo, will open at Aylesbury Waterside Theatre on 12 June 2027 before visiting a further 16 venues, with the tour concluding at Southampton’s Mayflower Theatre on 9 October.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Henry Lewis",
+  "role": "Writer",
+  "production": "The Comedy About Spies (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/",
+  "evidence": "The Mischief production, written by Henry Lewis and Henry Shields and directed by Matt DiCarlo, will open at Aylesbury Waterside Theatre on 12 June 2027 before visiting a further 16 venues, with the tour concluding at Southampton’s Mayflower Theatre on 9 October.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Henry Shields",
+  "role": "Writer",
+  "production": "The Comedy About Spies (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/",
+  "evidence": "The Mischief production, written by Henry Lewis and Henry Shields and directed by Matt DiCarlo, will open at Aylesbury Waterside Theatre on 12 June 2027 before visiting a further 16 venues, with the tour concluding at Southampton’s Mayflower Theatre on 9 October.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Martin Berry",
+  "role": "Director",
+  "production": "Made in Liverpool",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/new-play-about-the-original-fifth-member-of-the-beatles-stuart-sutcliffe-to-premiere-in-exeter-ahead-of-tour_1735376/",
+  "evidence": "Written by Gerard McCarthy and directed by Exeter Northcott artistic director Martin Berry, the production will run from 16 June to 4 July 2027, with a press night on 24 June.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Gerard McCarthy",
+  "role": "Writer",
+  "production": "Made in Liverpool",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/new-play-about-the-original-fifth-member-of-the-beatles-stuart-sutcliffe-to-premiere-in-exeter-ahead-of-tour_1735376/",
+  "evidence": "Written by Gerard McCarthy and directed by Exeter Northcott artistic director Martin Berry, the production will run from 16 June to 4 July 2027, with a press night on 24 June.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Josh Roche",
+  "role": "Director",
+  "production": "Atonement (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/atonement-stage-play-to-embark-on-uk-tour_1739142/",
+  "evidence": "The production, from Melting Pot, is adapted by Christopher Hampton and directed by Josh Roche.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Christopher Hampton",
+  "role": "Writer",
+  "production": "Atonement (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/atonement-stage-play-to-embark-on-uk-tour_1739142/",
+  "evidence": "The production, from Melting Pot, is adapted by Christopher Hampton and directed by Josh Roche.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-6.json"
  }
 ]
