@@ -1,0 +1,66 @@
+[
+  {
+    "Production Name": "Gem of the Ocean",
+    "Venue": "Young Vic, London",
+    "Casting Director": "Lisa Makin",
+    "Director": "Nadia Fall",
+    "Writer": "August Wilson",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/young-vic-announces-casting-for-august-wilsons-gem-of-the-ocean_1739230/",
+        "https://www.londontheatre.co.uk/theatre-news/news/casting-announced-for-young-vics-gem-of-the-ocean"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/young-vic-announces-casting-for-august-wilsons-gem-of-the-ocean_1739230/",
+        "https://www.londontheatre.co.uk/theatre-news/news/casting-announced-for-young-vics-gem-of-the-ocean"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/young-vic-announces-casting-for-august-wilsons-gem-of-the-ocean_1739230/",
+        "https://www.londontheatre.co.uk/theatre-news/news/casting-announced-for-young-vics-gem-of-the-ocean"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/theatre-news/news/casting-announced-for-young-vics-gem-of-the-ocean"
+      ]
+    }
+  },
+  {
+    "Production Name": "One Man, Two Guvnors",
+    "Venue": "Menier Chocolate Factory, London",
+    "Casting Director": "Unknown",
+    "Director": "Lindsay Posner",
+    "Writer": "Richard Bean",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/cast-for-one-man-two-guvnors-revival-announced_1739332/",
+        "https://www.londontheatre.co.uk/theatre-news/news/casting-revealed-for-one-man-two-guvnors-at-the-menier-chocolate-factory"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/cast-for-one-man-two-guvnors-revival-announced_1739332/",
+        "https://www.londontheatre.co.uk/theatre-news/news/casting-revealed-for-one-man-two-guvnors-at-the-menier-chocolate-factory"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/theatre-news/news/casting-revealed-for-one-man-two-guvnors-at-the-menier-chocolate-factory"
+      ]
+    }
+  },
+  {
+    "Production Name": "It's a Sin",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Benoit Swan Pouffer",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.broadwayworld.com/article/Tickets-on-Sale-For-ITS-A-SIN-Live-UK-Tour-20260601",
+        "https://factoryinternational.org/whats-on/itsasin/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.broadwayworld.com/article/Tickets-on-Sale-For-ITS-A-SIN-Live-UK-Tour-20260601",
+        "https://factoryinternational.org/whats-on/itsasin/"
+      ],
+      "Writer": []
+    }
+  }
+]

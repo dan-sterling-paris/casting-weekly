@@ -10588,5 +10588,65 @@
   "evidence": "Written and directed by Olivier Award and BAFTA winner debbie tucker green, the show is said to explore “humanity’s capacity for monstrous behaviour”, according to press materials.",
   "rule": "K",
   "lookup_file": "2026-12-30-3.json"
+ },
+ {
+  "person": "Lisa Makin",
+  "role": "Casting director",
+  "production": "Gem of the Ocean (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/young-vic-announces-casting-for-august-wilsons-gem-of-the-ocean_1739230/",
+  "evidence": "The creative team includes Katrina Lindsay (set and costume design), Richard Howell (lighting design), Tony Gayle (sound design), Sean Green (musical director and composer), Ingrid Mackinnon (movement director), Lisa Makin (casting director), Claudette Williams (voice and dialect coach), Samantha Adams (production dramatherapist), Jordi M.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-4.json"
+ },
+ {
+  "person": "Nadia Fall",
+  "role": "Director",
+  "production": "Gem of the Ocean (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.whatsonstage.com/news/young-vic-announces-casting-for-august-wilsons-gem-of-the-ocean_1739230/",
+  "evidence": "Sharon Duncan-Brewster, Cherrelle Skeete and Eamonn Walker have been cast in a new production of August Wilson’s Gem of the Ocean at the Young Vic, directed by the theatre’s artistic director Nadia Fall.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-4.json"
+ },
+ {
+  "person": "August Wilson",
+  "role": "Writer",
+  "production": "Gem of the Ocean (Young Vic)",
+  "venue": "Young Vic, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/casting-announced-for-young-vics-gem-of-the-ocean",
+  "evidence": "How do you book tickets for August Wilson's Gem of the Ocean?",
+  "rule": "K",
+  "lookup_file": "2026-12-30-4.json"
+ },
+ {
+  "person": "Lindsay Posner",
+  "role": "Director",
+  "production": "One Man, Two Guvnors (Menier Chocolate Factory)",
+  "venue": "Menier Chocolate Factory, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/casting-revealed-for-one-man-two-guvnors-at-the-menier-chocolate-factory",
+  "evidence": "One Man, Two Guvnors is returning to London in a major revival directed by Lindsay Posner",
+  "rule": "K",
+  "lookup_file": "2026-12-30-4.json"
+ },
+ {
+  "person": "Richard Bean",
+  "role": "Writer",
+  "production": "One Man, Two Guvnors (Menier Chocolate Factory)",
+  "venue": "Menier Chocolate Factory, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/casting-revealed-for-one-man-two-guvnors-at-the-menier-chocolate-factory",
+  "evidence": "One Man, Two Guvnors was written by Richard Bean.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-4.json"
+ },
+ {
+  "person": "Benoit Swan Pouffer",
+  "role": "Director",
+  "production": "It's a Sin (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.broadwayworld.com/article/Tickets-on-Sale-For-ITS-A-SIN-Live-UK-Tour-20260601",
+  "evidence": "Rambert's adaptation will kick off in Manchester, with Danny Beard and artistic director Benoit Swan Pouffer attached.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-4.json"
  }
 ]

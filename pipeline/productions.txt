@@ -14,9 +14,6 @@
 # Added 2026-12-28 (weekday refill)
 # Added 2026-12-29 (weekday refill)
 # Added 2026-12-30 (weekday refill)
-Gem of the Ocean, 2027 Young Vic London
-One Man, Two Guvnors, 2027 Menier Chocolate Factory London
-It's a Sin, 2027 UK Tour
 Not the Benny Hill Show, 2027 UK Tour
 Sunset Boulevard, 2027 UK Tour
 Company, 2027 UK Tour
