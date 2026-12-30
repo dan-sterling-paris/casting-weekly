@@ -1,0 +1,52 @@
+[
+  {
+    "Production Name": "For Dolores",
+    "Venue": "Traverse Theatre, Edinburgh",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Lay of the Land",
+    "Venue": "Traverse Theatre, Edinburgh",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/traverse-theatre-announces-spring-2027-season_1738068/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": []
+    }
+  },
+  {
+    "Production Name": "Strangers on a Train",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Roxana Silbert",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/lewis-cope-and-jonny-labey-set-for-strangers-on-a-train-tour_1736876/",
+        "https://www.whatsonstage.com/news/strangers-on-a-train-to-return-for-new-tour_1730579/",
+        "https://www.westendbestfriend.co.uk/news/bill-kenwright-ltd-2027-national-tour-strangers-on-a-train"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/strangers-on-a-train-to-return-for-new-tour_1730579/",
+        "https://www.westendbestfriend.co.uk/news/bill-kenwright-ltd-2027-national-tour-strangers-on-a-train"
+      ],
+      "Writer": []
+    }
+  }
+]

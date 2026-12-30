@@ -10488,5 +10488,15 @@
   "evidence": "It is produced by Wooden Bridge Productions, written by Mary-Elaine Tynan, Don Wycherley and Niamh Gleeson, and runs in Traverse 1 on 21 and 22 May.",
   "rule": "K",
   "lookup_file": "2026-12-29-6.json"
+ },
+ {
+  "person": "Roxana Silbert",
+  "role": "Director",
+  "production": "Strangers on a Train",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/strangers-on-a-train-to-return-for-new-tour_1730579/",
+  "evidence": "Based on Patricia Highsmith’s novel, which was also adapted into Alfred Hitchcock’s 1951 film, the production will be directed by Roxana Silbert.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-1.json"
  }
 ]
