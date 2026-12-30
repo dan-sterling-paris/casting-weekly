@@ -360,3 +360,6 @@ dissent, 2027 Young Vic London  →  2026-12-30-3.json
 Gem of the Ocean, 2027 Young Vic London  →  2026-12-30-4.json
 One Man, Two Guvnors, 2027 Menier Chocolate Factory London  →  2026-12-30-4.json
 It's a Sin, 2027 UK Tour  →  2026-12-30-4.json
+Not the Benny Hill Show, 2027 UK Tour  →  2026-12-30-5.json
+Sunset Boulevard, 2027 UK Tour  →  2026-12-30-5.json
+Company, 2027 UK Tour  →  2026-12-30-5.json

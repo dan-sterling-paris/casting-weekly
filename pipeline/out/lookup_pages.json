@@ -3469,5 +3469,26 @@
   "final": "https://www.broadwayworld.com/uk-regional/article/Tickets-on-Sale-For-ITS-A-SIN-Live-UK-Tour-20260601",
   "title": "Tickets on Sale For IT'S A SIN Live UK Tour | BroadwayWorld",
   "file": "7c569938b274bbd4.txt"
+ },
+ "https://www.ents24.com/peterborough-events/key-theatre/not-the-benny-hill-show/7578814": {
+  "status": 200,
+  "fetched_at": "2026-12-30T16:47:51Z",
+  "final": "https://www.ents24.com/peterborough-events/key-theatre/not-the-benny-hill-show/7578814",
+  "title": "NOT The Benny Hill Show Peterborough tickets at Key Theatre, Peterborough on 2 April 2027 | Ents24",
+  "file": "a4307705607f1927.txt"
+ },
+ "https://www.whatsonstage.com/news/jay-miller-discusses-the-yards-first-musical-and-why-it-had-to-be-sondheim_1737324/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T16:47:54Z",
+  "final": "https://www.whatsonstage.com/news/jay-miller-discusses-the-yards-first-musical-and-why-it-had-to-be-sondheim_1737324/",
+  "title": "Jay Miller discusses the Yard’s first musical – and why it had to be Sondheim",
+  "file": "bd1122fcb5a16a8e.txt"
+ },
+ "https://www.timeout.com/london/theatre/company-2": {
+  "status": 200,
+  "fetched_at": "2026-12-30T16:47:57Z",
+  "final": "https://www.timeout.com/london/theatre/company-2",
+  "title": "Company, Yard Theatre: The Yard revives Sondheim’s 1970 classic as its first ever musical",
+  "file": "fa7279aa04c20722.txt"
  }
 }

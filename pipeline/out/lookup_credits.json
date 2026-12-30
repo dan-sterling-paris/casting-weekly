@@ -10648,5 +10648,35 @@
   "evidence": "Rambert's adaptation will kick off in Manchester, with Danny Beard and artistic director Benoit Swan Pouffer attached.",
   "rule": "K",
   "lookup_file": "2026-12-30-4.json"
+ },
+ {
+  "person": "Lotte Wakeham",
+  "role": "Director",
+  "production": "Sunset Boulevard",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/sunset-boulevard-revival-to-tour-next-spring_1732877/",
+  "evidence": "Directed by Octagon artistic director Lotte Wakeham, the production will run from 2 April to 1 May 2027 before transferring to co-producers Royal and Derngate Northampton and York Theatre Royal.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-5.json"
+ },
+ {
+  "person": "Heather Basten",
+  "role": "Casting director",
+  "production": "Company",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/company-to-be-revived-for-london-run-and-tour_1737315/",
+  "evidence": "The creative team includes musical director, arranger and orchestrator Màth Roberts, set and costume designer Anna Yates, lighting designer Jackie Shemesh, sound designer Josh Anio Grigg, choreographer Malik Nashad Sharpe and casting director Heather Basten.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-5.json"
+ },
+ {
+  "person": "Jay Miller",
+  "role": "Director",
+  "production": "Company",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/company-to-be-revived-for-london-run-and-tour_1737315/",
+  "evidence": "Exclusive: The Yard Theatre will present its first musical with a new production of Stephen Sondheim and George Furth’s Company, directed by the venue’s founder and artistic director Jay Miller.",
+  "rule": "K",
+  "lookup_file": "2026-12-30-5.json"
  }
 ]
