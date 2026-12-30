@@ -3490,5 +3490,26 @@
   "final": "https://www.timeout.com/london/theatre/company-2",
   "title": "Company, Yard Theatre: The Yard revives Sondheim’s 1970 classic as its first ever musical",
   "file": "fa7279aa04c20722.txt"
+ },
+ "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T20:47:40Z",
+  "final": "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/",
+  "title": "Mischief’s The Comedy About Spies announces tour dates",
+  "file": "620670e80d0188a3.txt"
+ },
+ "https://www.whatsonstage.com/news/new-play-about-the-original-fifth-member-of-the-beatles-stuart-sutcliffe-to-premiere-in-exeter-ahead-of-tour_1735376/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T20:47:42Z",
+  "final": "https://www.whatsonstage.com/news/new-play-about-the-original-fifth-member-of-the-beatles-stuart-sutcliffe-to-premiere-in-exeter-ahead-of-tour_1735376/",
+  "title": "New play about the original fifth member of The Beatles Stuart Sutcliffe to premiere in Exeter ahead of tour",
+  "file": "c58709026434cfde.txt"
+ },
+ "https://www.whatsonstage.com/news/atonement-stage-play-to-embark-on-uk-tour_1739142/": {
+  "status": 200,
+  "fetched_at": "2026-12-30T20:47:44Z",
+  "final": "https://www.whatsonstage.com/news/atonement-stage-play-to-embark-on-uk-tour_1739142/",
+  "title": "Atonement stage play to embark on UK tour",
+  "file": "acc307bcaa3a0132.txt"
  }
 }

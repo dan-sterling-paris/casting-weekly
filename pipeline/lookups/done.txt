@@ -363,3 +363,6 @@ It's a Sin, 2027 UK Tour  →  2026-12-30-4.json
 Not the Benny Hill Show, 2027 UK Tour  →  2026-12-30-5.json
 Sunset Boulevard, 2027 UK Tour  →  2026-12-30-5.json
 Company, 2027 UK Tour  →  2026-12-30-5.json
+The Comedy About Spies, 2027 UK Tour  →  2026-12-30-6.json
+Made in Liverpool, 2027 UK Tour  →  2026-12-30-6.json
+Atonement, 2027 UK Tour  →  2026-12-30-6.json

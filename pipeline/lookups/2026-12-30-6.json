@@ -1,0 +1,64 @@
+[
+  {
+    "Production Name": "The Comedy About Spies",
+    "Venue": "UK tour",
+    "Casting Director": "Lucy Jenkins; Sooki McShane",
+    "Director": "Matt DiCarlo",
+    "Writer": "Henry Lewis; Henry Shields",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/mischiefs-the-comedy-about-spies-announces-tour-dates_1736449/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Made in Liverpool",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Martin Berry",
+    "Writer": "Gerard McCarthy",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/new-play-about-the-original-fifth-member-of-the-beatles-stuart-sutcliffe-to-premiere-in-exeter-ahead-of-tour_1735376/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/new-play-about-the-original-fifth-member-of-the-beatles-stuart-sutcliffe-to-premiere-in-exeter-ahead-of-tour_1735376/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/new-play-about-the-original-fifth-member-of-the-beatles-stuart-sutcliffe-to-premiere-in-exeter-ahead-of-tour_1735376/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Atonement",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Josh Roche",
+    "Writer": "Christopher Hampton",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/atonement-stage-play-to-embark-on-uk-tour_1739142/",
+        "https://www.londonboxoffice.co.uk/news/post/ian-mcewans-atonement-to-be-brought-to-the-stage"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/atonement-stage-play-to-embark-on-uk-tour_1739142/",
+        "https://www.londonboxoffice.co.uk/news/post/ian-mcewans-atonement-to-be-brought-to-the-stage"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/atonement-stage-play-to-embark-on-uk-tour_1739142/",
+        "https://www.londonboxoffice.co.uk/news/post/ian-mcewans-atonement-to-be-brought-to-the-stage"
+      ]
+    }
+  }
+]
