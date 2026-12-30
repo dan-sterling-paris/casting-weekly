@@ -352,3 +352,5 @@ The Life and Times of Paddy Armstrong, 2027 Traverse Theatre Edinburgh  →  202
 For Dolores, 2027 Traverse Theatre Edinburgh  →  2026-12-30-1.json
 Lay of the Land, 2027 Traverse Theatre Edinburgh  →  2026-12-30-1.json
 Strangers on a Train, 2027 Liverpool Playhouse  →  2026-12-30-1.json
+Remember Romeo, 2027 Liverpool Playhouse  →  2026-12-30-2.json
+Midsomer Murders: The Killings at Badger's Drift, 2027 Liverpool Playhouse  →  2026-12-30-2.json
