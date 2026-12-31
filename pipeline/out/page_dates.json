@@ -1,10 +1,10 @@
 {
 "": [
-"5c2016f845754fb4e9e7055f8cb717268628d328",
+"423bb03138dca34b020fecc4b30d9e81a508c740",
 "2026-12-31"
 ],
 "about/": [
-"69039f9ee39a5a4593cbc4b2100e5669253670ff",
+"bbe0e22ffa5263b48bcf5089f1c2ede252e12af1",
 "2026-12-31"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2026-12-30"
 ],
 "corrections/": [
-"4076453ea42f1fb7543ed70e0c232091382669e6",
+"ecc959331c17383718da6cb25ffe8de9c644fb55",
 "2026-12-31"
 ],
 "people/": [
-"ac9b64488d432d36fd26752d5559395f3df80d62",
+"30c5e60cd13ae952833ed3d21199a6441d4e3d1d",
 "2026-12-31"
 ],
 "people/aarian-mehrabani/": [
@@ -162,6 +162,10 @@
 "people/aneesha-srinivasan/": [
 "a24fe8c1ae7609ab2d1710bc5e2603051341fb30",
 "2026-12-08"
+],
+"people/angharad-elen/": [
+"21e42ee8e466e9e2998736be38bcc14043f4171e",
+"2026-12-31"
 ],
 "people/angharad-jones/": [
 "cd7a611cb98a4a414183bdfd482abe5e70d4736e",
@@ -2219,6 +2223,10 @@
 "521551c9beef73eedea963dbaad3f146351c9082",
 "2026-12-01"
 ],
+"people/rona-munro/": [
+"a3b42e338d665ff837ee70e5043ff722f75dc751",
+"2026-12-31"
+],
 "people/rosamunde-hutt/": [
 "bd0dd0a942b675e61c811edd29681fd513b53c88",
 "2026-12-22"
@@ -2244,8 +2252,8 @@
 "2026-12-01"
 ],
 "people/rufus-norris/": [
-"f8af86955f5704ad413ad4dd59da047a54ff8ccc",
-"2026-12-15"
+"acf4ab38d1125ab7cd3b0a0f43fa7cb1f2f7ccc3",
+"2026-12-31"
 ],
 "people/rupert-goold/": [
 "cb28c44a97e4fa1dea206ac06dde29d93ef36150",
@@ -2310,6 +2318,10 @@
 "people/samuel-brewer/": [
 "864ec267ddc3e562820462581aee147746b54e6a",
 "2026-12-11"
+],
+"people/samuel-freeman/": [
+"1bba1524d6b18d6ff82eb9730e141e22f6c6f178",
+"2026-12-31"
 ],
 "people/samuel-macdonald/": [
 "dce195c1bad89fbdaac293b9c30c161e65e38949",
@@ -2724,7 +2736,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"81deceffeb8ebd5d49b007da6e1f525a0a2e0182",
+"95123023fab8cb3b6fc56fc5d7675dd88ad4e4b1",
 "2026-12-31"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -3147,6 +3159,10 @@
 "c05aca3ed04012bf2f16e143e727cb37da79eeea",
 "2026-12-07"
 ],
+"productions/gwenllian/": [
+"54c11829f2ecfbaa90b3baaccd1890217f4b83f5",
+"2026-12-31"
+],
 "productions/hadestown-lyric-theatre/": [
 "d7c54ffd5ea990cc36b0d6fe46407f038a9eadaf",
 "2026-12-14"
@@ -3238,6 +3254,10 @@
 "productions/jaja-s-african-hair-braiding-lyric-hammersmith/": [
 "135c03e668b542c4210cc722e970543b614a2f52",
 "2026-12-30"
+],
+"productions/james-vi-first-and-last/": [
+"bd99010eae94eba61f9351541918ae89ed0bfa5b",
+"2026-12-31"
 ],
 "productions/jeeves-and-wooster-in-perfect-nonsense-uk-tour/": [
 "aefbf58f6cf4241421783d7e519145ed7e466278",
@@ -3562,6 +3582,10 @@
 "productions/police-cops-the-musical-battersea-arts-centre/": [
 "72d233eec19aebb95dc0c146c613c10fb9fc9b68",
 "2026-12-01"
+],
+"productions/porridge-uk-tour/": [
+"767706837bcb4873d3bff68af3688e513e6a8595",
+"2026-12-31"
 ],
 "productions/portrait-of-a-man-hampstead-theatre/": [
 "d935d68c7649f0b7db28aed17d1c0458d510a4c0",
@@ -4140,7 +4164,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"6be7c40ce440b41b9b45d3519c3922c4be4b35e4",
+"966976cb2a6b74d5cae6c83b9ff76f4bc48320e5",
 "2026-12-31"
 ],
 "venues/adelphi-theatre-london/": [
@@ -4584,7 +4608,7 @@
 "2026-12-01"
 ],
 "venues/uk-tour/": [
-"ce96e4a0d3b310c3126f2f42f9ef6cf13bf05af2",
+"bf862b624c7f53b84ad9539406db771518fdff05",
 "2026-12-31"
 ],
 "venues/vaudeville-theatre-london/": [
