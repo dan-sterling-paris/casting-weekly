@@ -3581,5 +3581,26 @@
   "final": "https://www.whatsonstage.com/news/porridge-sitcom-stage-adaptation-to-tour_1734829/",
   "title": "Porridge sitcom stage adaptation to tour",
   "file": "d5b944b6a2ebe58e.txt"
+ },
+ "https://www.whatsonstage.com/news/stage-version-of-anne-brontes-the-tenant-of-wildfell-hall-to-tour-in-2027_1736591/": {
+  "status": 200,
+  "fetched_at": "2026-12-31T08:47:27Z",
+  "final": "https://www.whatsonstage.com/news/stage-version-of-anne-brontes-the-tenant-of-wildfell-hall-to-tour-in-2027_1736591/",
+  "title": "Stage version of Anne Brontë’s The Tenant of Wildfell Hall to tour in 2027",
+  "file": "9cc34c1becd3dc00.txt"
+ },
+ "https://www.visitbath.co.uk/whats-on/the-tenant-of-wildfell-hall-at-theatre-royal-bath-p4090283": {
+  "status": 200,
+  "fetched_at": "2026-12-31T08:47:30Z",
+  "final": "https://www.visitbath.co.uk/whats-on/the-tenant-of-wildfell-hall-at-theatre-royal-bath-p4090283",
+  "title": "The Tenant of Wildfell Hall at Theatre Royal Bath - Visit Bath",
+  "file": "a2c0559d510f4e76.txt"
+ },
+ "https://www.ents24.com/guildford-events/yvonne-arnaud-theatre-and-mill-studio/the-tenant-of-wildfell-hall/7557717": {
+  "status": 200,
+  "fetched_at": "2026-12-31T08:47:32Z",
+  "final": "https://www.ents24.com/guildford-events/yvonne-arnaud-theatre-and-mill-studio/the-tenant-of-wildfell-hall/7557717",
+  "title": "The Tenant of Wildfell Hall Guildford tickets at Yvonne Arnaud Theatre And Mill Studio, Guildford on 9 September 2027 | Ents24",
+  "file": "90ca7e3418cc3f39.txt"
  }
 }

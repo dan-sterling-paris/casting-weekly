@@ -10868,5 +10868,25 @@
   "evidence": "The stage show of the BBC sitcom will be adapted and directed by Samuel Freeman, and feature a cast of three, with names to be announced.",
   "rule": "K",
   "lookup_file": "2026-12-31-2.json"
+ },
+ {
+  "person": "Joanna Read",
+  "role": "Director",
+  "production": "The Tenant of Wildfell Hall",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/stage-version-of-anne-brontes-the-tenant-of-wildfell-hall-to-tour-in-2027_1736591/",
+  "evidence": "The Yvonne Arnaud Theatre and Shared Experience will co-produce a new stage adaptation of Anne Brontë’s The Tenant of Wildfell Hall, adapted by Katherine Moar and directed by Joanna Read.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-3.json"
+ },
+ {
+  "person": "Katherine Moar",
+  "role": "Writer",
+  "production": "The Tenant of Wildfell Hall",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/stage-version-of-anne-brontes-the-tenant-of-wildfell-hall-to-tour-in-2027_1736591/",
+  "evidence": "The Yvonne Arnaud Theatre and Shared Experience will co-produce a new stage adaptation of Anne Brontë’s The Tenant of Wildfell Hall, adapted by Katherine Moar and directed by Joanna Read.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-3.json"
  }
 ]

@@ -372,3 +372,4 @@ An Inspector Calls, 2027 UK Tour  →  2026-12-31-1.json
 Gwenllïan, 2027 UK Tour  →  2026-12-31-2.json
 James VI, 2027 UK Tour  →  2026-12-31-2.json
 Porridge, 2027 UK Tour  →  2026-12-31-2.json
+The Tenant of Wildfell Hall, 2027 UK Tour  →  2026-12-31-3.json
