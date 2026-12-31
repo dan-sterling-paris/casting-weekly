@@ -1,0 +1,65 @@
+[
+  {
+    "Production Name": "Gwenllïan",
+    "Venue": "Wales tour",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Angharad Elen",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/major-new-co-production-to-tell-story-of-wales-last-princess_1738138/",
+        "https://nation.cymru/culture/lost-story-of-wales-last-princess-to-be-retold-in-epic-theatre-production/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": [
+        "https://www.whatsonstage.com/news/major-new-co-production-to-tell-story-of-wales-last-princess_1738138/",
+        "https://nation.cymru/culture/lost-story-of-wales-last-princess-to-be-retold-in-epic-theatre-production/"
+      ]
+    }
+  },
+  {
+    "Production Name": "James VI: First and Last",
+    "Venue": "Scotland tour",
+    "Casting Director": "Unknown",
+    "Director": "Rufus Norris",
+    "Writer": "Rona Munro",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/final-part-of-rona-munros-the-james-plays-to-premiere-in-2027-directed-by-rufus-norris_1735007/",
+        "https://theqr.co.uk/2026/10/21/the-james-plays-finale-munro-and-norris-unite-for-james-vi/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/final-part-of-rona-munros-the-james-plays-to-premiere-in-2027-directed-by-rufus-norris_1735007/",
+        "https://theqr.co.uk/2026/10/21/the-james-plays-finale-munro-and-norris-unite-for-james-vi/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/final-part-of-rona-munros-the-james-plays-to-premiere-in-2027-directed-by-rufus-norris_1735007/",
+        "https://theqr.co.uk/2026/10/21/the-james-plays-finale-munro-and-norris-unite-for-james-vi/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Porridge",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Samuel Freeman",
+    "Writer": "Samuel Freeman",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/porridge-sitcom-stage-adaptation-to-tour_1734829/",
+        "https://www.broadwayworld.com/article/PORRIDGE-Will-Embark-on-UK-Tour-in-2027-20261012"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/porridge-sitcom-stage-adaptation-to-tour_1734829/",
+        "https://www.broadwayworld.com/article/PORRIDGE-Will-Embark-on-UK-Tour-in-2027-20261012"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/porridge-sitcom-stage-adaptation-to-tour_1734829/",
+        "https://www.broadwayworld.com/article/PORRIDGE-Will-Embark-on-UK-Tour-in-2027-20261012"
+      ]
+    }
+  }
+]

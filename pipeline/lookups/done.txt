@@ -369,3 +369,6 @@ Atonement, 2027 UK Tour  →  2026-12-30-6.json
 Hamnet, 2027 UK Tour  →  2026-12-31-1.json
 The Housemaid, 2027 UK Tour  →  2026-12-31-1.json
 An Inspector Calls, 2027 UK Tour  →  2026-12-31-1.json
+Gwenllïan, 2027 UK Tour  →  2026-12-31-2.json
+James VI, 2027 UK Tour  →  2026-12-31-2.json
+Porridge, 2027 UK Tour  →  2026-12-31-2.json

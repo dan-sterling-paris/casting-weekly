@@ -10818,5 +10818,55 @@
   "evidence": "Director Stephen Daldry's production, which has won 19 major awards since 1992, will begin at Alexandra Palace Theatre in London.",
   "rule": "K",
   "lookup_file": "2026-12-31-1.json"
+ },
+ {
+  "person": "Angharad Elen",
+  "role": "Writer",
+  "production": "Gwenllïan",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/major-new-co-production-to-tell-story-of-wales-last-princess_1738138/",
+  "evidence": "Gwenllïan is an opportunity to explore a pivotal period in our history through a new lens, bringing overlooked female voices to the fore, and I can’t wait to share Angharad Elen’s brilliant script and story with audiences across Wales.”",
+  "rule": "K",
+  "lookup_file": "2026-12-31-2.json"
+ },
+ {
+  "person": "Rufus Norris",
+  "role": "Director",
+  "production": "James VI: First and Last",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/final-part-of-rona-munros-the-james-plays-to-premiere-in-2027-directed-by-rufus-norris_1735007/",
+  "evidence": "Final part of Rona Munro’s The James Plays to premiere in 2027, directed by Rufus Norris",
+  "rule": "K",
+  "lookup_file": "2026-12-31-2.json"
+ },
+ {
+  "person": "Rona Munro",
+  "role": "Writer",
+  "production": "James VI: First and Last",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/final-part-of-rona-munros-the-james-plays-to-premiere-in-2027-directed-by-rufus-norris_1735007/",
+  "evidence": "Writer Rona Munro and director Rufus Norris photographed at the Edinburgh Castle, credit to Greg Macvean",
+  "rule": "K",
+  "lookup_file": "2026-12-31-2.json"
+ },
+ {
+  "person": "Samuel Freeman",
+  "role": "Director",
+  "production": "Porridge (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/porridge-sitcom-stage-adaptation-to-tour_1734829/",
+  "evidence": "The stage show of the BBC sitcom will be adapted and directed by Samuel Freeman, and feature a cast of three, with names to be announced.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-2.json"
+ },
+ {
+  "person": "Samuel Freeman",
+  "role": "Writer",
+  "production": "Porridge (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/porridge-sitcom-stage-adaptation-to-tour_1734829/",
+  "evidence": "The stage show of the BBC sitcom will be adapted and directed by Samuel Freeman, and feature a cast of three, with names to be announced.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-2.json"
  }
 ]

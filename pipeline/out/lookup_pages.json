@@ -3546,5 +3546,40 @@
   "final": "https://www.broadwayworld.com/uk-regional/article/AN-INSPECTOR-CALLS-to-Tour-UK-and-Ireland-in-2027-28-20261027",
   "title": "AN INSPECTOR CALLS to Tour UK and Ireland in 2027-28",
   "file": "4ec178e9fe9e4d2f.txt"
+ },
+ "https://www.whatsonstage.com/news/major-new-co-production-to-tell-story-of-wales-last-princess_1738138/": {
+  "status": 200,
+  "fetched_at": "2026-12-31T04:47:48Z",
+  "final": "https://www.whatsonstage.com/news/major-new-co-production-to-tell-story-of-wales-last-princess_1738138/",
+  "title": "Major new co-production to tell story of Wales’ last princess",
+  "file": "1cbe24ebfea7cc32.txt"
+ },
+ "https://nation.cymru/culture/lost-story-of-wales-last-princess-to-be-retold-in-epic-theatre-production/": {
+  "status": 200,
+  "fetched_at": "2026-12-31T04:47:50Z",
+  "final": "https://nation.cymru/culture/lost-story-of-wales-last-princess-to-be-retold-in-epic-theatre-production/",
+  "title": "Lost story of Wales’ last princess to be retold in epic theatre production",
+  "file": "70197257023acd88.txt"
+ },
+ "https://www.whatsonstage.com/news/final-part-of-rona-munros-the-james-plays-to-premiere-in-2027-directed-by-rufus-norris_1735007/": {
+  "status": 200,
+  "fetched_at": "2026-12-31T04:47:50Z",
+  "final": "https://www.whatsonstage.com/news/final-part-of-rona-munros-the-james-plays-to-premiere-in-2027-directed-by-rufus-norris_1735007/",
+  "title": "Final part of Rona Munro’s The James Plays to premiere in 2027, directed by Rufus Norris",
+  "file": "b57f911497371461.txt"
+ },
+ "https://theqr.co.uk/2026/10/21/the-james-plays-finale-munro-and-norris-unite-for-james-vi/": {
+  "status": 200,
+  "fetched_at": "2026-12-31T04:47:54Z",
+  "final": "https://theqr.co.uk/2026/10/21/the-james-plays-finale-munro-and-norris-unite-for-james-vi/",
+  "title": "The James Plays Finale: Munro and Norris Unite for James VI",
+  "file": "03f3f2e39398f129.txt"
+ },
+ "https://www.whatsonstage.com/news/porridge-sitcom-stage-adaptation-to-tour_1734829/": {
+  "status": 200,
+  "fetched_at": "2026-12-31T04:47:54Z",
+  "final": "https://www.whatsonstage.com/news/porridge-sitcom-stage-adaptation-to-tour_1734829/",
+  "title": "Porridge sitcom stage adaptation to tour",
+  "file": "d5b944b6a2ebe58e.txt"
  }
 }
