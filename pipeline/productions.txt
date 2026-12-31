@@ -14,9 +14,6 @@
 # Added 2026-12-28 (weekday refill)
 # Added 2026-12-29 (weekday refill)
 # Added 2026-12-30 (weekday refill)
-Hamnet, 2027 UK Tour
-The Housemaid, 2027 UK Tour
-An Inspector Calls, 2027 UK Tour
 Gwenllïan, 2027 UK Tour
 James VI, 2027 UK Tour
 Porridge, 2027 UK Tour

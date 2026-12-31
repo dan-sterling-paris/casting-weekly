@@ -1,23 +1,23 @@
 {
 "": [
-"a0bd6f833926a9b0453d37dff497e6a48560e6f4",
-"2026-12-30"
+"5c2016f845754fb4e9e7055f8cb717268628d328",
+"2026-12-31"
 ],
 "about/": [
-"d7063a6af3275b8319af496a34ffd6949bd3e48b",
-"2026-12-30"
+"69039f9ee39a5a4593cbc4b2100e5669253670ff",
+"2026-12-31"
 ],
 "casting-directors/": [
 "fd986ea8e7cafcdfaf4da639a67ac1edb6dd3be6",
 "2026-12-30"
 ],
 "corrections/": [
-"0c6d5561f4debbf1a094596227473df2141b0079",
-"2026-12-30"
+"4076453ea42f1fb7543ed70e0c232091382669e6",
+"2026-12-31"
 ],
 "people/": [
-"502f90438d95a7924296dadad1055146b18120c6",
-"2026-12-30"
+"ac9b64488d432d36fd26752d5559395f3df80d62",
+"2026-12-31"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -232,8 +232,8 @@
 "2026-12-28"
 ],
 "people/bekah-brunstetter/": [
-"e4085ea5de835d72036dc9982575db6a06f9417d",
-"2026-12-01"
+"26d104a338ef7939e15f7301381b6efd1a4e36d8",
+"2026-12-31"
 ],
 "people/ben-adams/": [
 "d1f09a7eb6f95ccbd423245c9b9c675ef8b3d857",
@@ -734,6 +734,10 @@
 "people/emteaz-hussain/": [
 "98091c59b06f744648578db1f4bec3046f35c382",
 "2026-12-16"
+],
+"people/erica-whyman/": [
+"cd39469146e27534524d32a07bd5b93b1c39ace2",
+"2026-12-31"
 ],
 "people/esther-richardson/": [
 "a4816678a774d45e931b8f90e37e05e0917dbaec",
@@ -1571,6 +1575,10 @@
 "76ba86fa7dd1a29a1be230959e9841b28d3b2eb7",
 "2026-12-15"
 ],
+"people/lolita-chakrabarti/": [
+"d7a1e3f46671fc5a2dd466d8cccf5460d60ff2c9",
+"2026-12-31"
+],
 "people/lotte-hines/": [
 "cea8bf491607c97ed9f7d07eda452be8df4a1e8d",
 "2026-12-01"
@@ -1744,8 +1752,8 @@
 "2026-12-15"
 ],
 "people/matthew-dunster/": [
-"3b361c524925f4c1cc2f888a4f69a101aaa50034",
-"2026-12-15"
+"16a6315d4166ba2bf259600b5e20182bb911bddd",
+"2026-12-31"
 ],
 "people/matthew-iliffe/": [
 "4a8e7a5c6b6da0c0e611f0748d85786437bda096",
@@ -2420,8 +2428,8 @@
 "2026-12-01"
 ],
 "people/stephen-daldry/": [
-"b7f44deec5e63abdcfae074fa4b996812588e4d1",
-"2026-12-01"
+"e5ffa1846179c932873b11d3fe16d3dea3c7f2b0",
+"2026-12-31"
 ],
 "people/stephen-flaherty/": [
 "7549617d4b6f028a4922755d15354923865aa41b",
@@ -2716,8 +2724,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"49daffb50c2d4918dcd1959224c09b1641f960c6",
-"2026-12-30"
+"81deceffeb8ebd5d49b007da6e1f525a0a2e0182",
+"2026-12-31"
 ],
 "productions/32-peak-street-arcola-theatre/": [
 "1e9694e0f15207f3f3169c3f469f5758c219a7bc",
@@ -2794,6 +2802,10 @@
 "productions/american-psycho-the-arts-at-marble-arch/": [
 "e87aa1d1c7f14c4105477d12e8f814179ee37721",
 "2026-12-01"
+],
+"productions/an-inspector-calls-uk-tour/": [
+"3222640f671b5ecedb50bc08ddcb5632f1ff13f6",
+"2026-12-31"
 ],
 "productions/annie-uk-tour/": [
 "e4d71dd7dc7ba124272591a9f5a2aea2c74ae7a3",
@@ -3154,6 +3166,10 @@
 "productions/hamlet-hail-to-the-thief-barbican-theatre/": [
 "5fd0064752380a3b700965d43fb10dec19b86cec",
 "2026-12-28"
+],
+"productions/hamnet-uk-tour/": [
+"4cb8de041dea59b7e0d7684097a4b66249c25b90",
+"2026-12-31"
 ],
 "productions/harry-potter-and-the-cursed-child-palace-theatre/": [
 "7ea7319dd8cff31ae001f5399193f209738986bf",
@@ -3871,6 +3887,10 @@
 "71f4825c0f2359050fa54e4a47f45f6ca67470b0",
 "2026-12-01"
 ],
+"productions/the-housemaid/": [
+"dcb0538a16d944527c23ea43e0f007dbe9bac0c6",
+"2026-12-31"
+],
 "productions/the-hunger-games-on-stage-troubadour-canary-wharf-theatre/": [
 "cb05558057bee84f7b5a58a66ab839fc574713e7",
 "2026-12-12"
@@ -4120,8 +4140,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"b465524a759a6ad508a36b3291dd245b196dd494",
-"2026-12-30"
+"6be7c40ce440b41b9b45d3519c3922c4be4b35e4",
+"2026-12-31"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -4564,8 +4584,8 @@
 "2026-12-01"
 ],
 "venues/uk-tour/": [
-"acaf582062604852c30a3527c39bd6ef6d1c5c85",
-"2026-12-30"
+"ce96e4a0d3b310c3126f2f42f9ef6cf13bf05af2",
+"2026-12-31"
 ],
 "venues/vaudeville-theatre-london/": [
 "7f4a2db740379d7cca673d3dd85d44365b7e505f",
