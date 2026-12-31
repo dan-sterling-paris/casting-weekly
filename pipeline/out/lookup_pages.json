@@ -3511,5 +3511,40 @@
   "final": "https://www.whatsonstage.com/news/atonement-stage-play-to-embark-on-uk-tour_1739142/",
   "title": "Atonement stage play to embark on UK tour",
   "file": "acc307bcaa3a0132.txt"
+ },
+ "https://www.whatsonstage.com/news/hamnet-to-embark-on-first-uk-tour_1737199/": {
+  "status": 200,
+  "fetched_at": "2026-12-31T00:47:56Z",
+  "final": "https://www.whatsonstage.com/news/hamnet-to-embark-on-first-uk-tour_1737199/",
+  "title": "Hamnet to embark on first UK tour",
+  "file": "92c4a25ddace7b28.txt"
+ },
+ "https://whatsonstage.com/news/the-housemaid-stage-adaptation-to-embark-on-tour_1736383": {
+  "status": 200,
+  "fetched_at": "2026-12-31T00:47:59Z",
+  "final": "https://www.whatsonstage.com/news/the-housemaid-stage-adaptation-to-embark-on-tour_1736383/",
+  "title": "The Housemaid stage adaptation to embark on tour",
+  "file": "325cf56762c41f53.txt"
+ },
+ "https://www.broadwayworld.com/article/THE-HOUSEMAID-Stage-Adaptation-to-Open-Tour-at-Londons-Richmond-Theatre-20261102": {
+  "status": 200,
+  "fetched_at": "2026-12-31T00:48:01Z",
+  "final": "https://www.broadwayworld.com/article/THE-HOUSEMAID-Stage-Adaptation-to-Open-Tour-at-Londons-Richmond-Theatre-20261102",
+  "title": "THE HOUSEMAID Stage Adaptation to Open Tour at London's Richmond Theatre",
+  "file": "3bdcd7656083f185.txt"
+ },
+ "https://www.whatsonstage.com/news/an-inspector-calls-to-return-for-london-run-and-tour-in-2027_1735997/": {
+  "status": 200,
+  "fetched_at": "2026-12-31T00:48:02Z",
+  "final": "https://www.whatsonstage.com/news/an-inspector-calls-to-return-for-london-run-and-tour-in-2027_1735997/",
+  "title": "An Inspector Calls to return for London run and tour in 2027",
+  "file": "28860b87f7db3561.txt"
+ },
+ "https://www.broadwayworld.com/uk-regional/article/AN-INSPECTOR-CALLS-to-Tour-UK-and-Ireland-in-2027-28-20261027": {
+  "status": 200,
+  "fetched_at": "2026-12-31T00:48:03Z",
+  "final": "https://www.broadwayworld.com/uk-regional/article/AN-INSPECTOR-CALLS-to-Tour-UK-and-Ireland-in-2027-28-20261027",
+  "title": "AN INSPECTOR CALLS to Tour UK and Ireland in 2027-28",
+  "file": "4ec178e9fe9e4d2f.txt"
  }
 }

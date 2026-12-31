@@ -10768,5 +10768,55 @@
   "evidence": "The production, from Melting Pot, is adapted by Christopher Hampton and directed by Josh Roche.",
   "rule": "K",
   "lookup_file": "2026-12-30-6.json"
+ },
+ {
+  "person": "Erica Whyman",
+  "role": "Director",
+  "production": "Hamnet (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/hamnet-to-embark-on-first-uk-tour_1737199/",
+  "evidence": "Hamnet is directed by former RSC deputy and acting artistic director Erica Whyman and features set design by Tom Piper.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-1.json"
+ },
+ {
+  "person": "Lolita Chakrabarti",
+  "role": "Writer",
+  "production": "Hamnet (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/hamnet-to-embark-on-first-uk-tour_1737199/",
+  "evidence": "The stage show is written by award-winning playwright Lolita Chakrabarti.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-1.json"
+ },
+ {
+  "person": "Matthew Dunster",
+  "role": "Director",
+  "production": "The Housemaid",
+  "venue": "Venue not stated",
+  "url": "https://whatsonstage.com/news/the-housemaid-stage-adaptation-to-embark-on-tour_1736383",
+  "evidence": "It has been adapted by Bekah Brunstetter and will be directed by Matthew Dunster.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-1.json"
+ },
+ {
+  "person": "Bekah Brunstetter",
+  "role": "Writer",
+  "production": "The Housemaid",
+  "venue": "Venue not stated",
+  "url": "https://whatsonstage.com/news/the-housemaid-stage-adaptation-to-embark-on-tour_1736383",
+  "evidence": "It has been adapted by Bekah Brunstetter and will be directed by Matthew Dunster.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-1.json"
+ },
+ {
+  "person": "Stephen Daldry",
+  "role": "Director",
+  "production": "An Inspector Calls (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.broadwayworld.com/uk-regional/article/AN-INSPECTOR-CALLS-to-Tour-UK-and-Ireland-in-2027-28-20261027",
+  "evidence": "Director Stephen Daldry's production, which has won 19 major awards since 1992, will begin at Alexandra Palace Theatre in London.",
+  "rule": "K",
+  "lookup_file": "2026-12-31-1.json"
  }
 ]

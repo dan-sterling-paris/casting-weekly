@@ -366,3 +366,6 @@ Company, 2027 UK Tour  →  2026-12-30-5.json
 The Comedy About Spies, 2027 UK Tour  →  2026-12-30-6.json
 Made in Liverpool, 2027 UK Tour  →  2026-12-30-6.json
 Atonement, 2027 UK Tour  →  2026-12-30-6.json
+Hamnet, 2027 UK Tour  →  2026-12-31-1.json
+The Housemaid, 2027 UK Tour  →  2026-12-31-1.json
+An Inspector Calls, 2027 UK Tour  →  2026-12-31-1.json

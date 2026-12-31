@@ -1,0 +1,64 @@
+[
+  {
+    "Production Name": "Hamnet",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Erica Whyman",
+    "Writer": "Lolita Chakrabarti",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/hamnet-to-embark-on-first-uk-tour_1737199/",
+        "https://www.broadwayworld.com/article/HAMNET-Will-Embark-on-UK-Tour-from-September-2027-20261112"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/hamnet-to-embark-on-first-uk-tour_1737199/",
+        "https://www.broadwayworld.com/article/HAMNET-Will-Embark-on-UK-Tour-from-September-2027-20261112"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/hamnet-to-embark-on-first-uk-tour_1737199/",
+        "https://www.broadwayworld.com/article/HAMNET-Will-Embark-on-UK-Tour-from-September-2027-20261112"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Housemaid",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Matthew Dunster",
+    "Writer": "Bekah Brunstetter",
+    "Sources": {
+      "Venue": [
+        "https://whatsonstage.com/news/the-housemaid-stage-adaptation-to-embark-on-tour_1736383",
+        "https://www.broadwayworld.com/article/THE-HOUSEMAID-Stage-Adaptation-to-Open-Tour-at-Londons-Richmond-Theatre-20261102"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://whatsonstage.com/news/the-housemaid-stage-adaptation-to-embark-on-tour_1736383",
+        "https://www.broadwayworld.com/article/THE-HOUSEMAID-Stage-Adaptation-to-Open-Tour-at-Londons-Richmond-Theatre-20261102"
+      ],
+      "Writer": [
+        "https://whatsonstage.com/news/the-housemaid-stage-adaptation-to-embark-on-tour_1736383",
+        "https://www.broadwayworld.com/article/THE-HOUSEMAID-Stage-Adaptation-to-Open-Tour-at-Londons-Richmond-Theatre-20261102"
+      ]
+    }
+  },
+  {
+    "Production Name": "An Inspector Calls",
+    "Venue": "UK tour",
+    "Casting Director": "Unknown",
+    "Director": "Stephen Daldry",
+    "Writer": "Unknown",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/an-inspector-calls-to-return-for-london-run-and-tour-in-2027_1735997/",
+        "https://www.broadwayworld.com/uk-regional/article/AN-INSPECTOR-CALLS-to-Tour-UK-and-Ireland-in-2027-28-20261027"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.broadwayworld.com/uk-regional/article/AN-INSPECTOR-CALLS-to-Tour-UK-and-Ireland-in-2027-28-20261027"
+      ],
+      "Writer": []
+    }
+  }
+]
