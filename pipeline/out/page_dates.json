@@ -1,22 +1,22 @@
 {
 "": [
-"7a6e69157d13e434bbb0419c16cd9d2d543b2126",
+"aa00099ae559edc000e1dac00a7d6b58bff3c840",
 "2027-01-01"
 ],
 "about/": [
-"819c467a82a3992028e13d44b99cc1d9697ac50f",
+"7b8209565fdadfa5167676fc42c9f2db3cfebd24",
 "2027-01-01"
 ],
 "casting-directors/": [
-"c88b5ec3c4ce07a6af228ca45258393b3454cdb2",
+"5410e32a81d5c6b5f2041557e1a3679bc9cd2433",
 "2027-01-01"
 ],
 "corrections/": [
-"4bce99f6202751491fde8fe16531b0cf9ddf1756",
+"7cfb53edfa308d4bdbaf82e75fc76bbdd7c69b1e",
 "2027-01-01"
 ],
 "people/": [
-"8b0f18f1b60333164a5f927edc95776ae7dcb21c",
+"66484a374273ba7b62d5b234f9083a7d59b61405",
 "2027-01-01"
 ],
 "people/aarian-mehrabani/": [
@@ -190,6 +190,10 @@
 "people/annelie-powell/": [
 "aaef2cf862ce20055ee5e656ca78937e34e197fa",
 "2026-12-01"
+],
+"people/annmarie-milazzo/": [
+"337d5d07d1c6d5eced36f75492d356e6290af86c",
+"2027-01-01"
 ],
 "people/anthony-king/": [
 "5c5d526689753fe34359be4531acec8014c69e18",
@@ -1459,6 +1463,10 @@
 "3273de613e9ac952fdfc7d8a87403798c0b9d1bf",
 "2026-12-29"
 ],
+"people/ken-davenport/": [
+"2006f4c5171234d20dc7d3bcdc16e18fa6612af4",
+"2027-01-01"
+],
 "people/kendall-feaver/": [
 "5a37729ac4aa69c55245fdb483ea6f07d4f78e8b",
 "2026-12-29"
@@ -1602,6 +1610,10 @@
 "people/lolita-chakrabarti/": [
 "d7a1e3f46671fc5a2dd466d8cccf5460d60ff2c9",
 "2026-12-31"
+],
+"people/lorin-latarro/": [
+"eae5e6998bdb7280100098279594163cd0aebaee",
+"2027-01-01"
 ],
 "people/lotte-hines/": [
 "cea8bf491607c97ed9f7d07eda452be8df4a1e8d",
@@ -2352,8 +2364,8 @@
 "2026-12-25"
 ],
 "people/sarah-frankcom/": [
-"6f46f1e2f45568168981a9f0a12a238a805014a9",
-"2026-12-15"
+"8bacc99a0da8a161fdc8ffb2f0228e2d323a56f0",
+"2027-01-01"
 ],
 "people/sarah-jane-price/": [
 "9f80b9ce7b8b62b0c9b46963c1580a9c49865c86",
@@ -2452,8 +2464,8 @@
 "2026-12-15"
 ],
 "people/simon-stephens/": [
-"b232c6276489f84190d46ec67f5d2a92d9852fbe",
-"2026-12-14"
+"7a1358106e5ed2e002642fa2d2a569b0e33059fc",
+"2027-01-01"
 ],
 "people/sooki-mcshane/": [
 "be0b9532befcffbb2c9e4beed148114b868a2834",
@@ -2716,8 +2728,8 @@
 "2026-12-01"
 ],
 "people/will-burton/": [
-"4cd6df005500c0f1b6f216516811b57a45043617",
-"2026-12-29"
+"2eb5c351cbd1c60fda24b17086fd7fa3e5c04e53",
+"2027-01-01"
 ],
 "people/will-tuckett/": [
 "1a129070749bd41cf5ae1a030d245e38f298537d",
@@ -2772,7 +2784,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"d16ae60d5d7558bf7c863dbd28babc74fc3df49b",
+"da9d658e2eaa25df692f9067667fb4066b91aa75",
 "2027-01-01"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -2850,6 +2862,10 @@
 "productions/american-psycho-the-arts-at-marble-arch/": [
 "e87aa1d1c7f14c4105477d12e8f814179ee37721",
 "2026-12-01"
+],
+"productions/an-ark/": [
+"8bd732426d32c331d7997e8e0d3595611bb4b297",
+"2027-01-01"
 ],
 "productions/an-inspector-calls-uk-tour/": [
 "3222640f671b5ecedb50bc08ddcb5632f1ff13f6",
@@ -2976,8 +2992,8 @@
 "2026-12-29"
 ],
 "productions/cats-uk-and-ireland-tour/": [
-"e2ceaa3e34bbb735cee13c2141fec87098d79381",
-"2026-12-29"
+"e4db3778e89834f30e173b1b690bc476ea5e7529",
+"2027-01-01"
 ],
 "productions/chains/": [
 "52e73b02fa843b4cbc3b1f130e5c87b486c8d1f3",
@@ -3144,8 +3160,8 @@
 "2026-12-01"
 ],
 "productions/everybody-s-talking-about-jamie-uk-tour/": [
-"6a1a657d55f0bf99ff03b8cb77afb161404288a8",
-"2026-12-29"
+"471c4d6ee14bdd93f2d9caa07a8dc3daeee04d42",
+"2027-01-01"
 ],
 "productions/expendable-nottingham-playhouse/": [
 "5843941528dc614c684748587df85b407c70b1ad",
@@ -3335,6 +3351,10 @@
 "17b73943fb7f916034e8273b90bc35ac07e6d588",
 "2026-12-01"
 ],
+"productions/joy-a-new-musical-southwark-playhouse-elephant/": [
+"06d6cdd6f5987968dd2548eba3ac56d816874820",
+"2027-01-01"
+],
 "productions/julie-old-vic/": [
 "82825b9d99b234a98216fd1c39cc64dd7a7acc3c",
 "2026-12-12"
@@ -3440,8 +3460,8 @@
 "2026-12-15"
 ],
 "productions/matilda-the-musical-cambridge-theatre/": [
-"cad972fa56dccc2f2542196ecc1c45536bc131a5",
-"2026-12-29"
+"2c3e0586d4a73a95c53d6ea57031bc41d88f09ca",
+"2027-01-01"
 ],
 "productions/mean-girls-uk-tour/": [
 "3f87d9c706baf42e04ff00f124412f172c1c907a",
@@ -3688,8 +3708,8 @@
 "2026-12-01"
 ],
 "productions/redcliffe-criterion-theatre/": [
-"195f319d795e7f1d68e19140b15d160eb7ea1ce3",
-"2026-12-29"
+"0ba254102f5c6e14a8c77883c6db8f2fff719c93",
+"2027-01-01"
 ],
 "productions/rent-duke-of-york-s-theatre/": [
 "3f40a9f9b804345e767ad5aa6b4bdd94e87562fb",
@@ -4228,7 +4248,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"8c5bb95cc69b0d958ea8760f0a95dcde6fccfccf",
+"d21fad01f7fda3faa2aa830178590e332d9deca5",
 "2027-01-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -4588,8 +4608,8 @@
 "2026-12-01"
 ],
 "venues/southwark-playhouse-elephant-london/": [
-"647b09aee139d811441dbc6d630a63122f217dee",
-"2026-12-01"
+"8256ac766f742cf69bc233e4e0ca909608d249bf",
+"2027-01-01"
 ],
 "venues/st-martin-s-theatre-london/": [
 "f9ebaf884bb521abc358324c57f409abe6f580aa",

@@ -379,3 +379,6 @@ Four Dogs and a Bone, 2027 Harold Pinter Theatre London  →  2027-01-01-1.json
 Damage Control, 2027 Kiln Theatre London  →  2027-01-01-2.json
 Counting and Cracking, 2027 Soho Theatre Walthamstow London  →  2027-01-01-2.json
 The Humans, 2027 Theatre Royal Haymarket London  →  2027-01-01-2.json
+An Ark, 2027 Factory International Manchester  →  2027-01-01-3.json
+The Law of Mayhem, 2027 Wilton's Music Hall London  →  2027-01-01-3.json
+Joy, 2027 Southwark Playhouse Elephant London  →  2027-01-01-3.json

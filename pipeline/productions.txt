@@ -15,9 +15,6 @@
 # Added 2026-12-29 (weekday refill)
 # Added 2026-12-30 (weekday refill)
 # Added 2027-01-01 (weekday refill)
-An Ark, 2027 Factory International Manchester
-The Law of Mayhem, 2027 Wilton's Music Hall London
-Joy, 2027 Southwark Playhouse Elephant London
 The Radium Girls, 2027 Southwark Playhouse Borough London
 Nevermore, 2027 Charing Cross Theatre London
 Wild About You, 2027 Charing Cross Theatre London

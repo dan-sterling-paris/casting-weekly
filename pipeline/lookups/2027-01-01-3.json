@@ -1,0 +1,66 @@
+[
+  {
+    "Production Name": "An Ark",
+    "Venue": "Aviva Studios (Factory International), Manchester",
+    "Casting Director": "Unknown",
+    "Director": "Sarah Frankcom",
+    "Writer": "Simon Stephens",
+    "Sources": {
+      "Venue": [
+        "https://www.creativetourist.com/event/an-ark-at-aviva-studios/",
+        "https://www.whatsonstage.com/news/factory-international-announces-2027-season-featuring-mixed-reality-ian-mckellen-play-and-its-a-sin_1734904/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/factory-international-announces-2027-season-featuring-mixed-reality-ian-mckellen-play-and-its-a-sin_1734904/",
+        "https://www.creativetourist.com/event/an-ark-at-aviva-studios/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/factory-international-announces-2027-season-featuring-mixed-reality-ian-mckellen-play-and-its-a-sin_1734904/",
+        "https://www.creativetourist.com/event/an-ark-at-aviva-studios/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Law of Mayhem",
+    "Venue": "Wilton's Music Hall, London",
+    "Casting Director": "Unknown",
+    "Director": "Unknown",
+    "Writer": "Tabby Lamb",
+    "Sources": {
+      "Venue": [
+        "https://www.broadwayworld.com/article/THE-LAW-OF-MAYHEM-to-Play-Wiltons-Music-Hall-in-London-20261012",
+        "https://www.whatsonstage.com/news/wiltons-music-hall-unveils-2027-season-featuring-keith-allen-in-not-the-benny-hill-show-comedy-and-new-play-by-tabby-lamb_1734428/"
+      ],
+      "Casting Director": [],
+      "Director": [],
+      "Writer": [
+        "https://www.whatsonstage.com/news/wiltons-music-hall-unveils-2027-season-featuring-keith-allen-in-not-the-benny-hill-show-comedy-and-new-play-by-tabby-lamb_1734428/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Joy: A New Musical",
+    "Venue": "Southwark Playhouse Elephant, London",
+    "Casting Director": "Will Burton",
+    "Director": "Lorin Latarro",
+    "Writer": "AnnMarie Milazzo; Ken Davenport",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+        "https://www.broadwayworld.com/westend/article/JOY-A-NEW-MUSICAL-to-Make-UK-Premiere-at-Southwark-Playhouse-Elephant-20261110"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+        "https://www.broadwayworld.com/westend/article/JOY-A-NEW-MUSICAL-to-Make-UK-Premiere-at-Southwark-Playhouse-Elephant-20261110"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+        "https://www.broadwayworld.com/westend/article/JOY-A-NEW-MUSICAL-to-Make-UK-Premiere-at-Southwark-Playhouse-Elephant-20261110"
+      ]
+    }
+  }
+]

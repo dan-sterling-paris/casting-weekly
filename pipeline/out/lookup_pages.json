@@ -3672,5 +3672,40 @@
   "final": "https://www.whatsonstage.com/news/matt-smith-to-star-in-jack-thorne-adaptation-of-matt-haigs-the-humans-in-the-west-end_1737134/",
   "title": "Matt Smith to star in Jack Thorne adaptation of Matt Haig’s The Humans in the West End",
   "file": "cf6f2725dd82e3c2.txt"
+ },
+ "https://www.creativetourist.com/event/an-ark-at-aviva-studios/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T16:47:34Z",
+  "final": "https://www.creativetourist.com/event/an-ark-at-aviva-studios/",
+  "title": "An Ark at Aviva Studios | Theatre | Visual Arts | Creative Tourist",
+  "file": "cc6bf35b7a1ff53e.txt"
+ },
+ "https://www.whatsonstage.com/news/factory-international-announces-2027-season-featuring-mixed-reality-ian-mckellen-play-and-its-a-sin_1734904/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T16:47:37Z",
+  "final": "https://www.whatsonstage.com/news/factory-international-announces-2027-season-featuring-mixed-reality-ian-mckellen-play-and-its-a-sin_1734904/",
+  "title": "Factory International announces 2027 season featuring ‘mixed reality’ Ian McKellen play and It’s A Sin",
+  "file": "cedb336395d4720c.txt"
+ },
+ "https://www.broadwayworld.com/article/THE-LAW-OF-MAYHEM-to-Play-Wiltons-Music-Hall-in-London-20261012": {
+  "status": 200,
+  "fetched_at": "2027-01-01T16:47:39Z",
+  "final": "https://www.broadwayworld.com/westend/article/THE-LAW-OF-MAYHEM-to-Play-Wiltons-Music-Hall-in-London-20261012",
+  "title": "THE LAW OF MAYHEM to Play Wilton's Music Hall in London",
+  "file": "653619056e9d7d87.txt"
+ },
+ "https://www.whatsonstage.com/news/wiltons-music-hall-unveils-2027-season-featuring-keith-allen-in-not-the-benny-hill-show-comedy-and-new-play-by-tabby-lamb_1734428/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T16:47:40Z",
+  "final": "https://www.whatsonstage.com/news/wiltons-music-hall-unveils-2027-season-featuring-keith-allen-in-not-the-benny-hill-show-comedy-and-new-play-by-tabby-lamb_1734428/",
+  "title": "Wilton’s Music Hall unveils 2027 season featuring Keith Allen in Not the Benny Hill Show comedy and new play by Tabby Lamb",
+  "file": "0110142237305ee0.txt"
+ },
+ "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T16:47:42Z",
+  "final": "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+  "title": "Cast for Joy musical’s UK premiere announced",
+  "file": "d201d86589fee257.txt"
  }
 }
