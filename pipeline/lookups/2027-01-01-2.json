@@ -1,0 +1,68 @@
+[
+  {
+    "Production Name": "Damage Control",
+    "Venue": "Kiln Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Amit Sharma",
+    "Writer": "Sophie Ellerby",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/kiln-theatre-to-stage-world-premiere-of-political-thriller-damage-control_1739125/",
+        "https://theatreweekly.com/kiln-theatre-announces-world-premiere-of-damage-control-by-sophie-ellerby/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/kiln-theatre-to-stage-world-premiere-of-political-thriller-damage-control_1739125/",
+        "https://theatreweekly.com/kiln-theatre-announces-world-premiere-of-damage-control-by-sophie-ellerby/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/kiln-theatre-to-stage-world-premiere-of-political-thriller-damage-control_1739125/",
+        "https://theatreweekly.com/kiln-theatre-announces-world-premiere-of-damage-control-by-sophie-ellerby/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Counting and Cracking",
+    "Venue": "Soho Theatre Walthamstow, London",
+    "Casting Director": "Unknown",
+    "Director": "Eamon Flack",
+    "Writer": "S. Shakthidharan",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/counting-and-cracking-to-receive-london-premiere_1736673/",
+        "https://www.whatsonstage.com/shows/london-theatre/off-west-end-theatre/counting-and-cracking_1738487/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/counting-and-cracking-to-receive-london-premiere_1736673/",
+        "https://www.whatsonstage.com/shows/london-theatre/off-west-end-theatre/counting-and-cracking_1738487/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/counting-and-cracking-to-receive-london-premiere_1736673/",
+        "https://www.whatsonstage.com/shows/london-theatre/off-west-end-theatre/counting-and-cracking_1738487/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Humans",
+    "Venue": "Theatre Royal Haymarket, London",
+    "Casting Director": "Unknown",
+    "Director": "Jeremy Herrin",
+    "Writer": "Jack Thorne",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/matt-smith-to-star-in-jack-thorne-adaptation-of-matt-haigs-the-humans-in-the-west-end_1737134/",
+        "https://www.londonboxoffice.co.uk/news/post/matt-smith-to-star-in-world-premiere-of-the-humans"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/matt-smith-to-star-in-jack-thorne-adaptation-of-matt-haigs-the-humans-in-the-west-end_1737134/",
+        "https://www.londonboxoffice.co.uk/news/post/matt-smith-to-star-in-world-premiere-of-the-humans"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/matt-smith-to-star-in-jack-thorne-adaptation-of-matt-haigs-the-humans-in-the-west-end_1737134/",
+        "https://www.londonboxoffice.co.uk/news/post/matt-smith-to-star-in-world-premiere-of-the-humans"
+      ]
+    }
+  }
+]

@@ -1,10 +1,10 @@
 {
 "": [
-"14e0836b7baf95bd50823fbc4e00cc3720210f8b",
+"7a6e69157d13e434bbb0419c16cd9d2d543b2126",
 "2027-01-01"
 ],
 "about/": [
-"3a0cd76d6ac4defef1637791156679cbee0fce77",
+"819c467a82a3992028e13d44b99cc1d9697ac50f",
 "2027-01-01"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2027-01-01"
 ],
 "corrections/": [
-"38729b921fd6e661fd242c8f9ed19d002be57ef9",
+"4bce99f6202751491fde8fe16531b0cf9ddf1756",
 "2027-01-01"
 ],
 "people/": [
-"22b7c7ca98459a3fa83e3ad3d649ebd83e252fa5",
+"8b0f18f1b60333164a5f927edc95776ae7dcb21c",
 "2027-01-01"
 ],
 "people/aarian-mehrabani/": [
@@ -118,6 +118,10 @@
 "people/amanda-whittington/": [
 "40c01bc6025aa20c26849cae3fee3743e180270f",
 "2026-12-16"
+],
+"people/amit-sharma/": [
+"efa4611738f51eb40a05d621f4f0592a8b2158cb",
+"2027-01-01"
 ],
 "people/amy-ball/": [
 "e072201249916cb4c990fbb8135c492e9259a958",
@@ -671,6 +675,10 @@
 "de5463037af0bfc5baf7f22a6b66b4b768287062",
 "2026-12-01"
 ],
+"people/eamon-flack/": [
+"da4a26d27203f4ef7764469655863493ed2aa5a2",
+"2027-01-01"
+],
 "people/ed-gamester/": [
 "83a0f1d628bf463ba6a043d33c23c187a7c96677",
 "2026-12-01"
@@ -1016,8 +1024,8 @@
 "2026-12-01"
 ],
 "people/jack-thorne/": [
-"e03c36ae35672eb9ae8d5c35f5dafe33359a5e1b",
-"2026-12-01"
+"7ab5473904e85a987664f3dd1870b6fa1d78eb73",
+"2027-01-01"
 ],
 "people/jackson-used/": [
 "8a0f078ec60dfe29599595cb09328339545e797f",
@@ -1140,8 +1148,8 @@
 "2026-12-01"
 ],
 "people/jeremy-herrin/": [
-"760785cd4266fd23811cc607f9eb4bb8c91a7024",
-"2026-12-07"
+"4606a0c32d0b281abf5fd0a2d4fd81049ed7803f",
+"2027-01-01"
 ],
 "people/jeremy-sams/": [
 "5a8a29d4b43be9c3553cb08c1ed51b609ae402e1",
@@ -2455,6 +2463,10 @@
 "e6cdb00f5cf92b28ce3da58797c9faf28ef9c4f8",
 "2026-12-03"
 ],
+"people/sophie-ellerby/": [
+"b54ddef244ee5c6cce4e8a558bd99b5318c8e0a6",
+"2027-01-01"
+],
 "people/stephen-beresford/": [
 "c8f85ce7b8927ed34458a7730bbe2c571b834aa7",
 "2026-12-01"
@@ -2760,7 +2772,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"addf21ba27d03bbccd224f5362259475a352b9be",
+"d16ae60d5d7558bf7c863dbd28babc74fc3df49b",
 "2027-01-01"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -3035,6 +3047,10 @@
 "5e887c713f8c2fe39b28824922c517a4372e70f0",
 "2026-12-15"
 ],
+"productions/counting-and-cracking-soho-theatre-walthamstow/": [
+"c5b218e517aa0f70a5ada566c70639b3655bb7bd",
+"2027-01-01"
+],
 "productions/cranford-orange-tree-theatre/": [
 "0ac78995a6a8f3fbb5192149490b0505e66cc4c6",
 "2026-12-14"
@@ -3046,6 +3062,10 @@
 "productions/daisy-and-the-trouble-with-christmas-studio-theatre/": [
 "03af91a071cf79cb738b40ba9b87b3f9ce9d14f6",
 "2026-12-01"
+],
+"productions/damage-control-kiln-theatre/": [
+"658475a7527eb0e533f817c24e6268dd8721dd57",
+"2027-01-01"
 ],
 "productions/death-note-the-musical-barbican-theatre/": [
 "6401b12ae8ad377cf453d038d08adcfdfa8b0875",
@@ -3947,6 +3967,10 @@
 "dcb0538a16d944527c23ea43e0f007dbe9bac0c6",
 "2026-12-31"
 ],
+"productions/the-humans-theatre-royal-haymarket/": [
+"d6d66483e6ebc9925f0677fc02a47271c4b2e7da",
+"2027-01-01"
+],
 "productions/the-hunger-games-on-stage-troubadour-canary-wharf-theatre/": [
 "cb05558057bee84f7b5a58a66ab839fc574713e7",
 "2026-12-12"
@@ -4204,7 +4228,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"fb9f6eb9b1571109311e8187cbfb8a8f5d85b1f1",
+"8c5bb95cc69b0d958ea8760f0a95dcde6fccfccf",
 "2027-01-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -4372,8 +4396,8 @@
 "2026-12-01"
 ],
 "venues/kiln-theatre-london/": [
-"01ef4cee413a0c043636ee7ddb5bf32d965e41fc",
-"2026-12-14"
+"d673710689171441beaab50ed1e0123ee628676a",
+"2027-01-01"
 ],
 "venues/king-s-head-theatre-london/": [
 "51891b1a78b11df5af26eecd49eac8766cc114f8",
@@ -4547,6 +4571,10 @@
 "1087702476ff15eb332073da610af30b48f63949",
 "2026-12-29"
 ],
+"venues/soho-theatre-walthamstow-london/": [
+"71d00fc275efa6cf4ed018501eae13cd7ad0c341",
+"2027-01-01"
+],
 "venues/sohoplace-london/": [
 "052b5008ca6d0c7e701375133a7aeba855580733",
 "2027-01-01"
@@ -4624,8 +4652,8 @@
 "2026-12-01"
 ],
 "venues/theatre-royal-haymarket-london/": [
-"cfc21531a544624fbdd18d23e0a8b6504f0d4ee6",
-"2026-12-07"
+"6b9f58ceb670bc0c20682b4772e3c15f7618b50f",
+"2027-01-01"
 ],
 "venues/trafalgar-theatre-london/": [
 "6a801ec7a2d1490840b00d83abdbb4576dd114c6",
