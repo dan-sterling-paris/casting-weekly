@@ -15,9 +15,6 @@
 # Added 2026-12-29 (weekday refill)
 # Added 2026-12-30 (weekday refill)
 # Added 2027-01-01 (weekday refill)
-Damage Control, 2027 Kiln Theatre London
-Counting and Cracking, 2027 Soho Theatre Walthamstow London
-The Humans, 2027 Theatre Royal Haymarket London
 An Ark, 2027 Factory International Manchester
 The Law of Mayhem, 2027 Wilton's Music Hall London
 Joy, 2027 Southwark Playhouse Elephant London

@@ -10948,5 +10948,55 @@
   "evidence": "The production, written by John Patrick Shanley and directed by Scott Ellis, will run at the Harold Pinter Theatre from April 2027.",
   "rule": "K",
   "lookup_file": "2027-01-01-1.json"
+ },
+ {
+  "person": "Amit Sharma",
+  "role": "Director",
+  "production": "Damage Control (Kiln Theatre)",
+  "venue": "Kiln Theatre, London",
+  "url": "https://www.whatsonstage.com/news/kiln-theatre-to-stage-world-premiere-of-political-thriller-damage-control_1739125/",
+  "evidence": "It will be directed by the venue’s artistic director Amit Sharma – the full cast and creative team will be announced in due course.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-2.json"
+ },
+ {
+  "person": "Sophie Ellerby",
+  "role": "Writer",
+  "production": "Damage Control (Kiln Theatre)",
+  "venue": "Kiln Theatre, London",
+  "url": "https://theatreweekly.com/kiln-theatre-announces-world-premiere-of-damage-control-by-sophie-ellerby/",
+  "evidence": "Writer Sophie Ellerby said: “Damage Control was commissioned on the day of the last General Election, so it felt like it had some magical synchronicity fuelling it.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-2.json"
+ },
+ {
+  "person": "Eamon Flack",
+  "role": "Director",
+  "production": "Counting and Cracking (Soho Theatre Walthamstow)",
+  "venue": "Soho Theatre Walthamstow, London",
+  "url": "https://www.whatsonstage.com/news/counting-and-cracking-to-receive-london-premiere_1736673/",
+  "evidence": "Shakthidharan and directed by Eamon Flack, the creative team also includes choreographer, costume and cultural advisor Anandavalli, set and costume designer Dale Ferguson, lighting designer Damien Cooper, and composer and sound designer Stefan Gregory.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-2.json"
+ },
+ {
+  "person": "Jeremy Herrin",
+  "role": "Director",
+  "production": "The Humans (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.whatsonstage.com/news/matt-smith-to-star-in-jack-thorne-adaptation-of-matt-haigs-the-humans-in-the-west-end_1737134/",
+  "evidence": "Jeremy Herrin directs the production",
+  "rule": "K",
+  "lookup_file": "2027-01-01-2.json"
+ },
+ {
+  "person": "Jack Thorne",
+  "role": "Writer",
+  "production": "The Humans (Theatre Royal Haymarket)",
+  "venue": "Theatre Royal Haymarket, London",
+  "url": "https://www.whatsonstage.com/news/matt-smith-to-star-in-jack-thorne-adaptation-of-matt-haigs-the-humans-in-the-west-end_1737134/",
+  "evidence": "Matt Smith to star in Jack Thorne adaptation of Matt Haig’s The Humans in the West End",
+  "rule": "K",
+  "lookup_file": "2027-01-01-2.json"
  }
 ]

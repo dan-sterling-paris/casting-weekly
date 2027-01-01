@@ -3637,5 +3637,40 @@
   "final": "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone",
   "title": "Aimee Lou Wood, Archie Madekwe, Leslie Bibb, and Jonny Lee Miller to star in 'Four Dogs and a Bone' | London Theatre",
   "file": "bd4249dff647e9e6.txt"
+ },
+ "https://www.whatsonstage.com/news/kiln-theatre-to-stage-world-premiere-of-political-thriller-damage-control_1739125/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T12:47:50Z",
+  "final": "https://www.whatsonstage.com/news/kiln-theatre-to-stage-world-premiere-of-political-thriller-damage-control_1739125/",
+  "title": "Kiln Theatre to stage world premiere of political thriller Damage Control",
+  "file": "a8b4befadd975fd8.txt"
+ },
+ "https://theatreweekly.com/kiln-theatre-announces-world-premiere-of-damage-control-by-sophie-ellerby/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T12:47:54Z",
+  "final": "https://theatreweekly.com/kiln-theatre-announces-world-premiere-of-damage-control-by-sophie-ellerby/",
+  "title": "Kiln Theatre Announces World Premiere of Damage Control by Sophie Ellerby - Theatre Weekly",
+  "file": "6d02e2e1117bb47a.txt"
+ },
+ "https://www.whatsonstage.com/news/counting-and-cracking-to-receive-london-premiere_1736673/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T12:47:54Z",
+  "final": "https://www.whatsonstage.com/news/counting-and-cracking-to-receive-london-premiere_1736673/",
+  "title": "Counting and Cracking to receive London premiere",
+  "file": "f50fad3fb0ef892f.txt"
+ },
+ "https://www.whatsonstage.com/shows/london-theatre/off-west-end-theatre/counting-and-cracking_1738487/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T12:47:56Z",
+  "final": "https://www.whatsonstage.com/shows/london-theatre/off-west-end-theatre/counting-and-cracking_1738487/",
+  "title": "Counting and Cracking in London: Theatre tickets, show details, cast, and more",
+  "file": "8bccd058ddcad188.txt"
+ },
+ "https://www.whatsonstage.com/news/matt-smith-to-star-in-jack-thorne-adaptation-of-matt-haigs-the-humans-in-the-west-end_1737134/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T12:47:59Z",
+  "final": "https://www.whatsonstage.com/news/matt-smith-to-star-in-jack-thorne-adaptation-of-matt-haigs-the-humans-in-the-west-end_1737134/",
+  "title": "Matt Smith to star in Jack Thorne adaptation of Matt Haig’s The Humans in the West End",
+  "file": "cf6f2725dd82e3c2.txt"
  }
 }
