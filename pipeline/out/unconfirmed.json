@@ -712,5 +712,14 @@
   "urls": [
    "https://www.whatsonstage.com/news/sherman-theatre-announces-2027-season_1731514/"
   ]
+ },
+ {
+  "show": "Gladstone Girls",
+  "role": "Writer",
+  "name": "Rachel Shenton",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.newvictheatre.org.uk/productions/gladstone-girls/"
+  ]
  }
 ]

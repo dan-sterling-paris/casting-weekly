@@ -10888,5 +10888,65 @@
   "evidence": "The Yvonne Arnaud Theatre and Shared Experience will co-produce a new stage adaptation of Anne Brontë’s The Tenant of Wildfell Hall, adapted by Katherine Moar and directed by Joanna Read.",
   "rule": "K",
   "lookup_file": "2026-12-31-3.json"
+ },
+ {
+  "person": "Jim Carnahan",
+  "role": "Casting director",
+  "production": "The Legend of Georgia McBride (@sohoplace)",
+  "venue": "@sohoplace, London",
+  "url": "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/",
+  "evidence": "The creative team includes Stevie Walker-Webb (director), Fly Davis (designer), and Jim Carnahan (casting director).",
+  "rule": "K",
+  "lookup_file": "2027-01-01-1.json"
+ },
+ {
+  "person": "Stevie Walker-Webb",
+  "role": "Director",
+  "production": "The Legend of Georgia McBride (@sohoplace)",
+  "venue": "@sohoplace, London",
+  "url": "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/",
+  "evidence": "The creative team includes Stevie Walker-Webb (director), Fly Davis (designer), and Jim Carnahan (casting director).",
+  "rule": "K",
+  "lookup_file": "2027-01-01-1.json"
+ },
+ {
+  "person": "Matthew López",
+  "role": "Writer",
+  "production": "The Legend of Georgia McBride (@sohoplace)",
+  "venue": "@sohoplace, London",
+  "url": "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/",
+  "evidence": "The full cast and creative team has been confirmed for the UK premiere of The Legend of Georgia McBride by Tony and Olivier Award-winning playwright Matthew López.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-1.json"
+ },
+ {
+  "person": "Theresa Heskins",
+  "role": "Director",
+  "production": "Gladstone Girls (New Vic Theatre)",
+  "venue": "New Vic Theatre, Newcastle-under-Lyme",
+  "url": "https://www.whatsonstage.com/news/rachel-shenton-to-star-in-premiere-of-her-play-gladstone-girls-at-the-new-vic_1738301/",
+  "evidence": "The production is a New Vic Production in association with Slick Films, and will be directed by New Vic artistic director Theresa Heskins.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-1.json"
+ },
+ {
+  "person": "Scott Ellis",
+  "role": "Director",
+  "production": "Four Dogs and a Bone (Harold Pinter Theatre)",
+  "venue": "Harold Pinter Theatre, London",
+  "url": "https://www.whatsonstage.com/news/aimee-lou-wood-leslie-bibb-archie-madekwe-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone-in-the-west-end_1738550/",
+  "evidence": "Directed by Scott Ellis, the production marks the play’s West End debut and runs from 14 April until 10 July 2027, with a press night on 22 April.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-1.json"
+ },
+ {
+  "person": "John Patrick Shanley",
+  "role": "Writer",
+  "production": "Four Dogs and a Bone (Harold Pinter Theatre)",
+  "venue": "Harold Pinter Theatre, London",
+  "url": "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone",
+  "evidence": "The production, written by John Patrick Shanley and directed by Scott Ellis, will run at the Harold Pinter Theatre from April 2027.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-1.json"
  }
 ]

@@ -373,3 +373,6 @@ Gwenllïan, 2027 UK Tour  →  2026-12-31-2.json
 James VI, 2027 UK Tour  →  2026-12-31-2.json
 Porridge, 2027 UK Tour  →  2026-12-31-2.json
 The Tenant of Wildfell Hall, 2027 UK Tour  →  2026-12-31-3.json
+The Legend of Georgia McBride, 2027 @sohoplace London  →  2027-01-01-1.json
+Gladstone Girls, 2027 New Vic Theatre Newcastle-under-Lyme  →  2027-01-01-1.json
+Four Dogs and a Bone, 2027 Harold Pinter Theatre London  →  2027-01-01-1.json

@@ -1,23 +1,23 @@
 {
 "": [
-"f7a79abe4520a5b843ba7d896e5fe93b7e947134",
-"2026-12-31"
+"14e0836b7baf95bd50823fbc4e00cc3720210f8b",
+"2027-01-01"
 ],
 "about/": [
-"26eb3f4a8edb2c248973f592346d26ae10e924ce",
-"2026-12-31"
+"3a0cd76d6ac4defef1637791156679cbee0fce77",
+"2027-01-01"
 ],
 "casting-directors/": [
-"fd986ea8e7cafcdfaf4da639a67ac1edb6dd3be6",
-"2026-12-30"
+"c88b5ec3c4ce07a6af228ca45258393b3454cdb2",
+"2027-01-01"
 ],
 "corrections/": [
-"619c4b64e0b2a4b267b605fd3f2d90f2fe5ae616",
-"2026-12-31"
+"38729b921fd6e661fd242c8f9ed19d002be57ef9",
+"2027-01-01"
 ],
 "people/": [
-"2f41153823d5acf7d250af999a22822a5d6a12fd",
-"2026-12-31"
+"22b7c7ca98459a3fa83e3ad3d649ebd83e252fa5",
+"2027-01-01"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -1180,8 +1180,8 @@
 "2026-12-01"
 ],
 "people/jim-carnahan/": [
-"0c78b80365bda468ca91da474e9d86b63156bbec",
-"2026-12-01"
+"96e4c8be51f783f7ab12e594b2bcf8376f04cc95",
+"2027-01-01"
 ],
 "people/jim-cartwright/": [
 "3c3594d0a05b90a3cdb23c9ad3db49590126c8f0",
@@ -1298,6 +1298,10 @@
 "people/john-o-farrell/": [
 "0e1a4ea789fd3dac6cb836917a9a3d86d003d5ef",
 "2026-12-01"
+],
+"people/john-patrick-shanley/": [
+"e3418fc9c5da5f8d1168bea9030add924d1f487e",
+"2027-01-01"
 ],
 "people/john-rando/": [
 "fcc8725ffdb38a366abcd356de5e63f07d8ec803",
@@ -1770,6 +1774,10 @@
 "people/matthew-iliffe/": [
 "4a8e7a5c6b6da0c0e611f0748d85786437bda096",
 "2026-12-22"
+],
+"people/matthew-lopez/": [
+"ca58e30ad0b5b73c31fa200a475dc6cf08f86fdc",
+"2027-01-01"
 ],
 "people/matthew-warchus/": [
 "8d795426167edd14ead58ea76d852efdfc18c66c",
@@ -2367,6 +2375,10 @@
 "8ecab0b9c53e57dcab3ce7e49c41ce2cd0446a72",
 "2026-12-01"
 ],
+"people/scott-ellis/": [
+"8dfcd6c0cfc05eac7fc0a349932b32c88a24f311",
+"2027-01-01"
+],
 "people/scott-gilmour/": [
 "c357da48b68f31ce5fdaf1a12156bbc55543a485",
 "2026-12-24"
@@ -2483,6 +2495,10 @@
 "71d8e81573b1f263761ec30e776a71428e1bae93",
 "2026-12-01"
 ],
+"people/stevie-walker-webb/": [
+"98e90f665c4ffcb10bb7b771c4ee3014d1f8c493",
+"2027-01-01"
+],
 "people/stewart-pringle/": [
 "c6bf150c5802258977160c1700a59e282246c5ab",
 "2026-12-15"
@@ -2524,8 +2540,8 @@
 "2026-12-01"
 ],
 "people/theresa-heskins/": [
-"c256751cf4ec4b67af05fd33f6bb0d40c9c9ba2b",
-"2026-12-01"
+"d60d973d50a6e6e1606771bf304c422503c720a0",
+"2027-01-01"
 ],
 "people/thomas-kail/": [
 "491aa5bb171bc1403f0f37fef161c5add4992780",
@@ -2744,8 +2760,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"638a784f2bf4702f981d3d4d54208f36722bd913",
-"2026-12-31"
+"addf21ba27d03bbccd224f5362259475a352b9be",
+"2027-01-01"
 ],
 "productions/32-peak-street-arcola-theatre/": [
 "1e9694e0f15207f3f3169c3f469f5758c219a7bc",
@@ -3131,6 +3147,10 @@
 "9f5e672069b294a8528325f8276d477b9bf21562",
 "2026-12-29"
 ],
+"productions/four-dogs-and-a-bone-harold-pinter-theatre/": [
+"2a052fbeaf43bcbfe8e22410f5c28214952de102",
+"2027-01-01"
+],
 "productions/fourteen-again-menier-chocolate-factory/": [
 "c4163a3d8150a1abf3eadd261ddcd409cba7cddb",
 "2026-12-01"
@@ -3146,6 +3166,10 @@
 "productions/ghostlight/": [
 "59d8936d956563c23bbabae711322e6fd8cd8440",
 "2026-12-29"
+],
+"productions/gladstone-girls-new-vic-theatre/": [
+"749ee611a73ff2bd863844a8640f1b0d92289a4c",
+"2027-01-01"
 ],
 "productions/global-majority-bush-theatre/": [
 "c5ea071deab9f191a5423ee1ca4d36491c0273a7",
@@ -3200,8 +3224,8 @@
 "2026-12-01"
 ],
 "productions/hay-fever-wyndham-s-theatre/": [
-"86d7a3dbfca750fcd9111c785d627bdd7bfc9cdc",
-"2026-12-01"
+"d3ef117cbc4e8a505082f3675b76eaf4a10bdd92",
+"2027-01-01"
 ],
 "productions/heathers-the-musical-uk-tour/": [
 "49ca362eb9c28375e34ce99ca29cb4ee8d1e974c",
@@ -3648,8 +3672,8 @@
 "2026-12-29"
 ],
 "productions/rent-duke-of-york-s-theatre/": [
-"92ccf2d92a5f62e54e6c57b1bdcbb605abf0ffec",
-"2026-12-01"
+"3f40a9f9b804345e767ad5aa6b4bdd94e87562fb",
+"2027-01-01"
 ],
 "productions/richard-ii-orange-tree-theatre/": [
 "65872e00a8330de6a3bb1720185839ae2e5df848",
@@ -3724,8 +3748,8 @@
 "2026-12-21"
 ],
 "productions/sinatra-the-musical-aldwych-theatre/": [
-"9bbc2277062e87e5b551ac6b9b39e32960a9ea25",
-"2026-12-01"
+"3a489e49dc4dbb16ce265fb71b622498cd1bdd7a",
+"2027-01-01"
 ],
 "productions/singin-in-the-rain-crucible/": [
 "92aa952515c739833949caefa5c652f8901ba155",
@@ -3788,8 +3812,8 @@
 "2026-12-22"
 ],
 "productions/stranger-things-the-first-shadow-phoenix-theatre/": [
-"91eceda175f6ca755b154920bc3aa1b35afdb556",
-"2026-12-01"
+"a8a0777fde382669138737636be184c4d4435b1f",
+"2027-01-01"
 ],
 "productions/strangers-on-a-train/": [
 "f8e9db23a07cbf4e256800542efb2c9d9a72a442",
@@ -3955,6 +3979,10 @@
 "6e9120f6edac588a9fecd7d607712485751ef80b",
 "2026-12-14"
 ],
+"productions/the-legend-of-georgia-mcbride-sohoplace/": [
+"7b92078c04419afe6dfe75e47af624fd298db478",
+"2027-01-01"
+],
 "productions/the-life-and-times-of-paddy-armstrong-traverse-theatre/": [
 "7336a2ad6242818343eda9fdee2efd71c1d81596",
 "2026-12-29"
@@ -3988,8 +4016,8 @@
 "2026-12-30"
 ],
 "productions/the-popinjay-cavalier-phoenix-theatre/": [
-"05ebaa795a8e163d5f6fe64763a668a99e816426",
-"2026-12-01"
+"0d6f80e9689e4b1f701cea5585181c9125c8b4e2",
+"2027-01-01"
 ],
 "productions/the-quiet-revolution-of-laurent-clerc-park-theatre/": [
 "2b7baec9ad8e68ec9ca912285880c8366d906312",
@@ -4160,8 +4188,8 @@
 "2026-12-24"
 ],
 "productions/who-s-afraid-of-virginia-woolf-sohoplace/": [
-"1ff57d9b6258113429e1c898d8729e416846f9da",
-"2026-12-01"
+"27d276dde61b4d6022fd75d640c61cc11d9297e1",
+"2027-01-01"
 ],
 "productions/wicked-apollo-victoria-theatre/": [
 "bbfcce23a8dd3474e635be3fe689d8438a4f7ff8",
@@ -4176,8 +4204,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"966976cb2a6b74d5cae6c83b9ff76f4bc48320e5",
-"2026-12-31"
+"fb9f6eb9b1571109311e8187cbfb8a8f5d85b1f1",
+"2027-01-01"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -4324,8 +4352,8 @@
 "2026-12-08"
 ],
 "venues/harold-pinter-theatre-london/": [
-"27ba3225a4079bf3fba5d9aeb8c1b2a2ed4ef0fc",
-"2026-12-01"
+"37ea0971c7c8e940b837a96ebfbbaab87bf708a0",
+"2027-01-01"
 ],
 "venues/hippodrome-casino-london/": [
 "2158690cad23a142c162c7d57a79ca559d7195fd",
@@ -4408,8 +4436,8 @@
 "2026-12-03"
 ],
 "venues/new-vic-theatre-newcastle-under-lyme/": [
-"b798c561a16571e20f45d8ceabbd654086aa9760",
-"2026-12-29"
+"66e40083fab968dd11e82d9b205287060deaf359",
+"2027-01-01"
 ],
 "venues/noel-coward-theatre-london/": [
 "930ad278d9aaae9ad3af9fc08de4ea9ccdde2459",
@@ -4520,8 +4548,8 @@
 "2026-12-29"
 ],
 "venues/sohoplace-london/": [
-"1d3a68065df74119a88ce0c96465ff1e536234e8",
-"2026-12-01"
+"052b5008ca6d0c7e701375133a7aeba855580733",
+"2027-01-01"
 ],
 "venues/sondheim-theatre-london/": [
 "8954f03142eac27f5dfc4b371f497b35d042a73d",
