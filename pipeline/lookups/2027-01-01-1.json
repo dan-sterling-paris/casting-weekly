@@ -1,0 +1,68 @@
+[
+  {
+    "Production Name": "The Legend of Georgia McBride",
+    "Venue": "@sohoplace, London",
+    "Casting Director": "Jim Carnahan",
+    "Director": "Stevie Walker-Webb",
+    "Writer": "Matthew López",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/",
+        "https://www.londontheatre.co.uk/theatre-news/news/calam-lynch-to-star-with-monet-x-change-in-the-legend-of-georgia-mcbride-full-cast-set"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/",
+        "https://www.londontheatre.co.uk/theatre-news/news/calam-lynch-to-star-with-monet-x-change-in-the-legend-of-georgia-mcbride-full-cast-set"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/",
+        "https://www.londontheatre.co.uk/theatre-news/news/calam-lynch-to-star-with-monet-x-change-in-the-legend-of-georgia-mcbride-full-cast-set"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/",
+        "https://www.londontheatre.co.uk/theatre-news/news/calam-lynch-to-star-with-monet-x-change-in-the-legend-of-georgia-mcbride-full-cast-set"
+      ]
+    }
+  },
+  {
+    "Production Name": "Gladstone Girls",
+    "Venue": "New Vic Theatre, Newcastle-under-Lyme",
+    "Casting Director": "Unknown",
+    "Director": "Theresa Heskins",
+    "Writer": "Rachel Shenton",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/rachel-shenton-to-star-in-premiere-of-her-play-gladstone-girls-at-the-new-vic_1738301/",
+        "https://www.newvictheatre.org.uk/productions/gladstone-girls/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/rachel-shenton-to-star-in-premiere-of-her-play-gladstone-girls-at-the-new-vic_1738301/"
+      ],
+      "Writer": [
+        "https://www.newvictheatre.org.uk/productions/gladstone-girls/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Four Dogs and a Bone",
+    "Venue": "Harold Pinter Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Scott Ellis",
+    "Writer": "John Patrick Shanley",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/aimee-lou-wood-leslie-bibb-archie-madekwe-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone-in-the-west-end_1738550/",
+        "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/aimee-lou-wood-leslie-bibb-archie-madekwe-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone-in-the-west-end_1738550/",
+        "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone"
+      ],
+      "Writer": [
+        "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone"
+      ]
+    }
+  }
+]

@@ -3602,5 +3602,40 @@
   "final": "https://www.ents24.com/guildford-events/yvonne-arnaud-theatre-and-mill-studio/the-tenant-of-wildfell-hall/7557717",
   "title": "The Tenant of Wildfell Hall Guildford tickets at Yvonne Arnaud Theatre And Mill Studio, Guildford on 9 September 2027 | Ents24",
   "file": "90ca7e3418cc3f39.txt"
+ },
+ "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T08:47:44Z",
+  "final": "https://www.whatsonstage.com/news/west-end-cast-joining-monet-x-change-in-the-legend-of-georgia-mcbride-confirmed_1739360/",
+  "title": "West End cast joining Monét X Change in The Legend of Georgia McBride confirmed",
+  "file": "7bf39b9de509f95f.txt"
+ },
+ "https://www.whatsonstage.com/news/rachel-shenton-to-star-in-premiere-of-her-play-gladstone-girls-at-the-new-vic_1738301/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T08:47:45Z",
+  "final": "https://www.whatsonstage.com/news/rachel-shenton-to-star-in-premiere-of-her-play-gladstone-girls-at-the-new-vic_1738301/",
+  "title": "Rachel Shenton to star in premiere of her play Gladstone Girls at the New Vic",
+  "file": "abb03d5961839c3e.txt"
+ },
+ "https://www.newvictheatre.org.uk/productions/gladstone-girls/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T08:47:48Z",
+  "final": "https://www.newvictheatre.org.uk/productions/gladstone-girls/",
+  "title": "Gladstone Girls - New Vic TheatreGladstone Girls - New Vic Theatre",
+  "file": "31bec388a021c06b.txt"
+ },
+ "https://www.whatsonstage.com/news/aimee-lou-wood-leslie-bibb-archie-madekwe-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone-in-the-west-end_1738550/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T08:47:49Z",
+  "final": "https://www.whatsonstage.com/news/aimee-lou-wood-leslie-bibb-archie-madekwe-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone-in-the-west-end_1738550/",
+  "title": "Aimee Lou Wood, Leslie Bibb, Archie Madekwe and Jonny Lee Miller to star in Four Dogs and a Bone in the West End",
+  "file": "5646181a828d00ed.txt"
+ },
+ "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone": {
+  "status": 200,
+  "fetched_at": "2027-01-01T08:47:51Z",
+  "final": "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone",
+  "title": "Aimee Lou Wood, Archie Madekwe, Leslie Bibb, and Jonny Lee Miller to star in 'Four Dogs and a Bone' | London Theatre",
+  "file": "bd4249dff647e9e6.txt"
  }
 }
