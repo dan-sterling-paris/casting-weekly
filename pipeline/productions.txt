@@ -15,9 +15,6 @@
 # Added 2026-12-29 (weekday refill)
 # Added 2026-12-30 (weekday refill)
 # Added 2027-01-01 (weekday refill)
-The Radium Girls, 2027 Southwark Playhouse Borough London
-Nevermore, 2027 Charing Cross Theatre London
-Wild About You, 2027 Charing Cross Theatre London
 Twist of Fate, 2027 Charing Cross Theatre London
 The Last Match, 2027 Gracepoint Islington London
 Nanny of the Maroons, 2027 Belgrade Theatre Coventry

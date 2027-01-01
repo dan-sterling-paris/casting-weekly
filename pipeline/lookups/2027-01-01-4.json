@@ -1,0 +1,75 @@
+[
+  {
+    "Production Name": "The Radium Girls",
+    "Venue": "Southwark Playhouse Borough, London",
+    "Casting Director": "Harry Blumenau",
+    "Director": "Marissa Jaret Winokur",
+    "Writer": "Amanda D’Archangelis; Sami Horneff; Lisa Mongillo",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+        "https://theatreweekly.com/new-musical-the-radium-girls-to-make-world-premiere-at-southwark-playhouse-borough/"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+        "https://theatreweekly.com/new-musical-the-radium-girls-to-make-world-premiere-at-southwark-playhouse-borough/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+        "https://theatreweekly.com/new-musical-the-radium-girls-to-make-world-premiere-at-southwark-playhouse-borough/"
+      ]
+    }
+  },
+  {
+    "Production Name": "Nevermore",
+    "Venue": "Charing Cross Theatre, London",
+    "Casting Director": "Neil Rutherford",
+    "Director": "Jonathan Christenson",
+    "Writer": "Jonathan Christenson",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/",
+        "https://www.broadwayworld.com/article/NEVERMORE-to-Open-at-Charing-Cross-Theatre-20261015"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/",
+        "https://www.broadwayworld.com/article/NEVERMORE-to-Open-at-Charing-Cross-Theatre-20261015"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/",
+        "https://www.broadwayworld.com/article/NEVERMORE-to-Open-at-Charing-Cross-Theatre-20261015"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/",
+        "https://www.broadwayworld.com/article/NEVERMORE-to-Open-at-Charing-Cross-Theatre-20261015"
+      ]
+    }
+  },
+  {
+    "Production Name": "Wild About You",
+    "Venue": "Charing Cross Theatre, London",
+    "Casting Director": "Unknown",
+    "Director": "Kristin Hanggi",
+    "Writer": "Dani Stoller; Chilina Kennedy",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/",
+        "https://www.londontheatre.co.uk/theatre-news/news/dean-john-wilson-and-daniel-george-wright-complete-the-cast-for-wild-about-you",
+        "https://theatreweekly.com/wild-about-you-to-make-fully-staged-world-premiere-at-charing-cross-theatre/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/",
+        "https://www.londontheatre.co.uk/theatre-news/news/dean-john-wilson-and-daniel-george-wright-complete-the-cast-for-wild-about-you",
+        "https://theatreweekly.com/wild-about-you-to-make-fully-staged-world-premiere-at-charing-cross-theatre/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/",
+        "https://theatreweekly.com/wild-about-you-to-make-fully-staged-world-premiere-at-charing-cross-theatre/"
+      ]
+    }
+  }
+]

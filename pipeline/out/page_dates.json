@@ -1,22 +1,22 @@
 {
 "": [
-"aa00099ae559edc000e1dac00a7d6b58bff3c840",
+"7a54b50c4c16995aa20b280f9fd3315f7b706ebd",
 "2027-01-01"
 ],
 "about/": [
-"7b8209565fdadfa5167676fc42c9f2db3cfebd24",
+"4d6385db3d91efc0c4db69e9172316dfabe9c101",
 "2027-01-01"
 ],
 "casting-directors/": [
-"5410e32a81d5c6b5f2041557e1a3679bc9cd2433",
+"8d5f82592efdd452b3744d45ae3bd86917ba7665",
 "2027-01-01"
 ],
 "corrections/": [
-"7cfb53edfa308d4bdbaf82e75fc76bbdd7c69b1e",
+"8925f5b76d296f6bb0465dbb28996818c3265abc",
 "2027-01-01"
 ],
 "people/": [
-"66484a374273ba7b62d5b234f9083a7d59b61405",
+"0e173ac8a710df2e03f42e8125f4790563903a2f",
 "2027-01-01"
 ],
 "people/aarian-mehrabani/": [
@@ -110,6 +110,10 @@
 "people/alistair-mcdowall/": [
 "47a22db6daed11b318ccdf8b7d330207438f9638",
 "2026-12-15"
+],
+"people/amanda-d-archangelis/": [
+"b46b5911b45abf527ac7dce732b80f6936ba786a",
+"2027-01-01"
 ],
 "people/amanda-ramirez/": [
 "980a37ee7f77bacf728be4dc3bc1bab1a79c750c",
@@ -435,6 +439,10 @@
 "aa7186366f62e6df7cecd75b939cfbb8e2c0a4d2",
 "2026-12-01"
 ],
+"people/chilina-kennedy/": [
+"43162825219e2ff5b9825457415c1d96e83a11ea",
+"2027-01-01"
+],
 "people/chloe-lawrence-taylor/": [
 "c3019aafeb19d3bbe7f1f672cadb0a5bd77a7db2",
 "2026-12-08"
@@ -550,6 +558,10 @@
 "people/dan-gillespie-sells/": [
 "5dc81557ad34b44ca54d1b7ec5ee80e10e4953ac",
 "2026-12-01"
+],
+"people/dani-stoller/": [
+"d84bded2e22d23d4bfbf3549ceb92878ecbcba5f",
+"2027-01-01"
 ],
 "people/daniel-buckroyd/": [
 "552b304287d79f40555e4d981765870bc525889b",
@@ -920,8 +932,8 @@
 "2026-12-01"
 ],
 "people/harry-blumenau/": [
-"af30089441521b62550d6c395bb77efc89328944",
-"2026-12-01"
+"a3289c897378de685001d327f3090349dfb1e59b",
+"2027-01-01"
 ],
 "people/harry-mcdonald/": [
 "2d6b48becb77309eb50c9e3efbb5fc1ad3635cfa",
@@ -1339,6 +1351,10 @@
 "f5950d21c65eeaef6d7a472bd5537cc819a636bf",
 "2026-12-01"
 ],
+"people/jonathan-christenson/": [
+"05e573bfa7f3816c56aef224f78618abb6bd84a4",
+"2027-01-01"
+],
 "people/jonathan-church/": [
 "9ea1b195c7c0dcbba495bb35cad1b7672c0b33b3",
 "2026-12-01"
@@ -1491,6 +1507,10 @@
 "932ae5327eae53ccec1a56e20017a4b8e79ae13d",
 "2026-12-01"
 ],
+"people/kristin-hanggi/": [
+"0e5b0402261b560ce5cc52846a005eda66e356d0",
+"2027-01-01"
+],
 "people/kristin-mccarthy-parker/": [
 "eb3f3e7ec92411b35a6104f9d9436a08f6fb2da0",
 "2026-12-01"
@@ -1595,6 +1615,10 @@
 "44cb5fe5a1cfc2a52df353624b8a518a643ff0ee",
 "2026-12-30"
 ],
+"people/lisa-mongillo/": [
+"bee5f818500957da253e49fb9397cfcdc44e661f",
+"2027-01-01"
+],
 "people/lisa-spirling/": [
 "313647c79a98e0b2f032de2858f0a59bc43fa148",
 "2026-12-23"
@@ -1698,6 +1722,10 @@
 "people/marianne-elliott/": [
 "156bdc83f28f9c66e52b22f0975d84dee8041d3f",
 "2026-12-07"
+],
+"people/marissa-jaret-winokur/": [
+"8da4a790197366378054b1f68e2afc3c8561c9a4",
+"2027-01-01"
 ],
 "people/mark-babych/": [
 "bfd47614fefda59f45b44fa2ad22d934ef5895a6",
@@ -1946,6 +1974,10 @@
 "people/neil-hurst/": [
 "737f35747538b1db54be883d4c06114872de4fa0",
 "2026-12-01"
+],
+"people/neil-rutherford/": [
+"6cc60c27dc3c9bad194e4ec64f3feff489ba0c6e",
+"2027-01-01"
 ],
 "people/nell-benjamin/": [
 "55a4c3eefaaa3551859138962a525f899305c518",
@@ -2342,6 +2374,10 @@
 "people/samantha-lane/": [
 "8822ffe079b0bc5bac175cc0d109ecaede5afeca",
 "2026-12-01"
+],
+"people/sami-horneff/": [
+"97c928ece8cd767eb37ba108b79aa18e24dd4898",
+"2027-01-01"
 ],
 "people/sami-ibrahim/": [
 "840a5fddff8a37164b2ade3520b639bf1ca99b8e",
@@ -2784,7 +2820,7 @@
 "2026-12-01"
 ],
 "productions/": [
-"da9d658e2eaa25df692f9067667fb4066b91aa75",
+"d9534f2e2991d216cf68da25794b03eaa3483802",
 "2027-01-01"
 ],
 "productions/32-peak-street-arcola-theatre/": [
@@ -3563,6 +3599,10 @@
 "74fc739b51a9d69bd0ad0cf22269088d15121626",
 "2026-12-01"
 ],
+"productions/nevermore-charing-cross-theatre/": [
+"b5f380639848c90d73c0cc64c35703c34f3b591c",
+"2027-01-01"
+],
 "productions/no-balls-hull-truck-theatre/": [
 "976aad34a7f58e5e4905cd6a51d5cedd93c01644",
 "2026-12-28"
@@ -4071,6 +4111,10 @@
 "bf892c849a33282c75634452001ccea2e0854cf1",
 "2026-12-08"
 ],
+"productions/the-radium-girls-southwark-playhouse-borough/": [
+"618bb67a16c3836ba5940d467b824c40a1a784c4",
+"2027-01-01"
+],
 "productions/the-reluctant-dragon-marlowe-theatre/": [
 "31b177c29c2f914e1df6a1451d9bb137836ecfd5",
 "2026-12-01"
@@ -4239,6 +4283,10 @@
 "bbfcce23a8dd3474e635be3fe689d8438a4f7ff8",
 "2026-12-01"
 ],
+"productions/wild-about-you-charing-cross-theatre/": [
+"f94587d28b35069efdbcac6aa780e0af1bcad615",
+"2027-01-01"
+],
 "productions/witness-the-pit/": [
 "52a9e0fdfb750c576a3b40a632d79a9174f1b929",
 "2026-12-24"
@@ -4248,7 +4296,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"d21fad01f7fda3faa2aa830178590e332d9deca5",
+"9e4c5582ee5818f57650cae7dd27c4e1624e931b",
 "2027-01-01"
 ],
 "venues/adelphi-theatre-london/": [
@@ -4314,6 +4362,10 @@
 "venues/cambridge-theatre-london/": [
 "9c65a8f5068fcef283b8069521e0f97935627107",
 "2026-12-01"
+],
+"venues/charing-cross-theatre-london/": [
+"d92f438453eae13188c9d5af1afae6fd221a2bf3",
+"2027-01-01"
 ],
 "venues/citizens-theatre-glasgow/": [
 "5546116cda0a7f27f02d7c4e46fb3f2ca2efe5ea",
@@ -4604,8 +4656,8 @@
 "2026-12-01"
 ],
 "venues/southwark-playhouse-borough-london/": [
-"ce0af7381efabeddc2e2c5ff10330e19404202ce",
-"2026-12-01"
+"6e6998511c290cf55b73dfb28b670c1f9ea08a45",
+"2027-01-01"
 ],
 "venues/southwark-playhouse-elephant-london/": [
 "8256ac766f742cf69bc233e4e0ca909608d249bf",
