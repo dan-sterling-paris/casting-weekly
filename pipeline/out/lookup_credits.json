@@ -10998,5 +10998,65 @@
   "evidence": "Matt Smith to star in Jack Thorne adaptation of Matt Haig’s The Humans in the West End",
   "rule": "K",
   "lookup_file": "2027-01-01-2.json"
+ },
+ {
+  "person": "Sarah Frankcom",
+  "role": "Director",
+  "production": "An Ark",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/factory-international-announces-2027-season-featuring-mixed-reality-ian-mckellen-play-and-its-a-sin_1734904/",
+  "evidence": "The production comes from Mixed Reality pioneer Todd Eckert, writer Simon Stephens and director Sarah Frankcom.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-3.json"
+ },
+ {
+  "person": "Simon Stephens",
+  "role": "Writer",
+  "production": "An Ark",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/factory-international-announces-2027-season-featuring-mixed-reality-ian-mckellen-play-and-its-a-sin_1734904/",
+  "evidence": "The production comes from Mixed Reality pioneer Todd Eckert, writer Simon Stephens and director Sarah Frankcom.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-3.json"
+ },
+ {
+  "person": "Will Burton",
+  "role": "Casting director",
+  "production": "Joy: A New Musical (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+  "evidence": "Casting is by Will Burton, with children’s casting by Amy Beadel and children’s administration by Nikki Seymour.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-3.json"
+ },
+ {
+  "person": "Lorin Latarro",
+  "role": "Director",
+  "production": "Joy: A New Musical (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+  "evidence": "It is directed by Lorin Latarro, with choreography by Joshua Bergasse.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-3.json"
+ },
+ {
+  "person": "AnnMarie Milazzo",
+  "role": "Writer",
+  "production": "Joy: A New Musical (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+  "evidence": "The show has music and lyrics by AnnMarie Milazzo and a book by Ken Davenport.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-3.json"
+ },
+ {
+  "person": "Ken Davenport",
+  "role": "Writer",
+  "production": "Joy: A New Musical (Southwark Playhouse Elephant)",
+  "venue": "Southwark Playhouse Elephant, London",
+  "url": "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+  "evidence": "The show has music and lyrics by AnnMarie Milazzo and a book by Ken Davenport.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-3.json"
  }
 ]
