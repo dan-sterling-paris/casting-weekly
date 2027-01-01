@@ -3707,5 +3707,26 @@
   "final": "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
   "title": "Cast for Joy musical’s UK premiere announced",
   "file": "d201d86589fee257.txt"
+ },
+ "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T20:47:55Z",
+  "final": "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+  "title": "Marissa Jaret Winokur to direct world premiere musical The Radium Girls in London",
+  "file": "b77e445248b87b17.txt"
+ },
+ "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T20:47:57Z",
+  "final": "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/",
+  "title": "Nevermore musical to open in London in 2027",
+  "file": "4cc4ef79b2d2154d.txt"
+ },
+ "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/": {
+  "status": 200,
+  "fetched_at": "2027-01-01T20:47:59Z",
+  "final": "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/",
+  "title": "Wild About You reveals cast for London return",
+  "file": "35578422f43f8984.txt"
  }
 }

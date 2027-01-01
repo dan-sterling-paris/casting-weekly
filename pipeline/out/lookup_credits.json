@@ -11058,5 +11058,115 @@
   "evidence": "The show has music and lyrics by AnnMarie Milazzo and a book by Ken Davenport.",
   "rule": "K",
   "lookup_file": "2027-01-01-3.json"
+ },
+ {
+  "person": "Harry Blumenau",
+  "role": "Casting director",
+  "production": "The Radium Girls (Southwark Playhouse Borough)",
+  "venue": "Southwark Playhouse Borough, London",
+  "url": "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+  "evidence": "The team is completed by casting director Harry Blumenau, executive producer RJG Productions and general manager HFH Productions.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Marissa Jaret Winokur",
+  "role": "Director",
+  "production": "The Radium Girls (Southwark Playhouse Borough)",
+  "venue": "Southwark Playhouse Borough, London",
+  "url": "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+  "evidence": "Marissa Jaret Winokur to direct world premiere musical The Radium Girls in London",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Amanda D’Archangelis",
+  "role": "Writer",
+  "production": "The Radium Girls (Southwark Playhouse Borough)",
+  "venue": "Southwark Playhouse Borough, London",
+  "url": "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+  "evidence": "The show has music and book by Amanda D’Archangelis, and lyrics and book by Sami Horneff and Lisa Mongillo.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Sami Horneff",
+  "role": "Writer",
+  "production": "The Radium Girls (Southwark Playhouse Borough)",
+  "venue": "Southwark Playhouse Borough, London",
+  "url": "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+  "evidence": "The show has music and book by Amanda D’Archangelis, and lyrics and book by Sami Horneff and Lisa Mongillo.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Lisa Mongillo",
+  "role": "Writer",
+  "production": "The Radium Girls (Southwark Playhouse Borough)",
+  "venue": "Southwark Playhouse Borough, London",
+  "url": "https://www.whatsonstage.com/news/marissa-jaret-winokur-to-direct-world-premiere-musical-the-radium-girls-in-london_1733821/",
+  "evidence": "The show has music and book by Amanda D’Archangelis, and lyrics and book by Sami Horneff and Lisa Mongillo.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Neil Rutherford",
+  "role": "Casting director",
+  "production": "Nevermore (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/",
+  "evidence": "The creative team includes production designer Bretta Gerecke, choreographer Laura Krewski, sound effects designer Wade Staples, sound designer Andrew Johnson, London casting director Neil Rutherford and orchestrator Matthew Skopyk, who works with Christenson.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Jonathan Christenson",
+  "role": "Director",
+  "production": "Nevermore (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/",
+  "evidence": "Written, composed and directed by Jonathan Christenson, artistic director of Catalyst Theatre, the musical play explores the life and imagination of American writer Edgar Allan Poe, drawing on his life and works, including The Raven, The Tell-Tale Heart, The Fall of the House of Usher and The Pit and the Pendulum.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Jonathan Christenson",
+  "role": "Writer",
+  "production": "Nevermore (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/nevermore-musical-to-open-in-london-in-2027_1735118/",
+  "evidence": "Written, composed and directed by Jonathan Christenson, artistic director of Catalyst Theatre, the musical play explores the life and imagination of American writer Edgar Allan Poe, drawing on his life and works, including The Raven, The Tell-Tale Heart, The Fall of the House of Usher and The Pit and the Pendulum.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Kristin Hanggi",
+  "role": "Director",
+  "production": "Wild About You (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/",
+  "evidence": "The creative team behind Wild About You includes director Kristin Hanggi, music supervisor, orchestrator and arranger Daniel Edmonds, producer Brian Spector and associate producer Caitlin McNeilage, with additional names to be announced in due course.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Dani Stoller",
+  "role": "Writer",
+  "production": "Wild About You (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/",
+  "evidence": "With a book by Dani Stoller and music and lyrics by Chilina Kennedy, it follows Billy on the day of his high school graduation party, when he finds a trunk of letters written to him by his late mother.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Chilina Kennedy",
+  "role": "Writer",
+  "production": "Wild About You (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/",
+  "evidence": "With a book by Dani Stoller and music and lyrics by Chilina Kennedy, it follows Billy on the day of his high school graduation party, when he finds a trunk of letters written to him by his late mother.",
+  "rule": "K",
+  "lookup_file": "2027-01-01-4.json"
  }
 ]
