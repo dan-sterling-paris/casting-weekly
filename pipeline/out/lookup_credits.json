@@ -11418,5 +11418,85 @@
   "evidence": "Forde has written the book and lyrics, with music and additional lyrics by Michael John McCarthy.",
   "rule": "K",
   "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Christopher Haydon",
+  "role": "Director",
+  "production": "Mog the Forgetful Cat (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/mog-the-forgetful-cat-musical-to-premiere-next-year_1734943/",
+  "evidence": "Written and adapted by Miranda Larson, with music by Eamonn O’Dwyer and directed by Rose Theatre artistic director Christopher Haydon, the production will feature puppetry and music.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-3.json"
+ },
+ {
+  "person": "Miranda Larson",
+  "role": "Writer",
+  "production": "Mog the Forgetful Cat (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/mog-the-forgetful-cat-musical-to-premiere-next-year_1734943/",
+  "evidence": "Written and adapted by Miranda Larson, with music by Eamonn O’Dwyer and directed by Rose Theatre artistic director Christopher Haydon, the production will feature puppetry and music.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-3.json"
+ },
+ {
+  "person": "Eamonn O'Dwyer",
+  "role": "Writer",
+  "production": "Mog the Forgetful Cat (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/mog-the-forgetful-cat-musical-to-premiere-next-year_1734943/",
+  "evidence": "Written and adapted by Miranda Larson, with music by Eamonn O’Dwyer and directed by Rose Theatre artistic director Christopher Haydon, the production will feature puppetry and music.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-3.json"
+ },
+ {
+  "person": "Jenny Sealey",
+  "role": "Director",
+  "production": "Wedding Fayre (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/new-musical-wedding-fayre-to-be-toured-by-graeae-and-derby-theatre_1732595/",
+  "evidence": "Graeae and Derby Theatre have announced a UK tour of Wedding Fayre, a new folk-punk musical written by Paul Sirett, with music by Max Runham, directed by Graeae’s artistic director Jenny Sealey and musical direction by Joey Hickman.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-3.json"
+ },
+ {
+  "person": "Paul Sirett",
+  "role": "Writer",
+  "production": "Wedding Fayre (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/new-musical-wedding-fayre-to-be-toured-by-graeae-and-derby-theatre_1732595/",
+  "evidence": "Graeae and Derby Theatre have announced a UK tour of Wedding Fayre, a new folk-punk musical written by Paul Sirett, with music by Max Runham, directed by Graeae’s artistic director Jenny Sealey and musical direction by Joey Hickman.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-3.json"
+ },
+ {
+  "person": "Max Runham",
+  "role": "Writer",
+  "production": "Wedding Fayre (UK tour)",
+  "venue": "UK tour",
+  "url": "https://www.whatsonstage.com/news/new-musical-wedding-fayre-to-be-toured-by-graeae-and-derby-theatre_1732595/",
+  "evidence": "Graeae and Derby Theatre have announced a UK tour of Wedding Fayre, a new folk-punk musical written by Paul Sirett, with music by Max Runham, directed by Graeae’s artistic director Jenny Sealey and musical direction by Joey Hickman.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-3.json"
+ },
+ {
+  "person": "Orla O’Connor",
+  "role": "Casting director",
+  "production": "Absent Friends (Pitlochry Festival Theatre)",
+  "venue": "Pitlochry Festival Theatre, Pitlochry",
+  "url": "https://theatreweekly.com/pitlochry-festival-theatre-announces-cast-for-alan-ayckbourns-absent-friends-as-alan-cummings-second-season-opens/",
+  "evidence": "The creative team includes designer Ryan Dawson Laight, lighting designer Emma Jones and sound designer Pippa Murphy, with casting by Orla O’Connor.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-3.json"
+ },
+ {
+  "person": "Owen Horsley",
+  "role": "Director",
+  "production": "Absent Friends (Pitlochry Festival Theatre)",
+  "venue": "Pitlochry Festival Theatre, Pitlochry",
+  "url": "https://theatreweekly.com/pitlochry-festival-theatre-announces-cast-for-alan-ayckbourns-absent-friends-as-alan-cummings-second-season-opens/",
+  "evidence": "Directed by Owen Horsley, Absent Friends runs from 12 March to 3 April 2027 and relocates Ayckbourn’s sharp comedy of manners to suburban Scotland in the 1980s, a world of social ambition, twitching curtains and simmering tensions.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-3.json"
  }
 ]
