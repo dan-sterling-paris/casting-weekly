@@ -385,3 +385,6 @@ Joy, 2027 Southwark Playhouse Elephant London  →  2027-01-01-3.json
 The Radium Girls, 2027 Southwark Playhouse Borough London  →  2027-01-01-4.json
 Nevermore, 2027 Charing Cross Theatre London  →  2027-01-01-4.json
 Wild About You, 2027 Charing Cross Theatre London  →  2027-01-01-4.json
+Twist of Fate, 2027 Charing Cross Theatre London  →  2027-01-02-1.json
+The Last Match, 2027 Gracepoint Islington London  →  2027-01-02-1.json
+Nanny of the Maroons, 2027 Belgrade Theatre Coventry  →  2027-01-02-1.json

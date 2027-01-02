@@ -15,9 +15,6 @@
 # Added 2026-12-29 (weekday refill)
 # Added 2026-12-30 (weekday refill)
 # Added 2027-01-01 (weekday refill)
-Twist of Fate, 2027 Charing Cross Theatre London
-The Last Match, 2027 Gracepoint Islington London
-Nanny of the Maroons, 2027 Belgrade Theatre Coventry
 Misfits Together, 2027 Curve Leicester
 Waking Ned Devine, 2027 Lyric Theatre Belfast
 Fat Boy Swim, 2027 UK Tour

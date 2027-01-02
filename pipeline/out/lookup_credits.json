@@ -11168,5 +11168,145 @@
   "evidence": "With a book by Dani Stoller and music and lyrics by Chilina Kennedy, it follows Billy on the day of his high school graduation party, when he finds a trunk of letters written to him by his late mother.",
   "rule": "K",
   "lookup_file": "2027-01-01-4.json"
+ },
+ {
+  "person": "Rob Kelly",
+  "role": "Casting director",
+  "production": "Twist of Fate (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/",
+  "evidence": "Casting is by Rob Kelly, and playwright Dan Allum, founder of the Romany Theatre Company, is cultural consultant.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Bronagh Lagan",
+  "role": "Director",
+  "production": "Twist of Fate (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/",
+  "evidence": "The musical Twist of Fate, with book and lyrics by Lissa Levin and music by Ron Abel, will receive its UK premiere at London’s Charing Cross Theatre next spring, directed by Bronagh Lagan.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Lissa Levin",
+  "role": "Writer",
+  "production": "Twist of Fate (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/",
+  "evidence": "The musical Twist of Fate, with book and lyrics by Lissa Levin and music by Ron Abel, will receive its UK premiere at London’s Charing Cross Theatre next spring, directed by Bronagh Lagan.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Ron Abel",
+  "role": "Writer",
+  "production": "Twist of Fate (Charing Cross Theatre)",
+  "venue": "Charing Cross Theatre, London",
+  "url": "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/",
+  "evidence": "The musical Twist of Fate, with book and lyrics by Lissa Levin and music by Ron Abel, will receive its UK premiere at London’s Charing Cross Theatre next spring, directed by Bronagh Lagan.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Jeremiah James",
+  "role": "Director",
+  "production": "The Last Match: A Pro-Wrestling Rock Experience (Gracepoint)",
+  "venue": "Gracepoint, London",
+  "url": "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+  "evidence": "The Last Match is directed by Jeremiah James, who is also co-book writer and created the original concept.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Jason Huza",
+  "role": "Writer",
+  "production": "The Last Match: A Pro-Wrestling Rock Experience (Gracepoint)",
+  "venue": "Gracepoint, London",
+  "url": "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+  "evidence": "The book and lyrics are by Jason Huza, with music, additional lyrics and co-book by Sylvana Joyce and C Robert Smith.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Sylvana Joyce",
+  "role": "Writer",
+  "production": "The Last Match: A Pro-Wrestling Rock Experience (Gracepoint)",
+  "venue": "Gracepoint, London",
+  "url": "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+  "evidence": "The book and lyrics are by Jason Huza, with music, additional lyrics and co-book by Sylvana Joyce and C Robert Smith.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "C Robert Smith",
+  "role": "Writer",
+  "production": "The Last Match: A Pro-Wrestling Rock Experience (Gracepoint)",
+  "venue": "Gracepoint, London",
+  "url": "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+  "evidence": "The book and lyrics are by Jason Huza, with music, additional lyrics and co-book by Sylvana Joyce and C Robert Smith.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Jeremiah James",
+  "role": "Writer",
+  "production": "The Last Match: A Pro-Wrestling Rock Experience (Gracepoint)",
+  "venue": "Gracepoint, London",
+  "url": "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+  "evidence": "The Last Match is directed by Jeremiah James, who is also co-book writer and created the original concept.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Corey Campbell",
+  "role": "Director",
+  "production": "Nanny of the Maroons (Belgrade Theatre)",
+  "venue": "Belgrade Theatre, Coventry",
+  "url": "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+  "evidence": "It is written by Belgrade artistic director Corey Campbell and Lucia Haynes, and directed by Campbell and Justine Themen, with music and lyrics by Corah Fowles, for whom the show marks her professional debut.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Justine Themen",
+  "role": "Director",
+  "production": "Nanny of the Maroons (Belgrade Theatre)",
+  "venue": "Belgrade Theatre, Coventry",
+  "url": "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+  "evidence": "It is written by Belgrade artistic director Corey Campbell and Lucia Haynes, and directed by Campbell and Justine Themen, with music and lyrics by Corah Fowles, for whom the show marks her professional debut.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Corey Campbell",
+  "role": "Writer",
+  "production": "Nanny of the Maroons (Belgrade Theatre)",
+  "venue": "Belgrade Theatre, Coventry",
+  "url": "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+  "evidence": "It is written by Belgrade artistic director Corey Campbell and Lucia Haynes, and directed by Campbell and Justine Themen, with music and lyrics by Corah Fowles, for whom the show marks her professional debut.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Lucia Haynes",
+  "role": "Writer",
+  "production": "Nanny of the Maroons (Belgrade Theatre)",
+  "venue": "Belgrade Theatre, Coventry",
+  "url": "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+  "evidence": "It is written by Belgrade artistic director Corey Campbell and Lucia Haynes, and directed by Campbell and Justine Themen, with music and lyrics by Corah Fowles, for whom the show marks her professional debut.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Corah Fowles",
+  "role": "Writer",
+  "production": "Nanny of the Maroons (Belgrade Theatre)",
+  "venue": "Belgrade Theatre, Coventry",
+  "url": "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+  "evidence": "It is written by Belgrade artistic director Corey Campbell and Lucia Haynes, and directed by Campbell and Justine Themen, with music and lyrics by Corah Fowles, for whom the show marks her professional debut.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-1.json"
  }
 ]

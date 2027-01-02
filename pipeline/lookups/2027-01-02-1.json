@@ -1,0 +1,70 @@
+[
+  {
+    "Production Name": "Twist of Fate",
+    "Venue": "Charing Cross Theatre, London",
+    "Casting Director": "Rob Kelly",
+    "Director": "Bronagh Lagan",
+    "Writer": "Lissa Levin; Ron Abel",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/",
+        "https://theatreweekly.com/twist-of-fate-uk-premiere-announced-at-charing-cross-theatre/"
+      ],
+      "Casting Director": [
+        "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/"
+      ],
+      "Director": [
+        "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/",
+        "https://theatreweekly.com/twist-of-fate-uk-premiere-announced-at-charing-cross-theatre/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/",
+        "https://theatreweekly.com/twist-of-fate-uk-premiere-announced-at-charing-cross-theatre/"
+      ]
+    }
+  },
+  {
+    "Production Name": "The Last Match: A Pro-Wrestling Rock Experience",
+    "Venue": "Gracepoint, London",
+    "Casting Director": "Unknown",
+    "Director": "Jeremiah James",
+    "Writer": "Jason Huza; Sylvana Joyce; C Robert Smith; Jeremiah James",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+        "https://www.londontheatre.co.uk/theatre-news/news/the-last-match-a-pro-wrestling-rock-experience-to-open-in-london-in-2027"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+        "https://www.londontheatre.co.uk/theatre-news/news/the-last-match-a-pro-wrestling-rock-experience-to-open-in-london-in-2027"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+        "https://www.londontheatre.co.uk/theatre-news/news/the-last-match-a-pro-wrestling-rock-experience-to-open-in-london-in-2027"
+      ]
+    }
+  },
+  {
+    "Production Name": "Nanny of the Maroons",
+    "Venue": "Belgrade Theatre, Coventry",
+    "Casting Director": "Unknown",
+    "Director": "Corey Campbell; Justine Themen",
+    "Writer": "Corey Campbell; Lucia Haynes; Corah Fowles",
+    "Sources": {
+      "Venue": [
+        "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+        "https://www.belgrade.co.uk/events/nanny-of-the-maroons/"
+      ],
+      "Casting Director": [],
+      "Director": [
+        "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+        "https://www.belgrade.co.uk/events/nanny-of-the-maroons/"
+      ],
+      "Writer": [
+        "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+        "https://www.belgrade.co.uk/events/nanny-of-the-maroons/"
+      ]
+    }
+  }
+]
