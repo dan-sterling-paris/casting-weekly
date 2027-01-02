@@ -3728,5 +3728,26 @@
   "final": "https://www.whatsonstage.com/news/wild-about-you-reveals-cast-for-london-return_1734200/",
   "title": "Wild About You reveals cast for London return",
   "file": "35578422f43f8984.txt"
+ },
+ "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T00:47:37Z",
+  "final": "https://www.whatsonstage.com/news/twist-of-fate-musical-to-have-uk-premiere-in-london_1738245/",
+  "title": "Twist of Fate musical to have UK premiere in London",
+  "file": "27c9f1f3491a37d4.txt"
+ },
+ "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T00:47:40Z",
+  "final": "https://www.whatsonstage.com/news/rock-musical-wrestling-experience-the-last-match-to-open-in-london_1738579/",
+  "title": "Rock musical wrestling experience The Last Match to open in London",
+  "file": "b90e780981ec35ba.txt"
+ },
+ "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T00:47:42Z",
+  "final": "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
+  "title": "Alexia Khadime to play Queen Nanny in Nanny of the Maroons world premiere",
+  "file": "c9ba9611f9e8fcaf.txt"
  }
 }

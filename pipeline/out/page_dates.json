@@ -1,23 +1,23 @@
 {
 "": [
-"7a54b50c4c16995aa20b280f9fd3315f7b706ebd",
-"2027-01-01"
+"8e4c81744a85ab81f3b7a239678d2eb5847a311e",
+"2027-01-02"
 ],
 "about/": [
-"4d6385db3d91efc0c4db69e9172316dfabe9c101",
-"2027-01-01"
+"d203edc0bf2c93065b016fae9a872380b75f2234",
+"2027-01-02"
 ],
 "casting-directors/": [
-"8d5f82592efdd452b3744d45ae3bd86917ba7665",
-"2027-01-01"
+"5fe9fb6b7514af251c601157e65263d819c7d315",
+"2027-01-02"
 ],
 "corrections/": [
-"8925f5b76d296f6bb0465dbb28996818c3265abc",
-"2027-01-01"
+"06100a29f0770c54ed56bf1b432edf615337d451",
+"2027-01-02"
 ],
 "people/": [
-"0e173ac8a710df2e03f42e8125f4790563903a2f",
-"2027-01-01"
+"d128ff618ffa84f1cf78de47afbce8c1fc26220c",
+"2027-01-02"
 ],
 "people/aarian-mehrabani/": [
 "807c067da7ce0074149ddf402a83fede45b9f027",
@@ -331,6 +331,10 @@
 "a69479f2c2a68663db1d1e8381504aff97517e1c",
 "2026-12-24"
 ],
+"people/bronagh-lagan/": [
+"49cbed740813c22f7b2c6ce4d30cd780e7eff67e",
+"2027-01-02"
+],
 "people/bryan-adams/": [
 "7e2f48aef8b801130af36e96ccf0f686fcf8832e",
 "2026-12-01"
@@ -338,6 +342,10 @@
 "people/bryony-jarvis-taylor/": [
 "d03fdc0df59c78b0ec784ad9b1b35658501bf9c1",
 "2026-12-29"
+],
+"people/c-robert-smith/": [
+"76414338b588466e044090b4298e4dc4eb8e7ad5",
+"2027-01-02"
 ],
 "people/caitriona-mclaughlin/": [
 "14f5d54ab26301d96d43c6298232fd3b48142f3a",
@@ -535,9 +543,17 @@
 "1fb2b3341537be03dc3bfd4f32705caf140e4734",
 "2026-12-08"
 ],
+"people/corah-fowles/": [
+"52f75a42e3319d1aef91087e6dae7c3a91dffd70",
+"2027-01-02"
+],
 "people/corey-bovell/": [
 "407bc7f18b4e3989fccde7541dce67139c3d835f",
 "2026-12-22"
+],
+"people/corey-campbell/": [
+"530f5f5ddff7ad9526621427831d476357cda254",
+"2027-01-02"
 ],
 "people/corin-buckeridge/": [
 "e677ecd611f24a2e89e505b1ef4bc014a3fe89d8",
@@ -1095,6 +1111,10 @@
 "3ffe327002c445799c5c4035d3484e5184d8caca",
 "2026-12-01"
 ],
+"people/jason-huza/": [
+"890a5e27269d56503b55b0cc3d9ba04d68875555",
+"2027-01-02"
+],
 "people/jason-moore/": [
 "95733555f8c8a062ac246750661be7fd8d7c3497",
 "2026-12-01"
@@ -1162,6 +1182,10 @@
 "people/jenkins-mcshane/": [
 "d6bf1579a9ba52240fdb9f9d4e139c0b39230b53",
 "2026-12-01"
+],
+"people/jeremiah-james/": [
+"8d06d595788dcc396e9c771890790753e2a8d832",
+"2027-01-02"
 ],
 "people/jeremy-herrin/": [
 "4606a0c32d0b281abf5fd0a2d4fd81049ed7803f",
@@ -1423,6 +1447,10 @@
 "eb43b81418a0c668d6314f2d05e9fbdc183aa544",
 "2026-12-01"
 ],
+"people/justine-themen/": [
+"ca6b93c59db15555840b0ce306fd3c373e266e8d",
+"2027-01-02"
+],
 "people/kara-dioguardi/": [
 "d3e8a155140110089ac1fc77ab3ca2845dce079b",
 "2026-12-01"
@@ -1623,6 +1651,10 @@
 "313647c79a98e0b2f032de2858f0a59bc43fa148",
 "2026-12-23"
 ],
+"people/lissa-levin/": [
+"7106f4c0f57287c926b082ae054bfbf209d61ba4",
+"2027-01-02"
+],
 "people/liz-fraser/": [
 "608be945cdc8b4610d3aa16bb9b6cac88d061624",
 "2026-12-01"
@@ -1650,6 +1682,10 @@
 "people/loveday-ingram/": [
 "f7f750cbeecbabf1f576b039f980fba1baee2088",
 "2026-12-01"
+],
+"people/lucia-haynes/": [
+"2cc894e3b1cefd2eceb34beea31136b90201f970",
+"2027-01-02"
 ],
 "people/lucian-msamati/": [
 "ea07577e80a1adf4bf23af759f1b27888197f079",
@@ -2248,8 +2284,8 @@
 "2026-12-16"
 ],
 "people/rob-kelly/": [
-"8b51f066c88c9b52ab7f6c45d51285df7365d1cc",
-"2026-12-21"
+"4ca574db786fb0495c31809d2897c4d5eccc0df6",
+"2027-01-02"
 ],
 "people/robert-goodale/": [
 "e5c407c5b99b83cdaa3163a5028e901b24e66a69",
@@ -2290,6 +2326,10 @@
 "people/roger-allers/": [
 "521551c9beef73eedea963dbaad3f146351c9082",
 "2026-12-01"
+],
+"people/ron-abel/": [
+"5ec70aea7f115e165d6c2eb36c45e88537131b67",
+"2027-01-02"
 ],
 "people/rona-munro/": [
 "a3b42e338d665ff837ee70e5043ff722f75dc751",
@@ -2575,6 +2615,10 @@
 "8eca376fa94d9f63bd622393040b3e916a1a1158",
 "2026-12-24"
 ],
+"people/sylvana-joyce/": [
+"6a5a1be41ad4508e31ed10cd2f9cf574bffd6ee5",
+"2027-01-02"
+],
 "people/tafadzwa-muchenje/": [
 "caa7f57f1d585fca7d953d9981c024b78392a57f",
 "2026-12-16"
@@ -2820,8 +2864,8 @@
 "2026-12-01"
 ],
 "productions/": [
-"d9534f2e2991d216cf68da25794b03eaa3483802",
-"2027-01-01"
+"d4162c03f3b02a28324ba29a1a8bf502215f51da",
+"2027-01-02"
 ],
 "productions/32-peak-street-arcola-theatre/": [
 "1e9694e0f15207f3f3169c3f469f5758c219a7bc",
@@ -3591,6 +3635,10 @@
 "430c6dd6b166fe8324d96731b86a0b0307124618",
 "2026-12-07"
 ],
+"productions/nanny-of-the-maroons-belgrade-theatre/": [
+"879a54ee050308e6d0ca5472020bd075243d9c66",
+"2027-01-02"
+],
 "productions/nerdy-prudes-must-die-apollo-theatre/": [
 "a18c0234bc893a19fd68bbe3d350e5fb27a988ec",
 "2026-12-01"
@@ -3764,8 +3812,8 @@
 "2026-12-16"
 ],
 "productions/robin-hood-and-the-merry-mandem-stratford-east/": [
-"5ad57d42ba6222dd41f1cc7e80080910f36585ff",
-"2026-12-21"
+"dbcb20cc0ab9fd3dc80121fe3e97b4209df3c0ff",
+"2027-01-02"
 ],
 "productions/rockaby/": [
 "c95cb9089d081a13485c54a5ba7f680e06874201",
@@ -3824,8 +3872,8 @@
 "2026-12-11"
 ],
 "productions/shooters-royal-exchange-theatre/": [
-"8669708a3ff957913089b953030384701a2ffe08",
-"2026-12-21"
+"68191c39237ae51207a3faf198a3598d54390c99",
+"2027-01-02"
 ],
 "productions/sinatra-the-musical-aldwych-theatre/": [
 "3a489e49dc4dbb16ce265fb71b622498cd1bdd7a",
@@ -4059,6 +4107,10 @@
 "58197356474dbe772be176f460b40024bdbf2d19",
 "2026-12-24"
 ],
+"productions/the-last-match-a-pro-wrestling-rock-experience-gracepoint/": [
+"67d80e992a08b2e262adc9b6a78f9f939d4c4800",
+"2027-01-02"
+],
 "productions/the-last-train-for-hope-theatr-clwyd/": [
 "6e9120f6edac588a9fecd7d607712485751ef80b",
 "2026-12-14"
@@ -4239,6 +4291,10 @@
 "e2e7b66a0a508b3611ad55968ce14ef6448c2f24",
 "2026-12-01"
 ],
+"productions/twist-of-fate-charing-cross-theatre/": [
+"c6d167d900e3d691f36003acdab7c2e36b2ba4e1",
+"2027-01-02"
+],
 "productions/uncle-vanya-bristol-old-vic/": [
 "c16151b3d60c23fd86d67b0e867c8d3b3351eb3c",
 "2026-12-16"
@@ -4296,8 +4352,8 @@
 "2026-12-01"
 ],
 "venues/": [
-"9e4c5582ee5818f57650cae7dd27c4e1624e931b",
-"2027-01-01"
+"0aae76fe0b50e70c99c047626e934f126d94d565",
+"2027-01-02"
 ],
 "venues/adelphi-theatre-london/": [
 "33e792b2f3ad32b8cf43947ebc0e7072882cabf8",
@@ -4347,6 +4403,10 @@
 "94091cb41b9e01135b45294f07e3da4b54cdff28",
 "2026-12-01"
 ],
+"venues/belgrade-theatre-coventry/": [
+"4137fa15c6efde5b57b3ec0f3ff2141b691edbc4",
+"2027-01-02"
+],
 "venues/bridge-theatre-london/": [
 "02b7b5c65401f343c92ce7c116a0251ef281d5de",
 "2026-12-01"
@@ -4364,8 +4424,8 @@
 "2026-12-01"
 ],
 "venues/charing-cross-theatre-london/": [
-"d92f438453eae13188c9d5af1afae6fd221a2bf3",
-"2027-01-01"
+"8eae0d07344591f5e0fd617695cd82d9689ae06c",
+"2027-01-02"
 ],
 "venues/citizens-theatre-glasgow/": [
 "5546116cda0a7f27f02d7c4e46fb3f2ca2efe5ea",
@@ -4434,6 +4494,10 @@
 "venues/golden-theatre-new-york/": [
 "382468420c54bcd82263b332e6e481609bc53d08",
 "2026-12-01"
+],
+"venues/gracepoint-london/": [
+"f6e59e8a95708b3c6d5ab093d1a478d35a6b72de",
+"2027-01-02"
 ],
 "venues/hackney-empire-london/": [
 "fa70dcace1b4b8e47b1523a536792d4df2034249",
