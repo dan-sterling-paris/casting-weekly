@@ -11538,5 +11538,25 @@
   "evidence": "It will feature songs written by Hannah Lavery in collaboration with musician Callum Easter.",
   "rule": "K",
   "lookup_file": "2027-01-02-4.json"
+ },
+ {
+  "person": "John Tiffany",
+  "role": "Director",
+  "production": "Supernova (Pitlochry Festival Theatre)",
+  "venue": "Pitlochry Festival Theatre, Pitlochry",
+  "url": "https://www.pitlochryfestivaltheatre.com/alan-cumming-and-ewan-mcgregor-to-star-in-the-world-premiere-of-the-stage-adaptation-of-the-film-supernova/",
+  "evidence": "Adapted for the stage by writer, actor and filmmaker Harry Macqueen and directed by John Tiffany (Harry Potter and the Cursed Child, Black Watch and Once) the production will open next year at Pitlochry Festival Theatre from 24 July until 21 August 2027.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-5.json"
+ },
+ {
+  "person": "Harry Macqueen",
+  "role": "Writer",
+  "production": "Supernova (Pitlochry Festival Theatre)",
+  "venue": "Pitlochry Festival Theatre, Pitlochry",
+  "url": "https://www.pitlochryfestivaltheatre.com/alan-cumming-and-ewan-mcgregor-to-star-in-the-world-premiere-of-the-stage-adaptation-of-the-film-supernova/",
+  "evidence": "Pitlochry Festival Theatre today announces that the award-winning actors Alan Cumming and Ewan McGregor will lead the company of the world première of the spectacular new stage adaptation of Harry Macqueen’s beautiful, critically acclaimed 2020 film Supernova.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-5.json"
  }
 ]
