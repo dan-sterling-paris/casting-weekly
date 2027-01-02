@@ -11308,5 +11308,115 @@
   "evidence": "It is written by Belgrade artistic director Corey Campbell and Lucia Haynes, and directed by Campbell and Justine Themen, with music and lyrics by Corah Fowles, for whom the show marks her professional debut.",
   "rule": "K",
   "lookup_file": "2027-01-02-1.json"
+ },
+ {
+  "person": "Nikolai Foster",
+  "role": "Director",
+  "production": "Misfits Together (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/bastilles-dan-smith-to-co-write-new-musical-about-marilyn-monroe-and-arthur-miller_1730941/",
+  "evidence": "It will be directed by Curve artistic director Nikolai Foster and will have its world premiere in Curve’s Studio Theatre from 4 September to 2 October 2027.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Charlotte Bogard Macleod",
+  "role": "Writer",
+  "production": "Misfits Together (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/bastilles-dan-smith-to-co-write-new-musical-about-marilyn-monroe-and-arthur-miller_1730941/",
+  "evidence": "The musical has music and lyrics by Bastille frontman Dan Smith and Ralph Pelleymounter, with a book by Charlotte Bogard Macleod.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Dan Smith",
+  "role": "Writer",
+  "production": "Misfits Together (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/bastilles-dan-smith-to-co-write-new-musical-about-marilyn-monroe-and-arthur-miller_1730941/",
+  "evidence": "Bastille’s Dan Smith to co-write new musical about Marilyn Monroe and Arthur Miller",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Ralph Pelleymounter",
+  "role": "Writer",
+  "production": "Misfits Together (Curve)",
+  "venue": "Curve, Leicester",
+  "url": "https://www.whatsonstage.com/news/bastilles-dan-smith-to-co-write-new-musical-about-marilyn-monroe-and-arthur-miller_1730941/",
+  "evidence": "The musical has music and lyrics by Bastille frontman Dan Smith and Ralph Pelleymounter, with a book by Charlotte Bogard Macleod.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "John Doyle",
+  "role": "Director",
+  "production": "Waking Ned Devine (Lyric Theatre)",
+  "venue": "Lyric Theatre, Belfast",
+  "url": "https://www.whatsonstage.com/news/waking-ned-devine-musical-with-tunes-by-onces-glen-hansard-and-marketa-irglova-to-have-world-premiere-in-2027_1732274/",
+  "evidence": "Based on the 1998 film by Kirk Jones, the new musical features music and lyrics by Markéta Irglová and Glen Hansard, is directed by Tony Award-winner John Doyle and written by David Hein.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "David Hein",
+  "role": "Writer",
+  "production": "Waking Ned Devine (Lyric Theatre)",
+  "venue": "Lyric Theatre, Belfast",
+  "url": "https://www.whatsonstage.com/news/waking-ned-devine-musical-with-tunes-by-onces-glen-hansard-and-marketa-irglova-to-have-world-premiere-in-2027_1732274/",
+  "evidence": "Based on the 1998 film by Kirk Jones, the new musical features music and lyrics by Markéta Irglová and Glen Hansard, is directed by Tony Award-winner John Doyle and written by David Hein.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Markéta Irglová",
+  "role": "Writer",
+  "production": "Waking Ned Devine (Lyric Theatre)",
+  "venue": "Lyric Theatre, Belfast",
+  "url": "https://www.whatsonstage.com/news/waking-ned-devine-musical-with-tunes-by-onces-glen-hansard-and-marketa-irglova-to-have-world-premiere-in-2027_1732274/",
+  "evidence": "Based on the 1998 film by Kirk Jones, the new musical features music and lyrics by Markéta Irglová and Glen Hansard, is directed by Tony Award-winner John Doyle and written by David Hein.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Glen Hansard",
+  "role": "Writer",
+  "production": "Waking Ned Devine (Lyric Theatre)",
+  "venue": "Lyric Theatre, Belfast",
+  "url": "https://www.whatsonstage.com/news/waking-ned-devine-musical-with-tunes-by-onces-glen-hansard-and-marketa-irglova-to-have-world-premiere-in-2027_1732274/",
+  "evidence": "Based on the 1998 film by Kirk Jones, the new musical features music and lyrics by Markéta Irglová and Glen Hansard, is directed by Tony Award-winner John Doyle and written by David Hein.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Dougie Irvine",
+  "role": "Director",
+  "production": "Fat Boy Swim",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/new-musical-adaptation-of-fat-boy-swim-to-tour-next-year_1735189/",
+  "evidence": "Dougie Irvine directs the production.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Cathy Forde",
+  "role": "Writer",
+  "production": "Fat Boy Swim",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/new-musical-adaptation-of-fat-boy-swim-to-tour-next-year_1735189/",
+  "evidence": "Visible Fictions will tour tunes from Fat Boy Swim, a new musical adapted from Cathy Forde’s novel, across Scotland in January and February 2027.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
+ },
+ {
+  "person": "Michael John McCarthy",
+  "role": "Writer",
+  "production": "Fat Boy Swim",
+  "venue": "Venue not stated",
+  "url": "https://www.whatsonstage.com/news/new-musical-adaptation-of-fat-boy-swim-to-tour-next-year_1735189/",
+  "evidence": "Forde has written the book and lyrics, with music and additional lyrics by Michael John McCarthy.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-2.json"
  }
 ]

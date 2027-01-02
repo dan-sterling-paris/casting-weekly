@@ -388,3 +388,6 @@ Wild About You, 2027 Charing Cross Theatre London  →  2027-01-01-4.json
 Twist of Fate, 2027 Charing Cross Theatre London  →  2027-01-02-1.json
 The Last Match, 2027 Gracepoint Islington London  →  2027-01-02-1.json
 Nanny of the Maroons, 2027 Belgrade Theatre Coventry  →  2027-01-02-1.json
+Misfits Together, 2027 Curve Leicester  →  2027-01-02-2.json
+Waking Ned Devine, 2027 Lyric Theatre Belfast  →  2027-01-02-2.json
+Fat Boy Swim, 2027 UK Tour  →  2027-01-02-2.json
