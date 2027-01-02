@@ -740,5 +740,23 @@
   "urls": [
    "https://www.whatsonstage.com/news/wiltons-music-hall-unveils-2027-season-featuring-keith-allen-in-not-the-benny-hill-show-comedy-and-new-play-by-tabby-lamb_1734428/"
   ]
+ },
+ {
+  "show": "9 to 5",
+  "role": "Writer",
+  "name": "Dolly Parton",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/pitlochry-festival-theatre-announces-new-shows-in-alan-cummings-second-season-including-dolly-partons-9-to-5_1735101/"
+  ]
+ },
+ {
+  "show": "Jack Vettriano Can't Paint!",
+  "role": "Writer",
+  "name": "Eden McIntyre",
+  "reason": "role_missing",
+  "urls": [
+   "https://www.whatsonstage.com/news/pitlochry-festival-theatre-announces-new-shows-in-alan-cummings-second-season-including-dolly-partons-9-to-5_1735101/"
+  ]
  }
 ]

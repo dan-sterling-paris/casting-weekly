@@ -11498,5 +11498,45 @@
   "evidence": "Directed by Owen Horsley, Absent Friends runs from 12 March to 3 April 2027 and relocates Ayckbourn’s sharp comedy of manners to suburban Scotland in the 1980s, a world of social ambition, twitching curtains and simmering tensions.",
   "rule": "K",
   "lookup_file": "2027-01-02-3.json"
+ },
+ {
+  "person": "Cora Bissett",
+  "role": "Director",
+  "production": "9 to 5 (Pitlochry Festival Theatre)",
+  "venue": "Pitlochry Festival Theatre, Pitlochry",
+  "url": "https://www.whatsonstage.com/news/pitlochry-festival-theatre-announces-new-shows-in-alan-cummings-second-season-including-dolly-partons-9-to-5_1735101/",
+  "evidence": "It will be followed by a production of Dolly Parton’s musical 9 to 5, running from 1 to 29 May and directed by Cora Bissett.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-4.json"
+ },
+ {
+  "person": "Patricia Resnick",
+  "role": "Writer",
+  "production": "9 to 5 (Pitlochry Festival Theatre)",
+  "venue": "Pitlochry Festival Theatre, Pitlochry",
+  "url": "https://www.whatsonstage.com/news/pitlochry-festival-theatre-announces-new-shows-in-alan-cummings-second-season-including-dolly-partons-9-to-5_1735101/",
+  "evidence": "Featuring music and lyrics by Parton and a book by Patricia Resnick, the musical follows three female colleagues who decide to take action against their misogynistic boss.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-4.json"
+ },
+ {
+  "person": "Amber Sinclair-Case",
+  "role": "Director",
+  "production": "Love Songs for Monsters (Pitlochry Festival Theatre)",
+  "venue": "Pitlochry Festival Theatre, Pitlochry",
+  "url": "https://www.whatsonstage.com/news/pitlochry-festival-theatre-announces-new-shows-in-alan-cummings-second-season-including-dolly-partons-9-to-5_1735101/",
+  "evidence": "Directed by Amber Sinclair-Case, the play reimagines Bertolt Brecht’s Baal through the story of poet Ayla and her relationship with Baal.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-4.json"
+ },
+ {
+  "person": "Hannah Lavery",
+  "role": "Writer",
+  "production": "Love Songs for Monsters (Pitlochry Festival Theatre)",
+  "venue": "Pitlochry Festival Theatre, Pitlochry",
+  "url": "https://www.whatsonstage.com/news/pitlochry-festival-theatre-announces-new-shows-in-alan-cummings-second-season-including-dolly-partons-9-to-5_1735101/",
+  "evidence": "It will feature songs written by Hannah Lavery in collaboration with musician Callum Easter.",
+  "rule": "K",
+  "lookup_file": "2027-01-02-4.json"
  }
 ]
