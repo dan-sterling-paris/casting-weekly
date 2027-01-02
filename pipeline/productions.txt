@@ -15,4 +15,3 @@
 # Added 2026-12-29 (weekday refill)
 # Added 2026-12-30 (weekday refill)
 # Added 2027-01-01 (weekday refill)
-Supernova, 2027 Pitlochry Festival Theatre
