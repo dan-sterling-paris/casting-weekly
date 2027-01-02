@@ -15,9 +15,6 @@
 # Added 2026-12-29 (weekday refill)
 # Added 2026-12-30 (weekday refill)
 # Added 2027-01-01 (weekday refill)
-Misfits Together, 2027 Curve Leicester
-Waking Ned Devine, 2027 Lyric Theatre Belfast
-Fat Boy Swim, 2027 UK Tour
 Mog the Forgetful Cat, 2027 UK Tour
 Wedding Fayre, 2027 UK Tour
 Absent Friends, 2027 Pitlochry Festival Theatre

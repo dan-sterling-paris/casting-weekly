@@ -3749,5 +3749,26 @@
   "final": "https://www.whatsonstage.com/news/alexia-khadime-to-play-queen-nanny-in-nanny-of-the-maroons-world-premiere_1739381/",
   "title": "Alexia Khadime to play Queen Nanny in Nanny of the Maroons world premiere",
   "file": "c9ba9611f9e8fcaf.txt"
+ },
+ "https://www.whatsonstage.com/news/bastilles-dan-smith-to-co-write-new-musical-about-marilyn-monroe-and-arthur-miller_1730941/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T04:47:45Z",
+  "final": "https://www.whatsonstage.com/news/bastilles-dan-smith-to-co-write-new-musical-about-marilyn-monroe-and-arthur-miller_1730941/",
+  "title": "Bastille’s Dan Smith to co-write new musical about Marilyn Monroe and Arthur Miller",
+  "file": "0a7c30829973d741.txt"
+ },
+ "https://www.whatsonstage.com/news/waking-ned-devine-musical-with-tunes-by-onces-glen-hansard-and-marketa-irglova-to-have-world-premiere-in-2027_1732274/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T04:47:46Z",
+  "final": "https://www.whatsonstage.com/news/waking-ned-devine-musical-with-tunes-by-onces-glen-hansard-and-marketa-irglova-to-have-world-premiere-in-2027_1732274/",
+  "title": "Waking Ned Devine musical, with tunes by Once’s Glen Hansard and Markéta Irglová, to have world premiere in 2027",
+  "file": "103d8a340013fc96.txt"
+ },
+ "https://www.whatsonstage.com/news/new-musical-adaptation-of-fat-boy-swim-to-tour-next-year_1735189/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T04:47:49Z",
+  "final": "https://www.whatsonstage.com/news/new-musical-adaptation-of-fat-boy-swim-to-tour-next-year_1735189/",
+  "title": "New musical adaptation of Fat Boy Swim to tour next year",
+  "file": "6b72474815258c73.txt"
  }
 }

@@ -15,19 +15,19 @@
   {
    "a": "Pippa Ailion",
    "b": "Pippa Ailion Casting",
-   "p": 0.9994,
+   "p": 0.9993,
    "shown_as": "Pippa Ailion"
   },
   {
    "a": "Grindrod Burton",
    "b": "Grindrod Burton Casting",
-   "p": 0.9994,
+   "p": 0.9993,
    "shown_as": "Grindrod Burton Casting"
   },
   {
    "a": "Jill Green",
    "b": "Jill Green Casting",
-   "p": 0.9994,
+   "p": 0.9993,
    "shown_as": "Jill Green"
   }
  ],
@@ -35,17 +35,17 @@
   {
    "a": "Will Brenton",
    "b": "Will Burton",
-   "p": 0.8429
+   "p": 0.8432
   },
   {
    "a": "Jean-Marc Natel",
    "b": "Jean-Pierre van der Spuy",
-   "p": 0.8159
+   "p": 0.8149
   },
   {
    "a": "Harry Blumenau",
    "b": "Harry Blumenau CDG CDA",
-   "p": 0.8159
+   "p": 0.8149
   }
  ]
 }
