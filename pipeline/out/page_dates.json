@@ -1,10 +1,10 @@
 {
 "": [
-"a2f0c9108b93f15a895b23c7b36c041f04da7d8c",
+"19d851313d2e60b1ea14d9f6cecfbe76ee461fcd",
 "2027-01-02"
 ],
 "about/": [
-"bcfcc562e792093fe05f3b82a57d8bea4dbb34a4",
+"cfa858e29268e80199f9a4c7054d023b2b424d4c",
 "2027-01-02"
 ],
 "casting-directors/": [
@@ -12,11 +12,11 @@
 "2027-01-02"
 ],
 "corrections/": [
-"a1461b88872b3c182970db7ad6f4c8d2494999c5",
+"3018f7fb924fe1cbec8e762e5dcfc3605aeea002",
 "2027-01-02"
 ],
 "people/": [
-"bf80971b187dac5dc20a46b609ca8b914fb9c985",
+"4299ba7daacd2feeae070eb35c7e4a7d68e7ffa4",
 "2027-01-02"
 ],
 "people/aarian-mehrabani/": [
@@ -122,6 +122,10 @@
 "people/amanda-whittington/": [
 "40c01bc6025aa20c26849cae3fee3743e180270f",
 "2026-12-16"
+],
+"people/amber-sinclair-case/": [
+"54291d65b07cf29ff3b7b8528bf71c75c0d9cb70",
+"2027-01-02"
 ],
 "people/amit-sharma/": [
 "efa4611738f51eb40a05d621f4f0592a8b2158cb",
@@ -555,6 +559,10 @@
 "1fb2b3341537be03dc3bfd4f32705caf140e4734",
 "2026-12-08"
 ],
+"people/cora-bissett/": [
+"90b657b205e89d3fc90bba6836605ef7bae2ea8d",
+"2027-01-02"
+],
 "people/corah-fowles/": [
 "52f75a42e3319d1aef91087e6dae7c3a91dffd70",
 "2027-01-02"
@@ -962,6 +970,10 @@
 "people/hannah-hauer-king/": [
 "3da01e15c30e960d554941414915090ba5b18d7c",
 "2026-12-22"
+],
+"people/hannah-lavery/": [
+"0ea6585b5f2bd58a6890cb25c909b760b1525719",
+"2027-01-02"
 ],
 "people/hannah-miller/": [
 "ee721577ef19e7f64203ba363d133a0d8dfcb649",
@@ -2155,6 +2167,10 @@
 "f41e71b5c189074106ab317baf4f2666d19f9b48",
 "2027-01-02"
 ],
+"people/patricia-resnick/": [
+"00d3efe8f8a4474a78a9d0712ada90b5fab3d6e7",
+"2027-01-02"
+],
 "people/patrick-barlow/": [
 "6edcf31875ea7913bcf49a57148066a37f08157d",
 "2026-12-01"
@@ -2936,12 +2952,16 @@
 "2026-12-01"
 ],
 "productions/": [
-"0cec434fdb181abf1d58e7fef2e01af56ab994d5",
+"3a1f124fb63ff669fbbafa3da2ef6c26377000d0",
 "2027-01-02"
 ],
 "productions/32-peak-street-arcola-theatre/": [
 "1e9694e0f15207f3f3169c3f469f5758c219a7bc",
 "2026-12-22"
+],
+"productions/9-to-5-pitlochry-festival-theatre/": [
+"95092ddf8357b16129e8d0118e8830374fefb503",
+"2027-01-02"
 ],
 "productions/a-christmas-carol-dundee-rep/": [
 "2ad991363bf99230476def259d8d7006400662cb",
@@ -3582,6 +3602,10 @@
 "productions/little-shop-of-horrors-leeds-playhouse/": [
 "f9e7ce99e3b0b5c7f0cf89b6a2632d11dc9460b5",
 "2026-12-01"
+],
+"productions/love-songs-for-monsters-pitlochry-festival-theatre/": [
+"6dcd0069bd99c59c8cc96f835d07936e0e3b5cca",
+"2027-01-02"
 ],
 "productions/luna-gale-arcola-theatre/": [
 "ef7d3e8d8f1481da9a6293bba75d341e0d4a6b65",
@@ -4448,7 +4472,7 @@
 "2026-12-01"
 ],
 "venues/": [
-"b2c6ae631bef39272ed5d50d43216d5bc010e2dd",
+"40aa3ddb10bdfcb8ee23eb7e45aaf993ba4b5305",
 "2027-01-02"
 ],
 "venues/adelphi-theatre-london/": [
@@ -4764,7 +4788,7 @@
 "2026-12-01"
 ],
 "venues/pitlochry-festival-theatre-pitlochry/": [
-"3f2b5e3a7165c9a4967ebdf79f768b7bd9d6efe6",
+"a16f797efb94386266ec8e6cda280b25ab5586a8",
 "2027-01-02"
 ],
 "venues/prince-edward-theatre-london/": [
