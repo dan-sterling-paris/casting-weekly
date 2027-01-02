@@ -3770,5 +3770,33 @@
   "final": "https://www.whatsonstage.com/news/new-musical-adaptation-of-fat-boy-swim-to-tour-next-year_1735189/",
   "title": "New musical adaptation of Fat Boy Swim to tour next year",
   "file": "6b72474815258c73.txt"
+ },
+ "https://www.whatsonstage.com/news/mog-the-forgetful-cat-musical-to-premiere-next-year_1734943/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T08:47:33Z",
+  "final": "https://www.whatsonstage.com/news/mog-the-forgetful-cat-musical-to-premiere-next-year_1734943/",
+  "title": "Mog the Forgetful Cat musical to premiere next year",
+  "file": "222621583a6eeac8.txt"
+ },
+ "https://www.broadwayworld.com/article/MOG-THE-FORGETFUL-CAT-Will-Embark-on-UK-Tour-20261013": {
+  "status": 200,
+  "fetched_at": "2027-01-02T08:47:35Z",
+  "final": "https://www.broadwayworld.com/uk-regional/article/MOG-THE-FORGETFUL-CAT-Will-Embark-on-UK-Tour-20261013",
+  "title": "MOG THE FORGETFUL CAT Will Embark on UK Tour | BroadwayWorld",
+  "file": "82d01bacc624840d.txt"
+ },
+ "https://www.whatsonstage.com/news/new-musical-wedding-fayre-to-be-toured-by-graeae-and-derby-theatre_1732595/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T08:47:36Z",
+  "final": "https://www.whatsonstage.com/news/new-musical-wedding-fayre-to-be-toured-by-graeae-and-derby-theatre_1732595/",
+  "title": "New musical Wedding Fayre to be toured by Graeae and Derby Theatre",
+  "file": "8c621f849214b423.txt"
+ },
+ "https://theatreweekly.com/pitlochry-festival-theatre-announces-cast-for-alan-ayckbourns-absent-friends-as-alan-cummings-second-season-opens/": {
+  "status": 200,
+  "fetched_at": "2027-01-02T08:47:39Z",
+  "final": "https://theatreweekly.com/pitlochry-festival-theatre-announces-cast-for-alan-ayckbourns-absent-friends-as-alan-cummings-second-season-opens/",
+  "title": "Pitlochry Festival Theatre announces cast for Alan Ayckbourn’s Absent Friends as Alan Cumming’s second season opens - Theatre Weekly",
+  "file": "277bbf9305be11e6.txt"
  }
 }
